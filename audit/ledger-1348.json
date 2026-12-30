@@ -1,0 +1,47 @@
+{
+ "batch": 1348,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/rrb-ntpc/reasoning/verbal-reasoning/puzzles/question-001.json"
+ ],
+ "rows": 80,
+ "rows_below_35_before": 41,
+ "rows_below_35_after": 0,
+ "method": "Three families are worked on their own terms: cipher rows read the shift and any reversal off the worked example and apply it to the asked word; number and grid rows apply the stated rule to the asked pair; general rows (days, ages, clocks, direction, blood relation, Pythagorean distance) are worked from their own facts. The wrong-choice sentence says what each rejected token or number would need.",
+ "key_check": "All eighty keys were re-derived. Ten cipher rows were checked letter by letter (rows 0-7 plain shifts of 1 to 4, rows 8-10 reverse then shift by 1, 2 and 3); the number, grid, day, age, clock, direction, relation and distance rows were all recomputed and hold. No key was changed.",
+ "fixes": {
+  "stems": 3,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 12,
+  "detail": "Row 12 asked the same pair the example had already answered and now asks 4 and 5 with options 40, 41, 42, 43. Rows 58 and 59 printed the whole row order in the stem and now give it as left-of statements. Day names (23-30), direction words (48-53) and relation and shape words (44-47, 71, 73) were left in English and are translated. Nothing removed."
+ },
+ "verified": {
+  "rows": 80,
+  "page_confirmed": 0,
+  "row_only": 80,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 80 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A20 B20 C20 D20, longest run 1",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 80 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 42,
+  "en_median": 57,
+  "as_min": 35,
+  "as_median": 49
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 80,
+  "generic_clauses_left": 0
+ }
+}

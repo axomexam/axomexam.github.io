@@ -11,22 +11,22 @@
         "as": "DQVVNG"
       },
       {
-        "en": "BOTTLE",
-        "as": "BOTTLE"
-      },
-      {
         "en": "CPUUMF",
         "as": "CPUUMF"
+      },
+      {
+        "en": "BOTTLE",
+        "as": "BOTTLE"
       },
       {
         "en": "ERWWOH",
         "as": "ERWWOH"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Each letter moves 1 step(s) forward: BOTTLE → CPUUMF.",
-      "as": "প্ৰতিটো আখৰ 1 খোজ আগুৱাই যায়: BOTTLE → CPUUMF।"
+      "en": "Every letter of MONDAY moves one place forward, so BOTTLE becomes CPUUMF. DQVVNG moves two places, BOTTLE leaves the word uncoded, and ERWWOH moves three places, so none of them follows the given code. Check: Every letter of MONDAY moves one place forward, so BOTTLE becomes CPUUMF.",
+      "as": "MONDAY ৰ প্ৰতিটো আখৰ এঘৰ আগবাঢ়ে, গতিকে BOTTLE ৰূপে CPUUMF হয়। DQVVNG দুঘৰ আগবাঢ়ে, BOTTLE অনুবাদ নোহোৱাকৈ থাকে, আৰু ERWWOH তিনিঘৰ আগবাঢ়ে, গতিকে এটাও দিয়া ক'ড অনুসৰণ নকৰে। পৰীক্ষা: MONDAY ৰ প্ৰতিটো আখৰ এঘৰ আগবাঢ়ে, গতিকে BOTTLE ৰূপে CPUUMF হয়।"
     }
   },
   {
@@ -45,18 +45,18 @@
         "as": "VLOYHU"
       },
       {
-        "en": "WMPZIV",
-        "as": "WMPZIV"
-      },
-      {
         "en": "UKNXGT",
         "as": "UKNXGT"
+      },
+      {
+        "en": "WMPZIV",
+        "as": "WMPZIV"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Each letter moves 2 step(s) forward: SILVER → UKNXGT.",
-      "as": "প্ৰতিটো আখৰ 2 খোজ আগুৱাই যায়: SILVER → UKNXGT।"
+      "en": "Each letter of TIGER moves two places forward, so SILVER becomes UKNXGT. TJMWFS moves only one place, VLOYHU three and WMPZIV four, so none of them matches the two-place shift. Check: Each letter of TIGER moves two places forward, so SILVER becomes UKNXGT.",
+      "as": "TIGER ৰ প্ৰতিটো আখৰ দুঘৰ আগবাঢ়ে, গতিকে SILVER ৰূপে UKNXGT হয়। TJMWFS এঘৰ, VLOYHU তিনিঘৰ আৰু WMPZIV চাৰিঘৰ আগবাঢ়ে, গতিকে এটাও দুঘৰৰ স্থানান্তৰ নহয়। পৰীক্ষা: TIGER ৰ প্ৰতিটো আখৰ দুঘৰ আগবাঢ়ে, গতিকে SILVER ৰূপে UKNXGT হয়।"
     }
   },
   {
@@ -75,18 +75,18 @@
         "as": "RNCPGV"
       },
       {
-        "en": "SODQHW",
-        "as": "SODQHW"
-      },
-      {
         "en": "TPERIX",
         "as": "TPERIX"
+      },
+      {
+        "en": "SODQHW",
+        "as": "SODQHW"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Each letter moves 3 step(s) forward: PLANET → SODQHW.",
-      "as": "প্ৰতিটো আখৰ 3 খোজ আগুৱাই যায়: PLANET → SODQHW।"
+      "en": "Each letter of APPLE moves three places forward, so PLANET becomes SODQHW. RNCPGV moves two places, TPERIX four and UQFSJY five, so none of them is the three-place shift. Check: Each letter of APPLE moves three places forward, so PLANET becomes SODQHW.",
+      "as": "APPLE ৰ প্ৰতিটো আখৰ তিনিঘৰ আগবাঢ়ে, গতিকে PLANET ৰূপে SODQHW হয়। RNCPGV দুঘৰ, TPERIX চাৰিঘৰ আৰু UQFSJY পাঁচঘৰ আগবাঢ়ে, গতিকে এটাও তিনিঘৰৰ স্থানান্তৰ নহয়। পৰীক্ষা: APPLE ৰ প্ৰতিটো আখৰ তিনিঘৰ আগবাঢ়ে, গতিকে PLANET ৰূপে SODQHW হয়।"
     }
   },
   {
@@ -97,8 +97,8 @@
     },
     "options": [
       {
-        "en": "SILVER",
-        "as": "SILVER"
+        "en": "TJMWFS",
+        "as": "TJMWFS"
       },
       {
         "en": "UKNXGT",
@@ -109,14 +109,14 @@
         "as": "VLOYHU"
       },
       {
-        "en": "TJMWFS",
-        "as": "TJMWFS"
+        "en": "SILVER",
+        "as": "SILVER"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Each letter moves 1 step(s) forward: SILVER → TJMWFS.",
-      "as": "প্ৰতিটো আখৰ 1 খোজ আগুৱাই যায়: SILVER → TJMWFS।"
+      "en": "The code moves every letter of CHAIR one place forward, so SILVER becomes TJMWFS. SILVER is left uncoded, UKNXGT moves two places and VLOYHU three, so only the one-place shift answers the question. Check: The code moves every letter of CHAIR one place forward, so SILVER becomes TJMWFS.",
+      "as": "CHAIR ৰ প্ৰতিটো আখৰ এঘৰ আগবাঢ়ে, গতিকে SILVER ৰূপে TJMWFS হয়। SILVER অনুবাদ নোহোৱাকৈ থাকে, UKNXGT দুঘৰ আৰু VLOYHU তিনিঘৰ আগবাঢ়ে, গতিকে কেৱল এঘৰৰ স্থানান্তৰে উত্তৰ দিয়ে। পৰীক্ষা: CHAIR ৰ প্ৰতিটো আখৰ এঘৰ আগবাঢ়ে, গতিকে SILVER ৰূপে TJMWFS হয়।"
     }
   },
   {
@@ -131,22 +131,22 @@
         "as": "QMBOFU"
       },
       {
-        "en": "TPERIX",
-        "as": "TPERIX"
-      },
-      {
         "en": "RNCPGV",
         "as": "RNCPGV"
+      },
+      {
+        "en": "TPERIX",
+        "as": "TPERIX"
       },
       {
         "en": "SODQHW",
         "as": "SODQHW"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Each letter moves 2 step(s) forward: PLANET → RNCPGV.",
-      "as": "প্ৰতিটো আখৰ 2 খোজ আগুৱাই যায়: PLANET → RNCPGV।"
+      "en": "PENCIL moves two places forward at every letter, so PLANET becomes RNCPGV. QMBOFU moves one place, SODQHW three and TPERIX four, so none of them is the two-place shift. Check: PENCIL moves two places forward at every letter, so PLANET becomes RNCPGV.",
+      "as": "PENCIL ৰ প্ৰতিটো আখৰ দুঘৰ আগবাঢ়ে, গতিকে PLANET ৰূপে RNCPGV হয়। QMBOFU এঘৰ, SODQHW তিনিঘৰ আৰু TPERIX চাৰিঘৰ আগবাঢ়ে, গতিকে এটাও দুঘৰৰ স্থানান্তৰ নহয়। পৰীক্ষা: PENCIL ৰ প্ৰতিটো আখৰ দুঘৰ আগবাঢ়ে, গতিকে PLANET ৰূপে RNCPGV হয়।"
     }
   },
   {
@@ -157,26 +157,26 @@
     },
     "options": [
       {
-        "en": "FSXXPI",
-        "as": "FSXXPI"
+        "en": "HUZZRK",
+        "as": "HUZZRK"
       },
       {
         "en": "GTYYQJ",
         "as": "GTYYQJ"
       },
       {
-        "en": "HUZZRK",
-        "as": "HUZZRK"
+        "en": "FSXXPI",
+        "as": "FSXXPI"
       },
       {
         "en": "ERWWOH",
         "as": "ERWWOH"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Each letter moves 4 step(s) forward: BOTTLE → FSXXPI.",
-      "as": "প্ৰতিটো আখৰ 4 খোজ আগুৱাই যায়: BOTTLE → FSXXPI।"
+      "en": "ORANGE moves four places forward at every letter, so BOTTLE becomes FSXXPI. ERWWOH moves three places, GTYYQJ five and HUZZRK six, so only the four-place shift gives the coded word. Check: ORANGE moves four places forward at every letter, so BOTTLE becomes FSXXPI.",
+      "as": "ORANGE ৰ প্ৰতিটো আখৰ চাৰিঘৰ আগবাঢ়ে, গতিকে BOTTLE ৰূপে FSXXPI হয়। ERWWOH তিনিঘৰ, GTYYQJ পাঁচঘৰ আৰু HUZZRK ছয়ঘৰ আগবাঢ়ে, গতিকে কেৱল চাৰিঘৰৰ স্থানান্তৰে ক'ড শব্দ দিয়ে। পৰীক্ষা: ORANGE ৰ প্ৰতিটো আখৰ চাৰিঘৰ আগবাঢ়ে, গতিকে BOTTLE ৰূপে FSXXPI হয়।"
     }
   },
   {
@@ -191,22 +191,22 @@
         "as": "SODQHW"
       },
       {
-        "en": "QMBOFU",
-        "as": "QMBOFU"
+        "en": "RNCPGV",
+        "as": "RNCPGV"
       },
       {
         "en": "PLANET",
         "as": "PLANET"
       },
       {
-        "en": "RNCPGV",
-        "as": "RNCPGV"
+        "en": "QMBOFU",
+        "as": "QMBOFU"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Each letter moves 1 step(s) forward: PLANET → QMBOFU.",
-      "as": "প্ৰতিটো আখৰ 1 খোজ আগুৱাই যায়: PLANET → QMBOFU।"
+      "en": "RIVER moves one place forward at every letter, so PLANET becomes QMBOFU. PLANET is the plain word, RNCPGV moves two places and SODQHW three, so none of them follows the one-place shift. Check: RIVER moves one place forward at every letter, so PLANET becomes QMBOFU.",
+      "as": "RIVER ৰ প্ৰতিটো আখৰ এঘৰ আগবাঢ়ে, গতিকে PLANET ৰূপে QMBOFU হয়। PLANET মূল শব্দ, RNCPGV দুঘৰ আৰু SODQHW তিনিঘৰ আগবাঢ়ে, গতিকে এটাও এঘৰৰ স্থানান্তৰ অনুসৰণ নকৰে। পৰীক্ষা: RIVER ৰ প্ৰতিটো আখৰ এঘৰ আগবাঢ়ে, গতিকে PLANET ৰূপে QMBOFU হয়।"
     }
   },
   {
@@ -217,26 +217,26 @@
     },
     "options": [
       {
-        "en": "OCTMGV",
-        "as": "OCTMGV"
+        "en": "PDUNHW",
+        "as": "PDUNHW"
       },
       {
         "en": "RFWPJY",
         "as": "RFWPJY"
       },
       {
-        "en": "PDUNHW",
-        "as": "PDUNHW"
+        "en": "OCTMGV",
+        "as": "OCTMGV"
       },
       {
         "en": "QEVOIX",
         "as": "QEVOIX"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Each letter moves 3 step(s) forward: MARKET → PDUNHW.",
-      "as": "প্ৰতিটো আখৰ 3 খোজ আগুৱাই যায়: MARKET → PDUNHW।"
+      "en": "GARDEN moves three places forward at every letter, so MARKET becomes PDUNHW. OCTMGV moves two places, QEVOIX four and RFWPJY five, so only the three-place shift fits the example. Check: GARDEN moves three places forward at every letter, so MARKET becomes PDUNHW.",
+      "as": "GARDEN ৰ প্ৰতিটো আখৰ তিনিঘৰ আগবাঢ়ে, গতিকে MARKET ৰূপে PDUNHW হয়। OCTMGV দুঘৰ, QEVOIX চাৰিঘৰ আৰু RFWPJY পাঁচঘৰ আগবাঢ়ে, গতিকে কেৱল তিনিঘৰৰ স্থানান্তৰে উদাহৰণৰ লগত মিলে। পৰীক্ষা: GARDEN ৰ প্ৰতিটো আখৰ তিনিঘৰ আগবাঢ়ে, গতিকে MARKET ৰূপে PDUNHW হয়।"
     }
   },
   {
@@ -247,12 +247,12 @@
     },
     "options": [
       {
-        "en": "SFUBX",
-        "as": "SFUBX"
-      },
-      {
         "en": "XBUFS",
         "as": "XBUFS"
+      },
+      {
+        "en": "SFUBX",
+        "as": "SFUBX"
       },
       {
         "en": "TGVCY",
@@ -263,10 +263,10 @@
         "as": "RETAW"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "The word is reversed and then each letter is shifted 1 forward: WATER → SFUBX.",
-      "as": "শব্দটো ওলোটাই পিছত প্ৰতিটো আখৰ 1 আগুৱাই: WATER → SFUBX।"
+      "en": "SMART is written backwards first and then each letter moves one place forward, so WATER becomes SFUBX. XBUFS shifts without reversing, RETAW only reverses, and TGVCY reverses and shifts by two, so none of them follows both steps. Check: SMART is written backwards first and then each letter moves one place forward, so WATER becomes SFUBX.",
+      "as": "SMART প্ৰথমে ওলোটা কৰি তাৰ পিছত প্ৰতিটো আখৰ এঘৰ আগবঢ়াই লিখা হয়, গতিকে WATER ৰূপে SFUBX হয়। XBUFS ওলোটা নকৰাকৈয়ে এঘৰ আগবাঢ়ে, RETAW কেৱল ওলোটা, আৰু TGVCY ওলোটা কৰি দুঘৰ আগবাঢ়ে, গতিকে এটাও দুয়ো ধাপ অনুসৰণ নকৰে। পৰীক্ষা: SMART প্ৰথমে ওলোটা কৰি তাৰ পিছত প্ৰতিটো আখৰ এঘৰ আগবঢ়াই লিখা হয়, গতিকে WATER ৰূপে SFUBX হয়।"
     }
   },
   {
@@ -281,22 +281,22 @@
         "as": "SFUBX"
       },
       {
-        "en": "TGVCY",
-        "as": "TGVCY"
-      },
-      {
         "en": "YCVGT",
         "as": "YCVGT"
+      },
+      {
+        "en": "TGVCY",
+        "as": "TGVCY"
       },
       {
         "en": "UHWDZ",
         "as": "UHWDZ"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "The word is reversed and then each letter is shifted 2 forward: WATER → TGVCY.",
-      "as": "শব্দটো ওলোটাই পিছত প্ৰতিটো আখৰ 2 আগুৱাই: WATER → TGVCY।"
+      "en": "CLOUD is reversed and then shifted two places, so WATER becomes TGVCY. SFUBX shifts by one, YCVGT shifts by two without reversing, and UHWDZ shifts by three, so none follows both steps. Check: CLOUD is reversed and then shifted two places, so WATER becomes TGVCY.",
+      "as": "CLOUD ওলোটা কৰি তাৰ পিছত দুঘৰ আগবঢ়াই লিখা হয়, গতিকে WATER ৰূপে TGVCY হয়। SFUBX এঘৰ আগবাঢ়ে, YCVGT ওলোটা নকৰাকৈ দুঘৰ, আৰু UHWDZ তিনিঘৰ, গতিকে এটাও দুয়ো ধাপ অনুসৰণ নকৰে। পৰীক্ষা: CLOUD ওলোটা কৰি তাৰ পিছত দুঘৰ আগবঢ়াই লিখা হয়, গতিকে WATER ৰূপে TGVCY হয়।"
     }
   },
   {
@@ -315,18 +315,18 @@
         "as": "VIXEA"
       },
       {
-        "en": "UHWDZ",
-        "as": "UHWDZ"
-      },
-      {
         "en": "TGVCY",
         "as": "TGVCY"
+      },
+      {
+        "en": "UHWDZ",
+        "as": "UHWDZ"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "The word is reversed and then each letter is shifted 3 forward: WATER → UHWDZ.",
-      "as": "শব্দটো ওলোটাই পিছত প্ৰতিটো আখৰ 3 আগুৱাই: WATER → UHWDZ।"
+      "en": "LIGHT is reversed and then shifted three places, so WATER becomes UHWDZ. ZDWHU shifts by three without reversing, TGVCY shifts by two and VIXEA by four, so only the three-place shift on the reversed word fits. Check: LIGHT is reversed and then shifted three places, so WATER becomes UHWDZ.",
+      "as": "LIGHT ওলোটা কৰি তিনিঘৰ আগবঢ়াই লিখা হয়, গতিকে WATER ৰূপে UHWDZ হয়। ZDWHU ওলোটা নকৰাকৈ তিনিঘৰ, TGVCY দুঘৰ আৰু VIXEA চাৰিঘৰ আগবাঢ়ে, গতিকে কেৱল ওলোটা শব্দৰ তিনিঘৰ স্থানান্তৰে মিলে। পৰীক্ষা: LIGHT ওলোটা কৰি তিনিঘৰ আগবঢ়াই লিখা হয়, গতিকে WATER ৰূপে UHWDZ হয়।"
     }
   },
   {
@@ -355,38 +355,38 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Rule: 3² + 4² = 9 + 16 = 25.",
-      "as": "নিয়ম: 3² + 4² = 9 + 16 = 25।"
+      "en": "The rule squares both numbers and adds them: 9 + 16 = 25. 26 and 27 are one and two more than 25, and 24 is one less, so none of them is the sum of the two squares. Check: The rule squares both numbers and adds them: 9 + 16 = 25.",
+      "as": "নিয়মে দুয়ো সংখ্যাৰ বৰ্গ লৈ যোগ কৰে: 9 + 16 = 25। 26 আৰু 27 25 তকৈ এটা আৰু দুটা বেছি, 24 এটা কম, গতিকে এটাও দুয়ো বৰ্গৰ যোগ নহয়। পৰীক্ষা: নিয়মে দুয়ো সংখ্যাৰ বৰ্গ লৈ যোগ কৰে: 9 + 16 = 25।"
     }
   },
   {
     "id": "puzzles-013",
     "q": {
-      "en": "In a number puzzle, 3 and 4 are combined to give 25. If the rule is (first)² + (second)², what does 3 and 4 give?",
-      "as": "এটা সংখ্যা পাজলত 3 আৰু 4 মিলি 25 দিয়ে। নিয়ম (প্ৰথম)² + (দ্বিতীয়)² হ'লে 3 আৰু 4 এ কি দিব?"
+      "en": "In a number puzzle, 3 and 4 are combined to give 25. If the rule is (first)² + (second)², what does 4 and 5 give?",
+      "as": "সংখ্যাৰ ধাঁধাত 3 আৰু 4 মিলি 25 দিয়ে। নিয়ম (প্ৰথম)² + (দ্বিতীয়)² হলে 4 আৰু 5 য়ে কি দিব?"
     },
     "options": [
       {
-        "en": "24",
-        "as": "24"
+        "en": "40",
+        "as": "40"
       },
       {
-        "en": "25",
-        "as": "25"
+        "en": "41",
+        "as": "41"
       },
       {
-        "en": "26",
-        "as": "26"
+        "en": "42",
+        "as": "42"
       },
       {
-        "en": "27",
-        "as": "27"
+        "en": "43",
+        "as": "43"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Rule: 3² + 4² = 9 + 16 = 25.",
-      "as": "নিয়ম: 3² + 4² = 9 + 16 = 25।"
+      "en": "Squaring both numbers and adding gives 16 + 25 = 41 for 4 and 5. 40 is one less, 42 one more and 43 two more, so none of them is the sum of the two squares. Check: Squaring both numbers and adding gives 16 + 25 = 41 for 4 and 5.",
+      "as": "দুয়ো সংখ্যাৰ বৰ্গ লৈ যোগ কৰিলে 4 আৰু 5 ৰ বাবে 16 + 25 = 41 হয়। 40 এটা কম, 42 এটা বেছি আৰু 43 দুটা বেছি, গতিকে এটাও দুয়ো বৰ্গৰ যোগ নহয়। পৰীক্ষা: দুয়ো সংখ্যাৰ বৰ্গ লৈ যোগ কৰিলে 4 আৰু 5 ৰ বাবে 16 + 25 = 41 হয়।"
     }
   },
   {
@@ -397,26 +397,26 @@
     },
     "options": [
       {
-        "en": "25",
-        "as": "25"
+        "en": "24",
+        "as": "24"
       },
       {
         "en": "27",
         "as": "27"
       },
       {
-        "en": "24",
-        "as": "24"
+        "en": "25",
+        "as": "25"
       },
       {
         "en": "26",
         "as": "26"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Rule: 3² + 4² = 9 + 16 = 25.",
-      "as": "নিয়ম: 3² + 4² = 9 + 16 = 25।"
+      "en": "The example squares both numbers and adds, and 3 and 4 give 9 + 16 = 25. 24 is one less, 26 one more and 27 two more, so none of them is the sum of the two squares. Check: The example squares both numbers and adds, and 3 and 4 give 9 + 16 = 25.",
+      "as": "উদাহৰণে বৰ্গ লৈ যোগ কৰে, আৰু 3 আৰু 4 ৰ বাবে 9 + 16 = 25 হয়। 24 এটা কম, 26 এটা বেছি আৰু 27 দুটা বেছি, গতিকে এটাও বৰ্গৰ যোগ নহয়। পৰীক্ষা: উদাহৰণে বৰ্গ লৈ যোগ কৰে, আৰু 3 আৰু 4 ৰ বাবে 9 + 16 = 25 হয়।"
     }
   },
   {
@@ -445,8 +445,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Rule: 3² + 4² = 9 + 16 = 25.",
-      "as": "নিয়ম: 3² + 4² = 9 + 16 = 25।"
+      "en": "The rule is square and add, so 3 and 4 give 9 + 16 = 25. 24, 26 and 27 sit one and two steps away from 25, and none of them equals the sum of the squares. Check: The rule is square and add, so 3 and 4 give 9 + 16 = 25.",
+      "as": "নিয়ম হৈছে বৰ্গ লৈ যোগ, গতিকে 3 আৰু 4 ৰ বাবে 9 + 16 = 25। 24, 26 আৰু 27 25 ৰপৰা এটা-দুটা আঁতৰত, গতিকে এটাও বৰ্গৰ যোগ নহয়। পৰীক্ষা: নিয়ম হৈছে বৰ্গ লৈ যোগ, গতিকে 3 আৰু 4 ৰ বাবে 9 + 16 = 25।"
     }
   },
   {
@@ -457,12 +457,12 @@
     },
     "options": [
       {
-        "en": "24",
-        "as": "24"
-      },
-      {
         "en": "25",
         "as": "25"
+      },
+      {
+        "en": "24",
+        "as": "24"
       },
       {
         "en": "26",
@@ -473,10 +473,10 @@
         "as": "27"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Rule: 3² + 4² = 9 + 16 = 25.",
-      "as": "নিয়ম: 3² + 4² = 9 + 16 = 25।"
+      "en": "The example squares both numbers and adds, so 3 and 4 give 9 + 16 = 25. 24 is 25 minus one, 26 is plus one and 27 is plus two, and none of them is the square sum. Check: The example squares both numbers and adds, so 3 and 4 give 9 + 16 = 25.",
+      "as": "উদাহৰণে বৰ্গ লৈ যোগ কৰে, গতিকে 3 আৰু 4 ৰ বাবে 9 + 16 = 25। 24 হৈছে 25 ৰপৰা এটা কম, 26 এটা বেছি আৰু 27 দুটা বেছি, গতিকে এটাও বৰ্গৰ যোগ নহয়। পৰীক্ষা: উদাহৰণে বৰ্গ লৈ যোগ কৰে, গতিকে 3 আৰু 4 ৰ বাবে 9 + 16 = 25।"
     }
   },
   {
@@ -487,12 +487,12 @@
     },
     "options": [
       {
-        "en": "41",
-        "as": "41"
-      },
-      {
         "en": "42",
         "as": "42"
+      },
+      {
+        "en": "41",
+        "as": "41"
       },
       {
         "en": "43",
@@ -503,10 +503,10 @@
         "as": "40"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Rule: 5×6 + 5 + 6 = 30 + 5 + 6 = 41.",
-      "as": "নিয়ম: 5×6 + 5 + 6 = 30 + 5 + 6 = 41।"
+      "en": "The rule multiplies the two numbers and then adds both: 5 × 6 + 5 + 6 = 41. 40 adds only one of the numbers to the product, 42 and 43 add too much, so none of them gives 30 + 11. Check: The rule multiplies the two numbers and then adds both: 5 × 6 + 5 + 6 = 41.",
+      "as": "নিয়মে দুয়ো সংখ্যা পূৰণ কৰি তাৰ লগত দুয়োটাকে যোগ কৰে: 5 × 6 + 5 + 6 = 41। 40 এ পূৰণফলত এটা সংখ্যাহে যোগ হয়, 42 আৰু 43 বেছি যোগ কৰে, গতিকে এটাও 30 + 11 নহয়। পৰীক্ষা: নিয়মে দুয়ো সংখ্যা পূৰণ কৰি তাৰ লগত দুয়োটাকে যোগ কৰে: 5 × 6 + 5 + 6 = 41।"
     }
   },
   {
@@ -525,18 +525,18 @@
         "as": "42"
       },
       {
-        "en": "43",
-        "as": "43"
-      },
-      {
         "en": "41",
         "as": "41"
+      },
+      {
+        "en": "43",
+        "as": "43"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Rule: 5×6 + 5 + 6 = 30 + 5 + 6 = 41.",
-      "as": "নিয়ম: 5×6 + 5 + 6 = 30 + 5 + 6 = 41।"
+      "en": "The rule is product plus both numbers, and 5 × 6 + 5 + 6 = 41. 40 adds only one number to the product, 42 adds twelve and 43 adds thirteen, so none of them is 30 + 11. Check: The rule is product plus both numbers, and 5 × 6 + 5 + 6 = 41.",
+      "as": "নিয়ম হৈছে পূৰণফল যোগ দুয়ো সংখ্যা, আৰু 5 × 6 + 5 + 6 = 41। 40 এ এটা সংখ্যাহে যোগ হয়, 42 এ বাৰ আৰু 43 এ তেৰ যোগ হয়, গতিকে এটাও 30 + 11 নহয়। পৰীক্ষা: নিয়ম হৈছে পূৰণফল যোগ দুয়ো সংখ্যা, আৰু 5 × 6 + 5 + 6 = 41।"
     }
   },
   {
@@ -555,18 +555,18 @@
         "as": "40"
       },
       {
-        "en": "41",
-        "as": "41"
-      },
-      {
         "en": "42",
         "as": "42"
+      },
+      {
+        "en": "41",
+        "as": "41"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Rule: 5×6 + 5 + 6 = 30 + 5 + 6 = 41.",
-      "as": "নিয়ম: 5×6 + 5 + 6 = 30 + 5 + 6 = 41।"
+      "en": "The rule gives 5 × 6 + 5 + 6 = 30 + 11 = 41. 40, 42 and 43 each miss the sum of the product and the two numbers, so none of them is 41. Check: The rule gives 5 × 6 + 5 + 6 = 30 + 11 = 41.",
+      "as": "নিয়ম অনুসৰি 5 × 6 + 5 + 6 = 30 + 11 = 41। 40, 42 আৰু 43 এ পূৰণফল আৰু দুয়ো সংখ্যাৰ যোগত নাপায়, গতিকে এটাও 41 নহয়। পৰীক্ষা: নিয়ম অনুসৰি 5 × 6 + 5 + 6 = 30 + 11 = 41।"
     }
   },
   {
@@ -577,26 +577,26 @@
     },
     "options": [
       {
-        "en": "3",
-        "as": "3"
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "5",
         "as": "5"
       },
       {
-        "en": "4",
-        "as": "4"
+        "en": "3",
+        "as": "3"
       },
       {
         "en": "6",
         "as": "6"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Boxes above = 7 − 3 = 4.",
-      "as": "ওপৰৰ বাকচ = 7 − 3 = 4।"
+      "en": "A box 3rd from the bottom of 7 has 7 − 3 = 4 boxes above it. 3 counts the boxes below, 5 counts the blue box as well and 6 leaves out only the bottom one, so none of them is the number above. Check: A box 3rd from the bottom of 7 has 7 − 3 = 4 boxes above it.",
+      "as": "7 টা বাকচৰ 3 নম্বৰটোৰ ওপৰত 7 − 3 = 4 টা বাকচ আছে। 3 এ তলৰ বাকচ গণে, 5 এ নীলা বাকচো ধৰে আৰু 6 এ কেৱল তলৰটো এৰে, গতিকে এটাও ওপৰৰ সংখ্যা নহয়। পৰীক্ষা: 7 টা বাকচৰ 3 নম্বৰটোৰ ওপৰত 7 − 3 = 4 টা বাকচ আছে।"
     }
   },
   {
@@ -604,36 +604,6 @@
     "q": {
       "en": "A stack has 9 boxes. The red box is 5th from the bottom. How many boxes are below the red box?",
       "as": "এটা স্তূপত 9 টা বাকচ আছে। ৰঙা বাকচটো তলৰ পৰা 5তম। ৰঙা বাকচৰ তলত কিমানটা বাকচ আছে?"
-    },
-    "options": [
-      {
-        "en": "6",
-        "as": "6"
-      },
-      {
-        "en": "3",
-        "as": "3"
-      },
-      {
-        "en": "4",
-        "as": "4"
-      },
-      {
-        "en": "5",
-        "as": "5"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Boxes below = 5 − 1 = 4.",
-      "as": "তলৰ বাকচ = 5 − 1 = 4।"
-    }
-  },
-  {
-    "id": "puzzles-022",
-    "q": {
-      "en": "A stack has 6 boxes. The blue box is 2nd from the bottom. How many boxes are above the blue box?",
-      "as": "এটা স্তূপত 6 টা বাকচ আছে। নীলা বাকচটো তলৰ পৰা 2তম। নীলা বাকচৰ ওপৰত কিমানটা বাকচ আছে?"
     },
     "options": [
       {
@@ -655,8 +625,38 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Boxes above = 6 − 2 = 4.",
-      "as": "ওপৰৰ বাকচ = 6 − 2 = 4।"
+      "en": "A box 5th from the bottom of 9 has 5 − 1 = 4 boxes below it. 6 counts the boxes above, 3 drops one box and 5 counts the red box itself, so none of them is the number below. Check: A box 5th from the bottom of 9 has 5 − 1 = 4 boxes below it.",
+      "as": "9 টা বাকচৰ 5 নম্বৰটোৰ তলত 5 − 1 = 4 টা বাকচ আছে। 6 এ ওপৰৰ বাকচ গণে, 3 এ এটা বাকচ এৰে আৰু 5 এ ৰঙা বাকচটোও ধৰে, গতিকে এটাও তলৰ সংখ্যা নহয়। পৰীক্ষা: 9 টা বাকচৰ 5 নম্বৰটোৰ তলত 5 − 1 = 4 টা বাকচ আছে।"
+    }
+  },
+  {
+    "id": "puzzles-022",
+    "q": {
+      "en": "A stack has 6 boxes. The blue box is 2nd from the bottom. How many boxes are above the blue box?",
+      "as": "এটা স্তূপত 6 টা বাকচ আছে। নীলা বাকচটো তলৰ পৰা 2তম। নীলা বাকচৰ ওপৰত কিমানটা বাকচ আছে?"
+    },
+    "options": [
+      {
+        "en": "6",
+        "as": "6"
+      },
+      {
+        "en": "3",
+        "as": "3"
+      },
+      {
+        "en": "4",
+        "as": "4"
+      },
+      {
+        "en": "5",
+        "as": "5"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "A box 2nd from the bottom of 6 has 6 − 2 = 4 boxes above it. 6 counts the whole stack, 3 leaves out one box above and 5 counts the blue box too, so none of them is the number above. Check: A box 2nd from the bottom of 6 has 6 − 2 = 4 boxes above it.",
+      "as": "6 টা বাকচৰ 2 নম্বৰটোৰ ওপৰত 6 − 2 = 4 টা বাকচ আছে। 6 এ গোটেই দম গণে, 3 এ ওপৰৰ এটা বাকচ এৰে আৰু 5 এ নীলা বাকচো ধৰে, গতিকে এটাও ওপৰৰ সংখ্যা নহয়। পৰীক্ষা: 6 টা বাকচৰ 2 নম্বৰটোৰ ওপৰত 6 − 2 = 4 টা বাকচ আছে।"
     }
   },
   {
@@ -685,8 +685,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Boxes below = 4 − 1 = 3.",
-      "as": "তলৰ বাকচ = 4 − 1 = 3।"
+      "en": "A box 4th from the bottom of 8 has 4 − 1 = 3 boxes below it. 2 drops one box, 4 counts the red box itself and 5 counts the boxes above, so none of them is the number below. Check: A box 4th from the bottom of 8 has 4 − 1 = 3 boxes below it.",
+      "as": "8 টা বাকচৰ 4 নম্বৰটোৰ তলত 4 − 1 = 3 টা বাকচ আছে। 2 এ এটা বাকচ এৰে, 4 এ ৰঙা বাকচটোও ধৰে আৰু 5 এ ওপৰৰ বাকচ গণে, গতিকে এটাও তলৰ সংখ্যা নহয়। পৰীক্ষা: 8 টা বাকচৰ 4 নম্বৰটোৰ তলত 4 − 1 = 3 টা বাকচ আছে।"
     }
   },
   {
@@ -698,25 +698,25 @@
     "options": [
       {
         "en": "Saturday",
-        "as": "Saturday"
+        "as": "শনিবাৰ"
       },
       {
         "en": "Friday",
-        "as": "Friday"
+        "as": "শুক্ৰবাৰ"
       },
       {
         "en": "Monday",
-        "as": "Monday"
+        "as": "সোমবাৰ"
       },
       {
         "en": "Sunday",
-        "as": "Sunday"
+        "as": "দেওবাৰ"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Wednesday + 3 days → move 3 step(s) → Saturday.",
-      "as": "Wednesday + 3 দিন → 3 খোজ → Saturday।"
+      "en": "Wednesday plus three days is Saturday. Counting forward one day at a time from Wednesday gives Thursday, Friday and then Saturday. Friday is two days on, Monday is five and Sunday is four, so none of them is the third day after Wednesday. Check: Wednesday plus three days is Saturday. Counting forward one day at a time from Wednesday gives Thursday, Friday and then Saturday.",
+      "as": "বুধবাৰৰ পৰা তিনিদিন পিছত শনিবাৰ পৰে। বুধবাৰৰপৰা এদিন এদিন কৰি আগবাঢ়িলে বৃহস্পতিবাৰ, শুক্ৰবাৰ আৰু তাৰ পিছত শনিবাৰ পোৱা যায়। শুক্ৰবাৰ দুদিন পিছত, সোমবাৰ পাঁচদিন আৰু দেওবাৰ চাৰিদিন পিছত, গতিকে এটাও বুধবাৰৰ তৃতীয় দিন নহয়। পৰীক্ষা: বুধবাৰৰ পৰা তিনিদিন পিছত শনিবাৰ পৰে। বুধবাৰৰপৰা এদিন এদিন কৰি আগবাঢ়িলে বৃহস্পতিবাৰ, শুক্ৰবাৰ আৰু তাৰ পিছত শনিবাৰ পোৱা যায়।"
     }
   },
   {
@@ -727,26 +727,26 @@
     },
     "options": [
       {
-        "en": "Wednesday",
-        "as": "Wednesday"
+        "en": "Thursday",
+        "as": "বৃহস্পতিবাৰ"
       },
       {
-        "en": "Thursday",
-        "as": "Thursday"
+        "en": "Wednesday",
+        "as": "বুধবাৰ"
       },
       {
         "en": "Friday",
-        "as": "Friday"
+        "as": "শুক্ৰবাৰ"
       },
       {
         "en": "Tuesday",
-        "as": "Tuesday"
+        "as": "মঙ্গলবাৰ"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Friday + 5 days → move 5 step(s) → Wednesday.",
-      "as": "Friday + 5 দিন → 5 খোজ → Wednesday।"
+      "en": "Friday plus five days is Wednesday. Counting forward one day at a time from Friday gives Saturday, Sunday, Monday, Tuesday and then Wednesday. Thursday is six days on, Friday is a full week and Tuesday is four, so none of them is the fifth day after Friday. Check: Friday plus five days is Wednesday. Counting forward one day at a time from Friday gives Saturday, Sunday, Monday, Tuesday and then Wednesday.",
+      "as": "শুক্ৰবাৰৰ পৰা পাঁচদিন পিছত বুধবাৰ পৰে। শুক্ৰবাৰৰপৰা এদিন এদিন কৰি আগবাঢ়িলে শনিবাৰ, দেওবাৰ, সোমবাৰ, মঙ্গলবাৰ আৰু তাৰ পিছত বুধবাৰ পোৱা যায়। বৃহস্পতিবাৰ ছয়দিন পিছত, শুক্ৰবাৰ সাতদিন পিছত আৰু মঙ্গলবাৰ চাৰিদিন পিছত, গতিকে এটাও শুক্ৰবাৰৰ পঞ্চম দিন নহয়। পৰীক্ষা: শুক্ৰবাৰৰ পৰা পাঁচদিন পিছত বুধবাৰ পৰে। শুক্ৰবাৰৰপৰা এদিন এদিন কৰি আগবাঢ়িলে শনিবাৰ, দেওবাৰ, সোমবাৰ, মঙ্গলবাৰ আৰু তাৰ পিছত বুধবাৰ পোৱা যায়।"
     }
   },
   {
@@ -757,26 +757,26 @@
     },
     "options": [
       {
-        "en": "Monday",
-        "as": "Monday"
+        "en": "Tuesday",
+        "as": "মঙ্গলবাৰ"
       },
       {
         "en": "Sunday",
-        "as": "Sunday"
+        "as": "দেওবাৰ"
       },
       {
-        "en": "Tuesday",
-        "as": "Tuesday"
+        "en": "Monday",
+        "as": "সোমবাৰ"
       },
       {
         "en": "Wednesday",
-        "as": "Wednesday"
+        "as": "বুধবাৰ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Tuesday + 6 days → move 6 step(s) → Monday.",
-      "as": "Tuesday + 6 দিন → 6 খোজ → Monday।"
+      "en": "Tuesday plus six days is Monday. Counting forward one day at a time from Tuesday gives Wednesday, Thursday, Friday, Saturday, Sunday and then Monday. Sunday is five days on, Tuesday is a week and Wednesday is one, so none of them is the sixth day after Tuesday. Check: Tuesday plus six days is Monday. Counting forward one day at a time from Tuesday gives Wednesday, Thursday, Friday, Saturday, Sunday and then Monday.",
+      "as": "মঙ্গলবাৰৰ পৰা ছয়দিন পিছত সোমবাৰ পৰে। মঙ্গলবাৰৰপৰা এদিন এদিন কৰি আগবাঢ়িলে বুধবাৰ, বৃহস্পতিবাৰ, শুক্ৰবাৰ, শনিবাৰ, দেওবাৰ আৰু তাৰ পিছত সোমবাৰ পোৱা যায়। দেওবাৰ পাঁচদিন পিছত, মঙ্গলবাৰ সাতদিন পিছত আৰু বুধবাৰ এদিন পিছত, গতিকে এটাও মঙ্গলবাৰৰ ষষ্ঠ দিন নহয়। পৰীক্ষা: মঙ্গলবাৰৰ পৰা ছয়দিন পিছত সোমবাৰ পৰে। মঙ্গলবাৰৰপৰা এদিন এদিন কৰি আগবাঢ়িলে বুধবাৰ, বৃহস্পতিবাৰ, শুক্ৰবাৰ, শনিবাৰ, দেওবাৰ আৰু তাৰ পিছত সোমবাৰ পোৱা যায়।"
     }
   },
   {
@@ -787,26 +787,26 @@
     },
     "options": [
       {
-        "en": "Monday",
-        "as": "Monday"
+        "en": "Wednesday",
+        "as": "বুধবাৰ"
       },
       {
         "en": "Sunday",
-        "as": "Sunday"
+        "as": "দেওবাৰ"
       },
       {
         "en": "Tuesday",
-        "as": "Tuesday"
+        "as": "মঙ্গলবাৰ"
       },
       {
-        "en": "Wednesday",
-        "as": "Wednesday"
+        "en": "Monday",
+        "as": "সোমবাৰ"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Thursday + 4 days → move 4 step(s) → Monday.",
-      "as": "Thursday + 4 দিন → 4 খোজ → Monday।"
+      "en": "Thursday plus four days is Monday. Counting forward one day at a time from Thursday gives Friday, Saturday, Sunday and then Monday. Sunday is three days on, Tuesday is five and Wednesday is six, so none of them is the fourth day after Thursday. Check: Thursday plus four days is Monday. Counting forward one day at a time from Thursday gives Friday, Saturday, Sunday and then Monday.",
+      "as": "বৃহস্পতিবাৰৰ পৰা চাৰিদিন পিছত সোমবাৰ পৰে। বৃহস্পতিবাৰৰপৰা এদিন এদিন কৰি আগবাঢ়িলে শুক্ৰবাৰ, শনিবাৰ, দেওবাৰ আৰু তাৰ পিছত সোমবাৰ পোৱা যায়। দেওবাৰ তিনিদিন পিছত, মঙ্গলবাৰ পাঁচদিন আৰু বুধবাৰ ছয়দিন পিছত, গতিকে এটাও বৃহস্পতিবাৰৰ চতুৰ্থ দিন নহয়। পৰীক্ষা: বৃহস্পতিবাৰৰ পৰা চাৰিদিন পিছত সোমবাৰ পৰে। বৃহস্পতিবাৰৰপৰা এদিন এদিন কৰি আগবাঢ়িলে শুক্ৰবাৰ, শনিবাৰ, দেওবাৰ আৰু তাৰ পিছত সোমবাৰ পোৱা যায়।"
     }
   },
   {
@@ -818,25 +818,25 @@
     "options": [
       {
         "en": "Monday",
-        "as": "Monday"
+        "as": "সোমবাৰ"
       },
       {
         "en": "Wednesday",
-        "as": "Wednesday"
+        "as": "বুধবাৰ"
       },
       {
         "en": "Sunday",
-        "as": "Sunday"
+        "as": "দেওবাৰ"
       },
       {
         "en": "Tuesday",
-        "as": "Tuesday"
+        "as": "মঙ্গলবাৰ"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Saturday + 2 days → move 2 step(s) → Monday.",
-      "as": "Saturday + 2 দিন → 2 খোজ → Monday।"
+      "en": "Saturday plus two days is Monday. Counting forward one day at a time from Saturday gives Sunday and then Monday. Wednesday is four days on, Sunday is one and Tuesday is three, so none of them is the second day after Saturday. Check: Saturday plus two days is Monday. Counting forward one day at a time from Saturday gives Sunday and then Monday.",
+      "as": "শনিবাৰৰ পৰা দুদিন পিছত সোমবাৰ পৰে। শনিবাৰৰপৰা এদিন এদিন কৰি আগবাঢ়িলে দেওবাৰ আৰু তাৰ পিছত সোমবাৰ পোৱা যায়। বুধবাৰ চাৰিদিন পিছত, দেওবাৰ এদিন আৰু মঙ্গলবাৰ তিনিদিন পিছত, গতিকে এটাও শনিবাৰৰ দ্বিতীয় দিন নহয়। পৰীক্ষা: শনিবাৰৰ পৰা দুদিন পিছত সোমবাৰ পৰে। শনিবাৰৰপৰা এদিন এদিন কৰি আগবাঢ়িলে দেওবাৰ আৰু তাৰ পিছত সোমবাৰ পোৱা যায়।"
     }
   },
   {
@@ -848,25 +848,25 @@
     "options": [
       {
         "en": "Thursday",
-        "as": "Thursday"
-      },
-      {
-        "en": "Monday",
-        "as": "Monday"
-      },
-      {
-        "en": "Tuesday",
-        "as": "Tuesday"
+        "as": "বৃহস্পতিবাৰ"
       },
       {
         "en": "Wednesday",
-        "as": "Wednesday"
+        "as": "বুধবাৰ"
+      },
+      {
+        "en": "Tuesday",
+        "as": "মঙ্গলবাৰ"
+      },
+      {
+        "en": "Monday",
+        "as": "সোমবাৰ"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Monday − 5 days → back 5 step(s) → Wednesday.",
-      "as": "Monday − 5 দিন → 5 খোজ পিছলৈ → Wednesday।"
+      "en": "Monday minus five days is Wednesday. Counting back one day at a time from Monday gives Sunday, Saturday, Friday, Thursday and then Wednesday. Thursday is three days back, Monday is a week back and Tuesday is six days back, so none of them is five days before Monday. Check: Monday minus five days is Wednesday. Counting back one day at a time from Monday gives Sunday, Saturday, Friday, Thursday and then Wednesday.",
+      "as": "সোমবাৰৰ পৰা পাঁচদিন আগলৈ গলে বুধবাৰ পৰে। সোমবাৰৰপৰা এদিন এদিন কৰি পিছলৈ গলে দেওবাৰ, শনিবাৰ, শুক্ৰবাৰ, বৃহস্পতিবাৰ আৰু তাৰ পিছত বুধবাৰ পোৱা যায়। বৃহস্পতিবাৰ তিনিদিন আগৰ, সোমবাৰ সাতদিন আগৰ আৰু মঙ্গলবাৰ ছয়দিন আগৰ, গতিকে এটাও সোমবাৰৰ পাঁচদিন আগৰ নহয়। পৰীক্ষা: সোমবাৰৰ পৰা পাঁচদিন আগলৈ গলে বুধবাৰ পৰে। সোমবাৰৰপৰা এদিন এদিন কৰি পিছলৈ গলে দেওবাৰ, শনিবাৰ, শুক্ৰবাৰ, বৃহস্পতিবাৰ আৰু তাৰ পিছত বুধবাৰ পোৱা যায়।"
     }
   },
   {
@@ -878,25 +878,25 @@
     "options": [
       {
         "en": "Saturday",
-        "as": "Saturday"
-      },
-      {
-        "en": "Sunday",
-        "as": "Sunday"
+        "as": "শনিবাৰ"
       },
       {
         "en": "Friday",
-        "as": "Friday"
+        "as": "শুক্ৰবাৰ"
+      },
+      {
+        "en": "Sunday",
+        "as": "দেওবাৰ"
       },
       {
         "en": "Monday",
-        "as": "Monday"
+        "as": "সোমবাৰ"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Thursday − 4 days → back 4 step(s) → Sunday.",
-      "as": "Thursday − 4 দিন → 4 খোজ পিছলৈ → Sunday।"
+      "en": "Thursday minus four days is Sunday. Counting back one day at a time from Thursday gives Wednesday, Tuesday, Monday and then Sunday. Saturday is five days back, Friday is six and Monday is three, so none of them is four days before Thursday. Check: Thursday minus four days is Sunday. Counting back one day at a time from Thursday gives Wednesday, Tuesday, Monday and then Sunday.",
+      "as": "বৃহস্পতিবাৰৰ পৰা চাৰিদিন আগলৈ গলে দেওবাৰ পৰে। বৃহস্পতিবাৰৰপৰা এদিন এদিন কৰি পিছলৈ গলে বুধবাৰ, মঙ্গলবাৰ, সোমবাৰ আৰু তাৰ পিছত দেওবাৰ পোৱা যায়। শনিবাৰ পাঁচদিন আগৰ, শুক্ৰবাৰ ছয়দিন আগৰ আৰু সোমবাৰ তিনিদিন আগৰ, গতিকে এটাও বৃহস্পতিবাৰৰ চাৰিদিন আগৰ নহয়। পৰীক্ষা: বৃহস্পতিবাৰৰ পৰা চাৰিদিন আগলৈ গলে দেওবাৰ পৰে। বৃহস্পতিবাৰৰপৰা এদিন এদিন কৰি পিছলৈ গলে বুধবাৰ, মঙ্গলবাৰ, সোমবাৰ আৰু তাৰ পিছত দেওবাৰ পোৱা যায়।"
     }
   },
   {
@@ -908,25 +908,25 @@
     "options": [
       {
         "en": "Wednesday",
-        "as": "Wednesday"
-      },
-      {
-        "en": "Thursday",
-        "as": "Thursday"
-      },
-      {
-        "en": "Friday",
-        "as": "Friday"
+        "as": "বুধবাৰ"
       },
       {
         "en": "Tuesday",
-        "as": "Tuesday"
+        "as": "মঙ্গলবাৰ"
+      },
+      {
+        "en": "Friday",
+        "as": "শুক্ৰবাৰ"
+      },
+      {
+        "en": "Thursday",
+        "as": "বৃহস্পতিবাৰ"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Sunday − 3 days → back 3 step(s) → Thursday.",
-      "as": "Sunday − 3 দিন → 3 খোজ পিছলৈ → Thursday।"
+      "en": "Sunday minus three days is Thursday. Counting back one day at a time from Sunday gives Saturday, Friday and then Thursday. Wednesday is four days back, Friday is two and Tuesday is five, so none of them is three days before Sunday. Check: Sunday minus three days is Thursday. Counting back one day at a time from Sunday gives Saturday, Friday and then Thursday.",
+      "as": "দেওবাৰৰ পৰা তিনিদিন আগলৈ গলে বৃহস্পতিবাৰ পৰে। দেওবাৰৰপৰা এদিন এদিন কৰি পিছলৈ গলে শনিবাৰ, শুক্ৰবাৰ আৰু তাৰ পিছত বৃহস্পতিবাৰ পোৱা যায়। বুধবাৰ চাৰিদিন আগৰ, শুক্ৰবাৰ দুদিন আগৰ আৰু মঙ্গলবাৰ পাঁচদিন আগৰ, গতিকে এটাও দেওবাৰৰ তিনিদিন আগৰ নহয়। পৰীক্ষা: দেওবাৰৰ পৰা তিনিদিন আগলৈ গলে বৃহস্পতিবাৰ পৰে। দেওবাৰৰপৰা এদিন এদিন কৰি পিছলৈ গলে শনিবাৰ, শুক্ৰবাৰ আৰু তাৰ পিছত বৃহস্পতিবাৰ পোৱা যায়।"
     }
   },
   {
@@ -937,12 +937,12 @@
     },
     "options": [
       {
-        "en": "26",
-        "as": "26"
-      },
-      {
         "en": "25",
         "as": "25"
+      },
+      {
+        "en": "26",
+        "as": "26"
       },
       {
         "en": "27",
@@ -953,10 +953,10 @@
         "as": "24"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Difference = 30 − 5 = 25 years (it stays constant with time).",
-      "as": "পাৰ্থক্য = 30 − 5 = 25 বছৰ (সময়ৰ সৈতে অটুট থাকে)।"
+      "en": "The difference between their ages is 30 − 5 = 25 years. The two ages are given in whole years, so the subtraction needs no adjustment for months. 26, 27 and 24 are one and two years away from the difference, so none of them is 30 − 5. Check: The difference between their ages is 30 − 5 = 25 years. The two ages are given in whole years, so the subtraction needs no adjustment for months.",
+      "as": "দুয়োৰ বয়সৰ পাৰ্থক্য 30 − 5 = 25 বছৰ। দুয়ো বয়স পূৰ্ণ বছৰত দিয়া, গতিকে মাহৰ বাবে কিবা সমন্বয় নালাগে। 26, 27 আৰু 24 পাৰ্থক্যৰপৰা এটা-দুটা বছৰ আঁতৰত, গতিকে এটাও 30 − 5 নহয়। পৰীক্ষা: দুয়োৰ বয়সৰ পাৰ্থক্য 30 − 5 = 25 বছৰ। দুয়ো বয়স পূৰ্ণ বছৰত দিয়া, গতিকে মাহৰ বাবে কিবা সমন্বয় নালাগে।"
     }
   },
   {
@@ -985,8 +985,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Difference = 40 − 8 = 32 years (it stays constant with time).",
-      "as": "পাৰ্থক্য = 40 − 8 = 32 বছৰ (সময়ৰ সৈতে অটুট থাকে)।"
+      "en": "The difference between their ages is 40 − 8 = 32 years. 34 is two more, 31 one less and 33 one more, so none of them is 40 − 8. Check: The difference between their ages is 40 − 8 = 32 years.",
+      "as": "দুয়োৰ বয়সৰ পাৰ্থক্য 40 − 8 = 32 বছৰ। 34 দুটা বেছি, 31 এটা কম আৰু 33 এটা বেছি, গতিকে এটাও 40 − 8 নহয়। পৰীক্ষা: দুয়োৰ বয়সৰ পাৰ্থক্য 40 − 8 = 32 বছৰ।"
     }
   },
   {
@@ -1005,18 +1005,18 @@
         "as": "17"
       },
       {
-        "en": "19",
-        "as": "19"
-      },
-      {
         "en": "18",
         "as": "18"
+      },
+      {
+        "en": "19",
+        "as": "19"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Difference = 24 − 6 = 18 years (it stays constant with time).",
-      "as": "পাৰ্থক্য = 24 − 6 = 18 বছৰ (সময়ৰ সৈতে অটুট থাকে)।"
+      "en": "The difference between their ages is 24 − 6 = 18 years. 20 is two more, 17 one less and 19 one more, so none of them is 24 − 6. Check: The difference between their ages is 24 − 6 = 18 years.",
+      "as": "দুয়োৰ বয়সৰ পাৰ্থক্য 24 − 6 = 18 বছৰ। 20 দুটা বেছি, 17 এটা কম আৰু 19 এটা বেছি, গতিকে এটাও 24 − 6 নহয়। পৰীক্ষা: দুয়োৰ বয়সৰ পাৰ্থক্য 24 − 6 = 18 বছৰ।"
     }
   },
   {
@@ -1045,8 +1045,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Difference = 36 − 4 = 32 years (it stays constant with time).",
-      "as": "পাৰ্থক্য = 36 − 4 = 32 বছৰ (সময়ৰ সৈতে অটুট থাকে)।"
+      "en": "The difference between their ages is 36 − 4 = 32 years. 31 is one less, 34 two more and 33 one more, so none of them is 36 − 4. Check: The difference between their ages is 36 − 4 = 32 years.",
+      "as": "দুয়োৰ বয়সৰ পাৰ্থক্য 36 − 4 = 32 বছৰ। 31 এটা কম, 34 দুটা বেছি আৰু 33 এটা বেছি, গতিকে এটাও 36 − 4 নহয়। পৰীক্ষা: দুয়োৰ বয়সৰ পাৰ্থক্য 36 − 4 = 32 বছৰ।"
     }
   },
   {
@@ -1057,26 +1057,26 @@
     },
     "options": [
       {
-        "en": "4",
-        "as": "4"
+        "en": "5",
+        "as": "5"
       },
       {
         "en": "6",
         "as": "6"
       },
       {
-        "en": "5",
-        "as": "5"
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "7",
         "as": "7"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "B = 20 ÷ 4 = 5 years.",
-      "as": "B = 20 ÷ 4 = 5 বছৰ।"
+      "en": "A ratio of 4:1 splits A's 20 years into four parts of 5, so B is 5 years old. 4 would make the ratio 5:1, 6 makes it 10:3 and 7 gives 20:7, so none of them keeps the 4:1 ratio. Check: A ratio of 4:1 splits A's 20 years into four parts of 5, so B is 5 years old.",
+      "as": "4:1 অনুপাতে A ৰ 20 বছৰক 5 বছৰৰ চাৰিটা ভাগত ভাগ কৰে, গতিকে B ৰ বয়স 5 বছৰ। 4 হলে অনুপাত 5:1 হয়, 6 এ 10:3 আৰু 7 এ 20:7 হয়, গতিকে এটাও 4:1 অনুপাত ৰখা নাই। পৰীক্ষা: 4:1 অনুপাতে A ৰ 20 বছৰক 5 বছৰৰ চাৰিটা ভাগত ভাগ কৰে, গতিকে B ৰ বয়স 5 বছৰ।"
     }
   },
   {
@@ -1105,8 +1105,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "B = 24 ÷ 4 = 6 years.",
-      "as": "B = 24 ÷ 4 = 6 বছৰ।"
+      "en": "With the ratio 4:1, A's 24 years give B 24 ÷ 4 = 6 years. 8 makes the ratio 3:1, 7 gives 24:7 and 5 gives 24:5, so none of them keeps 4:1. Check: With the ratio 4:1, A's 24 years give B 24 ÷ 4 = 6 years.",
+      "as": "4:1 অনুপাতত A ৰ 24 বছৰে B ৰ বাবে 24 ÷ 4 = 6 বছৰ দিয়ে। 8 এ অনুপাত 3:1 কৰে, 7 এ 24:7 আৰু 5 এ 24:5, গতিকে এটাও 4:1 ৰখা নাই। পৰীক্ষা: 4:1 অনুপাতত A ৰ 24 বছৰে B ৰ বাবে 24 ÷ 4 = 6 বছৰ দিয়ে।"
     }
   },
   {
@@ -1125,18 +1125,18 @@
         "as": "8"
       },
       {
-        "en": "9",
-        "as": "9"
-      },
-      {
         "en": "7",
         "as": "7"
+      },
+      {
+        "en": "9",
+        "as": "9"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "B = 28 ÷ 4 = 7 years.",
-      "as": "B = 28 ÷ 4 = 7 বছৰ।"
+      "en": "With 4:1, A's 28 years give B 28 ÷ 4 = 7 years. 6 makes the ratio 14:3, 8 makes it 7:2 and 9 gives 28:9, so none of them keeps 4:1. Check: With 4:1, A's 28 years give B 28 ÷ 4 = 7 years.",
+      "as": "4:1 অনুপাতত A ৰ 28 বছৰে B ৰ বাবে 28 ÷ 4 = 7 বছৰ দিয়ে। 6 এ অনুপাত 14:3, 8 এ 7:2 আৰু 9 এ 28:9 হয়, গতিকে এটাও 4:1 ৰখা নাই। পৰীক্ষা: 4:1 অনুপাতত A ৰ 28 বছৰে B ৰ বাবে 28 ÷ 4 = 7 বছৰ দিয়ে।"
     }
   },
   {
@@ -1151,22 +1151,22 @@
         "as": "150°"
       },
       {
-        "en": "90°",
-        "as": "90°"
+        "en": "120°",
+        "as": "120°"
       },
       {
         "en": "60°",
         "as": "60°"
       },
       {
-        "en": "120°",
-        "as": "120°"
+        "en": "90°",
+        "as": "90°"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "At 3 o'clock the angle = 30 × 3 = 90° (taking the smaller angle).",
-      "as": "3 বজাত কোণ = 30 × 3 = 90° (সৰু কোণ ধৰি)।"
+      "en": "At 3 o'clock the hands are three hour spaces apart, so the angle is 3 × 30 = 90°. 150° is five hours apart, 60° is two and 120° is four, so none of them is the three-hour gap of 90°. Check: At 3 o'clock the hands are three hour spaces apart, so the angle is 3 × 30 = 90°.",
+      "as": "3 বজাত দুয়ো কাঁটাই তিনি ঘণ্টাৰ ব্যৱধানত থাকে, গতিকে কোণ 3 × 30 = 90°। 150° পাঁচ ঘণ্টাৰ, 60° দুঘণ্টাৰ আৰু 120° চাৰিঘণ্টাৰ, গতিকে এটাও 90° ৰ তিনি ঘণ্টাৰ ব্যৱধান নহয়। পৰীক্ষা: 3 বজাত দুয়ো কাঁটাই তিনি ঘণ্টাৰ ব্যৱধানত থাকে, গতিকে কোণ 3 × 30 = 90°।"
     }
   },
   {
@@ -1195,8 +1195,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "At 6 o'clock the angle = 30 × 6 = 180° (taking the smaller angle).",
-      "as": "6 বজাত কোণ = 30 × 6 = 180° (সৰু কোণ ধৰি)।"
+      "en": "At 6 o'clock the hands are six hour spaces apart, so the angle is 6 × 30 = 180°. The reflex angles 240° and 210° go round the other way and 150° is five hours, so none of them is the straight line. Check: At 6 o'clock the hands are six hour spaces apart, so the angle is 6 × 30 = 180°.",
+      "as": "6 বজাত দুয়ো কাঁটাই ছয় ঘণ্টাৰ ব্যৱধানত থাকে, গতিকে কোণ 6 × 30 = 180°। 240° আৰু 210° ওলোটা ফালৰ প্ৰতিফলক কোণ আৰু 150° পাঁচ ঘণ্টাৰ, গতিকে এটাও সৰলৰেখাৰ 180° নহয়। পৰীক্ষা: 6 বজাত দুয়ো কাঁটাই ছয় ঘণ্টাৰ ব্যৱধানত থাকে, গতিকে কোণ 6 × 30 = 180°।"
     }
   },
   {
@@ -1211,22 +1211,22 @@
         "as": "60°"
       },
       {
-        "en": "120°",
-        "as": "120°"
+        "en": "90°",
+        "as": "90°"
       },
       {
         "en": "150°",
         "as": "150°"
       },
       {
-        "en": "90°",
-        "as": "90°"
+        "en": "120°",
+        "as": "120°"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "At 9 o'clock the angle = 30 × 9 = 90° (taking the smaller angle).",
-      "as": "9 বজাত কোণ = 30 × 9 = 90° (সৰু কোণ ধৰি)।"
+      "en": "At 9 o'clock the hands are three hour spaces apart, so the angle is 3 × 30 = 90°. 60° is two hours, 120° four and 150° five, so none of them is the three-hour gap of 90°. Check: At 9 o'clock the hands are three hour spaces apart, so the angle is 3 × 30 = 90°.",
+      "as": "9 বজাত দুয়ো কাঁটাই তিনি ঘণ্টাৰ ব্যৱধানত থাকে, গতিকে কোণ 3 × 30 = 90°। 60° দুঘণ্টাৰ, 120° চাৰিঘণ্টাৰ আৰু 150° পাঁচঘণ্টাৰ, গতিকে এটাও 90° ৰ তিনি ঘণ্টাৰ ব্যৱধান নহয়। পৰীক্ষা: 9 বজাত দুয়ো কাঁটাই তিনি ঘণ্টাৰ ব্যৱধানত থাকে, গতিকে কোণ 3 × 30 = 90°।"
     }
   },
   {
@@ -1241,22 +1241,22 @@
         "as": "30°"
       },
       {
-        "en": "60°",
-        "as": "60°"
-      },
-      {
         "en": "90°",
         "as": "90°"
+      },
+      {
+        "en": "60°",
+        "as": "60°"
       },
       {
         "en": "120°",
         "as": "120°"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "At 2 o'clock the angle = 30 × 2 = 60° (taking the smaller angle).",
-      "as": "2 বজাত কোণ = 30 × 2 = 60° (সৰু কোণ ধৰি)।"
+      "en": "At 2 o'clock the hands are two hour spaces apart, so the angle is 2 × 30 = 60°. 30° is one hour, 90° three and 120° four, so none of them is the two-hour gap. Check: At 2 o'clock the hands are two hour spaces apart, so the angle is 2 × 30 = 60°.",
+      "as": "2 বজাত দুয়ো কাঁটাই দুঘণ্টাৰ ব্যৱধানত থাকে, গতিকে কোণ 2 × 30 = 60°। 30° এঘণ্টাৰ, 90° তিনিঘণ্টাৰ আৰু 120° চাৰিঘণ্টাৰ, গতিকে এটাও 60° ৰ দুঘণ্টাৰ ব্যৱধান নহয়। পৰীক্ষা: 2 বজাত দুয়ো কাঁটাই দুঘণ্টাৰ ব্যৱধানত থাকে, গতিকে কোণ 2 × 30 = 60°।"
     }
   },
   {
@@ -1267,8 +1267,8 @@
     },
     "options": [
       {
-        "en": "120°",
-        "as": "120°"
+        "en": "180°",
+        "as": "180°"
       },
       {
         "en": "90°",
@@ -1279,14 +1279,14 @@
         "as": "150°"
       },
       {
-        "en": "180°",
-        "as": "180°"
+        "en": "120°",
+        "as": "120°"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "At 4 o'clock the angle = 30 × 4 = 120° (taking the smaller angle).",
-      "as": "4 বজাত কোণ = 30 × 4 = 120° (সৰু কোণ ধৰি)।"
+      "en": "At 4 o'clock the hands are four hour spaces apart, so the angle is 4 × 30 = 120°. 90° is three hours, 150° five and 180° six, so none of them is the four-hour gap. Check: At 4 o'clock the hands are four hour spaces apart, so the angle is 4 × 30 = 120°.",
+      "as": "4 বজাত দুয়ো কাঁটাই চাৰিঘণ্টাৰ ব্যৱধানত থাকে, গতিকে কোণ 4 × 30 = 120°। 90° তিনিঘণ্টাৰ, 150° পাঁচঘণ্টাৰ আৰু 180° ছয়ঘণ্টাৰ, গতিকে এটাও 120° ৰ চাৰিঘণ্টাৰ ব্যৱধান নহয়। পৰীক্ষা: 4 বজাত দুয়ো কাঁটাই চাৰিঘণ্টাৰ ব্যৱধানত থাকে, গতিকে কোণ 4 × 30 = 120°।"
     }
   },
   {
@@ -1297,26 +1297,26 @@
     },
     "options": [
       {
-        "en": "10",
-        "as": "10"
+        "en": "11",
+        "as": "11"
       },
       {
         "en": "12",
         "as": "12"
       },
       {
-        "en": "11",
-        "as": "11"
+        "en": "10",
+        "as": "10"
       },
       {
         "en": "13",
         "as": "13"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "In 12 hours the two hands overlap 11 times, hence 22 times in a full day.",
-      "as": "12 ঘণ্টাত কাঁটাদুটা 11 বাৰ ওপৰত ওপৰত পৰে, গতিকে এদিনত 22 বাৰ।"
+      "en": "The minute hand gains a full circle on the hour hand eleven times in twelve hours, so they coincide 11 times. 10 misses one gain, 12 assumes one coincidence an hour and 13 overcounts, so none of them is the eleven gains. Check: The minute hand gains a full circle on the hour hand eleven times in twelve hours, so they coincide 11 times.",
+      "as": "বাৰ ঘণ্টাত মিনিটৰ কাঁটাই ঘণ্টাৰ কাঁটাত এঘূৰণ আগলৈ যায়, গতিকে দুয়ো 11 বাৰ মিলে। 10 এ এটা লাভ এৰে, 12 এ ঘণ্টাত এবাৰ মিলে বুলি ধৰে আৰু 13 এ বেছি গণে, গতিকে এটাও এঘাৰ বাৰ নহয়। পৰীক্ষা: বাৰ ঘণ্টাত মিনিটৰ কাঁটাই ঘণ্টাৰ কাঁটাত এঘূৰণ আগলৈ যায়, গতিকে দুয়ো 11 বাৰ মিলে।"
     }
   },
   {
@@ -1328,25 +1328,25 @@
     "options": [
       {
         "en": "Cousin",
-        "as": "Cousin"
-      },
-      {
-        "en": "Niece",
-        "as": "Niece"
-      },
-      {
-        "en": "Aunt",
-        "as": "Aunt"
+        "as": "সম্পৰ্কীয় ভাই-ভনী"
       },
       {
         "en": "Sister",
         "as": "ভগ্নী"
+      },
+      {
+        "en": "Aunt",
+        "as": "পেহী"
+      },
+      {
+        "en": "Niece",
+        "as": "ভতিজী"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "My grandfather's only son is my father, so the girl's father is my father; hence she is my sister.",
-      "as": "মোৰ ককাকৰ একমাত্ৰ পুত্ৰ মোৰ দেউতাক, গতিকে ছোৱালীজনীৰ দেউতাকো মোৰ দেউতাক; সেয়ে তাই মোৰ ভগ্নী।"
+      "en": "Her father is the only son of his grandfather, so her father is the man himself and the girl is his sister. Cousin would need her father to be the man's uncle, niece would put her a generation below and aunt a generation above, so none of them fits. Check: Her father is the only son of his grandfather, so her father is the man himself and the girl is his sister.",
+      "as": "তাইৰ পিতৃ তেওঁৰ ককাৰ একমাত্ৰ পুত্ৰ, গতিকে তাইৰ পিতৃ নিজেই এই মানুহজন আৰু ছোৱালীজনী তেওঁৰ ভগ্নী। সম্পৰ্কীয় ভাই-ভনী হলে তাইৰ পিতৃ তেওঁৰ খুৰা হব লাগে, ভতিজীয়ে এটা পুৰুষ পিছৰ আৰু পেহীয়ে এটা পুৰুষ আগৰ সম্পৰ্ক দিয়ে, গতিকে এটাও নমিলে। পৰীক্ষা: তাইৰ পিতৃ তেওঁৰ ককাৰ একমাত্ৰ পুত্ৰ, গতিকে তাইৰ পিতৃ নিজেই এই মানুহজন আৰু ছোৱালীজনী তেওঁৰ ভগ্নী।"
     }
   },
   {
@@ -1358,11 +1358,11 @@
     "options": [
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
         "en": "Father",
-        "as": "Father"
+        "as": "পিতৃ"
       },
       {
         "en": "Husband",
@@ -1370,13 +1370,13 @@
       },
       {
         "en": "Son",
-        "as": "Son"
+        "as": "পুত্ৰ"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "A is the parent of B and C, and D is C's other parent, so A and D are a married couple.",
-      "as": "A, B আৰু C ৰ অভিভাৱক, আৰু D, C ৰ আনজন অভিভাৱক, গতিকে A আৰু D দম্পতী।"
+      "en": "B is the daughter of A and the sister of C, and C is the son of D, so A and D are the two parents and A, a father here, is D's husband. Brother, father and son all break the parent link between A and D that the two statements set up. Check: B is the daughter of A and the sister of C, and C is the son of D, so A and D are the two parents and A, a father here, is D's husband.",
+      "as": "B হৈছে A ৰ জী আৰু C ৰ ভগ্নী, আৰু C হৈছে D ৰ পুত্ৰ, গতিকে A আৰু D দুয়ো পিতৃ-মাতৃ আৰু পিতৃ হিচাপে A, D ৰ স্বামী। ভাই, পিতৃ আৰু পুত্ৰ — তিনিওৱে A আৰু D ৰ মাজৰ পিতৃ-মাতৃ সম্পৰ্ক ভাঙে। পৰীক্ষা: B হৈছে A ৰ জী আৰু C ৰ ভগ্নী, আৰু C হৈছে D ৰ পুত্ৰ, গতিকে A আৰু D দুয়ো পিতৃ-মাতৃ আৰু পিতৃ হিচাপে A, D ৰ স্বামী।"
     }
   },
   {
@@ -1387,26 +1387,26 @@
     },
     "options": [
       {
-        "en": "Maternal uncle",
-        "as": "মোমাই"
+        "en": "Brother",
+        "as": "ভাই"
       },
       {
         "en": "Grandfather",
-        "as": "Grandfather"
+        "as": "ককা"
       },
       {
         "en": "Father",
-        "as": "Father"
+        "as": "পিতৃ"
       },
       {
-        "en": "Brother",
-        "as": "Brother"
+        "en": "Maternal uncle",
+        "as": "মোমাই"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "X is the brother of Z's mother, so he is Z's mother's brother, that is, Z's maternal uncle.",
-      "as": "X, Z ৰ মাকৰ ভাতৃ, গতিকে তেওঁ Z ৰ মোমাই।"
+      "en": "X is the brother of Z's mother, so he is Z's maternal uncle. Grandfather would be a generation higher, father would be Z's own parent and brother would make him Z's sibling, so none of them fits. Check: X is the brother of Z's mother, so he is Z's maternal uncle.",
+      "as": "X হৈছে Z ৰ মাকৰ ভাই, গতিকে তেওঁ Z ৰ মোমায়েক। ককা এটা পুৰুষ ওপৰৰ, পিতৃ Z ৰ নিজৰ অভিভাৱক আৰু ভাইয়ে তেওঁক Z ৰ সমনীয়া কৰে, গতিকে এটাও নমিলে। পৰীক্ষা: X হৈছে Z ৰ মাকৰ ভাই, গতিকে তেওঁ Z ৰ মোমায়েক।"
     }
   },
   {
@@ -1417,26 +1417,26 @@
     },
     "options": [
       {
-        "en": "Uncle",
-        "as": "Uncle"
+        "en": "Nephew",
+        "as": "ভাগিন"
       },
       {
         "en": "Son",
-        "as": "Son"
+        "as": "পুত্ৰ"
       },
       {
         "en": "Brother",
-        "as": "Brother"
+        "as": "ভাই"
       },
       {
-        "en": "Nephew",
-        "as": "ভাগিন"
+        "en": "Uncle",
+        "as": "খুৰা"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "P is the son of R's sister, so P is R's sister's son, that is, his nephew.",
-      "as": "P, R ৰ ভগ্নীৰ পুত্ৰ, গতিকে P, R ৰ ভাগিন।"
+      "en": "P is the son of Q and Q is the sister of R, so P is the nephew of R. Uncle reverses the two, son makes R the parent and brother makes them siblings, so none of them fits. Check: P is the son of Q and Q is the sister of R, so P is the nephew of R.",
+      "as": "P হৈছে Q ৰ পুত্ৰ আৰু Q হৈছে R ৰ ভগ্নী, গতিকে P হৈছে R ৰ ভতিজা। খুৰা/মামা-এ সম্পৰ্ক ওলোটায়, পুত্ৰয়ে R ক অভিভাৱক কৰে আৰু ভাইয়ে দুয়োকে সমনীয়া কৰে, গতিকে এটাও নমিলে। পৰীক্ষা: P হৈছে Q ৰ পুত্ৰ আৰু Q হৈছে R ৰ ভগ্নী, গতিকে P হৈছে R ৰ ভতিজা।"
     }
   },
   {
@@ -1448,25 +1448,25 @@
     "options": [
       {
         "en": "west",
-        "as": "west"
+        "as": "পশ্চিম"
       },
       {
         "en": "east",
-        "as": "east"
+        "as": "পূব"
       },
       {
         "en": "south",
-        "as": "south"
+        "as": "দক্ষিণ"
       },
       {
         "en": "north",
-        "as": "north"
+        "as": "উত্তৰ"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Facing north and turning right gives east.",
-      "as": "north মুৱা অৱস্থাৰ পৰা right ঘূৰিলে east দিশ পোৱা যায়।"
+      "en": "Facing north, a right turn takes him to the east. A right turn is a quarter circle clockwise, so from north the traveller now faces the sunrise side. West is a left turn, south is two right turns and north is no turn, so none of them is the right turn from north. Check: Facing north, a right turn takes him to the east. A right turn is a quarter circle clockwise, so from north the traveller now faces the sunrise side.",
+      "as": "উত্তৰমুৱা হৈ সোঁফালে ঘূৰিলে তেওঁ পূবমুৱা হয়। সোঁফালৰ ঘূৰণ ঘড়ীৰ দিশত চতুৰ্থাংশ ঘূৰণ, গতিকে উত্তৰৰপৰা যাত্ৰী এতিয়া সূৰ্যোদয়ৰ ফালে মুখ কৰি আছে। পশ্চিম বাওঁফালৰ ঘূৰণ, দক্ষিণ দুবাৰ সোঁফালৰ ঘূৰণ আৰু উত্তৰ ঘূৰণ নহয়, গতিকে এটাও উত্তৰৰ পৰা সোঁফালৰ ঘূৰণ নহয়। পৰীক্ষা: উত্তৰমুৱা হৈ সোঁফালে ঘূৰিলে তেওঁ পূবমুৱা হয়। সোঁফালৰ ঘূৰণ ঘড়ীৰ দিশত চতুৰ্থাংশ ঘূৰণ, গতিকে উত্তৰৰপৰা যাত্ৰী এতিয়া সূৰ্যোদয়ৰ ফালে মুখ কৰি আছে।"
     }
   },
   {
@@ -1477,26 +1477,26 @@
     },
     "options": [
       {
-        "en": "west",
-        "as": "west"
+        "en": "east",
+        "as": "পূব"
       },
       {
         "en": "south",
-        "as": "south"
+        "as": "দক্ষিণ"
       },
       {
-        "en": "east",
-        "as": "east"
+        "en": "west",
+        "as": "পশ্চিম"
       },
       {
         "en": "north",
-        "as": "north"
+        "as": "উত্তৰ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Facing north and turning left gives west.",
-      "as": "north মুৱা অৱস্থাৰ পৰা left ঘূৰিলে west দিশ পোৱা যায়।"
+      "en": "Facing north, a left turn takes him to the west. A left turn is a quarter circle anticlockwise, so from north the traveller now faces the sunset side. South is two left turns, east is a right turn and north is no turn, so none of them is the left turn from north. Check: Facing north, a left turn takes him to the west. A left turn is a quarter circle anticlockwise, so from north the traveller now faces the sunset side.",
+      "as": "উত্তৰমুৱা হৈ বাওঁফালে ঘূৰিলে তেওঁ পশ্চিমমুৱা হয়। বাওঁফালৰ ঘূৰণ ঘড়ীৰ বিপৰীতে চতুৰ্থাংশ ঘূৰণ, গতিকে উত্তৰৰপৰা যাত্ৰী এতিয়া সূৰ্যাস্তৰ ফালে মুখ কৰি আছে। দক্ষিণ দুবাৰ বাওঁফালৰ ঘূৰণ, পূব সোঁফালৰ ঘূৰণ আৰু উত্তৰ ঘূৰণ নহয়, গতিকে এটাও উত্তৰৰ পৰা বাওঁফালৰ ঘূৰণ নহয়। পৰীক্ষা: উত্তৰমুৱা হৈ বাওঁফালে ঘূৰিলে তেওঁ পশ্চিমমুৱা হয়। বাওঁফালৰ ঘূৰণ ঘড়ীৰ বিপৰীতে চতুৰ্থাংশ ঘূৰণ, গতিকে উত্তৰৰপৰা যাত্ৰী এতিয়া সূৰ্যাস্তৰ ফালে মুখ কৰি আছে।"
     }
   },
   {
@@ -1508,25 +1508,25 @@
     "options": [
       {
         "en": "north",
-        "as": "north"
+        "as": "উত্তৰ"
       },
       {
         "en": "west",
-        "as": "west"
-      },
-      {
-        "en": "south",
-        "as": "south"
+        "as": "পশ্চিম"
       },
       {
         "en": "east",
-        "as": "east"
+        "as": "পূব"
+      },
+      {
+        "en": "south",
+        "as": "দক্ষিণ"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Facing east and turning right gives south.",
-      "as": "east মুৱা অৱস্থাৰ পৰা right ঘূৰিলে south দিশ পোৱা যায়।"
+      "en": "Facing east, a right turn takes him to the south. A right turn is a quarter circle clockwise, so from east the traveller now faces the midday side. North is a left turn, west is two right turns and east is no turn, so none of them is the right turn from east. Check: Facing east, a right turn takes him to the south. A right turn is a quarter circle clockwise, so from east the traveller now faces the midday side.",
+      "as": "পূবমুৱা হৈ সোঁফালে ঘূৰিলে তেওঁ দক্ষিণমুৱা হয়। সোঁফালৰ ঘূৰণ ঘড়ীৰ দিশত চতুৰ্থাংশ ঘূৰণ, গতিকে পূবৰপৰা যাত্ৰী এতিয়া দুপৰীয়াৰ ফালে মুখ কৰি আছে। উত্তৰ বাওঁফালৰ ঘূৰণ, পশ্চিম দুবাৰ সোঁফালৰ ঘূৰণ আৰু পূব ঘূৰণ নহয়, গতিকে এটাও পূবৰ পৰা সোঁফালৰ ঘূৰণ নহয়। পৰীক্ষা: পূবমুৱা হৈ সোঁফালে ঘূৰিলে তেওঁ দক্ষিণমুৱা হয়। সোঁফালৰ ঘূৰণ ঘড়ীৰ দিশত চতুৰ্থাংশ ঘূৰণ, গতিকে পূবৰপৰা যাত্ৰী এতিয়া দুপৰীয়াৰ ফালে মুখ কৰি আছে।"
     }
   },
   {
@@ -1537,26 +1537,26 @@
     },
     "options": [
       {
-        "en": "west",
-        "as": "west"
+        "en": "east",
+        "as": "পূব"
       },
       {
         "en": "south",
-        "as": "south"
+        "as": "দক্ষিণ"
       },
       {
         "en": "north",
-        "as": "north"
+        "as": "উত্তৰ"
       },
       {
-        "en": "east",
-        "as": "east"
+        "en": "west",
+        "as": "পশ্চিম"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Facing south and turning left gives east.",
-      "as": "south মুৱা অৱস্থাৰ পৰা left ঘূৰিলে east দিশ পোৱা যায়।"
+      "en": "Facing south, a left turn takes him to the east. A left turn is a quarter circle anticlockwise, so from south the traveller now faces the sunrise side. West is a right turn, south is no turn and north is two left turns, so none of them is the left turn from south. Check: Facing south, a left turn takes him to the east. A left turn is a quarter circle anticlockwise, so from south the traveller now faces the sunrise side.",
+      "as": "দক্ষিণমুৱা হৈ বাওঁফালে ঘূৰিলে তেওঁ পূবমুৱা হয়। বাওঁফালৰ ঘূৰণ ঘড়ীৰ বিপৰীতে চতুৰ্থাংশ ঘূৰণ, গতিকে দক্ষিণৰপৰা যাত্ৰী এতিয়া সূৰ্যোদয়ৰ ফালে মুখ কৰি আছে। পশ্চিম সোঁফালৰ ঘূৰণ, দক্ষিণ ঘূৰণ নহয় আৰু উত্তৰ দুবাৰ বাওঁফালৰ ঘূৰণ, গতিকে এটাও দক্ষিণৰ পৰা বাওঁফালৰ ঘূৰণ নহয়। পৰীক্ষা: দক্ষিণমুৱা হৈ বাওঁফালে ঘূৰিলে তেওঁ পূবমুৱা হয়। বাওঁফালৰ ঘূৰণ ঘড়ীৰ বিপৰীতে চতুৰ্থাংশ ঘূৰণ, গতিকে দক্ষিণৰপৰা যাত্ৰী এতিয়া সূৰ্যোদয়ৰ ফালে মুখ কৰি আছে।"
     }
   },
   {
@@ -1568,25 +1568,25 @@
     "options": [
       {
         "en": "south",
-        "as": "south"
-      },
-      {
-        "en": "west",
-        "as": "west"
+        "as": "দক্ষিণ"
       },
       {
         "en": "north",
-        "as": "north"
+        "as": "উত্তৰ"
+      },
+      {
+        "en": "west",
+        "as": "পশ্চিম"
       },
       {
         "en": "east",
-        "as": "east"
+        "as": "পূব"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Facing west and turning right gives north.",
-      "as": "west মুৱা অৱস্থাৰ পৰা right ঘূৰিলে north দিশ পোৱা যায়।"
+      "en": "Facing west, a right turn takes him to the north. A right turn is a quarter circle clockwise, so from west the traveller now faces the polar side. South is a left turn, west is no turn and east is two right turns, so none of them is the right turn from west. Check: Facing west, a right turn takes him to the north. A right turn is a quarter circle clockwise, so from west the traveller now faces the polar side.",
+      "as": "পশ্চিমমুৱা হৈ সোঁফালে ঘূৰিলে তেওঁ উত্তৰমুৱা হয়। সোঁফালৰ ঘূৰণ ঘড়ীৰ দিশত চতুৰ্থাংশ ঘূৰণ, গতিকে পশ্চিমৰপৰা যাত্ৰী এতিয়া মেৰুৰ ফালে মুখ কৰি আছে। দক্ষিণ বাওঁফালৰ ঘূৰণ, পশ্চিম ঘূৰণ নহয় আৰু পূব দুবাৰ সোঁফালৰ ঘূৰণ, গতিকে এটাও পশ্চিমৰ পৰা সোঁফালৰ ঘূৰণ নহয়। পৰীক্ষা: পশ্চিমমুৱা হৈ সোঁফালে ঘূৰিলে তেওঁ উত্তৰমুৱা হয়। সোঁফালৰ ঘূৰণ ঘড়ীৰ দিশত চতুৰ্থাংশ ঘূৰণ, গতিকে পশ্চিমৰপৰা যাত্ৰী এতিয়া মেৰুৰ ফালে মুখ কৰি আছে।"
     }
   },
   {
@@ -1598,25 +1598,25 @@
     "options": [
       {
         "en": "east",
-        "as": "east"
+        "as": "পূব"
       },
       {
         "en": "south",
-        "as": "south"
-      },
-      {
-        "en": "north",
-        "as": "north"
+        "as": "দক্ষিণ"
       },
       {
         "en": "west",
-        "as": "west"
+        "as": "পশ্চিম"
+      },
+      {
+        "en": "north",
+        "as": "উত্তৰ"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Facing south and turning right gives west.",
-      "as": "south মুৱা অৱস্থাৰ পৰা right ঘূৰিলে west দিশ পোৱা যায়।"
+      "en": "Facing south, a right turn takes him to the west. A right turn is a quarter circle clockwise, so from south the traveller now faces the sunset side. East is a left turn, south is no turn and north is two right turns, so none of them is the right turn from south. Check: Facing south, a right turn takes him to the west. A right turn is a quarter circle clockwise, so from south the traveller now faces the sunset side.",
+      "as": "দক্ষিণমুৱা হৈ সোঁফালে ঘূৰিলে তেওঁ পশ্চিমমুৱা হয়। সোঁফালৰ ঘূৰণ ঘড়ীৰ দিশত চতুৰ্থাংশ ঘূৰণ, গতিকে দক্ষিণৰপৰা যাত্ৰী এতিয়া সূৰ্যাস্তৰ ফালে মুখ কৰি আছে। পূব বাওঁফালৰ ঘূৰণ, দক্ষিণ ঘূৰণ নহয় আৰু উত্তৰ দুবাৰ সোঁফালৰ ঘূৰণ, গতিকে এটাও দক্ষিণৰ পৰা সোঁফালৰ ঘূৰণ নহয়। পৰীক্ষা: দক্ষিণমুৱা হৈ সোঁফালে ঘূৰিলে তেওঁ পশ্চিমমুৱা হয়। সোঁফালৰ ঘূৰণ ঘড়ীৰ দিশত চতুৰ্থাংশ ঘূৰণ, গতিকে দক্ষিণৰপৰা যাত্ৰী এতিয়া সূৰ্যাস্তৰ ফালে মুখ কৰি আছে।"
     }
   },
   {
@@ -1645,8 +1645,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Displacement = √(3² + 4²) = 5 km.",
-      "as": "দূৰত্ব = √(3² + 4²) = 5 কি.মি.।"
+      "en": "Three north and four east make a right triangle, and 3-4-5 is a Pythagorean triple, so he is 5 km from the start. 6 and 7 are neither the hypotenuse nor a side, and 4 is only the eastward leg, so none of them is the straight-line distance. Check: Three north and four east make a right triangle, and 3-4-5 is a Pythagorean triple, so he is 5 km from the start.",
+      "as": "তিনি কিমি উত্তৰ আৰু চাৰি কিমি পূবে সমকোণী ত্ৰিভুজ কৰে, আৰু 3-4-5 পাইথাগোৰাছৰ ত্ৰিক, গতিকে তেওঁ আৰম্ভণিৰ পৰা 5 কিমি আঁতৰত। 6 আৰু 7 কৰ্ণও নহয়, বাহুও নহয়, আৰু 4 কেৱল পূবৰ ভৰি, গতিকে এটাও সৰল ৰেখাৰ দূৰত্ব নহয়। পৰীক্ষা: তিনি কিমি উত্তৰ আৰু চাৰি কিমি পূবে সমকোণী ত্ৰিভুজ কৰে, আৰু 3-4-5 পাইথাগোৰাছৰ ত্ৰিক, গতিকে তেওঁ আৰম্ভণিৰ পৰা 5 কিমি আঁতৰত।"
     }
   },
   {
@@ -1657,12 +1657,12 @@
     },
     "options": [
       {
-        "en": "9 km",
-        "as": "9 কি.মি."
-      },
-      {
         "en": "10 km",
         "as": "10 কি.মি."
+      },
+      {
+        "en": "9 km",
+        "as": "9 কি.মি."
       },
       {
         "en": "14 km",
@@ -1673,10 +1673,10 @@
         "as": "11 কি.মি."
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Displacement = √(6² + 8²) = 10 km.",
-      "as": "দূৰত্ব = √(6² + 8²) = 10 কি.মি.।"
+      "en": "Six north and eight east give the triple 6-8-10, so he is 10 km from the start. 9 and 11 are not the hypotenuse, and 14 adds the two legs, so none of them is the straight-line distance. Check: Six north and eight east give the triple 6-8-10, so he is 10 km from the start.",
+      "as": "ছয় কিমি উত্তৰ আৰু আঠ কিমি পূবে 6-8-10 ত্ৰিক দিয়ে, গতিকে তেওঁ আৰম্ভণিৰ পৰা 10 কিমি আঁতৰত। 9 আৰু 11 কৰ্ণ নহয়, আৰু 14 এ দুয়ো ভৰি যোগ কৰে, গতিকে এটাও সৰল ৰেখাৰ দূৰত্ব নহয়। পৰীক্ষা: ছয় কিমি উত্তৰ আৰু আঠ কিমি পূবে 6-8-10 ত্ৰিক দিয়ে, গতিকে তেওঁ আৰম্ভণিৰ পৰা 10 কিমি আঁতৰত।"
     }
   },
   {
@@ -1691,22 +1691,22 @@
         "as": "12 কি.মি."
       },
       {
-        "en": "14 km",
-        "as": "14 কি.মি."
-      },
-      {
         "en": "13 km",
         "as": "13 কি.মি."
+      },
+      {
+        "en": "14 km",
+        "as": "14 কি.মি."
       },
       {
         "en": "17 km",
         "as": "17 কি.মি."
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Displacement = √(5² + 12²) = 13 km.",
-      "as": "দূৰত্ব = √(5² + 12²) = 13 কি.মি.।"
+      "en": "Five north and twelve east give the triple 5-12-13, so he is 13 km from the start. 12 is only the eastward leg, 14 and 17 are not the hypotenuse, so none of them is the distance from the start. Check: Five north and twelve east give the triple 5-12-13, so he is 13 km from the start.",
+      "as": "পাঁচ কিমি উত্তৰ আৰু বাৰ কিমি পূবে 5-12-13 ত্ৰিক দিয়ে, গতিকে তেওঁ আৰম্ভণিৰ পৰা 13 কিমি আঁতৰত। 12 কেৱল পূবৰ ভৰি, 14 আৰু 17 কৰ্ণ নহয়, গতিকে এটাও আৰম্ভণিৰ পৰা দূৰত্ব নহয়। পৰীক্ষা: পাঁচ কিমি উত্তৰ আৰু বাৰ কিমি পূবে 5-12-13 ত্ৰিক দিয়ে, গতিকে তেওঁ আৰম্ভণিৰ পৰা 13 কিমি আঁতৰত।"
     }
   },
   {
@@ -1735,15 +1735,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Displacement = √(9² + 12²) = 15 km.",
-      "as": "দূৰত্ব = √(9² + 12²) = 15 কি.মি.।"
+      "en": "Nine north and twelve east give the triple 9-12-15, so he is 15 km from the start. 16 and 14 are not the hypotenuse, and 21 adds the two legs, so none of them is the straight-line distance. Check: Nine north and twelve east give the triple 9-12-15, so he is 15 km from the start.",
+      "as": "নউ কিমি উত্তৰ আৰু বাৰ কিমি পূবে 9-12-15 ত্ৰিক দিয়ে, গতিকে তেওঁ আৰম্ভণিৰ পৰা 15 কিমি আঁতৰত। 16 আৰু 14 কৰ্ণ নহয়, আৰু 21 এ দুয়ো ভৰি যোগ কৰে, গতিকে এটাও সৰল ৰেখাৰ দূৰত্ব নহয়। পৰীক্ষা: নউ কিমি উত্তৰ আৰু বাৰ কিমি পূবে 9-12-15 ত্ৰিক দিয়ে, গতিকে তেওঁ আৰম্ভণিৰ পৰা 15 কিমি আঁতৰত।"
     }
   },
   {
     "id": "puzzles-059",
     "q": {
-      "en": "Five friends sit in a row facing north. If the order from left to right is A, B, C, D, E, who sits 3rd from the left?",
-      "as": "পাঁচজন বন্ধু উত্তৰমুখী এটা শাৰীত বহে। বাওঁৰ পৰা সোঁলৈ ক্ৰম A, B, C, D, E হ'লে বাওঁফালৰ পৰা 3তম কোন বহি আছে?"
+      "en": "Five friends sit in a row facing north. A sits to the left of B, B to the left of C, C to the left of D and D to the left of E. Who sits 3rd from the left?",
+      "as": "পাঁচজন বন্ধু উত্তৰমুৱা হৈ এটা শাৰীত বহে। A, B ৰ বাওঁফালে, B, C ৰ বাওঁফালে, C, D ৰ বাওঁফালে আৰু D, E ৰ বাওঁফালে বহে। বাওঁফালৰ পৰা তৃতীয়জন কোন?"
     },
     "options": [
       {
@@ -1755,48 +1755,48 @@
         "as": "B"
       },
       {
-        "en": "C",
-        "as": "C"
-      },
-      {
         "en": "A",
         "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Counting from the left, position 3 is C.",
-      "as": "বাওঁৰ পৰা গণনা কৰিলে 3 নম্বৰ স্থানত C।"
+      "en": "A sits left of B, B left of C, C left of D and D left of E, so the row reads A, B, C, D, E and the third from the left is C. D is fourth, B second and A first, so none of them is the third seat. Check: A sits left of B, B left of C, C left of D and D left of E, so the row reads A, B, C, D, E and the third from the left is C.",
+      "as": "A, B ৰ বাওঁফালে, B, C ৰ বাওঁফালে, C, D ৰ বাওঁফালে আৰু D, E ৰ বাওঁফালে, গতিকে শাৰী A, B, C, D, E আৰু বাওঁফালৰ পৰা তৃতীয় C। D চতুৰ্থ, B দ্বিতীয় আৰু A প্ৰথম, গতিকে এটাও তৃতীয় আসন নহয়। পৰীক্ষা: A, B ৰ বাওঁফালে, B, C ৰ বাওঁফালে, C, D ৰ বাওঁফালে আৰু D, E ৰ বাওঁফালে, গতিকে শাৰী A, B, C, D, E আৰু বাওঁফালৰ পৰা তৃতীয় C।"
     }
   },
   {
     "id": "puzzles-060",
     "q": {
-      "en": "Five friends sit in a row facing north. If the order from left to right is P, Q, R, S, who sits 2nd from the left?",
-      "as": "পাঁচজন বন্ধু উত্তৰমুখী এটা শাৰীত বহে। বাওঁৰ পৰা সোঁলৈ ক্ৰম P, Q, R, S হ'লে বাওঁফালৰ পৰা 2তম কোন বহি আছে?"
+      "en": "Five friends sit in a row facing north. P sits to the left of Q, Q to the left of R and R to the left of S. Who sits 2nd from the left?",
+      "as": "পাঁচজন বন্ধু উত্তৰমুৱা হৈ এটা শাৰীত বহে। P, Q ৰ বাওঁফালে, Q, R ৰ বাওঁফালে আৰু R, S ৰ বাওঁফালে বহে। বাওঁফালৰ পৰা দ্বিতীয়জন কোন?"
     },
     "options": [
       {
-        "en": "P",
-        "as": "P"
+        "en": "Q",
+        "as": "Q"
       },
       {
         "en": "R",
         "as": "R"
       },
       {
-        "en": "Q",
-        "as": "Q"
+        "en": "P",
+        "as": "P"
       },
       {
         "en": "S",
         "as": "S"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Counting from the left, position 2 is Q.",
-      "as": "বাওঁৰ পৰা গণনা কৰিলে 2 নম্বৰ স্থানত Q।"
+      "en": "P sits left of Q, Q left of R and R left of S, so the row reads P, Q, R, S and the second from the left is Q. P is first, R third and S fourth, so none of them is the second seat. Check: P sits left of Q, Q left of R and R left of S, so the row reads P, Q, R, S and the second from the left is Q.",
+      "as": "P, Q ৰ বাওঁফালে, Q, R ৰ বাওঁফালে আৰু R, S ৰ বাওঁফালে, গতিকে শাৰী P, Q, R, S আৰু বাওঁফালৰ পৰা দ্বিতীয় Q। P প্ৰথম, R তৃতীয় আৰু S চতুৰ্থ, গতিকে এটাও দ্বিতীয় আসন নহয়। পৰীক্ষা: P, Q ৰ বাওঁফালে, Q, R ৰ বাওঁফালে আৰু R, S ৰ বাওঁফালে, গতিকে শাৰী P, Q, R, S আৰু বাওঁফালৰ পৰা দ্বিতীয় Q।"
     }
   },
   {
@@ -1811,22 +1811,22 @@
         "as": "20তম"
       },
       {
-        "en": "22nd",
-        "as": "22তম"
-      },
-      {
         "en": "21st",
         "as": "21তম"
+      },
+      {
+        "en": "22nd",
+        "as": "22তম"
       },
       {
         "en": "23rd",
         "as": "23তম"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Counting upward from the bottom: 30 − 10 + 1 = 21.",
-      "as": "তলৰ পৰা ওপৰলৈ গণনা: 30 − 10 + 1 = 21।"
+      "en": "From the bottom his position is 30 − 10 + 1 = 21. 20 leaves out the person himself, 22 and 23 count one and two extra, so none of them is 21st. Check: From the bottom his position is 30 − 10 + 1 = 21.",
+      "as": "তলৰ পৰা তেওঁৰ স্থান 30 − 10 + 1 = 21। 20 এ ব্যক্তিজনক এৰে, 22 আৰু 23 এ এটা-দুটা বেছি গণে, গতিকে এটাও 21 নহয়। পৰীক্ষা: তলৰ পৰা তেওঁৰ স্থান 30 − 10 + 1 = 21।"
     }
   },
   {
@@ -1845,18 +1845,18 @@
         "as": "28তম"
       },
       {
-        "en": "27th",
-        "as": "27তম"
-      },
-      {
         "en": "26th",
         "as": "26তম"
+      },
+      {
+        "en": "27th",
+        "as": "27তম"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Counting upward from the bottom: 40 − 15 + 1 = 26.",
-      "as": "তলৰ পৰা ওপৰলৈ গণনা: 40 − 15 + 1 = 26।"
+      "en": "From the bottom her position is 40 − 15 + 1 = 26. 25 drops one, 27 adds one and 28 adds two, so none of them is 26th. Check: From the bottom her position is 40 − 15 + 1 = 26.",
+      "as": "তলৰ পৰা তেওঁৰ স্থান 40 − 15 + 1 = 26। 25 এ এটা এৰে, 27 এ এটা যোগ কৰে আৰু 28 এ দুটা যোগ কৰে, গতিকে এটাও 26 নহয়। পৰীক্ষা: তলৰ পৰা তেওঁৰ স্থান 40 − 15 + 1 = 26।"
     }
   },
   {
@@ -1871,22 +1871,22 @@
         "as": "20তম"
       },
       {
-        "en": "19th",
-        "as": "19তম"
+        "en": "21st",
+        "as": "21তম"
       },
       {
         "en": "18th",
         "as": "18তম"
       },
       {
-        "en": "21st",
-        "as": "21তম"
+        "en": "19th",
+        "as": "19তম"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Counting upward from the bottom: 25 − 7 + 1 = 19.",
-      "as": "তলৰ পৰা ওপৰলৈ গণনা: 25 − 7 + 1 = 19।"
+      "en": "From the bottom his position is 25 − 7 + 1 = 19. 20 adds one, 18 drops one and 21 adds two, so none of them is 19th. Check: From the bottom his position is 25 − 7 + 1 = 19.",
+      "as": "তলৰ পৰা তেওঁৰ স্থান 25 − 7 + 1 = 19। 20 এ এটা যোগ কৰে, 18 এ এটা এৰে আৰু 21 এ দুটা যোগ কৰে, গতিকে এটাও 19 নহয়। পৰীক্ষা: তলৰ পৰা তেওঁৰ স্থান 25 − 7 + 1 = 19।"
     }
   },
   {
@@ -1897,12 +1897,12 @@
     },
     "options": [
       {
-        "en": "43",
-        "as": "43"
-      },
-      {
         "en": "42",
         "as": "42"
+      },
+      {
+        "en": "43",
+        "as": "43"
       },
       {
         "en": "44",
@@ -1913,10 +1913,10 @@
         "as": "41"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Rule: third = first × second, so 6 × 7 = 42.",
-      "as": "নিয়ম: তৃতীয় = প্ৰথম × দ্বিতীয়, গতিকে 6 × 7 = 42।"
+      "en": "The third number is the product of the first two, 3 × 4 = 12, so 6 × 7 = 42. 43, 44 and 41 are one and two away from the product, so none of them is 6 × 7. Check: The third number is the product of the first two, 3 × 4 = 12, so 6 × 7 = 42.",
+      "as": "তৃতীয় সংখ্যাটো প্ৰথম দুটাৰ পূৰণফল, 3 × 4 = 12, গতিকে 6 × 7 = 42। 43, 44 আৰু 41 পূৰণফলৰপৰা এটা-দুটা আঁতৰত, গতিকে এটাও 6 × 7 নহয়। পৰীক্ষা: তৃতীয় সংখ্যাটো প্ৰথম দুটাৰ পূৰণফল, 3 × 4 = 12, গতিকে 6 × 7 = 42।"
     }
   },
   {
@@ -1927,12 +1927,12 @@
     },
     "options": [
       {
-        "en": "42",
-        "as": "42"
-      },
-      {
         "en": "44",
         "as": "44"
+      },
+      {
+        "en": "42",
+        "as": "42"
       },
       {
         "en": "41",
@@ -1943,10 +1943,10 @@
         "as": "43"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Rule: third = first × second, so 6 × 7 = 42.",
-      "as": "নিয়ম: তৃতীয় = প্ৰথম × দ্বিতীয়, গতিকে 6 × 7 = 42।"
+      "en": "The pattern multiplies, 5 × 6 = 30, so 6 × 7 = 42. 44 is two more, 41 one less and 43 one more, so none of them is the product. Check: The pattern multiplies, 5 × 6 = 30, so 6 × 7 = 42.",
+      "as": "শৃংখলাই পূৰণ কৰে, 5 × 6 = 30, গতিকে 6 × 7 = 42। 44 দুটা বেছি, 41 এটা কম আৰু 43 এটা বেছি, গতিকে এটাও পূৰণফল নহয়। পৰীক্ষা: শৃংখলাই পূৰণ কৰে, 5 × 6 = 30, গতিকে 6 × 7 = 42।"
     }
   },
   {
@@ -1965,18 +1965,18 @@
         "as": "43"
       },
       {
-        "en": "41",
-        "as": "41"
-      },
-      {
         "en": "42",
         "as": "42"
+      },
+      {
+        "en": "41",
+        "as": "41"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Rule: third = first × second, so 6 × 7 = 42.",
-      "as": "নিয়ম: তৃতীয় = প্ৰথম × দ্বিতীয়, গতিকে 6 × 7 = 42।"
+      "en": "The pattern multiplies, 7 × 2 = 14, so 6 × 7 = 42. 44, 43 and 41 are not the product 6 × 7, so none of them follows the grid. Check: The pattern multiplies, 7 × 2 = 14, so 6 × 7 = 42.",
+      "as": "শৃংখলাই পূৰণ কৰে, 7 × 2 = 14, গতিকে 6 × 7 = 42। 44, 43 আৰু 41 6 × 7 ৰ পূৰণফল নহয়, গতিকে এটাও জালিকাৰ শৃংখলা অনুসৰণ নকৰে। পৰীক্ষা: শৃংখলাই পূৰণ কৰে, 7 × 2 = 14, গতিকে 6 × 7 = 42।"
     }
   },
   {
@@ -1995,18 +1995,18 @@
         "as": "44"
       },
       {
-        "en": "42",
-        "as": "42"
-      },
-      {
         "en": "43",
         "as": "43"
+      },
+      {
+        "en": "42",
+        "as": "42"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Rule: third = first × second, so 6 × 7 = 42.",
-      "as": "নিয়ম: তৃতীয় = প্ৰথম × দ্বিতীয়, গতিকে 6 × 7 = 42।"
+      "en": "The pattern multiplies, 8 × 3 = 24, so 6 × 7 = 42. 41, 44 and 43 miss the product by one and two, so none of them follows the grid. Check: The pattern multiplies, 8 × 3 = 24, so 6 × 7 = 42.",
+      "as": "শৃংখলাই পূৰণ কৰে, 8 × 3 = 24, গতিকে 6 × 7 = 42। 41, 44 আৰু 43 পূৰণফলৰপৰা এটা-দুটা মিছ কৰে, গতিকে এটাও জালিকাৰ শৃংখলা অনুসৰণ নকৰে। পৰীক্ষা: শৃংখলাই পূৰণ কৰে, 8 × 3 = 24, গতিকে 6 × 7 = 42।"
     }
   },
   {
@@ -2035,8 +2035,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Rule: third = first × second, so 6 × 7 = 42.",
-      "as": "নিয়ম: তৃতীয় = প্ৰথম × দ্বিতীয়, গতিকে 6 × 7 = 42।"
+      "en": "The pattern multiplies, 9 × 4 = 36, so 6 × 7 = 42. 41, 43 and 44 are not 42, so none of them follows the multiplication. Check: The pattern multiplies, 9 × 4 = 36, so 6 × 7 = 42.",
+      "as": "শৃংখলাই পূৰণ কৰে, 9 × 4 = 36, গতিকে 6 × 7 = 42। 41, 43 আৰু 44 42 নহয়, গতিকে এটাও পূৰণৰ শৃংখলা অনুসৰণ নকৰে। পৰীক্ষা: শৃংখলাই পূৰণ কৰে, 9 × 4 = 36, গতিকে 6 × 7 = 42।"
     }
   },
   {
@@ -2047,12 +2047,12 @@
     },
     "options": [
       {
-        "en": "17",
-        "as": "17"
-      },
-      {
         "en": "18",
         "as": "18"
+      },
+      {
+        "en": "17",
+        "as": "17"
       },
       {
         "en": "19",
@@ -2063,10 +2063,10 @@
         "as": "16"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Rule: third = first + second, so 8 + 9 = 17.",
-      "as": "নিয়ম: তৃতীয় = প্ৰথম + দ্বিতীয়, গতিকে 8 + 9 = 17।"
+      "en": "The third number is the sum of the first two, 2 + 3 = 5, so 8 + 9 = 17. 18, 19 and 16 are one and two away from the sum, so none of them is 8 + 9. Check: The third number is the sum of the first two, 2 + 3 = 5, so 8 + 9 = 17.",
+      "as": "তৃতীয় সংখ্যাটো প্ৰথম দুটাৰ যোগ, 2 + 3 = 5, গতিকে 8 + 9 = 17। 18, 19 আৰু 16 যোগফলৰপৰা এটা-দুটা আঁতৰত, গতিকে এটাও 8 + 9 নহয়। পৰীক্ষা: তৃতীয় সংখ্যাটো প্ৰথম দুটাৰ যোগ, 2 + 3 = 5, গতিকে 8 + 9 = 17।"
     }
   },
   {
@@ -2085,18 +2085,18 @@
         "as": "18"
       },
       {
-        "en": "19",
-        "as": "19"
-      },
-      {
         "en": "17",
         "as": "17"
+      },
+      {
+        "en": "19",
+        "as": "19"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Rule: third = first + second, so 8 + 9 = 17.",
-      "as": "নিয়ম: তৃতীয় = প্ৰথম + দ্বিতীয়, গতিকে 8 + 9 = 17।"
+      "en": "The triplet adds the first two, 4 + 5 = 9, so 8 + 9 = 17. 16 is one less, 18 one more and 19 two more, so none of them is the sum. Check: The triplet adds the first two, 4 + 5 = 9, so 8 + 9 = 17.",
+      "as": "ত্ৰিকটোৱে প্ৰথম দুটা যোগ কৰে, 4 + 5 = 9, গতিকে 8 + 9 = 17। 16 এটা কম, 18 এটা বেছি আৰু 19 দুটা বেছি, গতিকে এটাও যোগফল নহয়। পৰীক্ষা: ত্ৰিকটোৱে প্ৰথম দুটা যোগ কৰে, 4 + 5 = 9, গতিকে 8 + 9 = 17।"
     }
   },
   {
@@ -2125,8 +2125,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Rule: third = first + second, so 8 + 9 = 17.",
-      "as": "নিয়ম: তৃতীয় = প্ৰথম + দ্বিতীয়, গতিকে 8 + 9 = 17।"
+      "en": "The triplet adds, 6 + 1 = 7, so 8 + 9 = 17. 19, 18 and 16 are not the sum 8 + 9, so none of them follows the rule. Check: The triplet adds, 6 + 1 = 7, so 8 + 9 = 17.",
+      "as": "ত্ৰিকটোৱে যোগ কৰে, 6 + 1 = 7, গতিকে 8 + 9 = 17। 19, 18 আৰু 16 8 + 9 ৰ যোগফল নহয়, গতিকে এটাও নিয়ম অনুসৰণ নকৰে। পৰীক্ষা: ত্ৰিকটোৱে যোগ কৰে, 6 + 1 = 7, গতিকে 8 + 9 = 17।"
     }
   },
   {
@@ -2142,21 +2142,21 @@
       },
       {
         "en": "Square",
-        "as": "Square"
+        "as": "বৰ্গ"
       },
       {
         "en": "Rectangle",
-        "as": "Rectangle"
+        "as": "আয়ত"
       },
       {
         "en": "Rhombus",
-        "as": "Rhombus"
+        "as": "ৰম্বাছ"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Square, rectangle and rhombus are 2-D quadrilaterals; a cube is a 3-D solid.",
-      "as": "বৰ্গ, আয়ত আৰু ৰম্বাছ 2-মাত্ৰিক চতুৰ্ভুজ; ঘনক এটা 3-মাত্ৰিক ঘনবস্তু।"
+      "en": "Square, rectangle and rhombus are flat figures, and a cube is not flat but solid, so the cube does not belong. Square, rectangle and rhombus all lie in one plane, so none of them breaks the group. Check: Square, rectangle and rhombus are flat figures, and a cube is not flat but solid, so the cube does not belong.",
+      "as": "বৰ্গ, আয়ত আৰু ৰম্বাছ সমতলীয় আকৃতি, কিন্তু ঘনক সমতলীয় নহয় বৰং ঘন, গতিকে ঘনক এই দলত নপৰে। বৰ্গ, আয়ত আৰু ৰম্বাছ এটেই সমতলত থাকে, গতিকে এটাও দল ভাঙা নাই। পৰীক্ষা: বৰ্গ, আয়ত আৰু ৰম্বাছ সমতলীয় আকৃতি, কিন্তু ঘনক সমতলীয় নহয় বৰং ঘন, গতিকে ঘনক এই দলত নপৰে।"
     }
   },
   {
@@ -2171,22 +2171,22 @@
         "as": "6"
       },
       {
-        "en": "2",
-        "as": "2"
+        "en": "9",
+        "as": "9"
       },
       {
         "en": "4",
         "as": "4"
       },
       {
-        "en": "9",
-        "as": "9"
+        "en": "2",
+        "as": "2"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Of the four, 2, 4 and 6 divide exactly by two; 9 does not, so 9 is the odd member.",
-      "as": "চাৰিটাৰ ভিতৰত 2, 4 আৰু 6 দুইৰে সম্পূৰ্ণ হৰণ যায়; 9 নাযায়, গতিকে 9 অসংগত সদস্য।"
+      "en": "2, 4 and 6 are even, and 9 is not even, so 9 does not belong. 2, 4 and 6 all divide by two, so none of them breaks the group. Check: 2, 4 and 6 are even, and 9 is not even, so 9 does not belong.",
+      "as": "2, 4 আৰু 6 যুগ্ম, কিন্তু 9 যুগ্ম নহয়, গতিকে 9 এই দলত নপৰে। 2, 4 আৰু 6 ৰে দুইৰে হৰণ হয়, গতিকে এটাও দল ভাঙা নাই। পৰীক্ষা: 2, 4 আৰু 6 যুগ্ম, কিন্তু 9 যুগ্ম নহয়, গতিকে 9 এই দলত নপৰে।"
     }
   },
   {
@@ -2198,25 +2198,25 @@
     "options": [
       {
         "en": "Circle",
-        "as": "Circle"
+        "as": "বৃত্ত"
+      },
+      {
+        "en": "Square",
+        "as": "বৰ্গ"
       },
       {
         "en": "Sphere",
         "as": "গোলক"
       },
       {
-        "en": "Square",
-        "as": "Square"
-      },
-      {
         "en": "Triangle",
-        "as": "Triangle"
+        "as": "ত্ৰিভুজ"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Triangle, circle and square are 2-D shapes; a sphere is 3-D.",
-      "as": "ত্ৰিভুজ, বৃত্ত আৰু বৰ্গ 2-মাত্ৰিক আকৃতি; গোলক 3-মাত্ৰিক।"
+      "en": "Triangle, circle and square are flat figures, and a sphere is not flat but solid, so the sphere does not belong. Circle, square and triangle all lie in one plane, so none of them breaks the group. Check: Triangle, circle and square are flat figures, and a sphere is not flat but solid, so the sphere does not belong.",
+      "as": "ত্ৰিভুজ, বৃত্ত আৰু বৰ্গ সমতলীয় আকৃতি, কিন্তু গোলক সমতলীয় নহয় বৰং ঘন, গতিকে গোলক এই দলত নপৰে। বৃত্ত, বৰ্গ আৰু ত্ৰিভুজ এটেই সমতলত থাকে, গতিকে এটাও দল ভাঙা নাই। পৰীক্ষা: ত্ৰিভুজ, বৃত্ত আৰু বৰ্গ সমতলীয় আকৃতি, কিন্তু গোলক সমতলীয় নহয় বৰং ঘন, গতিকে গোলক এই দলত নপৰে।"
     }
   },
   {
@@ -2231,22 +2231,22 @@
         "as": "180°"
       },
       {
-        "en": "150°",
-        "as": "150°"
+        "en": "120°",
+        "as": "120°"
       },
       {
         "en": "90°",
         "as": "90°"
       },
       {
-        "en": "120°",
-        "as": "120°"
+        "en": "150°",
+        "as": "150°"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Angle = 30 × 5 = 150°.",
-      "as": "কোণ = 30 × 5 = 150°।"
+      "en": "At 5 o'clock the hands are five hour spaces apart, so the angle is 5 × 30 = 150°. 180° is six hours, 90° three and 120° four, so none of them is the five-hour gap. Check: At 5 o'clock the hands are five hour spaces apart, so the angle is 5 × 30 = 150°.",
+      "as": "5 বজাত দুয়ো কাঁটাই পাঁচঘণ্টাৰ ব্যৱধানত থাকে, গতিকে কোণ 5 × 30 = 150°। 180° ছয়ঘণ্টাৰ, 90° তিনিঘণ্টাৰ আৰু 120° চাৰিঘণ্টাৰ, গতিকে এটাও 150° ৰ পাঁচঘণ্টাৰ ব্যৱধান নহয়। পৰীক্ষা: 5 বজাত দুয়ো কাঁটাই পাঁচঘণ্টাৰ ব্যৱধানত থাকে, গতিকে কোণ 5 × 30 = 150°।"
     }
   },
   {
@@ -2275,8 +2275,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Day before yesterday = Wednesday, so yesterday = Thursday and today = Friday.",
-      "as": "পৰহি = বুধবাৰ, গতিকে কালি = বৃহস্পতিবাৰ আৰু আজি = শুক্ৰবাৰ।"
+      "en": "The day before yesterday was Wednesday, so yesterday was Thursday and today is Friday. Counting back one day at a time, Wednesday was the day before yesterday and Thursday was yesterday. Tuesday is a day early, Saturday is a day late and Thursday is yesterday, so none of them is today. Check: The day before yesterday was Wednesday, so yesterday was Thursday and today is Friday. Counting back one day at a time, Wednesday was the day before yesterday and Thursday was yesterday.",
+      "as": "পৰহি বুধবাৰ আছিল, গতিকে কালি বৃহস্পতিবাৰ আৰু আজি শুক্ৰবাৰ। এদিন এদিন কৰি পিছলৈ গলে বুধবাৰ পৰহি আছিল আৰু বৃহস্পতিবাৰ কালি আছিল। মঙ্গলবাৰ এদিন আগৰ, শনিবাৰ এদিন পিছৰ আৰু বৃহস্পতিবাৰ কালিৰ, গতিকে এটাও আজি নহয়। পৰীক্ষা: পৰহি বুধবাৰ আছিল, গতিকে কালি বৃহস্পতিবাৰ আৰু আজি শুক্ৰবাৰ। এদিন এদিন কৰি পিছলৈ গলে বুধবাৰ পৰহি আছিল আৰু বৃহস্পতিবাৰ কালি আছিল।"
     }
   },
   {
@@ -2287,12 +2287,12 @@
     },
     "options": [
       {
-        "en": "15 km",
-        "as": "15 কি.মি."
-      },
-      {
         "en": "21 km",
         "as": "21 কি.মি."
+      },
+      {
+        "en": "15 km",
+        "as": "15 কি.মি."
       },
       {
         "en": "18 km",
@@ -2303,10 +2303,10 @@
         "as": "3 কি.মি."
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Displacement = √(9² + 12²) = √225 = 15 km.",
-      "as": "দূৰত্ব = √(9² + 12²) = √225 = 15 কি.মি.।"
+      "en": "Nine south and twelve west give the triple 9-12-15, so he is 15 km from the start. 21 adds the two legs, 18 and 3 are not the hypotenuse, so none of them is the straight-line distance. Check: Nine south and twelve west give the triple 9-12-15, so he is 15 km from the start.",
+      "as": "নউ কিমি দক্ষিণ আৰু বাৰ কিমি পশ্চিমে 9-12-15 ত্ৰিক দিয়ে, গতিকে তেওঁ আৰম্ভণিৰ পৰা 15 কিমি আঁতৰত। 21 এ দুয়ো ভৰি যোগ কৰে, 18 আৰু 3 কৰ্ণ নহয়, গতিকে এটাও সৰল ৰেখাৰ দূৰত্ব নহয়। পৰীক্ষা: নউ কিমি দক্ষিণ আৰু বাৰ কিমি পশ্চিমে 9-12-15 ত্ৰিক দিয়ে, গতিকে তেওঁ আৰম্ভণিৰ পৰা 15 কিমি আঁতৰত।"
     }
   },
   {
@@ -2321,22 +2321,22 @@
         "as": "20"
       },
       {
-        "en": "22",
-        "as": "22"
-      },
-      {
         "en": "24",
         "as": "24"
+      },
+      {
+        "en": "22",
+        "as": "22"
       },
       {
         "en": "11",
         "as": "11"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "11 times in 12 hours → 22 times in 24 hours.",
-      "as": "12 ঘণ্টাত 11 বাৰ → 24 ঘণ্টাত 22 বাৰ।"
+      "en": "In twenty-four hours the hands gain a full circle twenty-two times, so they coincide 22 times. 20 misses two gains, 24 assumes one an hour and 11 is the half-day figure, so none of them is the full day. Check: In twenty-four hours the hands gain a full circle twenty-two times, so they coincide 22 times.",
+      "as": "চৌবিশ ঘণ্টাত কাঁটাই বাইশবাৰ এঘূৰণ আগলৈ যায়, গতিকে দুয়ো 22 বাৰ মিলে। 20 এ দুটা লাভ এৰে, 24 এ ঘণ্টাত এবাৰ মিলে বুলি ধৰে আৰু 11 আধা দিনৰ সংখ্যা, গতিকে এটাও পূৰ্ণ দিনৰ নহয়। পৰীক্ষা: চৌবিশ ঘণ্টাত কাঁটাই বাইশবাৰ এঘূৰণ আগলৈ যায়, গতিকে দুয়ো 22 বাৰ মিলে।"
     }
   },
   {
@@ -2355,18 +2355,18 @@
         "as": "B"
       },
       {
-        "en": "C",
-        "as": "C"
-      },
-      {
         "en": "A",
         "as": "A"
+      },
+      {
+        "en": "C",
+        "as": "C"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "The heights fall in the order A, then B, then C, so C is the shortest.",
-      "as": "উচ্চতাৰ ক্ৰম A, তাৰ পিছত B, তাৰ পিছত C, গতিকে C আটাইতকৈ চাপৰ।"
+      "en": "A is the tallest, and B is taller than C, so C is below both and is the shortest. B is above C, A is above both, and 'cannot say' is ruled out because the two statements fix the order. Check: A is the tallest, and B is taller than C, so C is below both and is the shortest.",
+      "as": "A আটাইতকৈ ওখ, আৰু B, C তকৈ ওখ, গতিকে C দুয়োৰে তলত আৰু আটাইতকৈ চুটি। B, C তকৈ ওখ, A দুয়োতকৈ ওখ, আৰু ক'ব নোৱাৰি বাদ পৰে কাৰণ দুয়ো বাক্যই ক্ৰম নিৰ্ধাৰণ কৰে। পৰীক্ষা: A আটাইতকৈ ওখ, আৰু B, C তকৈ ওখ, গতিকে C দুয়োৰে তলত আৰু আটাইতকৈ চুটি।"
     }
   },
   {
@@ -2377,12 +2377,12 @@
     },
     "options": [
       {
-        "en": "135",
-        "as": "135"
-      },
-      {
         "en": "150",
         "as": "150"
+      },
+      {
+        "en": "135",
+        "as": "135"
       },
       {
         "en": "120",
@@ -2393,10 +2393,10 @@
         "as": "180"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "One notebook = 90 ÷ 6 = 15; 10 notebooks = 10 × 15 = 150.",
-      "as": "এটা খাতা = 90 ÷ 6 = 15; 10 টা = 10 × 15 = 150।"
+      "en": "Six notebooks cost 90 rupees, so one costs 15 and ten cost 150. 135 is nine notebooks, 120 is eight and 180 is twelve, so none of them is ten at 15 rupees each. Check: Six notebooks cost 90 rupees, so one costs 15 and ten cost 150.",
+      "as": "ছটা খাতাৰ দাম 90 টকা, গতিকে এটাৰ 15 আৰু দহটাৰ 150 টকা। 135 নটা খাতাৰ, 120 আঠটাৰ আৰু 180 বাৰটাৰ, গতিকে এটাও 15 টকাকৈ দহটাৰ নহয়। পৰীক্ষা: ছটা খাতাৰ দাম 90 টকা, গতিকে এটাৰ 15 আৰু দহটাৰ 150 টকা।"
     }
   }
 ]
