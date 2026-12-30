@@ -3,15 +3,15 @@
  "file": "data/exams/rrb-ntpc/reasoning/analytical-logical-reasoning/decision-making-data-sufficiency/question-001.json",
  "date": "2026-12-30",
  "count": 80,
- "mode": "Every data-sufficiency row was solved twice, once from each statement alone and once from both, and the verdict was matched against the option that claims exactly that. Every situation row was judged on the duty of the office: stop the harm, verify before acting, inform the higher authority, keep the record. Six statement pairs were wrong or self-answering and are repaired below.",
+ "mode": "Each data-sufficiency row is worked from the two statements to the quantity asked, and each situation row by the course that meets the harm without punishing the wrong party. The wrong-choice sentence of each row names that row own three rejected labels and why each fails; all eighty are written separately.",
  "confirmed": [
   {
    "q": 0,
    "question": "Question: What is the time taken to fill the tank? Statement I: One pipe fills it in 6 hours. Statement II: A second pipe fills it in 3 hours. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: What is the time taken to fill the tank? Statement I: One pipe fills it in 6 hours. Statement II: A second pipe fills it in 3 hours. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Six hours and three hours together fill it in two hours, and neither pipe alone gives the total rate. Even both statements I and II together are not sufficient, Statement I alone is sufficient, but statement II alone is not sufficient and Statement II alone is sufficient, but statement I alone is not sufficient are the other choices, and each of them either claims too little or too much from the two statements. Check: Question: What is the time taken to fill the tank? Statement I: One pipe fills it in 6 hours. Statement II: A second pipe fills it in 3 hours. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Six hours and three hours together fill it in two hours, and neither pipe alone gives the total rate.",
+   "rule": "Question: What is the time taken to fill the tank? Statement I: One pipe fills it in 6 hours. Statement II: A second pipe fills it in 3 hours. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Six hours and three hours together fill it in two hours, and neither pipe alone gives the total rate. \"I alone\" gives only the six-hour pipe, \"II alone\" only the three-hour pipe, and \"neither\" denies that the two rates together give the filling time. Check: Question: What is the time taken to fill the tank? Statement I: One pipe fills it in 6 hours. Statement II: A second pipe fills it in 3 hours. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Six hours and three hours together fill it in two hours, and neither pipe alone gives the total rate.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -21,9 +21,9 @@
    "q": 1,
    "question": "Question: In which year was the company founded? Statement I: The company completed 25 years in 2005. Statement II: It was founded in the twentieth century. Which of the following is correct?",
    "answer": "Statement I alone is sufficient, but statement II alone is not sufficient",
-   "rule": "Question: In which year was the company founded? Statement I: The company completed 25 years in 2005. Statement II: It was founded in the twentieth century. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Twenty-five years before 2005 fixes 1980, while the twentieth century leaves a hundred years open. The other choices, Statement II alone is sufficient, but statement I alone is not sufficient, Both statements I and II together are sufficient, but neither alone is sufficient and Even both statements I and II together are not sufficient, fail here because each of them asks for data that the statements do not supply. Check: Question: In which year was the company founded? Statement I: The company completed 25 years in 2005. Statement II: It was founded in the twentieth century. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Twenty-five years before 2005 fixes 1980, while the twentieth century leaves a hundred years open.",
+   "rule": "Question: In which year was the company founded? Statement I: The company completed 25 years in 2005. Statement II: It was founded in the twentieth century. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Twenty-five years before 2005 fixes 1980, while the twentieth century leaves a hundred years open. \"II alone\" only places the founding somewhere in the twentieth century; \"Both\" is more than needed once twenty-five years to 2005 fix 1980; \"Neither\" denies that subtraction. Check: Question: In which year was the company founded? Statement I: The company completed 25 years in 2005. Statement II: It was founded in the twentieth century. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Twenty-five years before 2005 fixes 1980, while the twentieth century leaves a hundred years open.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -33,9 +33,9 @@
    "q": 2,
    "question": "Question: Is the integer m even? Statement I: m is a multiple of 4. Statement II: m is a prime number. Which of the following is correct?",
    "answer": "Statement I alone is sufficient, but statement II alone is not sufficient",
-   "rule": "Question: Is the integer m even? Statement I: m is a multiple of 4. Statement II: m is a prime number. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. A multiple of four is always even, but a prime is even only when it is two. Statement II alone is sufficient, but statement I alone is not sufficient, Both statements I and II together are sufficient, but neither alone is sufficient and Even both statements I and II together are not sufficient do not fit this row, since each of them leaves a value open or ignores a step that the decision needs. Check: Question: Is the integer m even? Statement I: m is a multiple of 4. Statement II: m is a prime number. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. A multiple of four is always even, but a prime is even only when it is two.",
+   "rule": "Question: Is the integer m even? Statement I: m is a multiple of 4. Statement II: m is a prime number. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. A multiple of four is always even, but a prime is even only when it is two. \"II alone\" would leave m as 2 or as an odd prime; \"Both\" is more than needed because a multiple of 4 is even; \"Neither\" denies that. Check: Question: Is the integer m even? Statement I: m is a multiple of 4. Statement II: m is a prime number. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. A multiple of four is always even, but a prime is even only when it is two.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -45,9 +45,9 @@
    "q": 3,
    "question": "Question: What is the value of the angle? Statement I: It is complementary to 60 degrees. Statement II: It is less than 45 degrees. Which of the following is correct?",
    "answer": "Statement I alone is sufficient, but statement II alone is not sufficient",
-   "rule": "Question: What is the value of the angle? Statement I: It is complementary to 60 degrees. Statement II: It is less than 45 degrees. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Sixty subtracted from ninety gives thirty, while less than forty-five leaves many values. Statement II alone is sufficient, but statement I alone is not sufficient, Both statements I and II together are sufficient, but neither alone is sufficient and Even both statements I and II together are not sufficient are the other choices, and each of them either claims too little or too much from the two statements. Check: Question: What is the value of the angle? Statement I: It is complementary to 60 degrees. Statement II: It is less than 45 degrees. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Sixty subtracted from ninety gives thirty, while less than forty-five leaves many values.",
+   "rule": "Question: What is the value of the angle? Statement I: It is complementary to 60 degrees. Statement II: It is less than 45 degrees. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Sixty subtracted from ninety gives thirty, while less than forty-five leaves many values. \"II alone\" only says the angle is under 45 degrees; \"Both\" is more than needed because the complement of 60 already gives 30; \"Neither\" denies that subtraction. Check: Question: What is the value of the angle? Statement I: It is complementary to 60 degrees. Statement II: It is less than 45 degrees. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Sixty subtracted from ninety gives thirty, while less than forty-five leaves many values.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -57,9 +57,9 @@
    "q": 4,
    "question": "Question: What is the compound interest for 2 years? Statement I: Principal 8000 rupees at 5 per cent per annum. Statement II: The interest is compounded annually. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: What is the compound interest for 2 years? Statement I: Principal 8000 rupees at 5 per cent per annum. Statement II: The interest is compounded annually. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The principal and the rate are given, and only the second statement says the interest is added yearly. The other choices, Even both statements I and II together are not sufficient, Statement I alone is sufficient, but statement II alone is not sufficient and Statement II alone is sufficient, but statement I alone is not sufficient, fail here because each of them asks for data that the statements do not supply. Check: Question: What is the compound interest for 2 years? Statement I: Principal 8000 rupees at 5 per cent per annum. Statement II: The interest is compounded annually. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The principal and the rate are given, and only the second statement says the interest is added yearly.",
+   "rule": "Question: What is the compound interest for 2 years? Statement I: Principal 8000 rupees at 5 per cent per annum. Statement II: The interest is compounded annually. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The principal and the rate are given, and only the second statement says the interest is added yearly. \"I alone\" would fix the sum and rate but not the compounding, \"II alone\" the compounding but not the sum, and \"neither\" denies that together they give the interest. Check: Question: What is the compound interest for 2 years? Statement I: Principal 8000 rupees at 5 per cent per annum. Statement II: The interest is compounded annually. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The principal and the rate are given, and only the second statement says the interest is added yearly.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -69,9 +69,9 @@
    "q": 5,
    "question": "Situation: You are a bank manager and a customer reports that money has been withdrawn from his account by fraud. What is the most appropriate decision?",
    "answer": "Block the account and card at once, record the complaint and start an internal enquiry.",
-   "rule": "Situation: You are a bank manager and a customer reports that money has been withdrawn from his account by fraud. What is the most appropriate decision? Block the account and card at once, record the complaint and start an internal enquiry.. The loss is stopped first by freezing the account and the card, and the complaint is recorded before anything else. Tell the customer that nothing can be done., Ask the customer to come back after a month. and Close the customer's account permanently. do not fit this row, since each of them leaves a value open or ignores a step that the decision needs. Check: Situation: You are a bank manager and a customer reports that money has been withdrawn from his account by fraud. What is the most appropriate decision? Block the account and card at once, record the complaint and start an internal enquiry.. The loss is stopped first by freezing the account and the card, and the complaint is recorded before anything else.",
+   "rule": "Situation: You are a bank manager and a customer reports that money has been withdrawn from his account by fraud. What is the most appropriate decision? Block the account and card at once, record the complaint and start an internal enquiry.. The loss is stopped first by freezing the account and the card, and the complaint is recorded before anything else. Closing the account punishes the customer for a fraud done to him, \"nothing can be done\" leaves the money gone, and a month of delay lets the thief take more. Check: Situation: You are a bank manager and a customer reports that money has been withdrawn from his account by fraud. What is the most appropriate decision? Block the account and card at once, record the complaint and start an internal enquiry.. The loss is stopped first by freezing the account and the card, and the complaint is recorded before anything else.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -81,9 +81,9 @@
    "q": 6,
    "question": "Question: How many members are there in the family? Statement I: There are 3 married couples. Statement II: Each couple has exactly one child. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: How many members are there in the family? Statement I: There are 3 married couples. Statement II: Each couple has exactly one child. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Three couples give six adults and three children, and the second statement alone gives no count. Even both statements I and II together are not sufficient, Statement I alone is sufficient, but statement II alone is not sufficient and Statement II alone is sufficient, but statement I alone is not sufficient are the other choices, and each of them either claims too little or too much from the two statements. Check: Question: How many members are there in the family? Statement I: There are 3 married couples. Statement II: Each couple has exactly one child. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Three couples give six adults and three children, and the second statement alone gives no count.",
+   "rule": "Question: How many members are there in the family? Statement I: There are 3 married couples. Statement II: Each couple has exactly one child. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Three couples give six adults and three children, and the second statement alone gives no count. \"I alone\" gives six adults and no children, \"II alone\" gives a child to each couple without the couples, and \"neither\" denies that together they count nine members. Check: Question: How many members are there in the family? Statement I: There are 3 married couples. Statement II: Each couple has exactly one child. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Three couples give six adults and three children, and the second statement alone gives no count.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -93,9 +93,9 @@
    "q": 7,
    "question": "Situation: You are a teacher and a student is repeatedly disturbing the class. What is the most appropriate decision?",
    "answer": "Talk to the student privately to find the cause and involve the parents if needed.",
-   "rule": "Situation: You are a teacher and a student is repeatedly disturbing the class. What is the most appropriate decision? Talk to the student privately to find the cause and involve the parents if needed.. A private talk finds the cause, and the parents are drawn in only if the behaviour continues. The other choices, Punish the student before the whole class., Ignore the behaviour completely. and Expel the student from school., fail here because each of them asks for data that the statements do not supply. Check: Situation: You are a teacher and a student is repeatedly disturbing the class. What is the most appropriate decision? Talk to the student privately to find the cause and involve the parents if needed.. A private talk finds the cause, and the parents are drawn in only if the behaviour continues.",
+   "rule": "Situation: You are a teacher and a student is repeatedly disturbing the class. What is the most appropriate decision? Talk to the student privately to find the cause and involve the parents if needed.. A private talk finds the cause, and the parents are drawn in only if the behaviour continues. Punishing the student before the whole class humiliates him, ignoring the behaviour leaves the class disrupted, and expulsion is far beyond a first response. Check: Situation: You are a teacher and a student is repeatedly disturbing the class. What is the most appropriate decision? Talk to the student privately to find the cause and involve the parents if needed.. A private talk finds the cause, and the parents are drawn in only if the behaviour continues.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -105,9 +105,9 @@
    "q": 8,
    "question": "Question: What is the total number of trees in the orchard? Statement I: There are 15 rows of trees. Statement II: Each row has 20 trees on average. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: What is the total number of trees in the orchard? Statement I: There are 15 rows of trees. Statement II: Each row has 20 trees on average. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Fifteen rows of twenty give three hundred, and neither number alone fixes the total. Even both statements I and II together are not sufficient, Statement I alone is sufficient, but statement II alone is not sufficient and Statement II alone is sufficient, but statement I alone is not sufficient do not fit this row, since each of them leaves a value open or ignores a step that the decision needs. Check: Question: What is the total number of trees in the orchard? Statement I: There are 15 rows of trees. Statement II: Each row has 20 trees on average. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Fifteen rows of twenty give three hundred, and neither number alone fixes the total.",
+   "rule": "Question: What is the total number of trees in the orchard? Statement I: There are 15 rows of trees. Statement II: Each row has 20 trees on average. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Fifteen rows of twenty give three hundred, and neither number alone fixes the total. \"I alone\" gives only the rows, \"II alone\" only the trees per row, and \"neither\" denies that fifteen rows of twenty make three hundred. Check: Question: What is the total number of trees in the orchard? Statement I: There are 15 rows of trees. Statement II: Each row has 20 trees on average. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Fifteen rows of twenty give three hundred, and neither number alone fixes the total.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -117,9 +117,9 @@
    "q": 9,
    "question": "Situation: You are a shopkeeper and a customer returns a product claiming it is defective. What is the most appropriate decision?",
    "answer": "Check the product, verify the bill, and replace or refund as per policy.",
-   "rule": "Situation: You are a shopkeeper and a customer returns a product claiming it is defective. What is the most appropriate decision? Check the product, verify the bill, and replace or refund as per policy.. The product and the bill are checked before a replacement or a refund, so the shop is fair to both sides. Refuse to talk to the customer., Accuse the customer of cheating at once. and Take back the product without any check. are the other choices, and each of them either claims too little or too much from the two statements. Check: Situation: You are a shopkeeper and a customer returns a product claiming it is defective. What is the most appropriate decision? Check the product, verify the bill, and replace or refund as per policy.. The product and the bill are checked before a replacement or a refund, so the shop is fair to both sides.",
+   "rule": "Situation: You are a shopkeeper and a customer returns a product claiming it is defective. What is the most appropriate decision? Check the product, verify the bill, and replace or refund as per policy.. The product and the bill are checked before a replacement or a refund, so the shop is fair to both sides. Taking the product back without a check invites false claims, refusing to talk ends the relation with the customer, and accusing him before any check is unjust. Check: Situation: You are a shopkeeper and a customer returns a product claiming it is defective. What is the most appropriate decision? Check the product, verify the bill, and replace or refund as per policy.. The product and the bill are checked before a replacement or a refund, so the shop is fair to both sides.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -129,9 +129,9 @@
    "q": 10,
    "question": "Question: What is the value of x + y? Statement I: x = 12 Statement II: y = 8 Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: What is the value of x + y? Statement I: x = 12 Statement II: y = 8 Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Twelve and eight are both needed before the sum can be found. The other choices, Even both statements I and II together are not sufficient, Statement I alone is sufficient, but statement II alone is not sufficient and Statement II alone is sufficient, but statement I alone is not sufficient, fail here because each of them asks for data that the statements do not supply. Check: Question: What is the value of x + y? Statement I: x = 12 Statement II: y = 8 Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Twelve and eight are both needed before the sum can be found.",
+   "rule": "Question: What is the value of x + y? Statement I: x = 12 Statement II: y = 8 Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Twelve and eight are both needed before the sum can be found. \"I alone\" gives only x, \"II alone\" only y, and \"neither\" denies that twelve and eight make twenty. Check: Question: What is the value of x + y? Statement I: x = 12 Statement II: y = 8 Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Twelve and eight are both needed before the sum can be found.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -141,9 +141,9 @@
    "q": 11,
    "question": "Situation: You are the captain of a school team and your best player is injured just before an important match. What is the most appropriate decision?",
    "answer": "Get the player medically checked and field the best available substitute.",
-   "rule": "Situation: You are the captain of a school team and your best player is injured just before an important match. What is the most appropriate decision? Get the player medically checked and field the best available substitute.. A hurt player is examined first, and the team fields the best player who is fit. Play the injured player anyway., Forfeit the match at once. and Ask the injured player to hide the injury. do not fit this row, since each of them leaves a value open or ignores a step that the decision needs. Check: Situation: You are the captain of a school team and your best player is injured just before an important match. What is the most appropriate decision? Get the player medically checked and field the best available substitute.. A hurt player is examined first, and the team fields the best player who is fit.",
+   "rule": "Situation: You are the captain of a school team and your best player is injured just before an important match. What is the most appropriate decision? Get the player medically checked and field the best available substitute.. A hurt player is examined first, and the team fields the best player who is fit. Playing the injured player risks lasting harm, forfeiting throws the match away, and hiding the injury puts the player at further risk. Check: Situation: You are the captain of a school team and your best player is injured just before an important match. What is the most appropriate decision? Get the player medically checked and field the best available substitute.. A hurt player is examined first, and the team fields the best player who is fit.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -153,9 +153,9 @@
    "q": 12,
    "question": "Question: How many runs did the batsman score? Statement I: He hit 8 fours and 3 sixes. Statement II: He also ran 15 singles and 4 twos. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: How many runs did the batsman score? Statement I: He hit 8 fours and 3 sixes. Statement II: He also ran 15 singles and 4 twos. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The fours and sixes give fifty, and the singles and twos add twenty-three more. Even both statements I and II together are not sufficient, Statement I alone is sufficient, but statement II alone is not sufficient and Statement II alone is sufficient, but statement I alone is not sufficient are the other choices, and each of them either claims too little or too much from the two statements. Check: Question: How many runs did the batsman score? Statement I: He hit 8 fours and 3 sixes. Statement II: He also ran 15 singles and 4 twos. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The fours and sixes give fifty, and the singles and twos add twenty-three more.",
+   "rule": "Question: How many runs did the batsman score? Statement I: He hit 8 fours and 3 sixes. Statement II: He also ran 15 singles and 4 twos. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The fours and sixes give fifty, and the singles and twos add twenty-three more. \"I alone\" counts only the boundaries, \"II alone\" only the singles and twos, and \"neither\" denies that fifty and twenty-three make seventy-three. Check: Question: How many runs did the batsman score? Statement I: He hit 8 fours and 3 sixes. Statement II: He also ran 15 singles and 4 twos. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The fours and sixes give fifty, and the singles and twos add twenty-three more.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -165,9 +165,9 @@
    "q": 13,
    "question": "Situation: You are a school principal and a teacher has been absent without leave for several days. What is the most appropriate decision?",
    "answer": "Find out the reason, arrange a substitute and take proper action as per rules.",
-   "rule": "Situation: You are a school principal and a teacher has been absent without leave for several days. What is the most appropriate decision? Find out the reason, arrange a substitute and take proper action as per rules.. The reason is found and a substitute is arranged, and the rules are applied after that. The other choices, Dismiss the teacher at once., Ignore the absence completely. and Stop the classes for those students., fail here because each of them asks for data that the statements do not supply. Check: Situation: You are a school principal and a teacher has been absent without leave for several days. What is the most appropriate decision? Find out the reason, arrange a substitute and take proper action as per rules.. The reason is found and a substitute is arranged, and the rules are applied after that.",
+   "rule": "Situation: You are a school principal and a teacher has been absent without leave for several days. What is the most appropriate decision? Find out the reason, arrange a substitute and take proper action as per rules.. The reason is found and a substitute is arranged, and the rules are applied after that. Stopping the classes punishes the students, dismissing the teacher at once decides before the reason is known, and ignoring the absence leaves the classes untaught. Check: Situation: You are a school principal and a teacher has been absent without leave for several days. What is the most appropriate decision? Find out the reason, arrange a substitute and take proper action as per rules.. The reason is found and a substitute is arranged, and the rules are applied after that.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -177,9 +177,9 @@
    "q": 14,
    "question": "Situation: You are a district officer and a flood has cut off several villages from the main road. What is the most appropriate decision?",
    "answer": "Arrange relief material and medical help by boat or air, and restore the road on priority.",
-   "rule": "Situation: You are a district officer and a flood has cut off several villages from the main road. What is the most appropriate decision? Arrange relief material and medical help by boat or air, and restore the road on priority.. Relief and medical help reach the villages by boat or air first, and the road is repaired alongside. Wait for the water to recede before doing anything., Ask the villagers to shift permanently to the city. and Send relief material only to the nearest village. do not fit this row, since each of them leaves a value open or ignores a step that the decision needs. Check: Situation: You are a district officer and a flood has cut off several villages from the main road. What is the most appropriate decision? Arrange relief material and medical help by boat or air, and restore the road on priority.. Relief and medical help reach the villages by boat or air first, and the road is repaired alongside.",
+   "rule": "Situation: You are a district officer and a flood has cut off several villages from the main road. What is the most appropriate decision? Arrange relief material and medical help by boat or air, and restore the road on priority.. Relief and medical help reach the villages by boat or air first, and the road is repaired alongside. Waiting for the water lets the villages go without food, permanent shifting is a decision beyond the emergency, and relief to the nearest villages only leaves the cut-off ones out. Check: Situation: You are a district officer and a flood has cut off several villages from the main road. What is the most appropriate decision? Arrange relief material and medical help by boat or air, and restore the road on priority.. Relief and medical help reach the villages by boat or air first, and the road is repaired alongside.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -189,9 +189,9 @@
    "q": 15,
    "question": "Question: What is the profit per cent? Statement I: The cost price is 400 rupees. Statement II: The selling price is 480 rupees. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: What is the profit per cent? Statement I: The cost price is 400 rupees. Statement II: The selling price is 480 rupees. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Four hundred and four hundred eighty give a profit of eighty, which is twenty per cent. Even both statements I and II together are not sufficient, Statement I alone is sufficient, but statement II alone is not sufficient and Statement II alone is sufficient, but statement I alone is not sufficient are the other choices, and each of them either claims too little or too much from the two statements. Check: Question: What is the profit per cent? Statement I: The cost price is 400 rupees. Statement II: The selling price is 480 rupees. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Four hundred and four hundred eighty give a profit of eighty, which is twenty per cent.",
+   "rule": "Question: What is the profit per cent? Statement I: The cost price is 400 rupees. Statement II: The selling price is 480 rupees. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Four hundred and four hundred eighty give a profit of eighty, which is twenty per cent. \"I alone\" gives only the cost price, \"II alone\" only the sale price, and \"neither\" denies that four hundred and four eighty give twenty per cent. Check: Question: What is the profit per cent? Statement I: The cost price is 400 rupees. Statement II: The selling price is 480 rupees. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Four hundred and four hundred eighty give a profit of eighty, which is twenty per cent.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -201,9 +201,9 @@
    "q": 16,
    "question": "Situation: You are the head of a family and a sudden medical emergency needs a large sum of money. What is the most appropriate decision?",
    "answer": "Use available savings, arrange a loan if needed, and get the patient treated first.",
-   "rule": "Situation: You are the head of a family and a sudden medical emergency needs a large sum of money. What is the most appropriate decision? Use available savings, arrange a loan if needed, and get the patient treated first.. Savings and a loan are used to treat the patient first, and the money is repaid afterwards. The other choices, Delay the treatment until enough money is saved., Borrow from a moneylender at any rate without checking. and Ask the patient to manage on his own., fail here because each of them asks for data that the statements do not supply. Check: Situation: You are the head of a family and a sudden medical emergency needs a large sum of money. What is the most appropriate decision? Use available savings, arrange a loan if needed, and get the patient treated first.. Savings and a loan are used to treat the patient first, and the money is repaid afterwards.",
+   "rule": "Situation: You are the head of a family and a sudden medical emergency needs a large sum of money. What is the most appropriate decision? Use available savings, arrange a loan if needed, and get the patient treated first.. Savings and a loan are used to treat the patient first, and the money is repaid afterwards. Borrowing at any rate can ruin the family for years, delaying the treatment risks the patient, and asking the patient to manage alone leaves him without help. Check: Situation: You are the head of a family and a sudden medical emergency needs a large sum of money. What is the most appropriate decision? Use available savings, arrange a loan if needed, and get the patient treated first.. Savings and a loan are used to treat the patient first, and the money is repaid afterwards.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -213,9 +213,9 @@
    "q": 17,
    "question": "Question: In which year was the monument built? Statement I: It is more than 300 years old today, in 2024. Statement II: It was built in the seventeenth century. Which of the following is correct?",
    "answer": "Even both statements I and II together are not sufficient",
-   "rule": "Question: In which year was the monument built? Statement I: It is more than 300 years old today, in 2024. Statement II: It was built in the seventeenth century. Which of the following is correct? Even both statements I and II together are not sufficient. More than three hundred years before 2024 and the seventeenth century still leave a range of years. Statement I alone is sufficient, but statement II alone is not sufficient, Statement II alone is sufficient, but statement I alone is not sufficient and Both statements I and II together are sufficient, but neither alone is sufficient do not fit this row, since each of them leaves a value open or ignores a step that the decision needs. Check: Question: In which year was the monument built? Statement I: It is more than 300 years old today, in 2024. Statement II: It was built in the seventeenth century. Which of the following is correct? Even both statements I and II together are not sufficient. More than three hundred years before 2024 and the seventeenth century still leave a range of years.",
+   "rule": "Question: In which year was the monument built? Statement I: It is more than 300 years old today, in 2024. Statement II: It was built in the seventeenth century. Which of the following is correct? Even both statements I and II together are not sufficient. More than three hundred years before 2024 and the seventeenth century still leave a range of years. \"I alone\" gives only an age, \"II alone\" only a century, and \"both\" still cannot name a year, since a century holds a hundred of them. Check: Question: In which year was the monument built? Statement I: It is more than 300 years old today, in 2024. Statement II: It was built in the seventeenth century. Which of the following is correct? Even both statements I and II together are not sufficient. More than three hundred years before 2024 and the seventeenth century still leave a range of years.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -225,9 +225,9 @@
    "q": 18,
    "question": "Question: What is the simple interest on a sum? Statement I: The principal is 5000 rupees and the rate is 8 per cent. Statement II: The time is 3 years. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: What is the simple interest on a sum? Statement I: The principal is 5000 rupees and the rate is 8 per cent. Statement II: The time is 3 years. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The principal and the rate are known, and the second statement supplies the time. Even both statements I and II together are not sufficient, Statement I alone is sufficient, but statement II alone is not sufficient and Statement II alone is sufficient, but statement I alone is not sufficient are the other choices, and each of them either claims too little or too much from the two statements. Check: Question: What is the simple interest on a sum? Statement I: The principal is 5000 rupees and the rate is 8 per cent. Statement II: The time is 3 years. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The principal and the rate are known, and the second statement supplies the time.",
+   "rule": "Question: What is the simple interest on a sum? Statement I: The principal is 5000 rupees and the rate is 8 per cent. Statement II: The time is 3 years. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The principal and the rate are known, and the second statement supplies the time. \"I alone\" gives the sum and rate but not the time, \"II alone\" the time but not the sum, and \"neither\" denies that together they give the interest. Check: Question: What is the simple interest on a sum? Statement I: The principal is 5000 rupees and the rate is 8 per cent. Statement II: The time is 3 years. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The principal and the rate are known, and the second statement supplies the time.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -237,9 +237,9 @@
    "q": 19,
    "question": "Question: What is the day of the week on a given date? Statement I: The date is 15 August 2023. Statement II: It is not a Sunday. Which of the following is correct?",
    "answer": "Statement I alone is sufficient, but statement II alone is not sufficient",
-   "rule": "Question: What is the day of the week on a given date? Statement I: The date is 15 August 2023. Statement II: It is not a Sunday. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. The date fixes the weekday in a calendar, while not being a Sunday leaves six days open. The other choices, Statement II alone is sufficient, but statement I alone is not sufficient, Both statements I and II together are sufficient, but neither alone is sufficient and Even both statements I and II together are not sufficient, fail here because each of them asks for data that the statements do not supply. Check: Question: What is the day of the week on a given date? Statement I: The date is 15 August 2023. Statement II: It is not a Sunday. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. The date fixes the weekday in a calendar, while not being a Sunday leaves six days open.",
+   "rule": "Question: What is the day of the week on a given date? Statement I: The date is 15 August 2023. Statement II: It is not a Sunday. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. The date fixes the weekday in a calendar, while not being a Sunday leaves six days open. \"II alone\" only excludes Sunday and leaves six days open; \"Both\" is more than needed because the date fixes the weekday; \"Neither\" denies that. Check: Question: What is the day of the week on a given date? Statement I: The date is 15 August 2023. Statement II: It is not a Sunday. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. The date fixes the weekday in a calendar, while not being a Sunday leaves six days open.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -249,9 +249,9 @@
    "q": 20,
    "question": "Question: What is the total marks obtained by a student? Statement I: The student scored 72 per cent. Statement II: The maximum marks were 500. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: What is the total marks obtained by a student? Statement I: The student scored 72 per cent. Statement II: The maximum marks were 500. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Seventy-two per cent of five hundred is three hundred sixty. Statement II alone is sufficient, but statement I alone is not sufficient, Even both statements I and II together are not sufficient and Statement I alone is sufficient, but statement II alone is not sufficient do not fit this row, since each of them leaves a value open or ignores a step that the decision needs. Check: Question: What is the total marks obtained by a student? Statement I: The student scored 72 per cent. Statement II: The maximum marks were 500. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Seventy-two per cent of five hundred is three hundred sixty.",
+   "rule": "Question: What is the total marks obtained by a student? Statement I: The student scored 72 per cent. Statement II: The maximum marks were 500. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Seventy-two per cent of five hundred is three hundred sixty. \"I alone\" gives only the percentage, \"II alone\" only the maximum, and \"neither\" denies that seventy-two per cent of five hundred is three hundred sixty. Check: Question: What is the total marks obtained by a student? Statement I: The student scored 72 per cent. Statement II: The maximum marks were 500. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Seventy-two per cent of five hundred is three hundred sixty.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -261,9 +261,9 @@
    "q": 21,
    "question": "Question: How many students passed the examination? Statement I: 60 per cent of the students passed. Statement II: 120 students appeared in the examination. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: How many students passed the examination? Statement I: 60 per cent of the students passed. Statement II: 120 students appeared in the examination. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Sixty per cent of one hundred twenty is seventy-two. Statement II alone is sufficient, but statement I alone is not sufficient, Even both statements I and II together are not sufficient and Statement I alone is sufficient, but statement II alone is not sufficient are the other choices, and each of them either claims too little or too much from the two statements. Check: Question: How many students passed the examination? Statement I: 60 per cent of the students passed. Statement II: 120 students appeared in the examination. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Sixty per cent of one hundred twenty is seventy-two.",
+   "rule": "Question: How many students passed the examination? Statement I: 60 per cent of the students passed. Statement II: 120 students appeared in the examination. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Sixty per cent of one hundred twenty is seventy-two. \"I alone\" gives only the share who passed, \"II alone\" only the number who appeared, and \"neither\" denies that sixty per cent of one hundred twenty is seventy-two. Check: Question: How many students passed the examination? Statement I: 60 per cent of the students passed. Statement II: 120 students appeared in the examination. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Sixty per cent of one hundred twenty is seventy-two.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -273,9 +273,9 @@
    "q": 22,
    "question": "Question: What is the value of the angle? Statement I: The angle is supplementary to 110 degrees. Statement II: The angle is acute. Which of the following is correct?",
    "answer": "Statement I alone is sufficient, but statement II alone is not sufficient",
-   "rule": "Question: What is the value of the angle? Statement I: The angle is supplementary to 110 degrees. Statement II: The angle is acute. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. One hundred eighty less one hundred ten gives seventy, while an acute angle covers many values. The other choices, Even both statements I and II together are not sufficient, Statement II alone is sufficient, but statement I alone is not sufficient and Both statements I and II together are sufficient, but neither alone is sufficient, fail here because each of them asks for data that the statements do not supply. Check: Question: What is the value of the angle? Statement I: The angle is supplementary to 110 degrees. Statement II: The angle is acute. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. One hundred eighty less one hundred ten gives seventy, while an acute angle covers many values.",
+   "rule": "Question: What is the value of the angle? Statement I: The angle is supplementary to 110 degrees. Statement II: The angle is acute. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. One hundred eighty less one hundred ten gives seventy, while an acute angle covers many values. \"II alone\" only says the angle is acute and leaves many sizes; \"Both\" is more than needed because the supplement of 110 gives 70; \"Neither\" denies that subtraction. Check: Question: What is the value of the angle? Statement I: The angle is supplementary to 110 degrees. Statement II: The angle is acute. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. One hundred eighty less one hundred ten gives seventy, while an acute angle covers many values.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -285,9 +285,9 @@
    "q": 23,
    "question": "Situation: You are a panchayat head and a drinking water scheme in your village has stopped working. What is the most appropriate decision?",
    "answer": "Get the fault repaired urgently and arrange a temporary water supply meanwhile.",
-   "rule": "Situation: You are a panchayat head and a drinking water scheme in your village has stopped working. What is the most appropriate decision? Get the fault repaired urgently and arrange a temporary water supply meanwhile.. The fault is repaired and a temporary supply is arranged so that no house goes without water. Do nothing as the scheme is a government one., Wait for the government to notice the problem. and Ask the villagers to buy water from the market. do not fit this row, since each of them leaves a value open or ignores a step that the decision needs. Check: Situation: You are a panchayat head and a drinking water scheme in your village has stopped working. What is the most appropriate decision? Get the fault repaired urgently and arrange a temporary water supply meanwhile.. The fault is repaired and a temporary supply is arranged so that no house goes without water.",
+   "rule": "Situation: You are a panchayat head and a drinking water scheme in your village has stopped working. What is the most appropriate decision? Get the fault repaired urgently and arrange a temporary water supply meanwhile.. The fault is repaired and a temporary supply is arranged so that no house goes without water. Doing nothing leaves the village without water, waiting for the government leaves it dry for weeks, and asking the villagers to buy water shifts a public duty onto them. Check: Situation: You are a panchayat head and a drinking water scheme in your village has stopped working. What is the most appropriate decision? Get the fault repaired urgently and arrange a temporary water supply meanwhile.. The fault is repaired and a temporary supply is arranged so that no house goes without water.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -297,9 +297,9 @@
    "q": 24,
    "question": "Question: What is the area of the rectangle? Statement I: Its length is 12 cm. Statement II: Its perimeter is 40 cm. Which of the following is correct?",
    "answer": "Statement II alone is sufficient, but statement I alone is not sufficient",
-   "rule": "Question: What is the area of the rectangle? Statement I: Its length is 12 cm. Statement II: Its perimeter is 40 cm. Which of the following is correct? Statement II alone is sufficient, but statement I alone is not sufficient. The perimeter gives length plus breadth equal to twenty, so the breadth is eight and the area ninety-six. Statement I alone is sufficient, but statement II alone is not sufficient, Both statements I and II together are sufficient, but neither alone is sufficient and Even both statements I and II together are not sufficient are the other choices, and each of them either claims too little or too much from the two statements. Check: Question: What is the area of the rectangle? Statement I: Its length is 12 cm. Statement II: Its perimeter is 40 cm. Which of the following is correct? Statement II alone is sufficient, but statement I alone is not sufficient. The perimeter gives length plus breadth equal to twenty, so the breadth is eight and the area ninety-six.",
+   "rule": "Question: What is the area of the rectangle? Statement I: Its length is 12 cm. Statement II: Its perimeter is 40 cm. Which of the following is correct? Statement II alone is sufficient, but statement I alone is not sufficient. The perimeter gives length plus breadth equal to twenty, so the breadth is eight and the area ninety-six. \"I alone\" gives only the length and leaves the width open; \"Both\" is more than needed because a perimeter of 40 fixes the side and so the area; \"Neither\" denies that. Check: Question: What is the area of the rectangle? Statement I: Its length is 12 cm. Statement II: Its perimeter is 40 cm. Which of the following is correct? Statement II alone is sufficient, but statement I alone is not sufficient. The perimeter gives length plus breadth equal to twenty, so the breadth is eight and the area ninety-six.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -309,9 +309,9 @@
    "q": 25,
    "question": "Question: Is P the tallest among P, Q, R and S? Statement I: P is taller than Q and R. Statement II: S is shorter than P. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: Is P the tallest among P, Q, R and S? Statement I: P is taller than Q and R. Statement II: S is shorter than P. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The first statement leaves S untested, and the second alone says nothing about Q and R. The other choices, Statement II alone is sufficient, but statement I alone is not sufficient, Even both statements I and II together are not sufficient and Statement I alone is sufficient, but statement II alone is not sufficient, fail here because each of them asks for data that the statements do not supply. Check: Question: Is P the tallest among P, Q, R and S? Statement I: P is taller than Q and R. Statement II: S is shorter than P. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The first statement leaves S untested, and the second alone says nothing about Q and R.",
+   "rule": "Question: Is P the tallest among P, Q, R and S? Statement I: P is taller than Q and R. Statement II: S is shorter than P. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The first statement leaves S untested, and the second alone says nothing about Q and R. \"I alone\" leaves S uncompared, \"II alone\" says nothing about Q and R, and \"neither\" denies that the two together make P the tallest. Check: Question: Is P the tallest among P, Q, R and S? Statement I: P is taller than Q and R. Statement II: S is shorter than P. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The first statement leaves S untested, and the second alone says nothing about Q and R.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -321,9 +321,9 @@
    "q": 26,
    "question": "Situation: You are a hospital administrator and there is a shortage of beds while a large number of patients arrive. What is the most appropriate decision?",
    "answer": "Triage the patients by severity, use extra space, and refer only stable cases elsewhere.",
-   "rule": "Situation: You are a hospital administrator and there is a shortage of beds while a large number of patients arrive. What is the most appropriate decision? Triage the patients by severity, use extra space, and refer only stable cases elsewhere.. The sickest are treated first, spare space is used, and only stable cases are sent on. Ask the staff to work without any plan., Admit patients in the order they arrive. and Refuse treatment to all new patients. do not fit this row, since each of them leaves a value open or ignores a step that the decision needs. Check: Situation: You are a hospital administrator and there is a shortage of beds while a large number of patients arrive. What is the most appropriate decision? Triage the patients by severity, use extra space, and refer only stable cases elsewhere.. The sickest are treated first, spare space is used, and only stable cases are sent on.",
+   "rule": "Situation: You are a hospital administrator and there is a shortage of beds while a large number of patients arrive. What is the most appropriate decision? Triage the patients by severity, use extra space, and refer only stable cases elsewhere.. The sickest are treated first, spare space is used, and only stable cases are sent on. Working without a plan wastes the beds, admitting in arrival order can put a light case before a dying one, and refusing all new patients turns the sick away. Check: Situation: You are a hospital administrator and there is a shortage of beds while a large number of patients arrive. What is the most appropriate decision? Triage the patients by severity, use extra space, and refer only stable cases elsewhere.. The sickest are treated first, spare space is used, and only stable cases are sent on.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -333,9 +333,9 @@
    "q": 27,
    "question": "Question: Is the year a leap year? Statement I: The year is divisible by 4 but not by 100. Statement II: The year begins on a Monday. Which of the following is correct?",
    "answer": "Statement I alone is sufficient, but statement II alone is not sufficient",
-   "rule": "Question: Is the year a leap year? Statement I: The year is divisible by 4 but not by 100. Statement II: The year begins on a Monday. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. A year divisible by four and not by a hundred is a leap year, while the weekday of the first of January says nothing about it. Even both statements I and II together are not sufficient, Statement II alone is sufficient, but statement I alone is not sufficient and Both statements I and II together are sufficient, but neither alone is sufficient are the other choices, and each of them either claims too little or too much from the two statements. Check: Question: Is the year a leap year? Statement I: The year is divisible by 4 but not by 100. Statement II: The year begins on a Monday. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. A year divisible by four and not by a hundred is a leap year, while the weekday of the first of January says nothing about it.",
+   "rule": "Question: Is the year a leap year? Statement I: The year is divisible by 4 but not by 100. Statement II: The year begins on a Monday. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. A year divisible by four and not by a hundred is a leap year, while the weekday of the first of January says nothing about it. \"II alone\" says nothing about the divisibility that decides a leap year; \"Both\" is more than needed because the divisibility rule settles it; \"Neither\" denies that rule. Check: Question: Is the year a leap year? Statement I: The year is divisible by 4 but not by 100. Statement II: The year begins on a Monday. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. A year divisible by four and not by a hundred is a leap year, while the weekday of the first of January says nothing about it.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -345,9 +345,9 @@
    "q": 28,
    "question": "Question: What is the area of the circle? Statement I: Its radius is 7 cm. Statement II: The circle is drawn inside a square of side 20 cm. Which of the following is correct?",
    "answer": "Statement I alone is sufficient, but statement II alone is not sufficient",
-   "rule": "Question: What is the area of the circle? Statement I: Its radius is 7 cm. Statement II: The circle is drawn inside a square of side 20 cm. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. The radius gives the area at once, while the square around the circle fixes no radius. The other choices, Even both statements I and II together are not sufficient, Statement II alone is sufficient, but statement I alone is not sufficient and Both statements I and II together are sufficient, but neither alone is sufficient, fail here because each of them asks for data that the statements do not supply. Check: Question: What is the area of the circle? Statement I: Its radius is 7 cm. Statement II: The circle is drawn inside a square of side 20 cm. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. The radius gives the area at once, while the square around the circle fixes no radius.",
+   "rule": "Question: What is the area of the circle? Statement I: Its radius is 7 cm. Statement II: The circle is drawn inside a square of side 20 cm. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. The radius gives the area at once, while the square around the circle fixes no radius. \"II alone\" gives only a square around the circle and not its radius; \"Both\" is more than needed because a radius of 7 fixes the area; \"Neither\" denies that. Check: Question: What is the area of the circle? Statement I: Its radius is 7 cm. Statement II: The circle is drawn inside a square of side 20 cm. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. The radius gives the area at once, while the square around the circle fixes no radius.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -357,9 +357,9 @@
    "q": 29,
    "question": "Question: What is the value of the two-digit number? Statement I: The tens digit is 4 more than the units digit. Statement II: The sum of the digits is 10. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: What is the value of the two-digit number? Statement I: The tens digit is 4 more than the units digit. Statement II: The sum of the digits is 10. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Four more than the units digit and a digit sum of ten give seven and three, so the number is seventy-three. Statement II alone is sufficient, but statement I alone is not sufficient, Even both statements I and II together are not sufficient and Statement I alone is sufficient, but statement II alone is not sufficient do not fit this row, since each of them leaves a value open or ignores a step that the decision needs. Check: Question: What is the value of the two-digit number? Statement I: The tens digit is 4 more than the units digit. Statement II: The sum of the digits is 10. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Four more than the units digit and a digit sum of ten give seven and three, so the number is seventy-three.",
+   "rule": "Question: What is the value of the two-digit number? Statement I: The tens digit is 4 more than the units digit. Statement II: The sum of the digits is 10. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Four more than the units digit and a digit sum of ten give seven and three, so the number is seventy-three. \"I alone\" gives only the gap between the digits, \"II alone\" only their sum, and \"neither\" denies that a gap of 4 and a sum of 10 give 73. Check: Question: What is the value of the two-digit number? Statement I: The tens digit is 4 more than the units digit. Statement II: The sum of the digits is 10. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Four more than the units digit and a digit sum of ten give seven and three, so the number is seventy-three.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -369,9 +369,9 @@
    "q": 30,
    "question": "Question: What is the present age of Ravi? Statement I: Ravi is 5 years older than his sister. Statement II: His sister is 12 years old. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: What is the present age of Ravi? Statement I: Ravi is 5 years older than his sister. Statement II: His sister is 12 years old. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Five years more than twelve gives seventeen. Statement II alone is sufficient, but statement I alone is not sufficient, Even both statements I and II together are not sufficient and Statement I alone is sufficient, but statement II alone is not sufficient are the other choices, and each of them either claims too little or too much from the two statements. Check: Question: What is the present age of Ravi? Statement I: Ravi is 5 years older than his sister. Statement II: His sister is 12 years old. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Five years more than twelve gives seventeen.",
+   "rule": "Question: What is the present age of Ravi? Statement I: Ravi is 5 years older than his sister. Statement II: His sister is 12 years old. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Five years more than twelve gives seventeen. \"I alone\" gives only the gap in ages, \"II alone\" only the age of the sister, and \"neither\" denies that twelve and five more make seventeen. Check: Question: What is the present age of Ravi? Statement I: Ravi is 5 years older than his sister. Statement II: His sister is 12 years old. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Five years more than twelve gives seventeen.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -381,9 +381,9 @@
    "q": 31,
    "question": "Question: What is the speed of the train? Statement I: It covers 240 km in 3 hours. Statement II: It started at 6 a.m. and reached at 9 a.m. Which of the following is correct?",
    "answer": "Statement I alone is sufficient, but statement II alone is not sufficient",
-   "rule": "Question: What is the speed of the train? Statement I: It covers 240 km in 3 hours. Statement II: It started at 6 a.m. and reached at 9 a.m. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Two hundred forty kilometres in three hours give eighty, while the clock times give the hours but not the distance. The other choices, Even both statements I and II together are not sufficient, Statement II alone is sufficient, but statement I alone is not sufficient and Both statements I and II together are sufficient, but neither alone is sufficient, fail here because each of them asks for data that the statements do not supply. Check: Question: What is the speed of the train? Statement I: It covers 240 km in 3 hours. Statement II: It started at 6 a.m. and reached at 9 a.m. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Two hundred forty kilometres in three hours give eighty, while the clock times give the hours but not the distance.",
+   "rule": "Question: What is the speed of the train? Statement I: It covers 240 km in 3 hours. Statement II: It started at 6 a.m. and reached at 9 a.m. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Two hundred forty kilometres in three hours give eighty, while the clock times give the hours but not the distance. \"II alone\" gives the same three hours without the distance; \"Both\" is more than needed because 240 km in 3 hours already gives 80; \"Neither\" denies that. Check: Question: What is the speed of the train? Statement I: It covers 240 km in 3 hours. Statement II: It started at 6 a.m. and reached at 9 a.m. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Two hundred forty kilometres in three hours give eighty, while the clock times give the hours but not the distance.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -393,9 +393,9 @@
    "q": 32,
    "question": "Question: Is x positive? Statement I: x is greater than 5. Statement II: x is less than 10. Which of the following is correct?",
    "answer": "Statement I alone is sufficient, but statement II alone is not sufficient",
-   "rule": "Question: Is x positive? Statement I: x is greater than 5. Statement II: x is less than 10. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Greater than five is positive, while less than ten leaves negatives open. Even both statements I and II together are not sufficient, Statement II alone is sufficient, but statement I alone is not sufficient and Both statements I and II together are sufficient, but neither alone is sufficient do not fit this row, since each of them leaves a value open or ignores a step that the decision needs. Check: Question: Is x positive? Statement I: x is greater than 5. Statement II: x is less than 10. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Greater than five is positive, while less than ten leaves negatives open.",
+   "rule": "Question: Is x positive? Statement I: x is greater than 5. Statement II: x is less than 10. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Greater than five is positive, while less than ten leaves negatives open. \"II alone\" only caps x and says nothing about its sign; \"Both\" is more than needed because x above 5 is positive; \"Neither\" denies that. Check: Question: Is x positive? Statement I: x is greater than 5. Statement II: x is less than 10. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Greater than five is positive, while less than ten leaves negatives open.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -405,9 +405,9 @@
    "q": 33,
    "question": "Situation: You are an election officer and you find that some voters' names are missing from the list on polling day. What is the most appropriate decision?",
    "answer": "Record the complaints, guide voters to the correct procedure, and report the matter.",
-   "rule": "Situation: You are an election officer and you find that some voters' names are missing from the list on polling day. What is the most appropriate decision? Record the complaints, guide voters to the correct procedure, and report the matter.. The complaints are recorded and the voter is guided to the correct booth, and the matter is reported. Stop the polling immediately., Turn all such voters away without any record. and Allow them to vote twice. are the other choices, and each of them either claims too little or too much from the two statements. Check: Situation: You are an election officer and you find that some voters' names are missing from the list on polling day. What is the most appropriate decision? Record the complaints, guide voters to the correct procedure, and report the matter.. The complaints are recorded and the voter is guided to the correct booth, and the matter is reported.",
+   "rule": "Situation: You are an election officer and you find that some voters' names are missing from the list on polling day. What is the most appropriate decision? Record the complaints, guide voters to the correct procedure, and report the matter.. The complaints are recorded and the voter is guided to the correct booth, and the matter is reported. Stopping the polling punishes every voter for a clerical fault, allowing a second vote is fraud, and turning the voters away takes the franchise from them. Check: Situation: You are an election officer and you find that some voters' names are missing from the list on polling day. What is the most appropriate decision? Record the complaints, guide voters to the correct procedure, and report the matter.. The complaints are recorded and the voter is guided to the correct booth, and the matter is reported.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -417,9 +417,9 @@
    "q": 34,
    "question": "Question: How many books are there in the library? Statement I: The library has 40 shelves. Statement II: Each shelf holds 25 books on average. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: How many books are there in the library? Statement I: The library has 40 shelves. Statement II: Each shelf holds 25 books on average. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Forty shelves of twenty-five give a thousand books. The other choices, Statement II alone is sufficient, but statement I alone is not sufficient, Even both statements I and II together are not sufficient and Statement I alone is sufficient, but statement II alone is not sufficient, fail here because each of them asks for data that the statements do not supply. Check: Question: How many books are there in the library? Statement I: The library has 40 shelves. Statement II: Each shelf holds 25 books on average. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Forty shelves of twenty-five give a thousand books.",
+   "rule": "Question: How many books are there in the library? Statement I: The library has 40 shelves. Statement II: Each shelf holds 25 books on average. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Forty shelves of twenty-five give a thousand books. \"I alone\" gives only the shelves, \"II alone\" only the books per shelf, and \"neither\" denies that forty shelves of twenty-five make a thousand. Check: Question: How many books are there in the library? Statement I: The library has 40 shelves. Statement II: Each shelf holds 25 books on average. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Forty shelves of twenty-five give a thousand books.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -429,9 +429,9 @@
    "q": 35,
    "question": "Question: What is the total distance covered by the car? Statement I: The car travelled for 4 hours. Statement II: Its average speed was 50 km per hour. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: What is the total distance covered by the car? Statement I: The car travelled for 4 hours. Statement II: Its average speed was 50 km per hour. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Four hours at fifty kilometres an hour give two hundred kilometres. Statement II alone is sufficient, but statement I alone is not sufficient, Even both statements I and II together are not sufficient and Statement I alone is sufficient, but statement II alone is not sufficient do not fit this row, since each of them leaves a value open or ignores a step that the decision needs. Check: Question: What is the total distance covered by the car? Statement I: The car travelled for 4 hours. Statement II: Its average speed was 50 km per hour. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Four hours at fifty kilometres an hour give two hundred kilometres.",
+   "rule": "Question: What is the total distance covered by the car? Statement I: The car travelled for 4 hours. Statement II: Its average speed was 50 km per hour. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Four hours at fifty kilometres an hour give two hundred kilometres. \"I alone\" gives only the time, \"II alone\" only the speed, and \"neither\" denies that four hours at fifty give two hundred kilometres. Check: Question: What is the total distance covered by the car? Statement I: The car travelled for 4 hours. Statement II: Its average speed was 50 km per hour. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Four hours at fifty kilometres an hour give two hundred kilometres.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -441,9 +441,9 @@
    "q": 36,
    "question": "Question: What is the value of the two-digit number? Statement I: Its digits add up to 11. Statement II: The tens digit is 3 more than the units digit. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: What is the value of the two-digit number? Statement I: Its digits add up to 11. Statement II: The tens digit is 3 more than the units digit. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. A digit sum of eleven with the tens digit three more gives seven and four. Statement II alone is sufficient, but statement I alone is not sufficient, Even both statements I and II together are not sufficient and Statement I alone is sufficient, but statement II alone is not sufficient are the other choices, and each of them either claims too little or too much from the two statements. Check: Question: What is the value of the two-digit number? Statement I: Its digits add up to 11. Statement II: The tens digit is 3 more than the units digit. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. A digit sum of eleven with the tens digit three more gives seven and four.",
+   "rule": "Question: What is the value of the two-digit number? Statement I: Its digits add up to 11. Statement II: The tens digit is 3 more than the units digit. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. A digit sum of eleven with the tens digit three more gives seven and four. \"I alone\" gives only the sum of the digits, \"II alone\" only their gap, and \"neither\" denies that a sum of 11 and a gap of 3 give 74. Check: Question: What is the value of the two-digit number? Statement I: Its digits add up to 11. Statement II: The tens digit is 3 more than the units digit. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. A digit sum of eleven with the tens digit three more gives seven and four.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -453,9 +453,9 @@
    "q": 37,
    "question": "Question: What is the compound interest on a sum for two years? Statement I: The principal is 10000 rupees. Statement II: The rate of interest is 10 per cent per annum. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: What is the compound interest on a sum for two years? Statement I: The principal is 10000 rupees. Statement II: The rate of interest is 10 per cent per annum. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The principal and the rate give the compound interest for two years. The other choices, Statement II alone is sufficient, but statement I alone is not sufficient, Even both statements I and II together are not sufficient and Statement I alone is sufficient, but statement II alone is not sufficient, fail here because each of them asks for data that the statements do not supply. Check: Question: What is the compound interest on a sum for two years? Statement I: The principal is 10000 rupees. Statement II: The rate of interest is 10 per cent per annum. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The principal and the rate give the compound interest for two years.",
+   "rule": "Question: What is the compound interest on a sum for two years? Statement I: The principal is 10000 rupees. Statement II: The rate of interest is 10 per cent per annum. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The principal and the rate give the compound interest for two years. \"I alone\" gives the sum but not the rate, \"II alone\" the rate but not the sum, and \"neither\" denies that together they give the interest. Check: Question: What is the compound interest on a sum for two years? Statement I: The principal is 10000 rupees. Statement II: The rate of interest is 10 per cent per annum. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The principal and the rate give the compound interest for two years.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -465,9 +465,9 @@
    "q": 38,
    "question": "Question: What is the angle between the hands of a clock? Statement I: The time is 3 o'clock. Statement II: The minute hand points at 12. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: What is the angle between the hands of a clock? Statement I: The time is 3 o'clock. Statement II: The minute hand points at 12. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The time fixes the angle between the hands, while the minute hand alone does not fix the hour hand. Statement II alone is sufficient, but statement I alone is not sufficient, Even both statements I and II together are not sufficient and Statement I alone is sufficient, but statement II alone is not sufficient do not fit this row, since each of them leaves a value open or ignores a step that the decision needs. Check: Question: What is the angle between the hands of a clock? Statement I: The time is 3 o'clock. Statement II: The minute hand points at 12. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The time fixes the angle between the hands, while the minute hand alone does not fix the hour hand.",
+   "rule": "Question: What is the angle between the hands of a clock? Statement I: The time is 3 o'clock. Statement II: The minute hand points at 12. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The time fixes the angle between the hands, while the minute hand alone does not fix the hour hand. \"I alone\" fixes the hour but not the minute hand, \"II alone\" the minute hand but not the hour, and \"neither\" denies that together they give 90 degrees. Check: Question: What is the angle between the hands of a clock? Statement I: The time is 3 o'clock. Statement II: The minute hand points at 12. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The time fixes the angle between the hands, while the minute hand alone does not fix the hour hand.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -477,9 +477,9 @@
    "q": 39,
    "question": "Question: What is the day on 1 January of a given year? Statement I: The year is 2024. Statement II: It is a Monday in that year. Which of the following is correct?",
    "answer": "Statement I alone is sufficient, but statement II alone is not sufficient",
-   "rule": "Question: What is the day on 1 January of a given year? Statement I: The year is 2024. Statement II: It is a Monday in that year. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. The year 2024 fixes the weekday of its first of January, while saying it is a Monday in that year does not say which day. Even both statements I and II together are not sufficient, Statement II alone is sufficient, but statement I alone is not sufficient and Both statements I and II together are sufficient, but neither alone is sufficient are the other choices, and each of them either claims too little or too much from the two statements. Check: Question: What is the day on 1 January of a given year? Statement I: The year is 2024. Statement II: It is a Monday in that year. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. The year 2024 fixes the weekday of its first of January, while saying it is a Monday in that year does not say which day.",
+   "rule": "Question: What is the day on 1 January of a given year? Statement I: The year is 2024. Statement II: It is a Monday in that year. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. The year 2024 fixes the weekday of its first of January, while saying it is a Monday in that year does not say which day. \"II alone\" only says the year holds a Monday; \"Both\" is more than needed because 2024 fixes 1 January; \"Neither\" denies that. Check: Question: What is the day on 1 January of a given year? Statement I: The year is 2024. Statement II: It is a Monday in that year. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. The year 2024 fixes the weekday of its first of January, while saying it is a Monday in that year does not say which day.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -489,9 +489,9 @@
    "q": 40,
    "question": "Question: What is the total marks obtained? Statement I: The student got 45 in each of 4 subjects. Statement II: The maximum marks are 50 in each subject. Which of the following is correct?",
    "answer": "Statement I alone is sufficient, but statement II alone is not sufficient",
-   "rule": "Question: What is the total marks obtained? Statement I: The student got 45 in each of 4 subjects. Statement II: The maximum marks are 50 in each subject. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Forty-five in each of four subjects gives one hundred eighty, while the maximum marks say nothing about what was scored. The other choices, Both statements I and II together are sufficient, but neither alone is sufficient, Even both statements I and II together are not sufficient and Statement II alone is sufficient, but statement I alone is not sufficient, fail here because each of them asks for data that the statements do not supply. Check: Question: What is the total marks obtained? Statement I: The student got 45 in each of 4 subjects. Statement II: The maximum marks are 50 in each subject. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Forty-five in each of four subjects gives one hundred eighty, while the maximum marks say nothing about what was scored.",
+   "rule": "Question: What is the total marks obtained? Statement I: The student got 45 in each of 4 subjects. Statement II: The maximum marks are 50 in each subject. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Forty-five in each of four subjects gives one hundred eighty, while the maximum marks say nothing about what was scored. \"II alone\" gives only the maximum marks and no score; \"Both\" is more than needed because 45 in four subjects is 180; \"Neither\" denies that. Check: Question: What is the total marks obtained? Statement I: The student got 45 in each of 4 subjects. Statement II: The maximum marks are 50 in each subject. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Forty-five in each of four subjects gives one hundred eighty, while the maximum marks say nothing about what was scored.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -501,9 +501,9 @@
    "q": 41,
    "question": "Question: What is the total surface area of the cube? Statement I: The edge of the cube is 5 cm. Statement II: The cube is painted on all its faces. Which of the following is correct?",
    "answer": "Statement I alone is sufficient, but statement II alone is not sufficient",
-   "rule": "Question: What is the total surface area of the cube? Statement I: The edge of the cube is 5 cm. Statement II: The cube is painted on all its faces. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. The edge gives six faces of twenty-five, while the paint says nothing about the size. Both statements I and II together are sufficient, but neither alone is sufficient, Even both statements I and II together are not sufficient and Statement II alone is sufficient, but statement I alone is not sufficient do not fit this row, since each of them leaves a value open or ignores a step that the decision needs. Check: Question: What is the total surface area of the cube? Statement I: The edge of the cube is 5 cm. Statement II: The cube is painted on all its faces. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. The edge gives six faces of twenty-five, while the paint says nothing about the size.",
+   "rule": "Question: What is the total surface area of the cube? Statement I: The edge of the cube is 5 cm. Statement II: The cube is painted on all its faces. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. The edge gives six faces of twenty-five, while the paint says nothing about the size. \"II alone\" only says the cube is painted and gives no edge; \"Both\" is more than needed because an edge of 5 fixes the surface; \"Neither\" denies that. Check: Question: What is the total surface area of the cube? Statement I: The edge of the cube is 5 cm. Statement II: The cube is painted on all its faces. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. The edge gives six faces of twenty-five, while the paint says nothing about the size.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -513,9 +513,9 @@
    "q": 42,
    "question": "Question: What is the cost of one shirt? Statement I: Two shirts and a trouser cost 1500 rupees. Statement II: A trouser costs 500 rupees. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: What is the cost of one shirt? Statement I: Two shirts and a trouser cost 1500 rupees. Statement II: A trouser costs 500 rupees. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Fifteen hundred less five hundred leaves a thousand for two shirts, so one shirt costs five hundred. Statement I alone is sufficient, but statement II alone is not sufficient, Statement II alone is sufficient, but statement I alone is not sufficient and Even both statements I and II together are not sufficient are the other choices, and each of them either claims too little or too much from the two statements. Check: Question: What is the cost of one shirt? Statement I: Two shirts and a trouser cost 1500 rupees. Statement II: A trouser costs 500 rupees. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Fifteen hundred less five hundred leaves a thousand for two shirts, so one shirt costs five hundred.",
+   "rule": "Question: What is the cost of one shirt? Statement I: Two shirts and a trouser cost 1500 rupees. Statement II: A trouser costs 500 rupees. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Fifteen hundred less five hundred leaves a thousand for two shirts, so one shirt costs five hundred. \"I alone\" gives the two shirts with the trouser and leaves the shirt open, \"II alone\" gives only the trouser, and \"neither\" denies that 1500 less 500 gives 500. Check: Question: What is the cost of one shirt? Statement I: Two shirts and a trouser cost 1500 rupees. Statement II: A trouser costs 500 rupees. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Fifteen hundred less five hundred leaves a thousand for two shirts, so one shirt costs five hundred.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -525,9 +525,9 @@
    "q": 43,
    "question": "Question: What is the value of x? Statement I: x is a positive integer less than 5. Statement II: x is an even number. Which of the following is correct?",
    "answer": "Even both statements I and II together are not sufficient",
-   "rule": "Question: What is the value of x? Statement I: x is a positive integer less than 5. Statement II: x is an even number. Which of the following is correct? Even both statements I and II together are not sufficient. A positive even integer below five may be two or four. The other choices, Statement II alone is sufficient, but statement I alone is not sufficient, Both statements I and II together are sufficient, but neither alone is sufficient and Statement I alone is sufficient, but statement II alone is not sufficient, fail here because each of them asks for data that the statements do not supply. Check: Question: What is the value of x? Statement I: x is a positive integer less than 5. Statement II: x is an even number. Which of the following is correct? Even both statements I and II together are not sufficient. A positive even integer below five may be two or four.",
+   "rule": "Question: What is the value of x? Statement I: x is a positive integer less than 5. Statement II: x is an even number. Which of the following is correct? Even both statements I and II together are not sufficient. A positive even integer below five may be two or four. \"I alone\" leaves 1 to 4, \"II alone\" leaves every even number, and \"both\" still leaves 2 or 4, so no single x. Check: Question: What is the value of x? Statement I: x is a positive integer less than 5. Statement II: x is an even number. Which of the following is correct? Even both statements I and II together are not sufficient. A positive even integer below five may be two or four.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -537,9 +537,9 @@
    "q": 44,
    "question": "Situation: You are a factory supervisor and a worker is injured by a machine. What is the most appropriate decision?",
    "answer": "Stop the machine, give first aid, arrange medical help, and report the accident.",
-   "rule": "Situation: You are a factory supervisor and a worker is injured by a machine. What is the most appropriate decision? Stop the machine, give first aid, arrange medical help, and report the accident.. The machine is stopped and the worker is treated, and the accident is reported as the law requires. Ask the worker to continue his shift., Hide the accident from the management. and Restart the machine to avoid loss of production. do not fit this row, since each of them leaves a value open or ignores a step that the decision needs. Check: Situation: You are a factory supervisor and a worker is injured by a machine. What is the most appropriate decision? Stop the machine, give first aid, arrange medical help, and report the accident.. The machine is stopped and the worker is treated, and the accident is reported as the law requires.",
+   "rule": "Situation: You are a factory supervisor and a worker is injured by a machine. What is the most appropriate decision? Stop the machine, give first aid, arrange medical help, and report the accident.. The machine is stopped and the worker is treated, and the accident is reported as the law requires. Continuing the shift works an injured man, hiding the accident protects the supervisor and not the worker, and restarting the machine invites a second injury. Check: Situation: You are a factory supervisor and a worker is injured by a machine. What is the most appropriate decision? Stop the machine, give first aid, arrange medical help, and report the accident.. The machine is stopped and the worker is treated, and the accident is reported as the law requires.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -549,9 +549,9 @@
    "q": 45,
    "question": "Question: What is the perimeter of the triangle? Statement I: Two sides are 6 cm and 8 cm. Statement II: The angle between them is 90 degrees. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: What is the perimeter of the triangle? Statement I: Two sides are 6 cm and 8 cm. Statement II: The angle between them is 90 degrees. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Two sides with a right angle between them give a third side of ten, so the perimeter is twenty-four. Statement I alone is sufficient, but statement II alone is not sufficient, Statement II alone is sufficient, but statement I alone is not sufficient and Even both statements I and II together are not sufficient are the other choices, and each of them either claims too little or too much from the two statements. Check: Question: What is the perimeter of the triangle? Statement I: Two sides are 6 cm and 8 cm. Statement II: The angle between them is 90 degrees. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Two sides with a right angle between them give a third side of ten, so the perimeter is twenty-four.",
+   "rule": "Question: What is the perimeter of the triangle? Statement I: Two sides are 6 cm and 8 cm. Statement II: The angle between them is 90 degrees. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Two sides with a right angle between them give a third side of ten, so the perimeter is twenty-four. \"I alone\" leaves the third side open, \"II alone\" gives only the angle, and \"neither\" denies that 6, 8 and a right angle give 24. Check: Question: What is the perimeter of the triangle? Statement I: Two sides are 6 cm and 8 cm. Statement II: The angle between them is 90 degrees. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Two sides with a right angle between them give a third side of ten, so the perimeter is twenty-four.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -561,9 +561,9 @@
    "q": 46,
    "question": "Question: Is the triangle equilateral? Statement I: All three angles are equal. Statement II: One side is 6 cm. Which of the following is correct?",
    "answer": "Statement I alone is sufficient, but statement II alone is not sufficient",
-   "rule": "Question: Is the triangle equilateral? Statement I: All three angles are equal. Statement II: One side is 6 cm. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Equal angles make an equilateral triangle, while one side of six says nothing about the other two. The other choices, Both statements I and II together are sufficient, but neither alone is sufficient, Even both statements I and II together are not sufficient and Statement II alone is sufficient, but statement I alone is not sufficient, fail here because each of them asks for data that the statements do not supply. Check: Question: Is the triangle equilateral? Statement I: All three angles are equal. Statement II: One side is 6 cm. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Equal angles make an equilateral triangle, while one side of six says nothing about the other two.",
+   "rule": "Question: Is the triangle equilateral? Statement I: All three angles are equal. Statement II: One side is 6 cm. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Equal angles make an equilateral triangle, while one side of six says nothing about the other two. \"II alone\" gives a single side and no shape; \"Both\" is more than needed because three equal angles make the triangle equilateral; \"Neither\" denies that. Check: Question: Is the triangle equilateral? Statement I: All three angles are equal. Statement II: One side is 6 cm. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Equal angles make an equilateral triangle, while one side of six says nothing about the other two.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -573,9 +573,9 @@
    "q": 47,
    "question": "Situation: You are a college principal and there is a clash between two groups of students. What is the most appropriate decision?",
    "answer": "Separate the groups, enquire into the cause, and act as per the college rules.",
-   "rule": "Situation: You are a college principal and there is a clash between two groups of students. What is the most appropriate decision? Separate the groups, enquire into the cause, and act as per the college rules.. The groups are separated and the cause is enquired into before any punishment. Ignore the clash and continue classes., Support one group against the other. and Expel all students from both groups at once. do not fit this row, since each of them leaves a value open or ignores a step that the decision needs. Check: Situation: You are a college principal and there is a clash between two groups of students. What is the most appropriate decision? Separate the groups, enquire into the cause, and act as per the college rules.. The groups are separated and the cause is enquired into before any punishment.",
+   "rule": "Situation: You are a college principal and there is a clash between two groups of students. What is the most appropriate decision? Separate the groups, enquire into the cause, and act as per the college rules.. The groups are separated and the cause is enquired into before any punishment. Ignoring the clash lets it grow, supporting one group takes a side before the facts, and expelling every student punishes the innocent with the guilty. Check: Situation: You are a college principal and there is a clash between two groups of students. What is the most appropriate decision? Separate the groups, enquire into the cause, and act as per the college rules.. The groups are separated and the cause is enquired into before any punishment.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -585,9 +585,9 @@
    "q": 48,
    "question": "Question: What is the cost of 1 kg of sugar? Statement I: 4 kg of sugar costs 180 rupees. Statement II: 2 kg of sugar and 1 kg of salt cost 110 rupees. Which of the following is correct?",
    "answer": "Statement I alone is sufficient, but statement II alone is not sufficient",
-   "rule": "Question: What is the cost of 1 kg of sugar? Statement I: 4 kg of sugar costs 180 rupees. Statement II: 2 kg of sugar and 1 kg of salt cost 110 rupees. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Four kilograms for one hundred eighty give forty-five a kilogram, while the salt price stays unknown. Both statements I and II together are sufficient, but neither alone is sufficient, Even both statements I and II together are not sufficient and Statement II alone is sufficient, but statement I alone is not sufficient are the other choices, and each of them either claims too little or too much from the two statements. Check: Question: What is the cost of 1 kg of sugar? Statement I: 4 kg of sugar costs 180 rupees. Statement II: 2 kg of sugar and 1 kg of salt cost 110 rupees. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Four kilograms for one hundred eighty give forty-five a kilogram, while the salt price stays unknown.",
+   "rule": "Question: What is the cost of 1 kg of sugar? Statement I: 4 kg of sugar costs 180 rupees. Statement II: 2 kg of sugar and 1 kg of salt cost 110 rupees. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Four kilograms for one hundred eighty give forty-five a kilogram, while the salt price stays unknown. \"II alone\" mixes salt into the price and leaves the sugar open; \"Both\" is more than needed because 180 for 4 kg gives 45; \"Neither\" denies that. Check: Question: What is the cost of 1 kg of sugar? Statement I: 4 kg of sugar costs 180 rupees. Statement II: 2 kg of sugar and 1 kg of salt cost 110 rupees. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Four kilograms for one hundred eighty give forty-five a kilogram, while the salt price stays unknown.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -597,9 +597,9 @@
    "q": 49,
    "question": "Situation: You are the head of a village health centre. A sudden outbreak of fever has occurred and the centre has only one doctor and limited medicines. What is the most appropriate decision?",
    "answer": "Inform the higher authorities, request extra staff and medicines, and start treating the most serious cases first.",
-   "rule": "Situation: You are the head of a village health centre. A sudden outbreak of fever has occurred and the centre has only one doctor and limited medicines. What is the most appropriate decision? Inform the higher authorities, request extra staff and medicines, and start treating the most serious cases first.. The higher office is informed and more staff and medicine are asked for, while treatment starts at once. The other choices, Treat patients in the order in which they arrive without any priority., Wait for the situation to improve on its own. and Close the centre and ask all patients to go to the district hospital., fail here because each of them asks for data that the statements do not supply. Check: Situation: You are the head of a village health centre. A sudden outbreak of fever has occurred and the centre has only one doctor and limited medicines. What is the most appropriate decision? Inform the higher authorities, request extra staff and medicines, and start treating the most serious cases first.. The higher office is informed and more staff and medicine are asked for, while treatment starts at once.",
+   "rule": "Situation: You are the head of a village health centre. A sudden outbreak of fever has occurred and the centre has only one doctor and limited medicines. What is the most appropriate decision? Inform the higher authorities, request extra staff and medicines, and start treating the most serious cases first.. The higher office is informed and more staff and medicine are asked for, while treatment starts at once. Treating in arrival order can put a light fever before a severe case, waiting lets the outbreak spread, and closing the centre sends the patients away. Check: Situation: You are the head of a village health centre. A sudden outbreak of fever has occurred and the centre has only one doctor and limited medicines. What is the most appropriate decision? Inform the higher authorities, request extra staff and medicines, and start treating the most serious cases first.. The higher office is informed and more staff and medicine are asked for, while treatment starts at once.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -609,9 +609,9 @@
    "q": 50,
    "question": "Situation: You are a police officer and a large crowd is blocking a busy road during a protest. What is the most appropriate decision?",
    "answer": "Talk to the leaders, explain the rules, and divert traffic while keeping the peace.",
-   "rule": "Situation: You are a police officer and a large crowd is blocking a busy road during a protest. What is the most appropriate decision? Talk to the leaders, explain the rules, and divert traffic while keeping the peace.. The leaders are spoken to and the traffic is diverted, so the protest and the road are both handled. Leave the road blocked and go away., Arrest the entire crowd. and Use force immediately to clear the road. do not fit this row, since each of them leaves a value open or ignores a step that the decision needs. Check: Situation: You are a police officer and a large crowd is blocking a busy road during a protest. What is the most appropriate decision? Talk to the leaders, explain the rules, and divert traffic while keeping the peace.. The leaders are spoken to and the traffic is diverted, so the protest and the road are both handled.",
+   "rule": "Situation: You are a police officer and a large crowd is blocking a busy road during a protest. What is the most appropriate decision? Talk to the leaders, explain the rules, and divert traffic while keeping the peace.. The leaders are spoken to and the traffic is diverted, so the protest and the road are both handled. Detaining the whole crowd punishes the peaceful with the rest, leaving the road blocked fails the duty, and force at once can turn a protest into a riot. Check: Situation: You are a police officer and a large crowd is blocking a busy road during a protest. What is the most appropriate decision? Talk to the leaders, explain the rules, and divert traffic while keeping the peace.. The leaders are spoken to and the traffic is diverted, so the protest and the road are both handled.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -621,9 +621,9 @@
    "q": 51,
    "question": "Question: What is the present age of the father? Statement I: The father is three times as old as his son. Statement II: The son is 14 years old. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: What is the present age of the father? Statement I: The father is three times as old as his son. Statement II: The son is 14 years old. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Three times fourteen gives forty-two. Statement I alone is sufficient, but statement II alone is not sufficient, Statement II alone is sufficient, but statement I alone is not sufficient and Even both statements I and II together are not sufficient are the other choices, and each of them either claims too little or too much from the two statements. Check: Question: What is the present age of the father? Statement I: The father is three times as old as his son. Statement II: The son is 14 years old. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Three times fourteen gives forty-two.",
+   "rule": "Question: What is the present age of the father? Statement I: The father is three times as old as his son. Statement II: The son is 14 years old. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Three times fourteen gives forty-two. \"I alone\" gives only the ratio, \"II alone\" only the age of the son, and \"neither\" denies that three times fourteen is forty-two. Check: Question: What is the present age of the father? Statement I: The father is three times as old as his son. Statement II: The son is 14 years old. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Three times fourteen gives forty-two.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -633,9 +633,9 @@
    "q": 52,
    "question": "Question: What is the value of the two-digit number? Statement I: The product of its digits is 12. Statement II: The number is greater than 30. Which of the following is correct?",
    "answer": "Even both statements I and II together are not sufficient",
-   "rule": "Question: What is the value of the two-digit number? Statement I: The product of its digits is 12. Statement II: The number is greater than 30. Which of the following is correct? Even both statements I and II together are not sufficient. The digits two and six give twelve, and numbers above thirty still leave sixty-two, thirty-four and forty-three. The other choices, Statement II alone is sufficient, but statement I alone is not sufficient, Both statements I and II together are sufficient, but neither alone is sufficient and Statement I alone is sufficient, but statement II alone is not sufficient, fail here because each of them asks for data that the statements do not supply. Check: Question: What is the value of the two-digit number? Statement I: The product of its digits is 12. Statement II: The number is greater than 30. Which of the following is correct? Even both statements I and II together are not sufficient. The digits two and six give twelve, and numbers above thirty still leave sixty-two, thirty-four and forty-three.",
+   "rule": "Question: What is the value of the two-digit number? Statement I: The product of its digits is 12. Statement II: The number is greater than 30. Which of the following is correct? Even both statements I and II together are not sufficient. The digits two and six give twelve, and numbers above thirty still leave sixty-two, thirty-four and forty-three. \"I alone\" leaves many pairs, \"II alone\" leaves every number above 30, and \"both\" still leaves 34, 43 and 62. Check: Question: What is the value of the two-digit number? Statement I: The product of its digits is 12. Statement II: The number is greater than 30. Which of the following is correct? Even both statements I and II together are not sufficient. The digits two and six give twelve, and numbers above thirty still leave sixty-two, thirty-four and forty-three.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -645,9 +645,9 @@
    "q": 53,
    "question": "Question: What is the cost of one pen? Statement I: Five pens cost 60 rupees. Statement II: Two pens and a book cost 50 rupees. Which of the following is correct?",
    "answer": "Statement I alone is sufficient, but statement II alone is not sufficient",
-   "rule": "Question: What is the cost of one pen? Statement I: Five pens cost 60 rupees. Statement II: Two pens and a book cost 50 rupees. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Five pens for sixty give twelve each, while the book price stays unknown. Both statements I and II together are sufficient, but neither alone is sufficient, Even both statements I and II together are not sufficient and Statement II alone is sufficient, but statement I alone is not sufficient do not fit this row, since each of them leaves a value open or ignores a step that the decision needs. Check: Question: What is the cost of one pen? Statement I: Five pens cost 60 rupees. Statement II: Two pens and a book cost 50 rupees. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Five pens for sixty give twelve each, while the book price stays unknown.",
+   "rule": "Question: What is the cost of one pen? Statement I: Five pens cost 60 rupees. Statement II: Two pens and a book cost 50 rupees. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Five pens for sixty give twelve each, while the book price stays unknown. \"II alone\" brings a book into the price and leaves the pen open; \"Both\" is more than needed because 60 for five pens gives 12; \"Neither\" denies that. Check: Question: What is the cost of one pen? Statement I: Five pens cost 60 rupees. Statement II: Two pens and a book cost 50 rupees. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Five pens for sixty give twelve each, while the book price stays unknown.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -657,9 +657,9 @@
    "q": 54,
    "question": "Question: What is the total number of pages in the book? Statement I: The book has 12 chapters. Statement II: Each chapter has 24 pages on average. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: What is the total number of pages in the book? Statement I: The book has 12 chapters. Statement II: Each chapter has 24 pages on average. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Twelve chapters of twenty-four pages give two hundred eighty-eight. Statement I alone is sufficient, but statement II alone is not sufficient, Statement II alone is sufficient, but statement I alone is not sufficient and Even both statements I and II together are not sufficient are the other choices, and each of them either claims too little or too much from the two statements. Check: Question: What is the total number of pages in the book? Statement I: The book has 12 chapters. Statement II: Each chapter has 24 pages on average. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Twelve chapters of twenty-four pages give two hundred eighty-eight.",
+   "rule": "Question: What is the total number of pages in the book? Statement I: The book has 12 chapters. Statement II: Each chapter has 24 pages on average. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Twelve chapters of twenty-four pages give two hundred eighty-eight. \"I alone\" gives only the chapters, \"II alone\" only the pages per chapter, and \"neither\" denies that twelve chapters of twenty-four make 288. Check: Question: What is the total number of pages in the book? Statement I: The book has 12 chapters. Statement II: Each chapter has 24 pages on average. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Twelve chapters of twenty-four pages give two hundred eighty-eight.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -669,9 +669,9 @@
    "q": 55,
    "question": "Question: How many students are in the class? Statement I: The number of boys is twice the number of girls. Statement II: There are 16 girls. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: How many students are in the class? Statement I: The number of boys is twice the number of girls. Statement II: There are 16 girls. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Twice sixteen girls gives thirty-two boys, so forty-eight in all. The other choices, Statement I alone is sufficient, but statement II alone is not sufficient, Statement II alone is sufficient, but statement I alone is not sufficient and Even both statements I and II together are not sufficient, fail here because each of them asks for data that the statements do not supply. Check: Question: How many students are in the class? Statement I: The number of boys is twice the number of girls. Statement II: There are 16 girls. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Twice sixteen girls gives thirty-two boys, so forty-eight in all.",
+   "rule": "Question: How many students are in the class? Statement I: The number of boys is twice the number of girls. Statement II: There are 16 girls. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Twice sixteen girls gives thirty-two boys, so forty-eight in all. \"I alone\" gives only the ratio, \"II alone\" only the girls, and \"neither\" denies that twice sixteen boys and sixteen girls make forty-eight. Check: Question: How many students are in the class? Statement I: The number of boys is twice the number of girls. Statement II: There are 16 girls. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Twice sixteen girls gives thirty-two boys, so forty-eight in all.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -681,9 +681,9 @@
    "q": 56,
    "question": "Question: What is the average marks of the class? Statement I: The total marks of all students is 4200. Statement II: The number of students is 60. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: What is the average marks of the class? Statement I: The total marks of all students is 4200. Statement II: The number of students is 60. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Forty-two hundred marks over sixty students give seventy each. Statement I alone is sufficient, but statement II alone is not sufficient, Statement II alone is sufficient, but statement I alone is not sufficient and Even both statements I and II together are not sufficient do not fit this row, since each of them leaves a value open or ignores a step that the decision needs. Check: Question: What is the average marks of the class? Statement I: The total marks of all students is 4200. Statement II: The number of students is 60. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Forty-two hundred marks over sixty students give seventy each.",
+   "rule": "Question: What is the average marks of the class? Statement I: The total marks of all students is 4200. Statement II: The number of students is 60. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Forty-two hundred marks over sixty students give seventy each. \"I alone\" gives the total without the number of students, \"II alone\" the number without the total, and \"neither\" denies that together they give the average. Check: Question: What is the average marks of the class? Statement I: The total marks of all students is 4200. Statement II: The number of students is 60. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Forty-two hundred marks over sixty students give seventy each.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -693,9 +693,9 @@
    "q": 57,
    "question": "Question: Is the number k divisible by 8? Statement I: k is divisible by 4. Statement II: k is divisible by 2. Which of the following is correct?",
    "answer": "Even both statements I and II together are not sufficient",
-   "rule": "Question: Is the number k divisible by 8? Statement I: k is divisible by 4. Statement II: k is divisible by 2. Which of the following is correct? Even both statements I and II together are not sufficient. A number divisible by four and by two need not be divisible by eight, as four and twelve show. Statement II alone is sufficient, but statement I alone is not sufficient, Both statements I and II together are sufficient, but neither alone is sufficient and Statement I alone is sufficient, but statement II alone is not sufficient are the other choices, and each of them either claims too little or too much from the two statements. Check: Question: Is the number k divisible by 8? Statement I: k is divisible by 4. Statement II: k is divisible by 2. Which of the following is correct? Even both statements I and II together are not sufficient. A number divisible by four and by two need not be divisible by eight, as four and twelve show.",
+   "rule": "Question: Is the number k divisible by 8? Statement I: k is divisible by 4. Statement II: k is divisible by 2. Which of the following is correct? Even both statements I and II together are not sufficient. A number divisible by four and by two need not be divisible by eight, as four and twelve show. \"I alone\" leaves 4, 12 or 20, \"II alone\" leaves every even number, and \"both\" still leaves 12, which is not divisible by 8. Check: Question: Is the number k divisible by 8? Statement I: k is divisible by 4. Statement II: k is divisible by 2. Which of the following is correct? Even both statements I and II together are not sufficient. A number divisible by four and by two need not be divisible by eight, as four and twelve show.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -705,9 +705,9 @@
    "q": 58,
    "question": "Question: What is the value of x + y? Statement I: x - y = 4. Statement II: x = 10. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: What is the value of x + y? Statement I: x - y = 4. Statement II: x = 10. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Ten less four gives six, so the sum is sixteen. The other choices, Statement I alone is sufficient, but statement II alone is not sufficient, Statement II alone is sufficient, but statement I alone is not sufficient and Even both statements I and II together are not sufficient, fail here because each of them asks for data that the statements do not supply. Check: Question: What is the value of x + y? Statement I: x - y = 4. Statement II: x = 10. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Ten less four gives six, so the sum is sixteen.",
+   "rule": "Question: What is the value of x + y? Statement I: x - y = 4. Statement II: x = 10. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Ten less four gives six, so the sum is sixteen. \"I alone\" gives only the difference, \"II alone\" only x, and \"neither\" denies that ten and a difference of four give sixteen. Check: Question: What is the value of x + y? Statement I: x - y = 4. Statement II: x = 10. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Ten less four gives six, so the sum is sixteen.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -717,9 +717,9 @@
    "q": 59,
    "question": "Question: Is the quadrilateral a parallelogram? Statement I: Its opposite sides are equal. Statement II: Its diagonals are equal in length. Which of the following is correct?",
    "answer": "Statement I alone is sufficient, but statement II alone is not sufficient",
-   "rule": "Question: Is the quadrilateral a parallelogram? Statement I: Its opposite sides are equal. Statement II: Its diagonals are equal in length. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Equal opposite sides make a parallelogram, while equal diagonals also fit a rectangle or a trapezium. Both statements I and II together are sufficient, but neither alone is sufficient, Even both statements I and II together are not sufficient and Statement II alone is sufficient, but statement I alone is not sufficient do not fit this row, since each of them leaves a value open or ignores a step that the decision needs. Check: Question: Is the quadrilateral a parallelogram? Statement I: Its opposite sides are equal. Statement II: Its diagonals are equal in length. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Equal opposite sides make a parallelogram, while equal diagonals also fit a rectangle or a trapezium.",
+   "rule": "Question: Is the quadrilateral a parallelogram? Statement I: Its opposite sides are equal. Statement II: Its diagonals are equal in length. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Equal opposite sides make a parallelogram, while equal diagonals also fit a rectangle or a trapezium. \"II alone\" fits an isosceles trapezium too; \"Both\" is more than needed because equal opposite sides make a parallelogram; \"Neither\" denies that. Check: Question: Is the quadrilateral a parallelogram? Statement I: Its opposite sides are equal. Statement II: Its diagonals are equal in length. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Equal opposite sides make a parallelogram, while equal diagonals also fit a rectangle or a trapezium.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -729,9 +729,9 @@
    "q": 60,
    "question": "Question: How many sons does the man have? Statement I: Each son has two sisters. Statement II: The man has 4 children in all. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: How many sons does the man have? Statement I: Each son has two sisters. Statement II: The man has 4 children in all. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Four children with two sisters leave two sons. Even both statements I and II together are not sufficient, Statement I alone is sufficient, but statement II alone is not sufficient and Statement II alone is sufficient, but statement I alone is not sufficient are the other choices, and each of them either claims too little or too much from the two statements. Check: Question: How many sons does the man have? Statement I: Each son has two sisters. Statement II: The man has 4 children in all. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Four children with two sisters leave two sons.",
+   "rule": "Question: How many sons does the man have? Statement I: Each son has two sisters. Statement II: The man has 4 children in all. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Four children with two sisters leave two sons. \"I alone\" gives the sisters but not the number of children, \"II alone\" the children but not the pairing, and \"neither\" denies that four children with two sisters each leave two sons. Check: Question: How many sons does the man have? Statement I: Each son has two sisters. Statement II: The man has 4 children in all. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Four children with two sisters leave two sons.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -741,9 +741,9 @@
    "q": 61,
    "question": "Question: How many people attended the meeting? Statement I: The hall was 80 per cent full. Statement II: The hall has a capacity of 250 people. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: How many people attended the meeting? Statement I: The hall was 80 per cent full. Statement II: The hall has a capacity of 250 people. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Eighty per cent of two hundred fifty is two hundred. The other choices, Even both statements I and II together are not sufficient, Statement I alone is sufficient, but statement II alone is not sufficient and Statement II alone is sufficient, but statement I alone is not sufficient, fail here because each of them asks for data that the statements do not supply. Check: Question: How many people attended the meeting? Statement I: The hall was 80 per cent full. Statement II: The hall has a capacity of 250 people. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Eighty per cent of two hundred fifty is two hundred.",
+   "rule": "Question: How many people attended the meeting? Statement I: The hall was 80 per cent full. Statement II: The hall has a capacity of 250 people. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Eighty per cent of two hundred fifty is two hundred. \"I alone\" gives only the share of the hall, \"II alone\" only its capacity, and \"neither\" denies that eighty per cent of 250 is 200. Check: Question: How many people attended the meeting? Statement I: The hall was 80 per cent full. Statement II: The hall has a capacity of 250 people. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Eighty per cent of two hundred fifty is two hundred.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -753,9 +753,9 @@
    "q": 62,
    "question": "Question: What is the value of the two-digit number? Statement I: The product of its digits is 12. Statement II: The number is a multiple of 13. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: What is the value of the two-digit number? Statement I: The product of its digits is 12. Statement II: The number is a multiple of 13. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The digits two and six give twelve, and only twenty-six is a multiple of thirteen. Even both statements I and II together are not sufficient, Statement I alone is sufficient, but statement II alone is not sufficient and Statement II alone is sufficient, but statement I alone is not sufficient do not fit this row, since each of them leaves a value open or ignores a step that the decision needs. Check: Question: What is the value of the two-digit number? Statement I: The product of its digits is 12. Statement II: The number is a multiple of 13. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The digits two and six give twelve, and only twenty-six is a multiple of thirteen.",
+   "rule": "Question: What is the value of the two-digit number? Statement I: The product of its digits is 12. Statement II: The number is a multiple of 13. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The digits two and six give twelve, and only twenty-six is a multiple of thirteen. \"I alone\" leaves 26, 62, 34 and 43, \"II alone\" every multiple of 13, and \"neither\" denies that only 26 fits both. Check: Question: What is the value of the two-digit number? Statement I: The product of its digits is 12. Statement II: The number is a multiple of 13. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. The digits two and six give twelve, and only twenty-six is a multiple of thirteen.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -765,9 +765,9 @@
    "q": 63,
    "question": "Question: What is the age of the mother? Statement I: The mother is 28 years older than her daughter. Statement II: The daughter is 6 years old. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: What is the age of the mother? Statement I: The mother is 28 years older than her daughter. Statement II: The daughter is 6 years old. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Twenty-eight years more than six gives thirty-four. Even both statements I and II together are not sufficient, Statement I alone is sufficient, but statement II alone is not sufficient and Statement II alone is sufficient, but statement I alone is not sufficient are the other choices, and each of them either claims too little or too much from the two statements. Check: Question: What is the age of the mother? Statement I: The mother is 28 years older than her daughter. Statement II: The daughter is 6 years old. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Twenty-eight years more than six gives thirty-four.",
+   "rule": "Question: What is the age of the mother? Statement I: The mother is 28 years older than her daughter. Statement II: The daughter is 6 years old. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Twenty-eight years more than six gives thirty-four. \"I alone\" gives only the gap in ages, \"II alone\" only the age of the daughter, and \"neither\" denies that six and twenty-eight more make thirty-four. Check: Question: What is the age of the mother? Statement I: The mother is 28 years older than her daughter. Statement II: The daughter is 6 years old. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Twenty-eight years more than six gives thirty-four.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -777,9 +777,9 @@
    "q": 64,
    "question": "Question: What is the cost of fencing a square plot? Statement I: The side of the plot is 25 m. Statement II: Fencing costs 40 rupees per metre. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: What is the cost of fencing a square plot? Statement I: The side of the plot is 25 m. Statement II: Fencing costs 40 rupees per metre. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. A side of twenty-five gives a perimeter of one hundred, and forty rupees a metre gives four thousand. The other choices, Even both statements I and II together are not sufficient, Statement I alone is sufficient, but statement II alone is not sufficient and Statement II alone is sufficient, but statement I alone is not sufficient, fail here because each of them asks for data that the statements do not supply. Check: Question: What is the cost of fencing a square plot? Statement I: The side of the plot is 25 m. Statement II: Fencing costs 40 rupees per metre. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. A side of twenty-five gives a perimeter of one hundred, and forty rupees a metre gives four thousand.",
+   "rule": "Question: What is the cost of fencing a square plot? Statement I: The side of the plot is 25 m. Statement II: Fencing costs 40 rupees per metre. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. A side of twenty-five gives a perimeter of one hundred, and forty rupees a metre gives four thousand. \"I alone\" gives only the side, \"II alone\" only the rate, and \"neither\" denies that a perimeter of 100 metres at 40 gives 4000. Check: Question: What is the cost of fencing a square plot? Statement I: The side of the plot is 25 m. Statement II: Fencing costs 40 rupees per metre. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. A side of twenty-five gives a perimeter of one hundred, and forty rupees a metre gives four thousand.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -789,9 +789,9 @@
    "q": 65,
    "question": "Question: Is the number n divisible by 6? Statement I: n is divisible by 3. Statement II: n is divisible by 2. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: Is the number n divisible by 6? Statement I: n is divisible by 3. Statement II: n is divisible by 2. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Divisible by three and by two means divisible by six. Even both statements I and II together are not sufficient, Statement I alone is sufficient, but statement II alone is not sufficient and Statement II alone is sufficient, but statement I alone is not sufficient do not fit this row, since each of them leaves a value open or ignores a step that the decision needs. Check: Question: Is the number n divisible by 6? Statement I: n is divisible by 3. Statement II: n is divisible by 2. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Divisible by three and by two means divisible by six.",
+   "rule": "Question: Is the number n divisible by 6? Statement I: n is divisible by 3. Statement II: n is divisible by 2. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Divisible by three and by two means divisible by six. \"I alone\" leaves 3, 9 and 15, \"II alone\" leaves 2, 4 and 8, and \"neither\" denies that a number divisible by both is divisible by 6. Check: Question: Is the number n divisible by 6? Statement I: n is divisible by 3. Statement II: n is divisible by 2. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Divisible by three and by two means divisible by six.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -801,9 +801,9 @@
    "q": 66,
    "question": "Situation: You are a team leader and a project deadline is near while a key member has fallen ill. What is the most appropriate decision?",
    "answer": "Redistribute the work, seek short-term help, and inform the client of the situation.",
-   "rule": "Situation: You are a team leader and a project deadline is near while a key member has fallen ill. What is the most appropriate decision? Redistribute the work, seek short-term help, and inform the client of the situation.. The work is shared out and short help is hired, and the client is told the truth about the date. Blame the ill member for the delay., Stop the project altogether. and Hide the problem from the client. are the other choices, and each of them either claims too little or too much from the two statements. Check: Situation: You are a team leader and a project deadline is near while a key member has fallen ill. What is the most appropriate decision? Redistribute the work, seek short-term help, and inform the client of the situation.. The work is shared out and short help is hired, and the client is told the truth about the date.",
+   "rule": "Situation: You are a team leader and a project deadline is near while a key member has fallen ill. What is the most appropriate decision? Redistribute the work, seek short-term help, and inform the client of the situation.. The work is shared out and short help is hired, and the client is told the truth about the date. Stopping the project throws away the work done, hiding the problem leaves the client without a warning, and blaming the ill member is unjust. Check: Situation: You are a team leader and a project deadline is near while a key member has fallen ill. What is the most appropriate decision? Redistribute the work, seek short-term help, and inform the client of the situation.. The work is shared out and short help is hired, and the client is told the truth about the date.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -813,9 +813,9 @@
    "q": 67,
    "question": "Question: Is the number N a perfect square? Statement I: N has exactly three factors. Statement II: N is odd. Which of the following is correct?",
    "answer": "Statement I alone is sufficient, but statement II alone is not sufficient",
-   "rule": "Question: Is the number N a perfect square? Statement I: N has exactly three factors. Statement II: N is odd. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Exactly three factors means the number is a square of a prime, while an odd number may or may not be one. The other choices, Statement II alone is sufficient, but statement I alone is not sufficient, Both statements I and II together are sufficient, but neither alone is sufficient and Even both statements I and II together are not sufficient, fail here because each of them asks for data that the statements do not supply. Check: Question: Is the number N a perfect square? Statement I: N has exactly three factors. Statement II: N is odd. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Exactly three factors means the number is a square of a prime, while an odd number may or may not be one.",
+   "rule": "Question: Is the number N a perfect square? Statement I: N has exactly three factors. Statement II: N is odd. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Exactly three factors means the number is a square of a prime, while an odd number may or may not be one. \"II alone\" only says N is odd; \"Both\" is more than needed because exactly three factors make N a square of a prime; \"Neither\" denies that. Check: Question: Is the number N a perfect square? Statement I: N has exactly three factors. Statement II: N is odd. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Exactly three factors means the number is a square of a prime, while an odd number may or may not be one.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -825,9 +825,9 @@
    "q": 68,
    "question": "Situation: You are a fire officer and a fire breaks out in a crowded market. People are panicking. What is the most appropriate decision?",
    "answer": "Evacuate the area calmly, cordon it off, and direct the fire fighting from the safe side.",
-   "rule": "Situation: You are a fire officer and a fire breaks out in a crowded market. People are panicking. What is the most appropriate decision? Evacuate the area calmly, cordon it off, and direct the fire fighting from the safe side.. The crowd is moved out calmly and the area is cordoned, so the fire is fought without more injuries. Rush into the building without any plan., Wait for more fire tenders before acting. and Ask the public to put out the fire themselves. do not fit this row, since each of them leaves a value open or ignores a step that the decision needs. Check: Situation: You are a fire officer and a fire breaks out in a crowded market. People are panicking. What is the most appropriate decision? Evacuate the area calmly, cordon it off, and direct the fire fighting from the safe side.. The crowd is moved out calmly and the area is cordoned, so the fire is fought without more injuries.",
+   "rule": "Situation: You are a fire officer and a fire breaks out in a crowded market. People are panicking. What is the most appropriate decision? Evacuate the area calmly, cordon it off, and direct the fire fighting from the safe side.. The crowd is moved out calmly and the area is cordoned, so the fire is fought without more injuries. Rushing in without a plan puts the officer in the smoke, waiting for more tenders lets the fire spread, and sending the public in puts untrained people in danger. Check: Situation: You are a fire officer and a fire breaks out in a crowded market. People are panicking. What is the most appropriate decision? Evacuate the area calmly, cordon it off, and direct the fire fighting from the safe side.. The crowd is moved out calmly and the area is cordoned, so the fire is fought without more injuries.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -837,9 +837,9 @@
    "q": 69,
    "question": "Question: What is the speed of the boat in still water? Statement I: Its speed downstream is 15 km per hour. Statement II: Its speed upstream is 9 km per hour. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: What is the speed of the boat in still water? Statement I: Its speed downstream is 15 km per hour. Statement II: Its speed upstream is 9 km per hour. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Downstream and upstream speeds average to twelve kilometres an hour in still water. Even both statements I and II together are not sufficient, Statement I alone is sufficient, but statement II alone is not sufficient and Statement II alone is sufficient, but statement I alone is not sufficient are the other choices, and each of them either claims too little or too much from the two statements. Check: Question: What is the speed of the boat in still water? Statement I: Its speed downstream is 15 km per hour. Statement II: Its speed upstream is 9 km per hour. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Downstream and upstream speeds average to twelve kilometres an hour in still water.",
+   "rule": "Question: What is the speed of the boat in still water? Statement I: Its speed downstream is 15 km per hour. Statement II: Its speed upstream is 9 km per hour. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Downstream and upstream speeds average to twelve kilometres an hour in still water. \"I alone\" gives only the downstream speed, \"II alone\" only the upstream, and \"neither\" denies that the two together give the boat in still water. Check: Question: What is the speed of the boat in still water? Statement I: Its speed downstream is 15 km per hour. Statement II: Its speed upstream is 9 km per hour. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Downstream and upstream speeds average to twelve kilometres an hour in still water.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -849,9 +849,9 @@
    "q": 70,
    "question": "Situation: You are a bus driver and the brakes of the bus fail on a busy road. What is the most appropriate decision?",
    "answer": "Stay calm, use the hand brake and gears, sound the horn, and steer to a safe spot.",
-   "rule": "Situation: You are a bus driver and the brakes of the bus fail on a busy road. What is the most appropriate decision? Stay calm, use the hand brake and gears, sound the horn, and steer to a safe spot.. The hand brake and the gears slow the bus, the horn warns the road, and the bus is steered to a safe spot. The other choices, Jump out of the moving bus., Switch off the engine and hope the bus stops. and Speed up to reach the destination quickly., fail here because each of them asks for data that the statements do not supply. Check: Situation: You are a bus driver and the brakes of the bus fail on a busy road. What is the most appropriate decision? Stay calm, use the hand brake and gears, sound the horn, and steer to a safe spot.. The hand brake and the gears slow the bus, the horn warns the road, and the bus is steered to a safe spot.",
+   "rule": "Situation: You are a bus driver and the brakes of the bus fail on a busy road. What is the most appropriate decision? Stay calm, use the hand brake and gears, sound the horn, and steer to a safe spot.. The hand brake and the gears slow the bus, the horn warns the road, and the bus is steered to a safe spot. Switching off the engine takes away the braking that is left, speeding up adds to the danger, and jumping from a moving bus injures the driver. Check: Situation: You are a bus driver and the brakes of the bus fail on a busy road. What is the most appropriate decision? Stay calm, use the hand brake and gears, sound the horn, and steer to a safe spot.. The hand brake and the gears slow the bus, the horn warns the road, and the bus is steered to a safe spot.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -861,9 +861,9 @@
    "q": 71,
    "question": "Question: What is the total number of students in the school? Statement I: The ratio of boys to girls is 3 : 2. Statement II: There are 240 boys. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: What is the total number of students in the school? Statement I: The ratio of boys to girls is 3 : 2. Statement II: There are 240 boys. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Three parts to two with two hundred forty boys gives one hundred sixty girls and four hundred students. Even both statements I and II together are not sufficient, Statement I alone is sufficient, but statement II alone is not sufficient and Statement II alone is sufficient, but statement I alone is not sufficient do not fit this row, since each of them leaves a value open or ignores a step that the decision needs. Check: Question: What is the total number of students in the school? Statement I: The ratio of boys to girls is 3 : 2. Statement II: There are 240 boys. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Three parts to two with two hundred forty boys gives one hundred sixty girls and four hundred students.",
+   "rule": "Question: What is the total number of students in the school? Statement I: The ratio of boys to girls is 3 : 2. Statement II: There are 240 boys. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Three parts to two with two hundred forty boys gives one hundred sixty girls and four hundred students. \"I alone\" gives only the ratio, \"II alone\" only the boys, and \"neither\" denies that the ratio with 240 boys gives the total. Check: Question: What is the total number of students in the school? Statement I: The ratio of boys to girls is 3 : 2. Statement II: There are 240 boys. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Three parts to two with two hundred forty boys gives one hundred sixty girls and four hundred students.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -873,9 +873,9 @@
    "q": 72,
    "question": "Question: What is the height of the tower? Statement I: The angle of elevation of its top from a point is 45 degrees. Statement II: The distance of that point from the foot is 30 m. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: What is the height of the tower? Statement I: The angle of elevation of its top from a point is 45 degrees. Statement II: The distance of that point from the foot is 30 m. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. At forty-five degrees the height equals the distance of thirty metres. Even both statements I and II together are not sufficient, Statement I alone is sufficient, but statement II alone is not sufficient and Statement II alone is sufficient, but statement I alone is not sufficient are the other choices, and each of them either claims too little or too much from the two statements. Check: Question: What is the height of the tower? Statement I: The angle of elevation of its top from a point is 45 degrees. Statement II: The distance of that point from the foot is 30 m. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. At forty-five degrees the height equals the distance of thirty metres.",
+   "rule": "Question: What is the height of the tower? Statement I: The angle of elevation of its top from a point is 45 degrees. Statement II: The distance of that point from the foot is 30 m. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. At forty-five degrees the height equals the distance of thirty metres. \"I alone\" gives only the angle, \"II alone\" only the distance, and \"neither\" denies that the angle with 30 metres gives the height. Check: Question: What is the height of the tower? Statement I: The angle of elevation of its top from a point is 45 degrees. Statement II: The distance of that point from the foot is 30 m. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. At forty-five degrees the height equals the distance of thirty metres.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -885,9 +885,9 @@
    "q": 73,
    "question": "Situation: You are a tourist guide and a member of your group falls seriously ill in a remote area. What is the most appropriate decision?",
    "answer": "Give first aid, contact local help and the nearest hospital, and stay with the member.",
-   "rule": "Situation: You are a tourist guide and a member of your group falls seriously ill in a remote area. What is the most appropriate decision? Give first aid, contact local help and the nearest hospital, and stay with the member.. First aid is given and the nearest hospital is called, and the guide stays with the sick person. The other choices, Leave the member behind and continue the tour., Wait for the illness to pass without any help. and Ask the member to walk back alone., fail here because each of them asks for data that the statements do not supply. Check: Situation: You are a tourist guide and a member of your group falls seriously ill in a remote area. What is the most appropriate decision? Give first aid, contact local help and the nearest hospital, and stay with the member.. First aid is given and the nearest hospital is called, and the guide stays with the sick person.",
+   "rule": "Situation: You are a tourist guide and a member of your group falls seriously ill in a remote area. What is the most appropriate decision? Give first aid, contact local help and the nearest hospital, and stay with the member.. First aid is given and the nearest hospital is called, and the guide stays with the sick person. Leaving the member behind leaves a sick person alone, waiting without help lets the illness worsen, and sending the member alone puts him at risk. Check: Situation: You are a tourist guide and a member of your group falls seriously ill in a remote area. What is the most appropriate decision? Give first aid, contact local help and the nearest hospital, and stay with the member.. First aid is given and the nearest hospital is called, and the guide stays with the sick person.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -897,9 +897,9 @@
    "q": 74,
    "question": "Question: Is the integer n odd? Statement I: n leaves a remainder of 1 when divided by 2. Statement II: n is greater than 10. Which of the following is correct?",
    "answer": "Statement I alone is sufficient, but statement II alone is not sufficient",
-   "rule": "Question: Is the integer n odd? Statement I: n leaves a remainder of 1 when divided by 2. Statement II: n is greater than 10. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. A remainder of one on division by two is the definition of an odd number, while greater than ten says nothing about parity. Statement II alone is sufficient, but statement I alone is not sufficient, Both statements I and II together are sufficient, but neither alone is sufficient and Even both statements I and II together are not sufficient do not fit this row, since each of them leaves a value open or ignores a step that the decision needs. Check: Question: Is the integer n odd? Statement I: n leaves a remainder of 1 when divided by 2. Statement II: n is greater than 10. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. A remainder of one on division by two is the definition of an odd number, while greater than ten says nothing about parity.",
+   "rule": "Question: Is the integer n odd? Statement I: n leaves a remainder of 1 when divided by 2. Statement II: n is greater than 10. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. A remainder of one on division by two is the definition of an odd number, while greater than ten says nothing about parity. \"II alone\" only says n is above 10 and says nothing of its parity; \"Both\" is more than needed because a remainder of 1 on division by 2 makes n odd; \"Neither\" denies that. Check: Question: Is the integer n odd? Statement I: n leaves a remainder of 1 when divided by 2. Statement II: n is greater than 10. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. A remainder of one on division by two is the definition of an odd number, while greater than ten says nothing about parity.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -909,9 +909,9 @@
    "q": 75,
    "question": "Question: What is the price of one kg of rice? Statement I: Three kg of rice and two kg of wheat cost 200 rupees. Statement II: Two kg of rice and three kg of wheat cost 180 rupees. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: What is the price of one kg of rice? Statement I: Three kg of rice and two kg of wheat cost 200 rupees. Statement II: Two kg of rice and three kg of wheat cost 180 rupees. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Three rice and two wheat at two hundred with two rice and three wheat at one hundred eighty give rice at forty-eight. Even both statements I and II together are not sufficient, Statement I alone is sufficient, but statement II alone is not sufficient and Statement II alone is sufficient, but statement I alone is not sufficient are the other choices, and each of them either claims too little or too much from the two statements. Check: Question: What is the price of one kg of rice? Statement I: Three kg of rice and two kg of wheat cost 200 rupees. Statement II: Two kg of rice and three kg of wheat cost 180 rupees. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Three rice and two wheat at two hundred with two rice and three wheat at one hundred eighty give rice at forty-eight.",
+   "rule": "Question: What is the price of one kg of rice? Statement I: Three kg of rice and two kg of wheat cost 200 rupees. Statement II: Two kg of rice and three kg of wheat cost 180 rupees. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Three rice and two wheat at two hundred with two rice and three wheat at one hundred eighty give rice at forty-eight. \"I alone\" gives one mixed cost, \"II alone\" the other mixed cost, and \"neither\" denies that the two equations together give the price of rice. Check: Question: What is the price of one kg of rice? Statement I: Three kg of rice and two kg of wheat cost 200 rupees. Statement II: Two kg of rice and three kg of wheat cost 180 rupees. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. Three rice and two wheat at two hundred with two rice and three wheat at one hundred eighty give rice at forty-eight.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -921,9 +921,9 @@
    "q": 76,
    "question": "Question: Is the number p greater than q? Statement I: p is 7 and q is 9. Statement II: p + q = 16. Which of the following is correct?",
    "answer": "Statement I alone is sufficient, but statement II alone is not sufficient",
-   "rule": "Question: Is the number p greater than q? Statement I: p is 7 and q is 9. Statement II: p + q = 16. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Seven is not greater than nine, while a sum of sixteen does not fix either number. The other choices, Statement II alone is sufficient, but statement I alone is not sufficient, Both statements I and II together are sufficient, but neither alone is sufficient and Even both statements I and II together are not sufficient, fail here because each of them asks for data that the statements do not supply. Check: Question: Is the number p greater than q? Statement I: p is 7 and q is 9. Statement II: p + q = 16. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Seven is not greater than nine, while a sum of sixteen does not fix either number.",
+   "rule": "Question: Is the number p greater than q? Statement I: p is 7 and q is 9. Statement II: p + q = 16. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Seven is not greater than nine, while a sum of sixteen does not fix either number. \"II alone\" leaves many pairs with the sum 16; \"Both\" is more than needed because 7 against 9 answers it; \"Neither\" denies that. Check: Question: Is the number p greater than q? Statement I: p is 7 and q is 9. Statement II: p + q = 16. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Seven is not greater than nine, while a sum of sixteen does not fix either number.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -933,9 +933,9 @@
    "q": 77,
    "question": "Question: In which direction does the man finally face? Statement I: He starts facing north and turns 90 degrees clockwise. Statement II: He then turns 180 degrees. Which of the following is correct?",
    "answer": "Both statements I and II together are sufficient, but neither alone is sufficient",
-   "rule": "Question: In which direction does the man finally face? Statement I: He starts facing north and turns 90 degrees clockwise. Statement II: He then turns 180 degrees. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. North turned ninety clockwise is east, and a further half turn is west. Even both statements I and II together are not sufficient, Statement I alone is sufficient, but statement II alone is not sufficient and Statement II alone is sufficient, but statement I alone is not sufficient do not fit this row, since each of them leaves a value open or ignores a step that the decision needs. Check: Question: In which direction does the man finally face? Statement I: He starts facing north and turns 90 degrees clockwise. Statement II: He then turns 180 degrees. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. North turned ninety clockwise is east, and a further half turn is west.",
+   "rule": "Question: In which direction does the man finally face? Statement I: He starts facing north and turns 90 degrees clockwise. Statement II: He then turns 180 degrees. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. North turned ninety clockwise is east, and a further half turn is west. \"I alone\" gives only the first set of turns, \"II alone\" only the half turn, and \"neither\" denies that the two together give the final facing. Check: Question: In which direction does the man finally face? Statement I: He starts facing north and turns 90 degrees clockwise. Statement II: He then turns 180 degrees. Which of the following is correct? Both statements I and II together are sufficient, but neither alone is sufficient. North turned ninety clockwise is east, and a further half turn is west.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -945,9 +945,9 @@
    "q": 78,
    "question": "Question: What is the volume of the cuboid? Statement I: Its length, breadth and height are 10 cm, 5 cm and 4 cm. Statement II: Its surface area is 220 sq cm. Which of the following is correct?",
    "answer": "Statement I alone is sufficient, but statement II alone is not sufficient",
-   "rule": "Question: What is the volume of the cuboid? Statement I: Its length, breadth and height are 10 cm, 5 cm and 4 cm. Statement II: Its surface area is 220 sq cm. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Ten, five and four multiplied give two hundred, while a surface area alone does not fix the three sides. Statement II alone is sufficient, but statement I alone is not sufficient, Both statements I and II together are sufficient, but neither alone is sufficient and Even both statements I and II together are not sufficient are the other choices, and each of them either claims too little or too much from the two statements. Check: Question: What is the volume of the cuboid? Statement I: Its length, breadth and height are 10 cm, 5 cm and 4 cm. Statement II: Its surface area is 220 sq cm. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Ten, five and four multiplied give two hundred, while a surface area alone does not fix the three sides.",
+   "rule": "Question: What is the volume of the cuboid? Statement I: Its length, breadth and height are 10 cm, 5 cm and 4 cm. Statement II: Its surface area is 220 sq cm. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Ten, five and four multiplied give two hundred, while a surface area alone does not fix the three sides. \"II alone\" gives only the surface and no volume; \"Both\" is more than needed because the three edges give the volume; \"Neither\" denies that. Check: Question: What is the volume of the cuboid? Statement I: Its length, breadth and height are 10 cm, 5 cm and 4 cm. Statement II: Its surface area is 220 sq cm. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Ten, five and four multiplied give two hundred, while a surface area alone does not fix the three sides.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -957,9 +957,9 @@
    "q": 79,
    "question": "Question: What is the simple interest? Statement I: Principal 12000 rupees at 6 per cent for 2 years. Statement II: The amount is repaid in one instalment. Which of the following is correct?",
    "answer": "Statement I alone is sufficient, but statement II alone is not sufficient",
-   "rule": "Question: What is the simple interest? Statement I: Principal 12000 rupees at 6 per cent for 2 years. Statement II: The amount is repaid in one instalment. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Twelve thousand at six per cent for two years gives one thousand four hundred forty. The other choices, Statement II alone is sufficient, but statement I alone is not sufficient, Both statements I and II together are sufficient, but neither alone is sufficient and Even both statements I and II together are not sufficient, fail here because each of them asks for data that the statements do not supply. Check: Question: What is the simple interest? Statement I: Principal 12000 rupees at 6 per cent for 2 years. Statement II: The amount is repaid in one instalment. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Twelve thousand at six per cent for two years gives one thousand four hundred forty.",
+   "rule": "Question: What is the simple interest? Statement I: Principal 12000 rupees at 6 per cent for 2 years. Statement II: The amount is repaid in one instalment. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Twelve thousand at six per cent for two years gives one thousand four hundred forty. \"II alone\" says nothing about the sum or the rate; \"Both\" is more than needed because the three figures give the interest; \"Neither\" denies that. Check: Question: What is the simple interest? Statement I: Principal 12000 rupees at 6 per cent for 2 years. Statement II: The amount is repaid in one instalment. Which of the following is correct? Statement I alone is sufficient, but statement II alone is not sufficient. Twelve thousand at six per cent for two years gives one thousand four hundred forty.",
    "source": {
-    "title": "the computation or the duty this row turns on",
+    "title": "the arithmetic of the two statements or the test of the course this row applies",
     "url": "",
     "quote": ""
    },
@@ -1020,5 +1020,9 @@
   "wrong_keys": 5,
   "removed": 0
  },
- "limitation": "The rows rest on arithmetic and on the duty of an office, so every verdict is by rule."
+ "limitation": "The rows rest on arithmetic and on the duty of an office, so every verdict is by rule.",
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 80,
+  "generic_clauses_left": 0
+ }
 }

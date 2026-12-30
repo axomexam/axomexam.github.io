@@ -7,14 +7,14 @@
  "rows": 80,
  "rows_below_35_before": 80,
  "rows_below_35_after": 0,
- "method": "Each data-sufficiency row was solved from I alone, from II alone and from both, and the explanation gives the figure that settles it. Each situation row is explained by the duty of the office: stop the harm, verify before acting, inform the higher authority, keep the record.",
+ "method": "Each data-sufficiency row is worked from its two statements to the quantity asked and each situation row by the course that meets the harm without punishing the wrong party. The wrong-choice sentence names that row own three rejected labels and why each fails; all eighty are written separately.",
  "key_check": "Every row was worked again: the pipes, the percentages, the perimeters, the ages and the digit puzzles from their own numbers, and the eighteen situation rows against the duty of the office. Five keys were wrong and are repaired below, and one row had a statement that decided nothing but was keyed as if the pair did.",
  "fixes": {
   "stems": 6,
   "keys": 5,
   "option_order": 0,
   "option_text": 0,
-  "detail": "Row 27 said the year is 1900, which answers the question by itself; row 28 gave the circumference, which gives the radius; row 41 gave the volume, which gives the edge; row 59 said the opposite angles are equal, which also proves a parallelogram; in all four II alone was sufficient, so II was replaced with data that leaves the answer open. Row 38 put 3 o'clock in the stem, so both statements were redundant and the time was moved into I. Row 62 gave a digit sum of 9 and a difference of 3, which fits both 63 and 36, and now says the number is a multiple of 13, which fixes 26. Option orders were rebalanced to a run of one."
+  "detail": "Row 27 said the year is 1900, which answers the question by itself; row 28 gave the circumference, which gives the radius; row 41 gave the volume, which gives the edge; row 59 said the opposite angles are equal, which also proves a parallelogram; in all four II alone was sufficient, so II was replaced with data that leaves the answer open. Row 38 put 3 o'clock in the stem, so both statements were redundant and the time was moved into I. Row 62 gave a digit sum of 9 and a difference of 3, which fits both 63 and 36, and now says the number is a multiple of 13, which fixes 26. Option orders were rebalanced to a run of one. The wrong-choice sentence was rebuilt row by row in this pass: the earlier version used three rotating generic sentences, which was too thin, so every row now carries its own."
  },
  "verified": {
   "rows": 80,
@@ -35,9 +35,13 @@
   "coverage": "PASS"
  },
  "word_floor": {
-  "en_min": 138,
-  "en_median": 171,
-  "as_min": 106,
-  "as_median": 134
+  "en_min": 119,
+  "en_median": 143,
+  "as_min": 96,
+  "as_median": 117
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 80,
+  "generic_clauses_left": 0
  }
 }

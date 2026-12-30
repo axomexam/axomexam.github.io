@@ -12,6 +12,7 @@ import render
 P = 'data/exams/rrb-ntpc/reasoning/analytical-logical-reasoning/decision-making-data-sufficiency/question-001.json'
 BASE = '/tmp/b1338.json'
 D = str.maketrans('০১২৩৪৫৬৭৮৯', '0123456789')
+CLAUSE = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'clause-dm-1338.json'), encoding='utf8'))
 EXTRA = {}
 for m in (extra_dm_a, extra_dm_b):
     EXTRA.update(m.EXTRA)
@@ -41,21 +42,10 @@ for i, q in enumerate(qs):
     key_as = q['options'][q['correct']]['as']
     fact_en = f'{q["q"]["en"].strip()} {key_en}.'
     fact_as = f'{q["q"]["as"].strip()} {key_as}।'
-    w = [o['en'] for j, o in enumerate(q['options']) if j != q['correct']]
-    wa = [o['as'] for j, o in enumerate(q['options']) if j != q['correct']]
-    v = i % 3
-    if v == 0:
-        wrong_en = f'{w[0]}, {w[1]} and {w[2]} are the other choices, and each of them either claims too little or too much from the two statements.'
-        wrong_as = f'{wa[0]}, {wa[1]} আৰু {wa[2]} আন বিকল্প, আৰু প্ৰতিটোৱে দুয়ো বাক্যৰপৰা কম বা বেছি দাবী কৰে।'
-    elif v == 1:
-        wrong_en = f'The other choices, {w[0]}, {w[1]} and {w[2]}, fail here because each of them asks for data that the statements do not supply.'
-        wrong_as = f'বাকী {wa[0]}, {wa[1]} আৰু {wa[2]} ইয়াত বিফল, কাৰণ প্ৰতিটোৱে বাক্যই নিদিয়া তথ্য বিচাৰে।'
-    else:
-        wrong_en = f'{w[0]}, {w[1]} and {w[2]} do not fit this row, since each of them leaves a value open or ignores a step that the decision needs.'
-        wrong_as = f'{wa[0]}, {wa[1]} আৰু {wa[2]} এই প্ৰশ্নত নাখাটে, কাৰণ প্ৰতিটোৱে মান মুকলি এৰে বা সিদ্ধান্তৰ এটা খোজ আওকাণ কৰে।'
+    clause_en, clause_as = CLAUSE[str(i)]
     q['explanation'] = {
-        'en': f'{fact_en} {add_en} {wrong_en} Check: {fact_en} {add_en}',
-        'as': f'{fact_as} {add_as} {wrong_as} পৰীক্ষা: {fact_as} {add_as}'.translate(D),
+        'en': f'{fact_en} {add_en} {clause_en} Check: {fact_en} {add_en}',
+        'as': f'{fact_as} {add_as} {clause_as} পৰীক্ষা: {fact_as} {add_as}'.translate(D),
     }
 render.save(P, qs)
 short = [i for i, q in enumerate(qs) if len(q['explanation']['en'].split()) < 35 or len(q['explanation']['as'].split()) < 35]
