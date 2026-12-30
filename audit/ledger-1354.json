@@ -1,0 +1,47 @@
+{
+ "batch": 1354,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/verbal-reasoning/direction-distance/question-001.json"
+ ],
+ "rows": 90,
+ "rows_below_35_before": 86,
+ "rows_below_35_after": 0,
+ "method": "Every walk row replayed leg by leg, netting the east-west and north-south parts and taking the hypotenuse; every turn row turned step by step. Wrong numbers are named by the fallacy they commit (adding the legs, subtracting them, doubling the run), wrong directions by the quarter they would need.",
+ "key_check": "The replay reproduced all 90 keys. Thirteen rows printed their answer in the stem, because a leg carried the answer number (rows 34, 35, 54, 62, 63, 65, 68) or the walk had a single leg that was the distance (rows 76-81); the legs were changed so the net distance keeps the same key without printing it.",
+ "fixes": {
+  "stems": 13,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 344,
+  "detail": "Rows 34-81 legs rewritten in both languages and 344 Assamese option labels restored (they had been left as the English text). All 90 explanations rebuilt, 90 distinct wrong-choice clauses. Nothing removed."
+ },
+ "verified": {
+  "rows": 90,
+  "page_confirmed": 0,
+  "row_only": 90,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 90 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A22 B23 C23 D22, longest run 1",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 90 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 60,
+  "en_median": 122,
+  "as_min": 47,
+  "as_median": 101
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 90,
+  "generic_clauses_left": 0
+ }
+}

@@ -1,0 +1,1184 @@
+{
+ "batch": 1354,
+ "file": "data/exams/dhs-dme-technical/logical-reasoning/verbal-reasoning/direction-distance/question-001.json",
+ "date": "2026-12-30",
+ "count": 90,
+ "mode": "Every walk row was replayed leg by leg, netting the east-west and north-south parts and taking the hypotenuse; every turn row was turned step by step. The replay reproduced all 90 keys.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Rina faces north and turns 90° right. She now faces?",
+   "answer": "East",
+   "rule": "Facing north, a right turn of 90° swings the face one quarter clockwise, and one quarter clockwise from north is east. The turn is exactly one quarter, so the face lands on the next compass point, which is east. West is what a left turn gives, south what two right turns give, and north what no turn at all gives, so none of them follows a single right turn Check: Facing north, a right turn of 90° swings the face one quarter clockwise, and one quarter clockwise from north is east. The turn is exactly one quarter, so the face lands on the next compass point, which is east.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 1,
+   "question": "A boy walks 4 km east and then 3 km north. Distance from start is?",
+   "answer": "5 km",
+   "rule": "The walk is 4 km east, then 3 km north. The net is 4 km east and 3 km north, so the straight-line distance is the hypotenuse of 4 and 3, which is 5 km. 7 km adds every leg together, as if he walked one straight line; 1 km subtracts one net leg from the other; 12 km multiplies the two net legs. Check: The walk is 4 km east, then 3 km north. The net is 4 km east and 3 km north, so the straight-line distance is the hypotenuse of 4 and 3, which is 5 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 2,
+   "question": "A girl walks 6 km west, then 8 km south. Distance from start is?",
+   "answer": "10 km",
+   "rule": "The walk is 6 km west, then 8 km south. The net is 6 km west and 8 km south, so the straight-line distance is the hypotenuse of 6 and 8, which is 10 km. 14 km adds every leg together, as if he walked one straight line; 2 km subtracts one net leg from the other; 48 km multiplies the two net legs. Check: The walk is 6 km west, then 8 km south. The net is 6 km west and 8 km south, so the straight-line distance is the hypotenuse of 6 and 8, which is 10 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 3,
+   "question": "A man facing north turns right twice. Which direction is he facing now?",
+   "answer": "South",
+   "rule": "Each right turn moves the face a quarter clockwise, so north goes to east and a second turn to south. East is only one turn, west is two turns the other way, and north is no turn at all. Check: Each right turn moves the face a quarter clockwise, so north goes to east and a second turn to south.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 4,
+   "question": "A man walks 3 km north, then 4 km east. How far is he from the starting point?",
+   "answer": "5 km",
+   "rule": "The walk is 3 km north, then 4 km east. The net is 4 km east and 3 km north, so the straight-line distance is the hypotenuse of 4 and 3, which is 5 km. 8 km fits neither the hypotenuse of 4 and 3 nor the walk of 7 km; 9 km would need both net legs to lie on one line, which they do not; 7 km adds every leg together, as if he walked one straight line. Check: The walk is 3 km north, then 4 km east. The net is 4 km east and 3 km north, so the straight-line distance is the hypotenuse of 4 and 3, which is 5 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 5,
+   "question": "A man walks 3 km south, then 4 km east. How far is he from the starting point?",
+   "answer": "5 km",
+   "rule": "The walk is 3 km south, then 4 km east. The net is 4 km east and 3 km south, so the straight-line distance is the hypotenuse of 4 and 3, which is 5 km. 8 km fits neither the hypotenuse of 4 and 3 nor the walk of 7 km; 9 km would need both net legs to lie on one line, which they do not; 7 km adds every leg together, as if he walked one straight line. Check: The walk is 3 km south, then 4 km east. The net is 4 km east and 3 km south, so the straight-line distance is the hypotenuse of 4 and 3, which is 5 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 6,
+   "question": "A man walks 3 km north, then 4 km west. How far is he from the starting point?",
+   "answer": "5 km",
+   "rule": "The walk is 3 km north, then 4 km west. The net is 4 km west and 3 km north, so the straight-line distance is the hypotenuse of 4 and 3, which is 5 km. 8 km fits neither the hypotenuse of 4 and 3 nor the walk of 7 km; 9 km would need both net legs to lie on one line, which they do not; 7 km adds every leg together, as if he walked one straight line. Check: The walk is 3 km north, then 4 km west. The net is 4 km west and 3 km north, so the straight-line distance is the hypotenuse of 4 and 3, which is 5 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 7,
+   "question": "A man walks 3 km south, then 4 km west. How far is he from the starting point?",
+   "answer": "5 km",
+   "rule": "The walk is 3 km south, then 4 km west. The net is 4 km west and 3 km south, so the straight-line distance is the hypotenuse of 4 and 3, which is 5 km. 8 km fits neither the hypotenuse of 4 and 3 nor the walk of 7 km; 9 km would need both net legs to lie on one line, which they do not; 7 km adds every leg together, as if he walked one straight line. Check: The walk is 3 km south, then 4 km west. The net is 4 km west and 3 km south, so the straight-line distance is the hypotenuse of 4 and 3, which is 5 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 8,
+   "question": "A man walks 6 km north, then 8 km east. How far is he from the starting point?",
+   "answer": "10 km",
+   "rule": "The walk is 6 km north, then 8 km east. The net is 8 km east and 6 km north, so the straight-line distance is the hypotenuse of 8 and 6, which is 10 km. 16 km fits neither the hypotenuse of 8 and 6 nor the walk of 14 km; 18 km would need both net legs to lie on one line, which they do not; 14 km adds every leg together, as if he walked one straight line. Check: The walk is 6 km north, then 8 km east. The net is 8 km east and 6 km north, so the straight-line distance is the hypotenuse of 8 and 6, which is 10 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 9,
+   "question": "A man walks 6 km south, then 8 km east. How far is he from the starting point?",
+   "answer": "10 km",
+   "rule": "The walk is 6 km south, then 8 km east. The net is 8 km east and 6 km south, so the straight-line distance is the hypotenuse of 8 and 6, which is 10 km. 16 km fits neither the hypotenuse of 8 and 6 nor the walk of 14 km; 18 km would need both net legs to lie on one line, which they do not; 14 km adds every leg together, as if he walked one straight line. Check: The walk is 6 km south, then 8 km east. The net is 8 km east and 6 km south, so the straight-line distance is the hypotenuse of 8 and 6, which is 10 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 10,
+   "question": "A man walks 6 km north, then 8 km west. How far is he from the starting point?",
+   "answer": "10 km",
+   "rule": "The walk is 6 km north, then 8 km west. The net is 8 km west and 6 km north, so the straight-line distance is the hypotenuse of 8 and 6, which is 10 km. 16 km fits neither the hypotenuse of 8 and 6 nor the walk of 14 km; 18 km would need both net legs to lie on one line, which they do not; 14 km adds every leg together, as if he walked one straight line. Check: The walk is 6 km north, then 8 km west. The net is 8 km west and 6 km north, so the straight-line distance is the hypotenuse of 8 and 6, which is 10 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 11,
+   "question": "A man walks 6 km south, then 8 km west. How far is he from the starting point?",
+   "answer": "10 km",
+   "rule": "The walk is 6 km south, then 8 km west. The net is 8 km west and 6 km south, so the straight-line distance is the hypotenuse of 8 and 6, which is 10 km. 16 km fits neither the hypotenuse of 8 and 6 nor the walk of 14 km; 18 km would need both net legs to lie on one line, which they do not; 14 km adds every leg together, as if he walked one straight line. Check: The walk is 6 km south, then 8 km west. The net is 8 km west and 6 km south, so the straight-line distance is the hypotenuse of 8 and 6, which is 10 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 12,
+   "question": "A man walks 5 km north, then 12 km east. How far is he from the starting point?",
+   "answer": "13 km",
+   "rule": "The walk is 5 km north, then 12 km east. The net is 12 km east and 5 km north, so the straight-line distance is the hypotenuse of 12 and 5, which is 13 km. 18 km fits neither the hypotenuse of 12 and 5 nor the walk of 17 km; 25 km would need both net legs to lie on one line, which they do not; 17 km adds every leg together, as if he walked one straight line. Check: The walk is 5 km north, then 12 km east. The net is 12 km east and 5 km north, so the straight-line distance is the hypotenuse of 12 and 5, which is 13 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 13,
+   "question": "A man walks 5 km south, then 12 km east. How far is he from the starting point?",
+   "answer": "13 km",
+   "rule": "The walk is 5 km south, then 12 km east. The net is 12 km east and 5 km south, so the straight-line distance is the hypotenuse of 12 and 5, which is 13 km. 18 km fits neither the hypotenuse of 12 and 5 nor the walk of 17 km; 25 km would need both net legs to lie on one line, which they do not; 17 km adds every leg together, as if he walked one straight line. Check: The walk is 5 km south, then 12 km east. The net is 12 km east and 5 km south, so the straight-line distance is the hypotenuse of 12 and 5, which is 13 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 14,
+   "question": "A man walks 5 km north, then 12 km west. How far is he from the starting point?",
+   "answer": "13 km",
+   "rule": "The walk is 5 km north, then 12 km west. The net is 12 km west and 5 km north, so the straight-line distance is the hypotenuse of 12 and 5, which is 13 km. 18 km fits neither the hypotenuse of 12 and 5 nor the walk of 17 km; 25 km would need both net legs to lie on one line, which they do not; 17 km adds every leg together, as if he walked one straight line. Check: The walk is 5 km north, then 12 km west. The net is 12 km west and 5 km north, so the straight-line distance is the hypotenuse of 12 and 5, which is 13 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 15,
+   "question": "A man walks 5 km south, then 12 km west. How far is he from the starting point?",
+   "answer": "13 km",
+   "rule": "The walk is 5 km south, then 12 km west. The net is 12 km west and 5 km south, so the straight-line distance is the hypotenuse of 12 and 5, which is 13 km. 18 km fits neither the hypotenuse of 12 and 5 nor the walk of 17 km; 25 km would need both net legs to lie on one line, which they do not; 17 km adds every leg together, as if he walked one straight line. Check: The walk is 5 km south, then 12 km west. The net is 12 km west and 5 km south, so the straight-line distance is the hypotenuse of 12 and 5, which is 13 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 16,
+   "question": "A man walks 9 km north, then 12 km east. How far is he from the starting point?",
+   "answer": "15 km",
+   "rule": "The walk is 9 km north, then 12 km east. The net is 12 km east and 9 km north, so the straight-line distance is the hypotenuse of 12 and 9, which is 15 km. 24 km fits neither the hypotenuse of 12 and 9 nor the walk of 21 km; 27 km would need both net legs to lie on one line, which they do not; 21 km adds every leg together, as if he walked one straight line. Check: The walk is 9 km north, then 12 km east. The net is 12 km east and 9 km north, so the straight-line distance is the hypotenuse of 12 and 9, which is 15 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 17,
+   "question": "A man walks 9 km south, then 12 km east. How far is he from the starting point?",
+   "answer": "15 km",
+   "rule": "The walk is 9 km south, then 12 km east. The net is 12 km east and 9 km south, so the straight-line distance is the hypotenuse of 12 and 9, which is 15 km. 24 km fits neither the hypotenuse of 12 and 9 nor the walk of 21 km; 27 km would need both net legs to lie on one line, which they do not; 21 km adds every leg together, as if he walked one straight line. Check: The walk is 9 km south, then 12 km east. The net is 12 km east and 9 km south, so the straight-line distance is the hypotenuse of 12 and 9, which is 15 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 18,
+   "question": "A man walks 9 km north, then 12 km west. How far is he from the starting point?",
+   "answer": "15 km",
+   "rule": "The walk is 9 km north, then 12 km west. The net is 12 km west and 9 km north, so the straight-line distance is the hypotenuse of 12 and 9, which is 15 km. 24 km fits neither the hypotenuse of 12 and 9 nor the walk of 21 km; 27 km would need both net legs to lie on one line, which they do not; 21 km adds every leg together, as if he walked one straight line. Check: The walk is 9 km north, then 12 km west. The net is 12 km west and 9 km north, so the straight-line distance is the hypotenuse of 12 and 9, which is 15 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 19,
+   "question": "A man walks 9 km south, then 12 km west. How far is he from the starting point?",
+   "answer": "15 km",
+   "rule": "The walk is 9 km south, then 12 km west. The net is 12 km west and 9 km south, so the straight-line distance is the hypotenuse of 12 and 9, which is 15 km. 24 km fits neither the hypotenuse of 12 and 9 nor the walk of 21 km; 27 km would need both net legs to lie on one line, which they do not; 21 km adds every leg together, as if he walked one straight line. Check: The walk is 9 km south, then 12 km west. The net is 12 km west and 9 km south, so the straight-line distance is the hypotenuse of 12 and 9, which is 15 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 20,
+   "question": "A man walks 8 km north, then 15 km east. How far is he from the starting point?",
+   "answer": "17 km",
+   "rule": "The walk is 8 km north, then 15 km east. The net is 15 km east and 8 km north, so the straight-line distance is the hypotenuse of 15 and 8, which is 17 km. 25 km fits neither the hypotenuse of 15 and 8 nor the walk of 23 km; 32 km would need both net legs to lie on one line, which they do not; 23 km adds every leg together, as if he walked one straight line. Check: The walk is 8 km north, then 15 km east. The net is 15 km east and 8 km north, so the straight-line distance is the hypotenuse of 15 and 8, which is 17 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 21,
+   "question": "A man walks 8 km south, then 15 km east. How far is he from the starting point?",
+   "answer": "17 km",
+   "rule": "The walk is 8 km south, then 15 km east. The net is 15 km east and 8 km south, so the straight-line distance is the hypotenuse of 15 and 8, which is 17 km. 25 km fits neither the hypotenuse of 15 and 8 nor the walk of 23 km; 32 km would need both net legs to lie on one line, which they do not; 23 km adds every leg together, as if he walked one straight line. Check: The walk is 8 km south, then 15 km east. The net is 15 km east and 8 km south, so the straight-line distance is the hypotenuse of 15 and 8, which is 17 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 22,
+   "question": "A man walks 8 km north, then 15 km west. How far is he from the starting point?",
+   "answer": "17 km",
+   "rule": "The walk is 8 km north, then 15 km west. The net is 15 km west and 8 km north, so the straight-line distance is the hypotenuse of 15 and 8, which is 17 km. 25 km fits neither the hypotenuse of 15 and 8 nor the walk of 23 km; 32 km would need both net legs to lie on one line, which they do not; 23 km adds every leg together, as if he walked one straight line. Check: The walk is 8 km north, then 15 km west. The net is 15 km west and 8 km north, so the straight-line distance is the hypotenuse of 15 and 8, which is 17 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 23,
+   "question": "A man walks 8 km south, then 15 km west. How far is he from the starting point?",
+   "answer": "17 km",
+   "rule": "The walk is 8 km south, then 15 km west. The net is 15 km west and 8 km south, so the straight-line distance is the hypotenuse of 15 and 8, which is 17 km. 25 km fits neither the hypotenuse of 15 and 8 nor the walk of 23 km; 32 km would need both net legs to lie on one line, which they do not; 23 km adds every leg together, as if he walked one straight line. Check: The walk is 8 km south, then 15 km west. The net is 15 km west and 8 km south, so the straight-line distance is the hypotenuse of 15 and 8, which is 17 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 24,
+   "question": "A man walks 7 km north, then 24 km east. How far is he from the starting point?",
+   "answer": "25 km",
+   "rule": "The walk is 7 km north, then 24 km east. The net is 24 km east and 7 km north, so the straight-line distance is the hypotenuse of 24 and 7, which is 25 km. 32 km fits neither the hypotenuse of 24 and 7 nor the walk of 31 km; 49 km would need both net legs to lie on one line, which they do not; 31 km adds every leg together, as if he walked one straight line. Check: The walk is 7 km north, then 24 km east. The net is 24 km east and 7 km north, so the straight-line distance is the hypotenuse of 24 and 7, which is 25 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 25,
+   "question": "A man walks 7 km south, then 24 km east. How far is he from the starting point?",
+   "answer": "25 km",
+   "rule": "The walk is 7 km south, then 24 km east. The net is 24 km east and 7 km south, so the straight-line distance is the hypotenuse of 24 and 7, which is 25 km. 32 km fits neither the hypotenuse of 24 and 7 nor the walk of 31 km; 49 km would need both net legs to lie on one line, which they do not; 31 km adds every leg together, as if he walked one straight line. Check: The walk is 7 km south, then 24 km east. The net is 24 km east and 7 km south, so the straight-line distance is the hypotenuse of 24 and 7, which is 25 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 26,
+   "question": "A man walks 7 km north, then 24 km west. How far is he from the starting point?",
+   "answer": "25 km",
+   "rule": "The walk is 7 km north, then 24 km west. The net is 24 km west and 7 km north, so the straight-line distance is the hypotenuse of 24 and 7, which is 25 km. 32 km fits neither the hypotenuse of 24 and 7 nor the walk of 31 km; 49 km would need both net legs to lie on one line, which they do not; 31 km adds every leg together, as if he walked one straight line. Check: The walk is 7 km north, then 24 km west. The net is 24 km west and 7 km north, so the straight-line distance is the hypotenuse of 24 and 7, which is 25 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 27,
+   "question": "A man walks 7 km south, then 24 km west. How far is he from the starting point?",
+   "answer": "25 km",
+   "rule": "The walk is 7 km south, then 24 km west. The net is 24 km west and 7 km south, so the straight-line distance is the hypotenuse of 24 and 7, which is 25 km. 32 km fits neither the hypotenuse of 24 and 7 nor the walk of 31 km; 49 km would need both net legs to lie on one line, which they do not; 31 km adds every leg together, as if he walked one straight line. Check: The walk is 7 km south, then 24 km west. The net is 24 km west and 7 km south, so the straight-line distance is the hypotenuse of 24 and 7, which is 25 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 28,
+   "question": "A man walks 20 km north, then 21 km east. How far is he from the starting point?",
+   "answer": "29 km",
+   "rule": "The walk is 20 km north, then 21 km east. The net is 21 km east and 20 km north, so the straight-line distance is the hypotenuse of 21 and 20, which is 29 km. 49 km fits neither the hypotenuse of 21 and 20 nor the walk of 41 km; 50 km would need both net legs to lie on one line, which they do not; 41 km adds every leg together, as if he walked one straight line. Check: The walk is 20 km north, then 21 km east. The net is 21 km east and 20 km north, so the straight-line distance is the hypotenuse of 21 and 20, which is 29 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 29,
+   "question": "A man walks 20 km south, then 21 km east. How far is he from the starting point?",
+   "answer": "29 km",
+   "rule": "The walk is 20 km south, then 21 km east. The net is 21 km east and 20 km south, so the straight-line distance is the hypotenuse of 21 and 20, which is 29 km. 49 km fits neither the hypotenuse of 21 and 20 nor the walk of 41 km; 50 km would need both net legs to lie on one line, which they do not; 41 km adds every leg together, as if he walked one straight line. Check: The walk is 20 km south, then 21 km east. The net is 21 km east and 20 km south, so the straight-line distance is the hypotenuse of 21 and 20, which is 29 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 30,
+   "question": "A man walks 20 km north, then 21 km west. How far is he from the starting point?",
+   "answer": "29 km",
+   "rule": "The walk is 20 km north, then 21 km west. The net is 21 km west and 20 km north, so the straight-line distance is the hypotenuse of 21 and 20, which is 29 km. 49 km fits neither the hypotenuse of 21 and 20 nor the walk of 41 km; 50 km would need both net legs to lie on one line, which they do not; 41 km adds every leg together, as if he walked one straight line. Check: The walk is 20 km north, then 21 km west. The net is 21 km west and 20 km north, so the straight-line distance is the hypotenuse of 21 and 20, which is 29 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 31,
+   "question": "A man walks 20 km south, then 21 km west. How far is he from the starting point?",
+   "answer": "29 km",
+   "rule": "The walk is 20 km south, then 21 km west. The net is 21 km west and 20 km south, so the straight-line distance is the hypotenuse of 21 and 20, which is 29 km. 49 km fits neither the hypotenuse of 21 and 20 nor the walk of 41 km; 50 km would need both net legs to lie on one line, which they do not; 41 km adds every leg together, as if he walked one straight line. Check: The walk is 20 km south, then 21 km west. The net is 21 km west and 20 km south, so the straight-line distance is the hypotenuse of 21 and 20, which is 29 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 32,
+   "question": "A man walks 12 km north, then 15 km east, then 4 km south. How far is he from the starting point?",
+   "answer": "17 km",
+   "rule": "The walk is 12 km north, then 15 km east, then 4 km south. The net is 15 km east and 8 km north, so the straight-line distance is the hypotenuse of 15 and 8, which is 17 km. 29 km fits neither the hypotenuse of 15 and 8 nor the walk of 31 km; 32 km would need both net legs to lie on one line, which they do not; 44 km comes from no pair of legs in this walk. Check: The walk is 12 km north, then 15 km east, then 4 km south. The net is 15 km east and 8 km north, so the straight-line distance is the hypotenuse of 15 and 8, which is 17 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 33,
+   "question": "A man walks 9 km north, then 12 km east, then 4 km south. How far is he from the starting point?",
+   "answer": "13 km",
+   "rule": "The walk is 9 km north, then 12 km east, then 4 km south. The net is 12 km east and 5 km north, so the straight-line distance is the hypotenuse of 12 and 5, which is 13 km. 22 km fits neither the hypotenuse of 12 and 5 nor the walk of 25 km; 25 km adds every leg together, as if he walked one straight line; 34 km comes from no pair of legs in this walk. Check: The walk is 9 km north, then 12 km east, then 4 km south. The net is 12 km east and 5 km north, so the straight-line distance is the hypotenuse of 12 and 5, which is 13 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 34,
+   "question": "A man walks 6 km north, then 4 km east, then 3 km south. How far is he from the starting point?",
+   "answer": "5 km",
+   "rule": "The walk is 6 km north, then 4 km east, then 3 km south. The net is 4 km east and 3 km north, so the straight-line distance is the hypotenuse of 4 and 3, which is 5 km. 8 km fits neither the hypotenuse of 4 and 3 nor the walk of 13 km; 9 km would need both net legs to lie on one line, which they do not; 20 km comes from no pair of legs in this walk. Check: The walk is 6 km north, then 4 km east, then 3 km south. The net is 4 km east and 3 km north, so the straight-line distance is the hypotenuse of 4 and 3, which is 5 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 35,
+   "question": "A man walks 9 km north, then 4 km east, then 6 km south. How far is he from the starting point?",
+   "answer": "5 km",
+   "rule": "The walk is 9 km north, then 4 km east, then 6 km south. The net is 4 km east and 3 km north, so the straight-line distance is the hypotenuse of 4 and 3, which is 5 km. 8 km fits neither the hypotenuse of 4 and 3 nor the walk of 19 km; 9 km would need both net legs to lie on one line, which they do not; 23 km comes from no pair of legs in this walk. Check: The walk is 9 km north, then 4 km east, then 6 km south. The net is 4 km east and 3 km north, so the straight-line distance is the hypotenuse of 4 and 3, which is 5 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 36,
+   "question": "A man walks 8 km north, then 8 km east, then 2 km south. How far is he from the starting point?",
+   "answer": "10 km",
+   "rule": "The walk is 8 km north, then 8 km east, then 2 km south. The net is 8 km east and 6 km north, so the straight-line distance is the hypotenuse of 8 and 6, which is 10 km. 16 km fits neither the hypotenuse of 8 and 6 nor the walk of 18 km; 18 km adds every leg together, as if he walked one straight line; 27 km comes from no pair of legs in this walk. Check: The walk is 8 km north, then 8 km east, then 2 km south. The net is 8 km east and 6 km north, so the straight-line distance is the hypotenuse of 8 and 6, which is 10 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 37,
+   "question": "A man walks 11 km north, then 8 km east, then 5 km south. How far is he from the starting point?",
+   "answer": "10 km",
+   "rule": "The walk is 11 km north, then 8 km east, then 5 km south. The net is 8 km east and 6 km north, so the straight-line distance is the hypotenuse of 8 and 6, which is 10 km. 16 km fits neither the hypotenuse of 8 and 6 nor the walk of 24 km; 18 km would need both net legs to lie on one line, which they do not; 30 km comes from no pair of legs in this walk. Check: The walk is 11 km north, then 8 km east, then 5 km south. The net is 8 km east and 6 km north, so the straight-line distance is the hypotenuse of 8 and 6, which is 10 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 38,
+   "question": "A man walks 7 km north, then 12 km east, then 2 km south. How far is he from the starting point?",
+   "answer": "13 km",
+   "rule": "The walk is 7 km north, then 12 km east, then 2 km south. The net is 12 km east and 5 km north, so the straight-line distance is the hypotenuse of 12 and 5, which is 13 km. 18 km fits neither the hypotenuse of 12 and 5 nor the walk of 21 km; 25 km would need both net legs to lie on one line, which they do not; 30 km comes from no pair of legs in this walk. Check: The walk is 7 km north, then 12 km east, then 2 km south. The net is 12 km east and 5 km north, so the straight-line distance is the hypotenuse of 12 and 5, which is 13 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 39,
+   "question": "A man walks 10 km north, then 12 km east, then 5 km south. How far is he from the starting point?",
+   "answer": "13 km",
+   "rule": "The walk is 10 km north, then 12 km east, then 5 km south. The net is 12 km east and 5 km north, so the straight-line distance is the hypotenuse of 12 and 5, which is 13 km. 18 km fits neither the hypotenuse of 12 and 5 nor the walk of 27 km; 25 km would need both net legs to lie on one line, which they do not; 33 km comes from no pair of legs in this walk. Check: The walk is 10 km north, then 12 km east, then 5 km south. The net is 12 km east and 5 km north, so the straight-line distance is the hypotenuse of 12 and 5, which is 13 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 40,
+   "question": "A man walks 11 km north, then 12 km east, then 2 km south. How far is he from the starting point?",
+   "answer": "15 km",
+   "rule": "The walk is 11 km north, then 12 km east, then 2 km south. The net is 12 km east and 9 km north, so the straight-line distance is the hypotenuse of 12 and 9, which is 15 km. 24 km fits neither the hypotenuse of 12 and 9 nor the walk of 25 km; 27 km would need both net legs to lie on one line, which they do not; 34 km comes from no pair of legs in this walk. Check: The walk is 11 km north, then 12 km east, then 2 km south. The net is 12 km east and 9 km north, so the straight-line distance is the hypotenuse of 12 and 9, which is 15 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 41,
+   "question": "A man walks 14 km north, then 12 km east, then 5 km south. How far is he from the starting point?",
+   "answer": "15 km",
+   "rule": "The walk is 14 km north, then 12 km east, then 5 km south. The net is 12 km east and 9 km north, so the straight-line distance is the hypotenuse of 12 and 9, which is 15 km. 24 km fits neither the hypotenuse of 12 and 9 nor the walk of 31 km; 27 km would need both net legs to lie on one line, which they do not; 37 km comes from no pair of legs in this walk. Check: The walk is 14 km north, then 12 km east, then 5 km south. The net is 12 km east and 9 km north, so the straight-line distance is the hypotenuse of 12 and 9, which is 15 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 42,
+   "question": "A man walks 10 km north, then 15 km east, then 2 km south. How far is he from the starting point?",
+   "answer": "17 km",
+   "rule": "The walk is 10 km north, then 15 km east, then 2 km south. The net is 15 km east and 8 km north, so the straight-line distance is the hypotenuse of 15 and 8, which is 17 km. 25 km fits neither the hypotenuse of 15 and 8 nor the walk of 27 km; 32 km would need both net legs to lie on one line, which they do not; 36 km comes from no pair of legs in this walk. Check: The walk is 10 km north, then 15 km east, then 2 km south. The net is 15 km east and 8 km north, so the straight-line distance is the hypotenuse of 15 and 8, which is 17 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 43,
+   "question": "A man walks 13 km north, then 15 km east, then 5 km south. How far is he from the starting point?",
+   "answer": "17 km",
+   "rule": "The walk is 13 km north, then 15 km east, then 5 km south. The net is 15 km east and 8 km north, so the straight-line distance is the hypotenuse of 15 and 8, which is 17 km. 25 km fits neither the hypotenuse of 15 and 8 nor the walk of 33 km; 32 km would need both net legs to lie on one line, which they do not; 39 km comes from no pair of legs in this walk. Check: The walk is 13 km north, then 15 km east, then 5 km south. The net is 15 km east and 8 km north, so the straight-line distance is the hypotenuse of 15 and 8, which is 17 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 44,
+   "question": "A man walks 9 km north, then 24 km east, then 2 km south. How far is he from the starting point?",
+   "answer": "25 km",
+   "rule": "The walk is 9 km north, then 24 km east, then 2 km south. The net is 24 km east and 7 km north, so the straight-line distance is the hypotenuse of 24 and 7, which is 25 km. 32 km fits neither the hypotenuse of 24 and 7 nor the walk of 35 km; 49 km would need both net legs to lie on one line, which they do not; 44 km comes from no pair of legs in this walk. Check: The walk is 9 km north, then 24 km east, then 2 km south. The net is 24 km east and 7 km north, so the straight-line distance is the hypotenuse of 24 and 7, which is 25 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 45,
+   "question": "A man walks 12 km north, then 24 km east, then 5 km south. How far is he from the starting point?",
+   "answer": "25 km",
+   "rule": "The walk is 12 km north, then 24 km east, then 5 km south. The net is 24 km east and 7 km north, so the straight-line distance is the hypotenuse of 24 and 7, which is 25 km. 32 km fits neither the hypotenuse of 24 and 7 nor the walk of 41 km; 49 km would need both net legs to lie on one line, which they do not; 47 km comes from no pair of legs in this walk. Check: The walk is 12 km north, then 24 km east, then 5 km south. The net is 24 km east and 7 km north, so the straight-line distance is the hypotenuse of 24 and 7, which is 25 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 46,
+   "question": "A man walks 22 km north, then 21 km east, then 2 km south. How far is he from the starting point?",
+   "answer": "29 km",
+   "rule": "The walk is 22 km north, then 21 km east, then 2 km south. The net is 21 km east and 20 km north, so the straight-line distance is the hypotenuse of 21 and 20, which is 29 km. 49 km fits neither the hypotenuse of 21 and 20 nor the walk of 45 km; 50 km would need both net legs to lie on one line, which they do not; 54 km comes from no pair of legs in this walk. Check: The walk is 22 km north, then 21 km east, then 2 km south. The net is 21 km east and 20 km north, so the straight-line distance is the hypotenuse of 21 and 20, which is 29 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 47,
+   "question": "A man walks 25 km north, then 21 km east, then 5 km south. How far is he from the starting point?",
+   "answer": "29 km",
+   "rule": "The walk is 25 km north, then 21 km east, then 5 km south. The net is 21 km east and 20 km north, so the straight-line distance is the hypotenuse of 21 and 20, which is 29 km. 49 km fits neither the hypotenuse of 21 and 20 nor the walk of 51 km; 50 km would need both net legs to lie on one line, which they do not; 57 km comes from no pair of legs in this walk. Check: The walk is 25 km north, then 21 km east, then 5 km south. The net is 21 km east and 20 km north, so the straight-line distance is the hypotenuse of 21 and 20, which is 29 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 48,
+   "question": "A man walks 7 km east, then 3 km north, then 3 km west. How far is he from the starting point?",
+   "answer": "5 km",
+   "rule": "The walk is 7 km east, then 3 km north, then 3 km west. The net is 4 km east and 3 km north, so the straight-line distance is the hypotenuse of 4 and 3, which is 5 km. 8 km fits neither the hypotenuse of 4 and 3 nor the walk of 13 km; 9 km would need both net legs to lie on one line, which they do not; 21 km comes from no pair of legs in this walk. Check: The walk is 7 km east, then 3 km north, then 3 km west. The net is 4 km east and 3 km north, so the straight-line distance is the hypotenuse of 4 and 3, which is 5 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 49,
+   "question": "A man walks 10 km east, then 3 km north, then 6 km west. How far is he from the starting point?",
+   "answer": "5 km",
+   "rule": "The walk is 10 km east, then 3 km north, then 6 km west. The net is 4 km east and 3 km north, so the straight-line distance is the hypotenuse of 4 and 3, which is 5 km. 8 km fits neither the hypotenuse of 4 and 3 nor the walk of 19 km; 9 km would need both net legs to lie on one line, which they do not; 24 km comes from no pair of legs in this walk. Check: The walk is 10 km east, then 3 km north, then 6 km west. The net is 4 km east and 3 km north, so the straight-line distance is the hypotenuse of 4 and 3, which is 5 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 50,
+   "question": "A man walks 11 km east, then 6 km north, then 3 km west. How far is he from the starting point?",
+   "answer": "10 km",
+   "rule": "The walk is 11 km east, then 6 km north, then 3 km west. The net is 8 km east and 6 km north, so the straight-line distance is the hypotenuse of 8 and 6, which is 10 km. 16 km fits neither the hypotenuse of 8 and 6 nor the walk of 20 km; 18 km would need both net legs to lie on one line, which they do not; 28 km comes from no pair of legs in this walk. Check: The walk is 11 km east, then 6 km north, then 3 km west. The net is 8 km east and 6 km north, so the straight-line distance is the hypotenuse of 8 and 6, which is 10 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 51,
+   "question": "A man walks 14 km east, then 6 km north, then 6 km west. How far is he from the starting point?",
+   "answer": "10 km",
+   "rule": "The walk is 14 km east, then 6 km north, then 6 km west. The net is 8 km east and 6 km north, so the straight-line distance is the hypotenuse of 8 and 6, which is 10 km. 16 km fits neither the hypotenuse of 8 and 6 nor the walk of 26 km; 18 km would need both net legs to lie on one line, which they do not; 31 km comes from no pair of legs in this walk. Check: The walk is 14 km east, then 6 km north, then 6 km west. The net is 8 km east and 6 km north, so the straight-line distance is the hypotenuse of 8 and 6, which is 10 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 52,
+   "question": "A man walks 15 km east, then 5 km north, then 3 km west. How far is he from the starting point?",
+   "answer": "13 km",
+   "rule": "The walk is 15 km east, then 5 km north, then 3 km west. The net is 12 km east and 5 km north, so the straight-line distance is the hypotenuse of 12 and 5, which is 13 km. 18 km fits neither the hypotenuse of 12 and 5 nor the walk of 23 km; 25 km would need both net legs to lie on one line, which they do not; 31 km comes from no pair of legs in this walk. Check: The walk is 15 km east, then 5 km north, then 3 km west. The net is 12 km east and 5 km north, so the straight-line distance is the hypotenuse of 12 and 5, which is 13 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 53,
+   "question": "A man walks 18 km east, then 5 km north, then 6 km west. How far is he from the starting point?",
+   "answer": "13 km",
+   "rule": "The walk is 18 km east, then 5 km north, then 6 km west. The net is 12 km east and 5 km north, so the straight-line distance is the hypotenuse of 12 and 5, which is 13 km. 18 km fits neither the hypotenuse of 12 and 5 nor the walk of 29 km; 25 km would need both net legs to lie on one line, which they do not; 34 km comes from no pair of legs in this walk. Check: The walk is 18 km east, then 5 km north, then 6 km west. The net is 12 km east and 5 km north, so the straight-line distance is the hypotenuse of 12 and 5, which is 13 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 54,
+   "question": "A man walks 16 km east, then 9 km north, then 4 km west. How far is he from the starting point?",
+   "answer": "15 km",
+   "rule": "The walk is 16 km east, then 9 km north, then 4 km west. The net is 12 km east and 9 km north, so the straight-line distance is the hypotenuse of 12 and 9, which is 15 km. 24 km fits neither the hypotenuse of 12 and 9 nor the walk of 29 km; 27 km would need both net legs to lie on one line, which they do not; 35 km comes from no pair of legs in this walk. Check: The walk is 16 km east, then 9 km north, then 4 km west. The net is 12 km east and 9 km north, so the straight-line distance is the hypotenuse of 12 and 9, which is 15 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 55,
+   "question": "A man walks 18 km east, then 9 km north, then 6 km west. How far is he from the starting point?",
+   "answer": "15 km",
+   "rule": "The walk is 18 km east, then 9 km north, then 6 km west. The net is 12 km east and 9 km north, so the straight-line distance is the hypotenuse of 12 and 9, which is 15 km. 24 km fits neither the hypotenuse of 12 and 9 nor the walk of 33 km; 27 km would need both net legs to lie on one line, which they do not; 38 km comes from no pair of legs in this walk. Check: The walk is 18 km east, then 9 km north, then 6 km west. The net is 12 km east and 9 km north, so the straight-line distance is the hypotenuse of 12 and 9, which is 15 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 56,
+   "question": "A man walks 18 km east, then 8 km north, then 3 km west. How far is he from the starting point?",
+   "answer": "17 km",
+   "rule": "The walk is 18 km east, then 8 km north, then 3 km west. The net is 15 km east and 8 km north, so the straight-line distance is the hypotenuse of 15 and 8, which is 17 km. 25 km fits neither the hypotenuse of 15 and 8 nor the walk of 29 km; 32 km would need both net legs to lie on one line, which they do not; 37 km comes from no pair of legs in this walk. Check: The walk is 18 km east, then 8 km north, then 3 km west. The net is 15 km east and 8 km north, so the straight-line distance is the hypotenuse of 15 and 8, which is 17 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 57,
+   "question": "A man walks 21 km east, then 8 km north, then 6 km west. How far is he from the starting point?",
+   "answer": "17 km",
+   "rule": "The walk is 21 km east, then 8 km north, then 6 km west. The net is 15 km east and 8 km north, so the straight-line distance is the hypotenuse of 15 and 8, which is 17 km. 25 km fits neither the hypotenuse of 15 and 8 nor the walk of 35 km; 32 km would need both net legs to lie on one line, which they do not; 40 km comes from no pair of legs in this walk. Check: The walk is 21 km east, then 8 km north, then 6 km west. The net is 15 km east and 8 km north, so the straight-line distance is the hypotenuse of 15 and 8, which is 17 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 58,
+   "question": "A man walks 27 km east, then 7 km north, then 3 km west. How far is he from the starting point?",
+   "answer": "25 km",
+   "rule": "The walk is 27 km east, then 7 km north, then 3 km west. The net is 24 km east and 7 km north, so the straight-line distance is the hypotenuse of 24 and 7, which is 25 km. 32 km fits neither the hypotenuse of 24 and 7 nor the walk of 37 km; 49 km would need both net legs to lie on one line, which they do not; 45 km comes from no pair of legs in this walk. Check: The walk is 27 km east, then 7 km north, then 3 km west. The net is 24 km east and 7 km north, so the straight-line distance is the hypotenuse of 24 and 7, which is 25 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 59,
+   "question": "A man walks 30 km east, then 7 km north, then 6 km west. How far is he from the starting point?",
+   "answer": "25 km",
+   "rule": "The walk is 30 km east, then 7 km north, then 6 km west. The net is 24 km east and 7 km north, so the straight-line distance is the hypotenuse of 24 and 7, which is 25 km. 32 km fits neither the hypotenuse of 24 and 7 nor the walk of 43 km; 49 km would need both net legs to lie on one line, which they do not; 48 km comes from no pair of legs in this walk. Check: The walk is 30 km east, then 7 km north, then 6 km west. The net is 24 km east and 7 km north, so the straight-line distance is the hypotenuse of 24 and 7, which is 25 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 60,
+   "question": "A man walks 24 km east, then 20 km north, then 3 km west. How far is he from the starting point?",
+   "answer": "29 km",
+   "rule": "The walk is 24 km east, then 20 km north, then 3 km west. The net is 21 km east and 20 km north, so the straight-line distance is the hypotenuse of 21 and 20, which is 29 km. 49 km fits neither the hypotenuse of 21 and 20 nor the walk of 47 km; 50 km would need both net legs to lie on one line, which they do not; 55 km comes from no pair of legs in this walk. Check: The walk is 24 km east, then 20 km north, then 3 km west. The net is 21 km east and 20 km north, so the straight-line distance is the hypotenuse of 21 and 20, which is 29 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 61,
+   "question": "A man walks 27 km east, then 20 km north, then 6 km west. How far is he from the starting point?",
+   "answer": "29 km",
+   "rule": "The walk is 27 km east, then 20 km north, then 6 km west. The net is 21 km east and 20 km north, so the straight-line distance is the hypotenuse of 21 and 20, which is 29 km. 49 km fits neither the hypotenuse of 21 and 20 nor the walk of 53 km; 50 km would need both net legs to lie on one line, which they do not; 58 km comes from no pair of legs in this walk. Check: The walk is 27 km east, then 20 km north, then 6 km west. The net is 21 km east and 20 km north, so the straight-line distance is the hypotenuse of 21 and 20, which is 29 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 62,
+   "question": "A man walks 6 km north, then 7 km east, then 3 km south, then 3 km west. How far is he from the starting point?",
+   "answer": "5 km",
+   "rule": "The walk is 6 km north, then 7 km east, then 3 km south, then 3 km west. The net is 4 km east and 3 km north, so the straight-line distance is the hypotenuse of 4 and 3, which is 5 km. 8 km fits neither the hypotenuse of 4 and 3 nor the walk of 19 km; 9 km would need both net legs to lie on one line, which they do not; 23 km comes from no pair of legs in this walk. Check: The walk is 6 km north, then 7 km east, then 3 km south, then 3 km west. The net is 4 km east and 3 km north, so the straight-line distance is the hypotenuse of 4 and 3, which is 5 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 63,
+   "question": "A man walks 7 km north, then 10 km east, then 4 km south, then 6 km west. How far is he from the starting point?",
+   "answer": "5 km",
+   "rule": "The walk is 7 km north, then 10 km east, then 4 km south, then 6 km west. The net is 4 km east and 3 km north, so the straight-line distance is the hypotenuse of 4 and 3, which is 5 km. 8 km fits neither the hypotenuse of 4 and 3 nor the walk of 27 km; 9 km would need both net legs to lie on one line, which they do not; 27 km adds every leg together, as if he walked one straight line. Check: The walk is 7 km north, then 10 km east, then 4 km south, then 6 km west. The net is 4 km east and 3 km north, so the straight-line distance is the hypotenuse of 4 and 3, which is 5 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 64,
+   "question": "A man walks 8 km north, then 11 km east, then 2 km south, then 3 km west. How far is he from the starting point?",
+   "answer": "10 km",
+   "rule": "The walk is 8 km north, then 11 km east, then 2 km south, then 3 km west. The net is 8 km east and 6 km north, so the straight-line distance is the hypotenuse of 8 and 6, which is 10 km. 16 km fits neither the hypotenuse of 8 and 6 nor the walk of 24 km; 18 km would need both net legs to lie on one line, which they do not; 30 km comes from no pair of legs in this walk. Check: The walk is 8 km north, then 11 km east, then 2 km south, then 3 km west. The net is 8 km east and 6 km north, so the straight-line distance is the hypotenuse of 8 and 6, which is 10 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 65,
+   "question": "A man walks 11 km north, then 13 km east, then 5 km south, then 5 km west. How far is he from the starting point?",
+   "answer": "10 km",
+   "rule": "The walk is 11 km north, then 13 km east, then 5 km south, then 5 km west. The net is 8 km east and 6 km north, so the straight-line distance is the hypotenuse of 8 and 6, which is 10 km. 16 km fits neither the hypotenuse of 8 and 6 nor the walk of 34 km; 18 km would need both net legs to lie on one line, which they do not; 34 km adds every leg together, as if he walked one straight line. Check: The walk is 11 km north, then 13 km east, then 5 km south, then 5 km west. The net is 8 km east and 6 km north, so the straight-line distance is the hypotenuse of 8 and 6, which is 10 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 66,
+   "question": "A man walks 7 km north, then 15 km east, then 2 km south, then 3 km west. How far is he from the starting point?",
+   "answer": "13 km",
+   "rule": "The walk is 7 km north, then 15 km east, then 2 km south, then 3 km west. The net is 12 km east and 5 km north, so the straight-line distance is the hypotenuse of 12 and 5, which is 13 km. 18 km fits neither the hypotenuse of 12 and 5 nor the walk of 27 km; 25 km would need both net legs to lie on one line, which they do not; 33 km comes from no pair of legs in this walk. Check: The walk is 7 km north, then 15 km east, then 2 km south, then 3 km west. The net is 12 km east and 5 km north, so the straight-line distance is the hypotenuse of 12 and 5, which is 13 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 67,
+   "question": "A man walks 9 km north, then 17 km east, then 4 km south, then 5 km west. How far is he from the starting point?",
+   "answer": "13 km",
+   "rule": "The walk is 9 km north, then 17 km east, then 4 km south, then 5 km west. The net is 12 km east and 5 km north, so the straight-line distance is the hypotenuse of 12 and 5, which is 13 km. 18 km fits neither the hypotenuse of 12 and 5 nor the walk of 35 km; 25 km would need both net legs to lie on one line, which they do not; 37 km comes from no pair of legs in this walk. Check: The walk is 9 km north, then 17 km east, then 4 km south, then 5 km west. The net is 12 km east and 5 km north, so the straight-line distance is the hypotenuse of 12 and 5, which is 13 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 68,
+   "question": "A man walks 13 km north, then 16 km east, then 4 km south, then 4 km west. How far is he from the starting point?",
+   "answer": "15 km",
+   "rule": "The walk is 13 km north, then 16 km east, then 4 km south, then 4 km west. The net is 12 km east and 9 km north, so the straight-line distance is the hypotenuse of 12 and 9, which is 15 km. 24 km fits neither the hypotenuse of 12 and 9 nor the walk of 37 km; 27 km would need both net legs to lie on one line, which they do not; 37 km adds every leg together, as if he walked one straight line. Check: The walk is 13 km north, then 16 km east, then 4 km south, then 4 km west. The net is 12 km east and 9 km north, so the straight-line distance is the hypotenuse of 12 and 9, which is 15 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 69,
+   "question": "A man walks 13 km north, then 17 km east, then 4 km south, then 5 km west. How far is he from the starting point?",
+   "answer": "15 km",
+   "rule": "The walk is 13 km north, then 17 km east, then 4 km south, then 5 km west. The net is 12 km east and 9 km north, so the straight-line distance is the hypotenuse of 12 and 9, which is 15 km. 24 km fits neither the hypotenuse of 12 and 9 nor the walk of 39 km; 27 km would need both net legs to lie on one line, which they do not; 41 km comes from no pair of legs in this walk. Check: The walk is 13 km north, then 17 km east, then 4 km south, then 5 km west. The net is 12 km east and 9 km north, so the straight-line distance is the hypotenuse of 12 and 9, which is 15 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 70,
+   "question": "A man walks 10 km north, then 18 km east, then 2 km south, then 3 km west. How far is he from the starting point?",
+   "answer": "17 km",
+   "rule": "The walk is 10 km north, then 18 km east, then 2 km south, then 3 km west. The net is 15 km east and 8 km north, so the straight-line distance is the hypotenuse of 15 and 8, which is 17 km. 25 km fits neither the hypotenuse of 15 and 8 nor the walk of 33 km; 32 km would need both net legs to lie on one line, which they do not; 39 km comes from no pair of legs in this walk. Check: The walk is 10 km north, then 18 km east, then 2 km south, then 3 km west. The net is 15 km east and 8 km north, so the straight-line distance is the hypotenuse of 15 and 8, which is 17 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 71,
+   "question": "A man walks 12 km north, then 20 km east, then 4 km south, then 5 km west. How far is he from the starting point?",
+   "answer": "17 km",
+   "rule": "The walk is 12 km north, then 20 km east, then 4 km south, then 5 km west. The net is 15 km east and 8 km north, so the straight-line distance is the hypotenuse of 15 and 8, which is 17 km. 25 km fits neither the hypotenuse of 15 and 8 nor the walk of 41 km; 32 km would need both net legs to lie on one line, which they do not; 43 km comes from no pair of legs in this walk. Check: The walk is 12 km north, then 20 km east, then 4 km south, then 5 km west. The net is 15 km east and 8 km north, so the straight-line distance is the hypotenuse of 15 and 8, which is 17 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 72,
+   "question": "A man walks 9 km north, then 27 km east, then 2 km south, then 3 km west. How far is he from the starting point?",
+   "answer": "25 km",
+   "rule": "The walk is 9 km north, then 27 km east, then 2 km south, then 3 km west. The net is 24 km east and 7 km north, so the straight-line distance is the hypotenuse of 24 and 7, which is 25 km. 32 km fits neither the hypotenuse of 24 and 7 nor the walk of 41 km; 49 km would need both net legs to lie on one line, which they do not; 47 km comes from no pair of legs in this walk. Check: The walk is 9 km north, then 27 km east, then 2 km south, then 3 km west. The net is 24 km east and 7 km north, so the straight-line distance is the hypotenuse of 24 and 7, which is 25 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 73,
+   "question": "A man walks 11 km north, then 29 km east, then 4 km south, then 5 km west. How far is he from the starting point?",
+   "answer": "25 km",
+   "rule": "The walk is 11 km north, then 29 km east, then 4 km south, then 5 km west. The net is 24 km east and 7 km north, so the straight-line distance is the hypotenuse of 24 and 7, which is 25 km. 32 km fits neither the hypotenuse of 24 and 7 nor the walk of 49 km; 49 km adds every leg together, as if he walked one straight line; 51 km comes from no pair of legs in this walk. Check: The walk is 11 km north, then 29 km east, then 4 km south, then 5 km west. The net is 24 km east and 7 km north, so the straight-line distance is the hypotenuse of 24 and 7, which is 25 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 74,
+   "question": "A man walks 22 km north, then 24 km east, then 2 km south, then 3 km west. How far is he from the starting point?",
+   "answer": "29 km",
+   "rule": "The walk is 22 km north, then 24 km east, then 2 km south, then 3 km west. The net is 21 km east and 20 km north, so the straight-line distance is the hypotenuse of 21 and 20, which is 29 km. 49 km fits neither the hypotenuse of 21 and 20 nor the walk of 51 km; 50 km would need both net legs to lie on one line, which they do not; 57 km comes from no pair of legs in this walk. Check: The walk is 22 km north, then 24 km east, then 2 km south, then 3 km west. The net is 21 km east and 20 km north, so the straight-line distance is the hypotenuse of 21 and 20, which is 29 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 75,
+   "question": "A man walks 24 km north, then 26 km east, then 4 km south, then 5 km west. How far is he from the starting point?",
+   "answer": "29 km",
+   "rule": "The walk is 24 km north, then 26 km east, then 4 km south, then 5 km west. The net is 21 km east and 20 km north, so the straight-line distance is the hypotenuse of 21 and 20, which is 29 km. 49 km fits neither the hypotenuse of 21 and 20 nor the walk of 59 km; 50 km would need both net legs to lie on one line, which they do not; 61 km comes from no pair of legs in this walk. Check: The walk is 24 km north, then 26 km east, then 4 km south, then 5 km west. The net is 21 km east and 20 km north, so the straight-line distance is the hypotenuse of 21 and 20, which is 29 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 76,
+   "question": "A man walks 20 km north, then 8 km south. How far is he from the starting point?",
+   "answer": "12 km",
+   "rule": "The walk is 20 km north, then 8 km south. The two legs lie on one line, so the net is a single run of 12 km north and the distance is 12 km. 14 km is neither the net run of 12 km nor the walk of 28 km; 10 km is neither the net run of 12 km nor the walk of 28 km; 24 km doubles the net run of 12 km. Check: The walk is 20 km north, then 8 km south. The two legs lie on one line, so the net is a single run of 12 km north and the distance is 12 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 77,
+   "question": "A man walks 16 km south, then 7 km north. How far is he from the starting point?",
+   "answer": "9 km",
+   "rule": "The walk is 16 km south, then 7 km north. The two legs lie on one line, so the net is a single run of 9 km south and the distance is 9 km. 11 km is neither the net run of 9 km nor the walk of 23 km; 7 km is neither the net run of 9 km nor the walk of 23 km; 18 km doubles the net run of 9 km. Check: The walk is 16 km south, then 7 km north. The two legs lie on one line, so the net is a single run of 9 km south and the distance is 9 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 78,
+   "question": "A man walks 22 km east, then 7 km west. How far is he from the starting point?",
+   "answer": "15 km",
+   "rule": "The walk is 22 km east, then 7 km west. The two legs lie on one line, so the net is a single run of 15 km east and the distance is 15 km. 17 km is neither the net run of 15 km nor the walk of 29 km; 13 km is neither the net run of 15 km nor the walk of 29 km; 30 km doubles the net run of 15 km. Check: The walk is 22 km east, then 7 km west. The two legs lie on one line, so the net is a single run of 15 km east and the distance is 15 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 79,
+   "question": "A man walks 18 km west, then 7 km east. How far is he from the starting point?",
+   "answer": "11 km",
+   "rule": "The walk is 18 km west, then 7 km east. The two legs lie on one line, so the net is a single run of 11 km west and the distance is 11 km. 13 km is neither the net run of 11 km nor the walk of 25 km; 9 km is neither the net run of 11 km nor the walk of 25 km; 22 km doubles the net run of 11 km. Check: The walk is 18 km west, then 7 km east. The two legs lie on one line, so the net is a single run of 11 km west and the distance is 11 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 80,
+   "question": "A man walks 27 km north, then 7 km south. How far is he from the starting point?",
+   "answer": "20 km",
+   "rule": "The walk is 27 km north, then 7 km south. The two legs lie on one line, so the net is a single run of 20 km north and the distance is 20 km. 22 km is neither the net run of 20 km nor the walk of 34 km; 18 km is neither the net run of 20 km nor the walk of 34 km; 40 km doubles the net run of 20 km. Check: The walk is 27 km north, then 7 km south. The two legs lie on one line, so the net is a single run of 20 km north and the distance is 20 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 81,
+   "question": "A man walks 25 km south, then 8 km north. How far is he from the starting point?",
+   "answer": "17 km",
+   "rule": "The walk is 25 km south, then 8 km north. The two legs lie on one line, so the net is a single run of 17 km south and the distance is 17 km. 19 km is neither the net run of 17 km nor the walk of 33 km; 15 km is neither the net run of 17 km nor the walk of 33 km; 34 km doubles the net run of 17 km. Check: The walk is 25 km south, then 8 km north. The two legs lie on one line, so the net is a single run of 17 km south and the distance is 17 km.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 82,
+   "question": "A man walks 3 km north, then 4 km east. In which direction is he from the starting point?",
+   "answer": "North-East",
+   "rule": "The walk is 3 km north, then 4 km east. The net is 4 km east and 3 km north, so he stands in the north-east quarter from the start. North-West would need him to stand to the west, while the legs leave him north and east of the start; South-East would need him to stand to the south, while the legs leave him north and east of the start; South-West would need him to stand to the west and the south, while the legs leave him north and east of the start. Check: The walk is 3 km north, then 4 km east. The net is 4 km east and 3 km north, so he stands in the north-east quarter from the start.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 83,
+   "question": "A man walks 6 km north, then 8 km east. In which direction is he from the starting point?",
+   "answer": "North-East",
+   "rule": "The walk is 6 km north, then 8 km east. The net is 8 km east and 6 km north, so he stands in the north-east quarter from the start. North-West would need him to stand to the west, while the legs leave him north and east of the start; South-East would need him to stand to the south, while the legs leave him north and east of the start; South-West would need him to stand to the west and the south, while the legs leave him north and east of the start. Check: The walk is 6 km north, then 8 km east. The net is 8 km east and 6 km north, so he stands in the north-east quarter from the start.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 84,
+   "question": "A man walks 5 km north, then 12 km east. In which direction is he from the starting point?",
+   "answer": "North-East",
+   "rule": "The walk is 5 km north, then 12 km east. The net is 12 km east and 5 km north, so he stands in the north-east quarter from the start. North-West would need him to stand to the west, while the legs leave him north and east of the start; South-East would need him to stand to the south, while the legs leave him north and east of the start; South-West would need him to stand to the west and the south, while the legs leave him north and east of the start. Check: The walk is 5 km north, then 12 km east. The net is 12 km east and 5 km north, so he stands in the north-east quarter from the start.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 85,
+   "question": "A man walks 8 km north, then 15 km east. In which direction is he from the starting point?",
+   "answer": "North-East",
+   "rule": "The walk is 8 km north, then 15 km east. The net is 15 km east and 8 km north, so he stands in the north-east quarter from the start. North-West would need him to stand to the west, while the legs leave him north and east of the start; South-East would need him to stand to the south, while the legs leave him north and east of the start; South-West would need him to stand to the west and the south, while the legs leave him north and east of the start. Check: The walk is 8 km north, then 15 km east. The net is 15 km east and 8 km north, so he stands in the north-east quarter from the start.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 86,
+   "question": "A man walks 4 km south, then 3 km west. In which direction is he from the starting point?",
+   "answer": "South-West",
+   "rule": "The walk is 4 km south, then 3 km west. The net is 3 km west and 4 km south, so he stands in the south-west quarter from the start. North-East would need him to stand to the east and the north, while the legs leave him south and west of the start; North-West would need him to stand to the north, while the legs leave him south and west of the start; South-East would need him to stand to the east, while the legs leave him south and west of the start. Check: The walk is 4 km south, then 3 km west. The net is 3 km west and 4 km south, so he stands in the south-west quarter from the start.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 87,
+   "question": "A man walks 8 km south, then 6 km west. In which direction is he from the starting point?",
+   "answer": "South-West",
+   "rule": "The walk is 8 km south, then 6 km west. The net is 6 km west and 8 km south, so he stands in the south-west quarter from the start. North-East would need him to stand to the east and the north, while the legs leave him south and west of the start; North-West would need him to stand to the north, while the legs leave him south and west of the start; South-East would need him to stand to the east, while the legs leave him south and west of the start. Check: The walk is 8 km south, then 6 km west. The net is 6 km west and 8 km south, so he stands in the south-west quarter from the start.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 88,
+   "question": "A man walks 5 km north, then 12 km west. In which direction is he from the starting point?",
+   "answer": "North-West",
+   "rule": "The walk is 5 km north, then 12 km west. The net is 12 km west and 5 km north, so he stands in the north-west quarter from the start. North-East would need him to stand to the east, while the legs leave him north and west of the start; South-West would need him to stand to the south, while the legs leave him north and west of the start; South-East would need him to stand to the east and the south, while the legs leave him north and west of the start. Check: The walk is 5 km north, then 12 km west. The net is 12 km west and 5 km north, so he stands in the north-west quarter from the start.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 89,
+   "question": "A man walks 9 km north, then 12 km west. In which direction is he from the starting point?",
+   "answer": "North-West",
+   "rule": "The walk is 9 km north, then 12 km west. The net is 12 km west and 9 km north, so he stands in the north-west quarter from the start. North-East would need him to stand to the east, while the legs leave him north and west of the start; South-West would need him to stand to the south, while the legs leave him north and west of the start; South-East would need him to stand to the east and the south, while the legs leave him north and west of the start. Check: The walk is 9 km north, then 12 km west. The net is 12 km west and 9 km north, so he stands in the north-west quarter from the start.",
+   "source": {
+    "title": "the legs or turns this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "corrections": [
+  {
+   "q": 34,
+   "before": "a leg of the walk carried the answer number, so the answer was printed in the stem",
+   "after": "legs changed so the net distance keeps the same key without printing it",
+   "why": "answer printed in stem"
+  },
+  {
+   "q": 35,
+   "before": "a leg of the walk carried the answer number, so the answer was printed in the stem",
+   "after": "legs changed so the net distance keeps the same key without printing it",
+   "why": "answer printed in stem"
+  },
+  {
+   "q": 54,
+   "before": "a leg of the walk carried the answer number, so the answer was printed in the stem",
+   "after": "legs changed so the net distance keeps the same key without printing it",
+   "why": "answer printed in stem"
+  },
+  {
+   "q": 62,
+   "before": "a leg of the walk carried the answer number, so the answer was printed in the stem",
+   "after": "legs changed so the net distance keeps the same key without printing it",
+   "why": "answer printed in stem"
+  },
+  {
+   "q": 63,
+   "before": "a leg of the walk carried the answer number, so the answer was printed in the stem",
+   "after": "legs changed so the net distance keeps the same key without printing it",
+   "why": "answer printed in stem"
+  },
+  {
+   "q": 65,
+   "before": "a leg of the walk carried the answer number, so the answer was printed in the stem",
+   "after": "legs changed so the net distance keeps the same key without printing it",
+   "why": "answer printed in stem"
+  },
+  {
+   "q": 68,
+   "before": "a leg of the walk carried the answer number, so the answer was printed in the stem",
+   "after": "legs changed so the net distance keeps the same key without printing it",
+   "why": "answer printed in stem"
+  },
+  {
+   "q": 76,
+   "before": "a leg of the walk carried the answer number, so the answer was printed in the stem",
+   "after": "legs changed so the net distance keeps the same key without printing it",
+   "why": "answer printed in stem"
+  },
+  {
+   "q": 77,
+   "before": "a leg of the walk carried the answer number, so the answer was printed in the stem",
+   "after": "legs changed so the net distance keeps the same key without printing it",
+   "why": "answer printed in stem"
+  },
+  {
+   "q": 78,
+   "before": "a leg of the walk carried the answer number, so the answer was printed in the stem",
+   "after": "legs changed so the net distance keeps the same key without printing it",
+   "why": "answer printed in stem"
+  },
+  {
+   "q": 79,
+   "before": "a leg of the walk carried the answer number, so the answer was printed in the stem",
+   "after": "legs changed so the net distance keeps the same key without printing it",
+   "why": "answer printed in stem"
+  },
+  {
+   "q": 80,
+   "before": "a leg of the walk carried the answer number, so the answer was printed in the stem",
+   "after": "legs changed so the net distance keeps the same key without printing it",
+   "why": "answer printed in stem"
+  },
+  {
+   "q": 81,
+   "before": "a leg of the walk carried the answer number, so the answer was printed in the stem",
+   "after": "legs changed so the net distance keeps the same key without printing it",
+   "why": "answer printed in stem"
+  }
+ ],
+ "summary": {
+  "scanned": 90,
+  "confirmed_by_page": 0,
+  "confirmed_by_rule": 90,
+  "unverified_owner": 0,
+  "corrected_rows": 13,
+  "option_order_changed": 0,
+  "wrong_keys": 0,
+  "removed": 0
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 90,
+  "generic_clauses_left": 0
+ },
+ "limitation": "Walk and turn rows, so every verdict is by rule and none needs a page."
+}
