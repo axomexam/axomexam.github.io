@@ -4,7 +4,8 @@ import importlib.util as u
 import json
 
 FILES = ('audit/hist1-1373.py', 'audit/hist2-1373.py', 'audit/hist3-1373.py',
-         'audit/hist4-1373.py', 'audit/hist5-1373.py', 'audit/hist6-1373.py')
+         'audit/hist4-1373.py', 'audit/hist5-1373.py', 'audit/hist6-1373.py', 'audit/hist7-1373.py', 'audit/hist8-1373.py',
+         'audit/hist9-1373.py', 'audit/hist10-1373.py', 'audit/hist11-1373.py')
 P = 'data/exams/dhs-dme-technical/general-knowledge/india-gk/indian-history/question-001.json'
 
 
