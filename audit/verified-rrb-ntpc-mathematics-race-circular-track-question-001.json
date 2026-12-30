@@ -1,0 +1,992 @@
+{
+ "batch": 1344,
+ "file": "data/exams/rrb-ntpc/mathematics/race-circular-track/question-001.json",
+ "date": "2026-12-30",
+ "count": 80,
+ "mode": "Each time and each margin was worked out again from the row own numbers: the LCM for meeting at the start, the closing speed for meetings on the track, and the distance covered by the loser in the winner time for the race rows. All eighty keys hold after the repair of row 52. The wrong-choice sentence names that row own three rejected options and the figure each would need.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Two runners complete a circular track in 8 and 12 minutes. They meet again at the starting point after:",
+   "answer": "24 minutes",
+   "rule": "The runners meet at the start when both have run whole rounds, so the time is the LCM of 8 and 12 minutes, which is 24 minutes. 20 is not a multiple of 8, 48 doubles the answer without need, and 96 is four times it. Check: The runners meet at the start when both have run whole rounds, so the time is the LCM of 8 and 12 minutes, which is 24 minutes.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 1,
+   "question": "Two runners complete a circular track in 6 and 9 minutes. They meet again at the starting point after:",
+   "answer": "18 minutes",
+   "rule": "The time is the LCM of 6 and 9 minutes, which is 18 minutes. 15 is not a multiple of 6, 36 doubles the answer, and 54 triples it. Check: The time is the LCM of 6 and 9 minutes, which is 18 minutes.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 2,
+   "question": "Two runners complete a circular track in 10 and 15 minutes. They meet again at the starting point after:",
+   "answer": "30 minutes",
+   "rule": "The time is the LCM of 10 and 15 minutes, which is 30 minutes. 25 is not a multiple of 10, 60 doubles the answer, and 150 is five times it. Check: The time is the LCM of 10 and 15 minutes, which is 30 minutes.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 3,
+   "question": "Two runners complete a circular track in 4 and 6 minutes. They meet again at the starting point after:",
+   "answer": "12 minutes",
+   "rule": "The time is the LCM of 4 and 6 minutes, which is 12 minutes, and in that time the faster runner does three rounds and the slower two. 10 is not a multiple of 4, 24 doubles the answer, and 8 is one round of the slower runner. Check: The time is the LCM of 4 and 6 minutes, which is 12 minutes, and in that time the faster runner does three rounds and the slower two.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 4,
+   "question": "Three runners complete a circular track in 12, 15 and 20 minutes. They all meet again at the starting point after:",
+   "answer": "60 minutes",
+   "rule": "The three meet at the start at the LCM of 12, 15 and 20 minutes, which is 60 minutes. 30 is not a multiple of 12 or 20, 45 is not a multiple of 12, and 120 doubles the answer. Check: The three meet at the start at the LCM of 12, 15 and 20 minutes, which is 60 minutes.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 5,
+   "question": "Three runners complete a circular track in 5, 10 and 15 minutes. They all meet again at the starting point after:",
+   "answer": "30 minutes",
+   "rule": "The three meet at the start at the LCM of 5, 10 and 15 minutes, which is 30 minutes. 20 is not a multiple of 15, 60 doubles the answer, and 150 is five times it. Check: The three meet at the start at the LCM of 5, 10 and 15 minutes, which is 30 minutes.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 6,
+   "question": "On a 400 m circular track, two runners run in the same direction at 10 m/s and 6 m/s. Starting together, they meet again after:",
+   "answer": "100 s",
+   "rule": "The faster gains on the slower at 10 − 6 = 4 m/s, so one full lap of 400 m is closed in 400/4 = 100 s. 50 halves the gap without cause, 200 doubles it, and 40 uses the wrong closing speed. Check: The faster gains on the slower at 10 − 6 = 4 m/s, so one full lap of 400 m is closed in 400/4 = 100 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 7,
+   "question": "On a 400 m circular track, two runners run in the same direction at 12 m/s and 8 m/s. Starting together, they meet again after:",
+   "answer": "100 s",
+   "rule": "The closing speed is 12 − 8 = 4 m/s, so a full lap of 400 m takes 400/4 = 100 s. 50 halves it, 200 doubles it, and 80 would need a closing speed of 5 m/s. Check: The closing speed is 12 − 8 = 4 m/s, so a full lap of 400 m takes 400/4 = 100 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 8,
+   "question": "On a 300 m circular track, two runners run in the same direction at 9 m/s and 6 m/s. They meet again after:",
+   "answer": "100 s",
+   "rule": "The closing speed is 9 − 6 = 3 m/s, so 300 m of gap takes 300/3 = 100 s. 50 halves it, 150 is 1.5 times, and 33 rounds the answer wrongly. Check: The closing speed is 9 − 6 = 3 m/s, so 300 m of gap takes 300/3 = 100 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 9,
+   "question": "On a 600 m circular track, two runners run in the same direction at 15 m/s and 10 m/s. They meet again after:",
+   "answer": "120 s",
+   "rule": "The closing speed is 15 − 10 = 5 m/s, so a 600 m lap is closed in 600/5 = 120 s. 60 halves it, 240 doubles it, and 40 would need a closing speed of 15 m/s. Check: The closing speed is 15 − 10 = 5 m/s, so a 600 m lap is closed in 600/5 = 120 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 10,
+   "question": "On a 500 m circular track, two runners run in the same direction at 12 m/s and 7 m/s. They meet again after:",
+   "answer": "100 s",
+   "rule": "The closing speed is 12 − 7 = 5 m/s, so 500 m of gap takes 500/5 = 100 s. 50 halves it, 200 doubles it, and 25 divides by 20 instead of 5. Check: The closing speed is 12 − 7 = 5 m/s, so 500 m of gap takes 500/5 = 100 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 11,
+   "question": "On a 400 m circular track, two runners run in opposite directions at 6 m/s and 4 m/s. Starting together, they meet again after:",
+   "answer": "40 s",
+   "rule": "Running towards each other they close the gap at 6 + 4 = 10 m/s, so one lap of 400 m takes 400/10 = 40 s. 20 halves it, 80 doubles it, and 100 divides by 4 instead of 10. Check: Running towards each other they close the gap at 6 + 4 = 10 m/s, so one lap of 400 m takes 400/10 = 40 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 12,
+   "question": "On a 300 m circular track, two runners run in opposite directions at 8 m/s and 7 m/s. They meet again after:",
+   "answer": "20 s",
+   "rule": "Running towards each other they close the gap at 8 + 7 = 15 m/s, so 300 m takes 300/15 = 20 s. 10 halves it, 40 doubles it, and 15 uses one speed instead of their sum. Check: Running towards each other they close the gap at 8 + 7 = 15 m/s, so 300 m takes 300/15 = 20 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 13,
+   "question": "On a 600 m circular track, two runners run in opposite directions at 10 m/s and 5 m/s. They meet again after:",
+   "answer": "40 s",
+   "rule": "The combined speed is 10 + 5 = 15 m/s, so 600 m takes 600/15 = 40 s. 20 halves it, 60 is 1.5 times, and 30 divides by 20 instead of 15. Check: The combined speed is 10 + 5 = 15 m/s, so 600 m takes 600/15 = 40 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 14,
+   "question": "On a 900 m circular track, two runners run in opposite directions at 12 m/s and 8 m/s. They meet again after:",
+   "answer": "45 s",
+   "rule": "The combined speed is 12 + 8 = 20 m/s, so 900 m takes 900/20 = 45 s. 30 divides by 30, 90 doubles it, and 60 uses 15 as the combined speed. Check: The combined speed is 12 + 8 = 20 m/s, so 900 m takes 900/20 = 45 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 15,
+   "question": "Two runners run at 4 m/s and 6 m/s on a 1200 m circular track. Starting together from the same point, they meet again at the starting point after:",
+   "answer": "600 s",
+   "rule": "One runner needs 300 s and the other 200 s for a round, so both are at the start only at their LCM, which is 600 s. 300 is a round for the faster only, 200 for the slower only, and 1200 doubles the answer. Check: One runner needs 300 s and the other 200 s for a round, so both are at the start only at their LCM, which is 600 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 16,
+   "question": "Two runners complete a circular track in 3 and 5 minutes. They meet again at the starting point after:",
+   "answer": "15 minutes",
+   "rule": "The time is the LCM of 3 and 5 minutes, which is 15 minutes. 8 adds the two times, 30 doubles the answer, and 45 triples it. Check: The time is the LCM of 3 and 5 minutes, which is 15 minutes.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 17,
+   "question": "Three runners complete a circular track in 10, 12 and 15 minutes. They all meet again at the starting point after:",
+   "answer": "60 minutes",
+   "rule": "The three meet at the LCM of 10, 12 and 15 minutes, which is 60 minutes. 30 is not a multiple of 12, 90 is not a multiple of 12, and 120 doubles the answer. Check: The three meet at the LCM of 10, 12 and 15 minutes, which is 60 minutes.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 18,
+   "question": "Two runners complete a circular track in 4 and 6 minutes. When they meet at the starting point, the number of rounds the faster one has completed is:",
+   "answer": "3",
+   "rule": "The meet at the start after LCM(4, 6) = 12 minutes, and the faster runner does 12/4 = 3 rounds in that time. 2 would be the rounds of the 6-minute runner, 4 is the other runner, and 6 is the minutes and not the rounds. Check: The meet at the start after LCM(4, 6) = 12 minutes, and the faster runner does 12/4 = 3 rounds in that time.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 19,
+   "question": "Two runners complete a circular track in 6 and 8 minutes. When they meet at the starting point, the number of rounds the faster one has completed is:",
+   "answer": "4",
+   "rule": "They meet at the start after LCM(6, 8) = 24 minutes, and the faster runner does 24/6 = 4 rounds. 3 is the rounds of the slower runner, 6 and 8 are the minutes themselves, and 8 is not a round count. Check: They meet at the start after LCM(6, 8) = 24 minutes, and the faster runner does 24/6 = 4 rounds.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 20,
+   "question": "In a 100 m race, A beats B by 10 m. The ratio of the speeds of A and B is:",
+   "answer": "10 : 9",
+   "rule": "When A finishes 100 m, B has run 100 − 10 = 90 m, so their speeds are in the ratio 100 : 90 = 10 : 9. 9 : 10 inverts it, 11 : 10 adds the margin instead of subtracting it, and 10 : 11 inverts the inflated ratio. Check: When A finishes 100 m, B has run 100 − 10 = 90 m, so their speeds are in the ratio 100 : 90 = 10 : 9.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 21,
+   "question": "In a 200 m race, A beats B by 20 m. The ratio of the speeds of A and B is:",
+   "answer": "10 : 9",
+   "rule": "In 200 m, B covers 180 m, so the ratio is 200 : 180 = 10 : 9. 9 : 10 inverts it, 11 : 9 adds the margin, and 10 : 11 inverts. Check: In 200 m, B covers 180 m, so the ratio is 200 : 180 = 10 : 9.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 22,
+   "question": "In a 100 m race, A beats B by 5 m. If A runs at 5 m/s, the speed of B is:",
+   "answer": "4.75 m/s",
+   "rule": "A takes 100/5 = 20 s, and in that time B covers 95 m, so B speed is 95/20 = 4.75 m/s. 4.5 would need B to run 90 m, 4.25 needs 85 m, and 5 is the speed of A. Check: A takes 100/5 = 20 s, and in that time B covers 95 m, so B speed is 95/20 = 4.75 m/s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 23,
+   "question": "In a 150 m race, A beats B by 15 m. The ratio of the speeds of A and B is:",
+   "answer": "10 : 9",
+   "rule": "In 150 m, B covers 135 m, so the ratio is 150 : 135 = 10 : 9. 9 : 10 inverts it, 15 : 14 is too close, and 11 : 10 is too wide. Check: In 150 m, B covers 135 m, so the ratio is 150 : 135 = 10 : 9.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 24,
+   "question": "In a 1 km race, A beats B by 50 m. The ratio of the speeds of A and B is:",
+   "answer": "20 : 19",
+   "rule": "In 1 km, B covers 950 m, so the ratio is 1000 : 950 = 20 : 19. 19 : 20 inverts it, 21 : 20 adds the margin, and 10 : 9 applies the 100 m margin to a kilometre. Check: In 1 km, B covers 950 m, so the ratio is 1000 : 950 = 20 : 19.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 25,
+   "question": "In a 200 m race, A beats B by 10 seconds. If A's time is 25 seconds, the speed of B is:",
+   "answer": "40/7 m/s",
+   "rule": "A runs 200 m in 25 s at 8 m/s, and B takes 25 + 10 = 35 s, so B speed is 200/35 = 40/7 m/s. 5.5 would need 36.4 s, 6 needs 33.3 s, and 8 is the speed of A. Check: A runs 200 m in 25 s at 8 m/s, and B takes 25 + 10 = 35 s, so B speed is 200/35 = 40/7 m/s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 26,
+   "question": "In a 500 m race, A beats B by 5 seconds. If A's time is 50 seconds, the speed of B is:",
+   "answer": "100/11 m/s",
+   "rule": "A runs 500 m in 50 s at 10 m/s, and B takes 55 s, so B speed is 500/55 = 100/11 m/s. 10 is the speed of A, 11 would need 45.5 s, and 9 needs 55.6 s. Check: A runs 500 m in 50 s at 10 m/s, and B takes 55 s, so B speed is 500/55 = 100/11 m/s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 27,
+   "question": "In a 400 m race, A beats B by 4 seconds. If A runs at 10 m/s, the speed of B is:",
+   "answer": "100/11 m/s",
+   "rule": "A takes 400/10 = 40 s, and B takes 44 s, so B speed is 400/44 = 100/11 m/s. 9 would need 44.4 s, 10 is the speed of A, and 8 needs 50 s. Check: A takes 400/10 = 40 s, and B takes 44 s, so B speed is 400/44 = 100/11 m/s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 28,
+   "question": "In a 200 m race, A gives B a start of 25 m and still beats him by 10 m. The ratio of their speeds is:",
+   "answer": "40 : 33",
+   "rule": "A runs the full 200 m while B runs 200 − 25 − 10 = 165 m, so the ratio is 200 : 165 = 40 : 33. 33 : 40 inverts it, 5 : 4 ignores the start, and 8 : 7 ignores the 10 m margin. Check: A runs the full 200 m while B runs 200 − 25 − 10 = 165 m, so the ratio is 200 : 165 = 40 : 33.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 29,
+   "question": "In a 400 m race, A gives B a start of 40 m and still beats him by 20 m. The ratio of their speeds is:",
+   "answer": "20 : 17",
+   "rule": "A runs 400 m while B runs 400 − 40 − 20 = 340 m, so the ratio is 400 : 340 = 20 : 17. 17 : 20 inverts it, 10 : 9 ignores the start, and 9 : 8 ignores the margin. Check: A runs 400 m while B runs 400 − 40 − 20 = 340 m, so the ratio is 400 : 340 = 20 : 17.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 30,
+   "question": "In a 100 m race, A gives B a start of 10 m and both finish together. The ratio of their speeds is:",
+   "answer": "10 : 9",
+   "rule": "Both finish together, so A runs 100 m while B runs 90 m, giving 100 : 90 = 10 : 9. 9 : 10 inverts it, 11 : 10 adds a margin that does not exist here, and 5 : 4 is too wide. Check: Both finish together, so A runs 100 m while B runs 90 m, giving 100 : 90 = 10 : 9.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 31,
+   "question": "In a 200 m race, A gives B a start of 20 m and both finish together. The ratio of their speeds is:",
+   "answer": "10 : 9",
+   "rule": "A runs 200 m while B runs 180 m, so the ratio is 200 : 180 = 10 : 9. 9 : 10 inverts it, 11 : 10 adds a margin, and 6 : 5 is too wide. Check: A runs 200 m while B runs 180 m, so the ratio is 200 : 180 = 10 : 9.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 32,
+   "question": "In a 100 m race, A beats B by 10 m or 2 seconds. The speed of A is:",
+   "answer": "50/9 m/s",
+   "rule": "B covers the 10 m margin in 2 s, so B runs at 5 m/s and takes 20 s, while A takes 18 s, giving 100/18 = 50/9 m/s. 5 is the speed of B, 6 would need 16.7 s, and 10 is the time of B. Check: B covers the 10 m margin in 2 s, so B runs at 5 m/s and takes 20 s, while A takes 18 s, giving 100/18 = 50/9 m/s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 33,
+   "question": "In a 200 m race, A beats B by 25 m or 5 seconds. The speed of A is:",
+   "answer": "40/7 m/s",
+   "rule": "B covers 25 m in 5 s at 5 m/s, so B takes 40 s for 200 m and A takes 35 s, giving 200/35 = 40/7 m/s. 5 is the speed of B, 6 needs 33.3 s, and 8 would be right only if A took 25 s. Check: B covers 25 m in 5 s at 5 m/s, so B takes 40 s for 200 m and A takes 35 s, giving 200/35 = 40/7 m/s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 34,
+   "question": "On a 400 m circular track, A runs at 5 m/s and B at 3 m/s in the same direction. A laps B (gains one full lap) after:",
+   "answer": "200 s",
+   "rule": "A gains one lap of 400 m at 5 − 3 = 2 m/s, so the lap is gained in 400/2 = 200 s. 100 halves it, 80 divides by 5, and 400 ignores the closing speed. Check: A gains one lap of 400 m at 5 − 3 = 2 m/s, so the lap is gained in 400/2 = 200 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 35,
+   "question": "On a 400 m circular track, A runs at 7 m/s and B at 5 m/s in the same direction. A laps B after:",
+   "answer": "200 s",
+   "rule": "The gain is 7 − 5 = 2 m/s, so 400 m of gain takes 400/2 = 200 s. 100 halves it, 50 quarters it, and 400 is one round of A. Check: The gain is 7 − 5 = 2 m/s, so 400 m of gain takes 400/2 = 200 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 36,
+   "question": "On a 300 m circular track, A runs at 8 m/s and B at 5 m/s in the same direction. A laps B after:",
+   "answer": "100 s",
+   "rule": "The gain is 8 − 5 = 3 m/s, so 300 m takes 300/3 = 100 s. 50 halves it, 60 divides by 5, and 150 is 1.5 times. Check: The gain is 8 − 5 = 3 m/s, so 300 m takes 300/3 = 100 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 37,
+   "question": "On a 600 m circular track, A runs at 11 m/s and B at 8 m/s in the same direction. A laps B after:",
+   "answer": "200 s",
+   "rule": "The gain is 11 − 8 = 3 m/s, so 600 m takes 600/3 = 200 s. 100 halves it, 120 divides by 5, and 300 is half a round of A. Check: The gain is 11 − 8 = 3 m/s, so 600 m takes 600/3 = 200 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 38,
+   "question": "On a 400 m circular track, A takes 40 s and B takes 50 s for one round. Starting together, they meet again at the starting point after:",
+   "answer": "200 s",
+   "rule": "Both are at the start when the time is a multiple of 40 and of 50 s, and the LCM is 200 s. 100 halves it, 400 doubles it, and 90 adds the two times. Check: Both are at the start when the time is a multiple of 40 and of 50 s, and the LCM is 200 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 39,
+   "question": "On a 400 m circular track, A takes 30 s and B takes 45 s for one round. They meet again at the starting point after:",
+   "answer": "90 s",
+   "rule": "The meet at the start at LCM(30, 45) = 90 s. 75 is not a multiple of 45, 180 doubles the answer, and 60 is not a multiple of 45. Check: The meet at the start at LCM(30, 45) = 90 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 40,
+   "question": "On a circular track, A, B and C take 24 s, 36 s and 18 s for one round. They all meet at the starting point after:",
+   "answer": "72 s",
+   "rule": "The three meet at the start at LCM(24, 36, 18) = 72 s. 36 is not a multiple of 24, 144 doubles the answer, and 108 is 1.5 times it. Check: The three meet at the start at LCM(24, 36, 18) = 72 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 41,
+   "question": "On a 400 m circular track, two runners run in opposite directions at 9 m/s and 7 m/s. They meet again after:",
+   "answer": "25 s",
+   "rule": "Opposite directions add the speeds, so 400 m is covered at 9 + 7 = 16 m/s in 400/16 = 25 s. 20 divides by 20, 50 doubles it, and 40 divides by 10. Check: Opposite directions add the speeds, so 400 m is covered at 9 + 7 = 16 m/s in 400/16 = 25 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 42,
+   "question": "On a 600 m circular track, two runners run in opposite directions at 14 m/s and 6 m/s. They meet again after:",
+   "answer": "30 s",
+   "rule": "The combined speed is 14 + 6 = 20 m/s, so 600 m takes 600/20 = 30 s. 20 divides by 30, 60 doubles it, and 40 divides by 15. Check: The combined speed is 14 + 6 = 20 m/s, so 600 m takes 600/20 = 30 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 43,
+   "question": "On a 400 m circular track, two runners run in opposite directions at 8 m/s and 12 m/s. In 5 minutes they meet (excluding the start):",
+   "answer": "15 times",
+   "rule": "One meeting takes 400/20 = 20 s, and in 300 s they meet 300/20 = 15 times. 12 divides by 25, 20 ignores the 5 minutes, and 10 divides by 30. Check: One meeting takes 400/20 = 20 s, and in 300 s they meet 300/20 = 15 times.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 44,
+   "question": "On a 300 m circular track, two runners run in opposite directions at 7 m/s and 8 m/s. In 10 minutes they meet:",
+   "answer": "30 times",
+   "rule": "A meeting takes 300/15 = 20 s, and in 600 s they meet 600/20 = 30 times. 20 ignores the 10 minutes, 40 doubles the answer, and 15 divides by 40. Check: A meeting takes 300/15 = 20 s, and in 600 s they meet 600/20 = 30 times.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 45,
+   "question": "On a 400 m circular track, two runners run in the same direction at 6 m/s and 4 m/s. In 20 minutes the faster laps the slower:",
+   "answer": "6 times",
+   "rule": "One lap is gained in 400/2 = 200 s, and in 1200 s that happens 1200/200 = 6 times. 4 divides by 300, 8 doubles the answer, and 5 divides by 240. Check: One lap is gained in 400/2 = 200 s, and in 1200 s that happens 1200/200 = 6 times.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 46,
+   "question": "A runs 100 m in 10 s and B in 12.5 s. In a 100 m race, A beats B by:",
+   "answer": "20 m",
+   "rule": "In the 10 s that A takes, B covers 100 × 10/12.5 = 80 m, so A wins by 20 m. 15 would need B to cover 85 m, 25 needs 75 m, and 10 is half the margin. Check: In the 10 s that A takes, B covers 100 × 10/12.5 = 80 m, so A wins by 20 m.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 47,
+   "question": "A runs 100 m in 12 s and B in 15 s. In a 100 m race, A beats B by:",
+   "answer": "20 m",
+   "rule": "In 12 s B covers 100 × 12/15 = 80 m, so A wins by 20 m. 15 would need B at 7.1 m/s, 25 needs 6.25 m/s, and 18 mixes the two times. Check: In 12 s B covers 100 × 12/15 = 80 m, so A wins by 20 m.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 48,
+   "question": "A is twice as fast as B and gives B a start of 60 m in a 200 m race. A wins by:",
+   "answer": "40 m",
+   "rule": "A runs the 200 m, and in that time B covers 200/2 + 60 = 160 m, so A wins by 40 m. 30 would need B to reach 170 m, 50 needs 150 m, and 20 forgets the start. Check: A runs the 200 m, and in that time B covers 200/2 + 60 = 160 m, so A wins by 40 m.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 49,
+   "question": "A is twice as fast as B and gives B a start of 40 m in a 120 m race. A wins by:",
+   "answer": "20 m",
+   "rule": "A runs 120 m, and B covers 120/2 + 40 = 100 m, so A wins by 20 m. 15 would need B at 105 m, 25 needs 95 m, and 10 forgets the start. Check: A runs 120 m, and B covers 120/2 + 40 = 100 m, so A wins by 20 m.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 50,
+   "question": "A is twice as fast as B and gives B a start of 50 m in a 150 m race. A wins by:",
+   "answer": "25 m",
+   "rule": "A runs 150 m, and B covers 150/2 + 50 = 125 m, so A wins by 25 m. 20 would need B at 130 m, 30 needs 120 m, and 15 forgets the start. Check: A runs 150 m, and B covers 150/2 + 50 = 125 m, so A wins by 25 m.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 51,
+   "question": "The speeds of A and B are in the ratio 3 : 2. In a 300 m race, A gives B a start of 30 m. A wins by:",
+   "answer": "70 m",
+   "rule": "A runs 300 m, and B covers 300 × 2/3 + 30 = 230 m, so A wins by 70 m. 50 would need B at 250 m, 60 needs 240 m, and 80 ignores the start. Check: A runs 300 m, and B covers 300 × 2/3 + 30 = 230 m, so A wins by 70 m.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 52,
+   "question": "The speeds of A and B are in the ratio 4 : 3. In a 400 m race, A gives B a start of 70 m. A wins by:",
+   "answer": "30 m",
+   "rule": "A runs 400 m, and B covers 400 × 3/4 + 70 = 370 m, so A wins by 30 m. 40 would need B at 360 m, 50 needs 350 m, and 60 needs 340 m. Check: A runs 400 m, and B covers 400 × 3/4 + 70 = 370 m, so A wins by 30 m.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 53,
+   "question": "In a 1 km race, A beats B by 100 m and B beats C by 200 m. In a 1 km race, A beats C by:",
+   "answer": "280 m",
+   "rule": "When A runs 1000 m, B runs 900 m, and C runs 900 × 800/1000 = 720 m, so A beats C by 280 m. 300 forgets that C runs slower than B, 260 is too small, and 250 halves the second margin. Check: When A runs 1000 m, B runs 900 m, and C runs 900 × 800/1000 = 720 m, so A beats C by 280 m.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 54,
+   "question": "In a 200 m race, A beats B by 20 m and B beats C by 20 m. In a 200 m race, A beats C by:",
+   "answer": "38 m",
+   "rule": "B runs 180 m when A runs 200 m, and C runs 180 × 180/200 = 162 m, so A beats C by 38 m. 40 adds the two margins, 36 is too small, and 42 is too large. Check: B runs 180 m when A runs 200 m, and C runs 180 × 180/200 = 162 m, so A beats C by 38 m.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 55,
+   "question": "In a 400 m race, A beats B by 40 m and B beats C by 50 m. In a 400 m race, A beats C by:",
+   "answer": "85 m",
+   "rule": "B runs 360 m when A runs 400 m, and C runs 360 × 350/400 = 315 m, so A beats C by 85 m. 90 adds the two margins, 80 is too small, and 75 is too large. Check: B runs 360 m when A runs 400 m, and C runs 360 × 350/400 = 315 m, so A beats C by 85 m.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 56,
+   "question": "In a 100 m race, A gives B a start of 15 m and both finish together. The ratio of their speeds is:",
+   "answer": "20 : 17",
+   "rule": "Both finish together, so A runs 100 m while B runs 85 m, giving 100 : 85 = 20 : 17. 17 : 20 inverts it, 10 : 9 ignores the start, and 15 : 14 is too close. Check: Both finish together, so A runs 100 m while B runs 85 m, giving 100 : 85 = 20 : 17.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 57,
+   "question": "On a 500 m circular track, two runners run in opposite directions at 15 m/s and 10 m/s. They meet for the third time after:",
+   "answer": "60 s",
+   "rule": "One meeting takes 500/25 = 20 s, so the third meeting is at 3 × 20 = 60 s. 40 is the second meeting, 80 is the fourth, and 20 is the first. Check: One meeting takes 500/25 = 20 s, so the third meeting is at 3 × 20 = 60 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 58,
+   "question": "On a 400 m circular track, two runners run in opposite directions at 9 m/s and 11 m/s. They meet for the fourth time after:",
+   "answer": "80 s",
+   "rule": "One meeting takes 400/20 = 20 s, so the fourth is at 4 × 20 = 80 s. 60 is the third meeting, 100 is the fifth, and 40 is the second. Check: One meeting takes 400/20 = 20 s, so the fourth is at 4 × 20 = 80 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 59,
+   "question": "On a 400 m circular track, A takes 50 s and B takes 40 s for one round. Running in the same direction, B laps A after:",
+   "answer": "200 s",
+   "rule": "B gains a lap when T/40 − T/50 = 1, which gives T/200 = 1, so T = 200 s. 100 halves it, 150 is too small, and 250 is too large. Check: B gains a lap when T/40 − T/50 = 1, which gives T/200 = 1, so T = 200 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 60,
+   "question": "On a 400 m circular track, A takes 60 s and B takes 40 s for one round. Running in the same direction, B laps A after:",
+   "answer": "120 s",
+   "rule": "B gains a lap when T/40 − T/60 = 1, which gives T/120 = 1, so T = 120 s. 100 is too small, 150 is too large, and 200 is the gap for 50 and 40 seconds. Check: B gains a lap when T/40 − T/60 = 1, which gives T/120 = 1, so T = 120 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 61,
+   "question": "On a 400 m circular track, A takes 40 s and B takes 50 s for one round. When they meet at the starting point, the number of rounds A has completed is:",
+   "answer": "5",
+   "rule": "They meet at the start after LCM(40, 50) = 200 s, and in that time the 40 s runner does 200/40 = 5 rounds. 4 is the rounds of the 50 s runner, 6 does not divide 200, and 3 is too small. Check: They meet at the start after LCM(40, 50) = 200 s, and in that time the 40 s runner does 200/40 = 5 rounds.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 62,
+   "question": "On a circular track, A takes 20 s and B takes 30 s for one round. When they meet at the starting point, the number of rounds A has completed is:",
+   "answer": "3",
+   "rule": "They meet at the start after LCM(20, 30) = 60 s, and the 20 s runner does 60/20 = 3 rounds. 2 is the rounds of the 30 s runner, 4 does not divide 60, and 6 is the seconds. Check: They meet at the start after LCM(20, 30) = 60 s, and the 20 s runner does 60/20 = 3 rounds.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 63,
+   "question": "In a 120 m race, A gives B a start of 10 m and still beats him by 10 m. The ratio of their speeds is:",
+   "answer": "6 : 5",
+   "rule": "A runs 120 m while B runs 120 − 10 − 10 = 100 m, so the ratio is 120 : 100 = 6 : 5. 5 : 6 inverts it, 12 : 11 ignores the margin, and 11 : 10 ignores the start. Check: A runs 120 m while B runs 120 − 10 − 10 = 100 m, so the ratio is 120 : 100 = 6 : 5.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 64,
+   "question": "In a 200 m race, A gives B a start of 20 m and still beats him by 20 m. The ratio of their speeds is:",
+   "answer": "5 : 4",
+   "rule": "A runs 200 m while B runs 200 − 20 − 20 = 160 m, so the ratio is 200 : 160 = 5 : 4. 4 : 5 inverts it, 10 : 9 ignores the start, and 9 : 8 ignores the margin. Check: A runs 200 m while B runs 200 − 20 − 20 = 160 m, so the ratio is 200 : 160 = 5 : 4.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 65,
+   "question": "In a 300 m race, A beats B by 30 m or 3 seconds. The speed of A is:",
+   "answer": "100/9 m/s",
+   "rule": "B covers the 30 m margin in 3 s at 10 m/s, so B takes 30 s for 300 m and A takes 27 s, giving 300/27 = 100/9 m/s. 10 is the speed of B, 12 needs 25 s, and 9 needs 33.3 s. Check: B covers the 30 m margin in 3 s at 10 m/s, so B takes 30 s for 300 m and A takes 27 s, giving 300/27 = 100/9 m/s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 66,
+   "question": "In a 500 m race, A beats B by 50 m or 5 seconds. The speed of A is:",
+   "answer": "100/9 m/s",
+   "rule": "B covers 50 m in 5 s at 10 m/s, so B takes 50 s for 500 m and A takes 45 s, giving 500/45 = 100/9 m/s. 10 is the speed of B, 12 needs 41.7 s, and 11 needs 45.5 s. Check: B covers 50 m in 5 s at 10 m/s, so B takes 50 s for 500 m and A takes 45 s, giving 500/45 = 100/9 m/s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 67,
+   "question": "Three runners complete a circular track in 3, 4 and 6 minutes. They all meet again at the starting point after:",
+   "answer": "12 minutes",
+   "rule": "The three meet at the start at LCM(3, 4, 6) = 12 minutes. 18 is not a multiple of 4, 24 doubles the answer, and 36 triples it. Check: The three meet at the start at LCM(3, 4, 6) = 12 minutes.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 68,
+   "question": "Three runners complete a circular track in 5, 6 and 10 minutes. They all meet again at the starting point after:",
+   "answer": "30 minutes",
+   "rule": "The three meet at the start at LCM(5, 6, 10) = 30 minutes. 60 doubles the answer, 15 is not a multiple of 6, and 90 triples it. Check: The three meet at the start at LCM(5, 6, 10) = 30 minutes.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 69,
+   "question": "In a 200 m race, A beats B by 25 m. If A's time is 25 seconds, the speed of B is:",
+   "answer": "7 m/s",
+   "rule": "A takes 25 s for 200 m at 8 m/s, and B covers 175 m in that time, so B speed is 175/25 = 7 m/s. 6 would need B at 150 m, 8 is the speed of A, and 7.5 needs 187.5 m. Check: A takes 25 s for 200 m at 8 m/s, and B covers 175 m in that time, so B speed is 175/25 = 7 m/s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 70,
+   "question": "In a 1 km race, A gives B a start of 200 m and both finish together. The ratio of their speeds is:",
+   "answer": "5 : 4",
+   "rule": "Both finish together, so A runs 1000 m while B runs 800 m, giving 1000 : 800 = 5 : 4. 4 : 5 inverts it, 6 : 5 ignores the start, and 10 : 9 applies a 100 m margin to a kilometre. Check: Both finish together, so A runs 1000 m while B runs 800 m, giving 1000 : 800 = 5 : 4.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 71,
+   "question": "A runs 100 m in 10 s and B in 11 s. In a 110 m race, A beats B by:",
+   "answer": "10 m",
+   "rule": "A runs 110 m in 11 s at 10 m/s, and in 11 s B covers 100 m, so A wins by 10 m. 12 would need B at 98 m, 15 needs 95 m, and 11 is the time of B for 100 m. Check: A runs 110 m in 11 s at 10 m/s, and in 11 s B covers 100 m, so A wins by 10 m.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 72,
+   "question": "A runs 200 m in 25 s and B in 30 s. In a 240 m race, A beats B by:",
+   "answer": "40 m",
+   "rule": "A runs 240 m in 30 s at 8 m/s, and in 30 s B covers 200 m, so A wins by 40 m. 50 would need B at 190 m, 35 needs 205 m, and 45 needs 195 m. Check: A runs 240 m in 30 s at 8 m/s, and in 30 s B covers 200 m, so A wins by 40 m.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 73,
+   "question": "On a 200 m circular track, A runs at 5 m/s and B at 4 m/s in the same direction. A first overtakes B after:",
+   "answer": "200 s",
+   "rule": "A gains on B at 5 − 4 = 1 m/s, so the 200 m lap is gained in 200/1 = 200 s. 100 halves it, 50 quarters it, and 400 is two rounds of A. Check: A gains on B at 5 − 4 = 1 m/s, so the 200 m lap is gained in 200/1 = 200 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 74,
+   "question": "On a 400 m circular track, A runs at 6 m/s and B at 4 m/s in the same direction. A first overtakes B after:",
+   "answer": "200 s",
+   "rule": "The gain is 6 − 4 = 2 m/s, so 400 m is gained in 400/2 = 200 s. 100 halves it, 80 divides by 5, and 400 is one round of A. Check: The gain is 6 − 4 = 2 m/s, so 400 m is gained in 400/2 = 200 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 75,
+   "question": "On a 800 m circular track, A runs at 9 m/s and B at 5 m/s in the same direction. A first overtakes B after:",
+   "answer": "200 s",
+   "rule": "The gain is 9 − 5 = 4 m/s, so 800 m is gained in 800/4 = 200 s. 100 halves it, 150 is too small, and 400 is half a round of A. Check: The gain is 9 − 5 = 4 m/s, so 800 m is gained in 800/4 = 200 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 76,
+   "question": "On a 400 m circular track, two runners run in opposite directions at 6 m/s and 4 m/s. They meet for the fifth time after:",
+   "answer": "200 s",
+   "rule": "One meeting takes 400/10 = 40 s, so the fifth is at 5 × 40 = 200 s. 100 is not a multiple of 40, 150 is not a multiple of 40, and 250 is too large. Check: One meeting takes 400/10 = 40 s, so the fifth is at 5 × 40 = 200 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 77,
+   "question": "On a 500 m circular track, two runners run in opposite directions at 12 m/s and 8 m/s. They meet for the third time after:",
+   "answer": "75 s",
+   "rule": "One meeting takes 500/20 = 25 s, so the third is at 3 × 25 = 75 s. 50 is the second meeting, 100 is the fourth, and 25 is the first. Check: One meeting takes 500/20 = 25 s, so the third is at 3 × 25 = 75 s.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 78,
+   "question": "A can run 1 km in 3 min 10 s and B in 3 min 20 s. In a 1 km race, A beats B by:",
+   "answer": "50 m",
+   "rule": "A takes 190 s and B takes 200 s, so in 190 s B covers 1000 × 190/200 = 950 m and A wins by 50 m. 40 would need B at 196 s, 60 needs 192 s, and 45 needs 195 s. Check: A takes 190 s and B takes 200 s, so in 190 s B covers 1000 × 190/200 = 950 m and A wins by 50 m.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 79,
+   "question": "A can run 1 km in 4 minutes and B in 5 minutes. In a 1 km race, A beats B by:",
+   "answer": "200 m",
+   "rule": "A takes 240 s and B takes 300 s, so in 240 s B covers 1000 × 240/300 = 800 m and A wins by 200 m. 150 would need B at 255 s, 250 needs 225 s, and 100 needs 280 s. Check: A takes 240 s and B takes 300 s, so in 240 s B covers 1000 × 240/300 = 800 m and A wins by 200 m.",
+   "source": {
+    "title": "the LCM, the closing speed or the ratio this row uses",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "corrections": [
+  {
+   "q": 52,
+   "before": "start of 50 m, key 50 m",
+   "after": "start of 70 m, key 30 m",
+   "why": "the key 50 m was printed in the stem, which rule A forbids; the start was changed and the margin recomputed"
+  }
+ ],
+ "summary": {
+  "scanned": 80,
+  "confirmed_by_page": 0,
+  "confirmed_by_rule": 80,
+  "unverified_owner": 0,
+  "corrected_rows": 1,
+  "option_order_changed": 0,
+  "wrong_keys": 0,
+  "removed": 0
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 80,
+  "generic_clauses_left": 0
+ },
+ "limitation": "These are computation rows, so every verdict is by rule and none needs a page."
+}

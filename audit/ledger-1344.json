@@ -1,0 +1,47 @@
+{
+ "batch": 1344,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/rrb-ntpc/mathematics/race-circular-track/question-001.json"
+ ],
+ "rows": 80,
+ "rows_below_35_before": 80,
+ "rows_below_35_after": 0,
+ "method": "Each row is explained by the working that produces the answer: the LCM of the round times for a meeting at the start, the closing speed (difference or sum) for meetings on the track, and the distance the loser covers in the time of the winner for the race rows. The wrong-choice sentence names that row own three rejected options and the figure each would need.",
+ "key_check": "All eighty keys were recomputed from the row own numbers and hold. Row 52 was the one repair: its start of 50 m made the key 50 m appear in the stem, so the start was set to 70 m and the margin recomputed to 30 m, which rule A accepts.",
+ "fixes": {
+  "stems": 1,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 0,
+  "detail": "Row 52 stem changed from a start of 50 m to 70 m and its key from 50 m to 30 m, because the old key was printed in the stem. All 80 explanations were stem repeats and were rewritten; all 320 Assamese option texts were English copies and were translated."
+ },
+ "verified": {
+  "rows": 80,
+  "page_confirmed": 0,
+  "row_only": 80,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 80 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A20 B20 C20 D20, longest run 1",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 80 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 42,
+  "en_median": 60,
+  "as_min": 35,
+  "as_median": 55
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 80,
+  "generic_clauses_left": 0
+ }
+}
