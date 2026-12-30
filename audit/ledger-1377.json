@@ -1,0 +1,89 @@
+{
+ "batch": 1377,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/general-knowledge/world-gk/world-geography/question-001.json"
+ ],
+ "rows": 317,
+ "why": "the file had never been audited: 317 rows, every explanation below the word floor (shortest 7 words), 156 still on the old 'which is why' template, 29 facts asked twice, eight stems opening with 'The the', one stem whose options were all cities, and one stem that printed its own answer.",
+ "rows_rewritten": 317,
+ "stems_rewritten": 31,
+ "keys_changed": 0,
+ "method": "each key decided from the measurable fact the row names: area, depth, height, length, discharge, population, the country a feature lies in, the waters a strait or canal joins, and the line of latitude or longitude a place sits on. Superlative rows state the figure and the runner up.",
+ "duplicate_repairs": {
+  "note": "29 rows repeated an earlier row's fact with subject and object swapped. Each was repointed to a fresh fact of the same family (another country's currency, another desert, another lake, another strait, another superlative) so no question was removed.",
+  "rows": [
+   206,
+   207,
+   208,
+   209,
+   210,
+   212,
+   259,
+   260,
+   261,
+   265,
+   285,
+   293,
+   295,
+   299,
+   300,
+   301,
+   302,
+   303,
+   304,
+   305,
+   306,
+   307,
+   308,
+   309,
+   310,
+   311,
+   312,
+   315,
+   316
+  ]
+ },
+ "other_repairs": {
+  "stem_typo": [
+   259,
+   260,
+   261,
+   262,
+   263,
+   264,
+   265,
+   266
+  ],
+  "broken_stem": [
+   55
+  ],
+  "stem_printed_answer": [
+   275
+  ]
+ },
+ "gates": {
+  "audit_file": "PASS 317 clean, 0 failing, 0 advisory",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A84 B87 C75 D71, longest run 4",
+  "no_removal": "PASS 317->317 rows, 1268->1268 options",
+  "verified_coverage": "PASS 317/317",
+  "digits945": "PASS",
+  "scan_quality": "PASS 317 rows, 0 reused reasoning cells",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 36,
+  "en_median": 48,
+  "as_min": 35,
+  "as_median": 40
+ },
+ "verified": {
+  "rows": 317,
+  "page_confirmed": 0,
+  "row_only": 317,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "limitation": "figures are the usual atlas values; where sources differ (Nile and Amazon length, Caspian counted as a sea or a lake) the row states the convention it uses."
+}

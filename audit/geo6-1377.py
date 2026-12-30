@@ -176,12 +176,12 @@ R[217] = (
  "জ্লটি।")
 
 R[218] = (
- "Turkey uses the lira, which was revalued in 2005 when six zeros were dropped from the old notes. The real is "
- "Brazilian, the Australian dollar Australian and the yen Japanese, so the lira is the answer. "
- "Check: the currency of Turkey is the lira.",
- "তুৰ্কীয়ে লিৰা ব্যৱহাৰ কৰে, যি 2005 চনত পুনৰ মূল্যাংকন কৰা হৈছিল, তেতিয়া পুৰণি নোটৰ পৰা ছটা শূন্য বাদ দিয়া "
- "হৈছিল। ৰিয়েল ব্ৰাজিলৰ, অষ্ট্ৰেলিয়ান ডলাৰ অষ্ট্ৰেলিয়াৰ আৰু য়েন জাপানৰ, গতিকে লিৰাই উত্তৰ। পৰীক্ষা: তুৰ্কীৰ "
- "মুদ্ৰা লিৰা।")
+ "Turkey's currency is the Turkish lira, revalued in 2005 when six zeros were dropped from the old notes, and the "
+ "central bank in Ankara issues it. The Brazilian real, the Australian dollar and the Japanese yen belong to other "
+ "countries, so the lira is the answer. Check: the currency of Turkey is the lira.",
+ "তুৰ্কীৰ মুদ্ৰা তুৰ্কী লিৰা, 2005 চনত পুনৰ মূল্যাংকন কৰা হৈছিল যেতিয়া পুৰণি নোটৰ পৰা ছটা শূন্য বাদ দিয়া হৈছিল, "
+ "আৰু আংকাৰাৰ কেন্দ্ৰীয় বেংকে ইয়াক জাৰি কৰে। ব্ৰাজিলিয়ান ৰিয়েল, অষ্ট্ৰেলিয়ান ডলাৰ আৰু জাপানী য়েন আন দেশৰ, গতিকে "
+ "লিৰাই উত্তৰ। পৰীক্ষা: তুৰ্কীৰ মুদ্ৰা লিৰা।")
 
 R[219] = (
  "Saudi Arabia uses the riyal, pegged to the dollar at 3.75 since 1986, and the Saudi central bank issues it. The "
@@ -207,12 +207,12 @@ R[221] = (
  "ভিয়েটনামৰ আৰু ৱন কোৰিয়াৰ, গতিকে দিনাৰেই উত্তৰ। পৰীক্ষা: ইৰাকৰ মুদ্ৰা দিনাৰ।")
 
 R[222] = (
- "Mexico uses the peso, whose sign is also used for the dollar, and the Bank of Mexico issues it. The Canadian "
- "dollar is Canadian, the pound sterling British and the taka Bangladeshi, so the peso is the answer. "
- "Check: the currency of Mexico is the peso.",
- "মেক্সিকোৱে পেছো ব্যৱহাৰ কৰে, যাৰ চিহ্ন ডলাৰৰ বাবেও ব্যৱহাৰ হয়, আৰু বেংক অৱ মেক্সিকোৱে ইয়াক জাৰি কৰে। "
- "কানাডিয়ান ডলাৰ কানাডাৰ, পাউণ্ড ষ্টাৰ্লিং ব্ৰিটেইনৰ আৰু টকা বাংলাদেশৰ, গতিকে পেছোৱেই উত্তৰ। পৰীক্ষা: মেক্সিকোৰ "
- "মুদ্ৰা পেছো।")
+ "Mexico's currency is the Mexican peso, written with the same sign as the dollar, and the Bank of Mexico issues it. "
+ "The Canadian dollar, the pound sterling and the Bangladeshi taka belong to other countries, so the peso is the "
+ "answer. Check: the currency of Mexico is the peso.",
+ "মেক্সিকোৰ মুদ্ৰা মেক্সিকান পেছো, যি ডলাৰৰ সৈতে একে চিহ্নৰে লিখা হয়, আৰু বেংক অৱ মেক্সিকোৱে ইয়াক জাৰি কৰে। "
+ "কানাডিয়ান ডলাৰ, পাউণ্ড ষ্টাৰ্লিং আৰু বাংলাদেশী টকা আন দেশৰ, গতিকে পেছোৱেই উত্তৰ। পৰীক্ষা: মেক্সিকোৰ মুদ্ৰা "
+ "পেছো।")
 
 R[223] = (
  "Australia uses the Australian dollar, the first currency in the world to be printed on polymer notes, in 1988. The "
