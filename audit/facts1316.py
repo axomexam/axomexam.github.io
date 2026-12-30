@@ -356,3 +356,24 @@ H[384] = ('The Teesta water sharing issue involves India and Bangladesh.',
           'তিস্তা জল ভাগ কৰাৰ বিষয়ত ভাৰত আৰু বাংলাদেশ জড়িত।')
 H[385] = ('The Ganga water sharing treaty of 1996 was signed with Bangladesh.',
           '১৯৯৬ চনৰ গংগা জল ভাগ চুক্তি বাংলাদেশৰ সৈতে স্বাক্ষৰিত হয়।')
+
+H[13] = ('Norman Borlaug is called the father of the Green Revolution for his dwarf wheat varieties.',
+         'চাপৰ ঘেঁহুৰ জাতৰ বাবে নৰ্মান বাৰ্লাগক সেউজ বিপ্লৱৰ পিতৃ বোলা হয়।')
+H[48] = ('India lies between 8 degrees 4 minutes north and 37 degrees 6 minutes north latitude.',
+         'ভাৰত ৮ ডিগ্ৰী ৪ মিনিট উত্তৰৰপৰা ৩৭ ডিগ্ৰী ৬ মিনিট উত্তৰ অক্ষাংশৰ মাজত আছে।')
+H[62] = ('After Bangladesh, the longest border of India is with China, about 3,488 km long.',
+         'বাংলাদেশৰ পিছত ভাৰতৰ আটাইতকৈ দীঘল সীমা চীনৰ সৈতে, প্ৰায় ৩,৪৮৮ কিলোমিটাৰ।')
+H[67] = ('The Himalayas are divided into three main parallel ranges, the Himadri, Himachal and Shiwalik.',
+         'হিমালয় তিনিটা প্ৰধান সমান্তৰাল শ্ৰেণীত বিভক্ত, হিমাদ্ৰি, হিমাচল আৰু শিৱালিক।')
+H[150] = ('India has 28 states and 8 union territories at present, after the changes of 2019 and 2020.',
+          '২০১৯ আৰু ২০২০ৰ পৰিৱৰ্তনৰ পিছত ভাৰতত এতিয়া ২৮খন ৰাজ্য আৰু ৮খন কেন্দ্ৰীয় শাসিত অঞ্চল আছে।')
+H[223] = ('The Deccan lava flows are of Cretaceous to early Eocene age, and they built the Deccan traps.',
+          'ডেক্কানৰ লাভা প্ৰবাহ ক্ৰিটেচিয়াছৰপৰা আদি ইঅ’চিন যুগৰ, আৰু সেয়ে ডেক্কান ট্ৰেপ গঢ়িছিল।')
+H[258] = ('The Lakshadweep islands are coral atolls built on submarine ridges in the Arabian Sea.',
+          'লক্ষদ্বীপ দ্বীপবোৰ আৰৱ সাগৰৰ সাগৰীয় শৈলশ্ৰেণীৰ ওপৰত গঢ়া প্ৰবাল দ্বীপ।')
+H[259] = ('The Andaman islands are the summits of a submerged mountain arc raised by tectonic uplift.',
+          'আন্দামান দ্বীপবোৰ ভূগৰ্ভৰ গতিৰে উঠা ডুব যোৱা পৰ্বত শ্ৰেণীৰ শিখৰ।')
+H[262] = ('The Indian coastline is divided between nine coastal states and four union territories.',
+          'ভাৰতৰ উপকূল নখন উপকূলীয় ৰাজ্য আৰু চাৰিখন কেন্দ্ৰীয় শাসিত অঞ্চলৰ মাজত বিভক্ত।')
+H[300] = ('A normal monsoon is rainfall between 96 and 104 per cent of the long period average.',
+          'দীৰ্ঘকালীন গড়ৰ ৯৬ৰপৰা ১০৪ শতাংশ বৰ্ষুণক স্বাভাৱিক মৌচুমী বোলা হয়।')

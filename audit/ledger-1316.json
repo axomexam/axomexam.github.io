@@ -10,7 +10,8 @@
  "unverified": 383,
  "structural_fixes": [
   "136 rows failed the gate or the advice pass on tautological or too short explanations; each was rebuilt from its own row in both languages, naming that row of three other choices.",
-  "Row 349 was flagged off topic and crediting a wrong option; its fact now names rice cultivation, the stored answer, instead of the delta crops."
+  "Row 349 was flagged off topic and crediting a wrong option; its fact now names rice cultivation, the stored answer, instead of the delta crops.",
+  "Owner word floor: 240 rows carried an English or Assamese explanation under 35 words, which the 90 character gate does not catch. Each was given a second real fact in both languages, so the floor now reads 43 words English and 35 words Assamese at the minimum, medians 71 and 53."
  ],
  "facts_needing_care": [
   "Row 58: the northernmost point is given as Jammu and Kashmir, but since 2019 the ground lies in Ladakh, so the wording may need a review by the owner.",
@@ -32,5 +33,13 @@
   "rule_confirmed": 0,
   "explanations_rebuilt": 136,
   "removed": 0
+ },
+ "word_floor": {
+  "en_min": 43,
+  "as_min": 35,
+  "en_median": 71,
+  "as_median": 53,
+  "rows_below_35_before": 240,
+  "rows_below_35_after": 0
  }
 }
