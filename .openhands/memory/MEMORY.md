@@ -310,3 +310,12 @@ non-zero when a hard test fires. Do not start a batch without running it.
   sunrise/pole-star), never move the key. answer_positions MAX_RUN=5, so a 6-block
   A,B,C,D rotation must be broken with one swap per block.
 - Assamese words with apostrophes break single-quoted heredocs; emit data modules with %r.
+
+## Question bank audit (axomexam)
+- One file = one batch, smallest pending first. Per batch: verified-<slug>.json, ledger-<batch>.json, deep-scan-<batch>.md,
+  report-batch-<batch>.md, one AGENTS.md row, then all gates, then commit locally (never push).
+- Hand written explanation shards: audit/<pfx>N-<batch>.py holding R[int row] = (en, as); a small generator writes them
+  into the JSON through audit/render.save. Assamese numerals must be translated with str.maketrans before writing.
+- crosscheck A fires when the stem itself names the answer; repair the stem, never the key.
+- Coverage truth comes from audit/coverage.py --check, not from globbing data/exams.
+- 1373 (indian-history) and 1374 (awards-honours) closed 2026-12-30; 1375 (international-organizations) open at rows 1-24.
