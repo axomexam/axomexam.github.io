@@ -1,0 +1,125 @@
+{
+ "batch": 1375,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/general-knowledge/world-gk/international-organizations/question-001.json"
+ ],
+ "rows": 327,
+ "rows_below_35_before": 288,
+ "rows_below_35_after": 0,
+ "method": "Every key is decided by the rule the row turns on: the headquarters city named in the founding instrument, the year of the founding treaty or conference, the expansion of the acronym, the function the charter gives the body, or the office the treaty creates. Current officeholders are checked against the appointment the row names. The changing counts (ASEAN, OIC, AU, NATO, the Commonwealth, the UN founders, BRICS) were re-read on Wikipedia, because a count that changes cannot be remembered.",
+ "key_check": "327 rows, 1 wrong key (row 73, ASEAN membership), 0 rows left unread.",
+ "fixes": {
+  "stems": 36,
+  "keys": 1,
+  "option_order": 24,
+  "option_text": 32,
+  "option_cells_translated": 0,
+  "detail": "Row 73 keyed ten for ASEAN, which has had eleven members since Timor-Leste was admitted on 26 October 2025; row 74 said South Africa was an original BRICS member although it joined in 2010, so the stem now asks which country was added in 2010. Thirty-four rows repeated a fact already asked elsewhere and were rewritten in their own slot as same-type questions on a different body (see findings). Rows 266 and 268 carried two options that differed only by the hyphen in Secretary-General. Five Assamese stems were wrong: 83 and 84 said 'new obscene movement' for the Non-Aligned Movement, 153 and 154 said United Nations for the League of Nations, and 112 said 'the latest session' for the 79th."
+ },
+ "findings": [
+  {
+   "q": "stale count",
+   "rows": [
+    73,
+    263
+   ],
+   "note": "ASEAN has 11 members since 26 October 2025; row 73 was keyed ten and row 263 repeated the same count."
+  },
+  {
+   "q": "wrong stem",
+   "rows": [
+    74
+   ],
+   "note": "South Africa joined BRIC in 2010, so the group was not founded with it."
+  },
+  {
+   "q": "repeated fact",
+   "rows": [
+    61,
+    159,
+    165,
+    166,
+    169,
+    170,
+    171,
+    172,
+    174,
+    175,
+    176,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    188,
+    192,
+    195,
+    207,
+    226,
+    227,
+    229,
+    230,
+    233,
+    238,
+    239,
+    244,
+    245,
+    260,
+    262,
+    263,
+    277,
+    278
+   ],
+   "note": "each repeated fact was rewritten in its own slot as a same-type question on a different body, so no fact is asked twice and no row was removed. Row 61 (NATO fill-in) and row 201 (NATO expansion) were the same fact; row 61 now asks where the Washington Treaty was signed."
+  },
+  {
+   "q": "duplicate option text",
+   "rows": [
+    266,
+    268
+   ],
+   "note": "two options differed only by the hyphen in Secretary-General, so both looked correct."
+  },
+  {
+   "q": "Assamese mistranslation",
+   "rows": [
+    83,
+    84,
+    112,
+    153,
+    154
+   ],
+   "note": "stems said 'new obscene movement' for the Non-Aligned Movement, 'United Nations' for the League of Nations and 'the latest session' for the 79th."
+  },
+  {
+   "q": "explanations",
+   "note": "17 rows already carried a full explanation from the earlier stages of this batch; the other 310 were written in this pass, each naming the rule, the three wrong options and a Check line."
+  }
+ ],
+ "gates": {
+  "audit_file": "PASS 327 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A81 B82 C86 D78, longest run 3",
+  "no_removal": "PASS 327->327, 1308->1308 options",
+  "verified_coverage": "PASS 327/327",
+  "digits945": "PASS",
+  "scan_quality": "PASS 327 rows, 0 reused cells",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 35,
+  "en_median": 55,
+  "as_min": 35,
+  "as_median": 41
+ },
+ "verified": {
+  "rows": 327,
+  "page_confirmed": 7,
+  "row_only": 320,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ }
+}
