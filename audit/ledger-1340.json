@@ -7,14 +7,14 @@
  "rows": 80,
  "rows_below_35_before": 80,
  "rows_below_35_after": 0,
- "method": "Each row is explained by asking what must be true for the notice to make sense at all, and the wrong choices are named as the claims that go beyond the text or against its plain sense.",
+ "method": "Each row is explained by asking what must be true for the notice to make sense at all, and the wrong-choice sentence names that row own three rejected options and why each fails; in the forty NOT-implicit rows it names the three claims that are genuinely assumed. All eighty clauses are written separately.",
  "key_check": "All eighty keys hold, the forty NOT-implicit rows included: the keyed claim there is the one the text cannot rest on (a road with no traffic, a factory with no workers, a district with no residents, an airline with no aircraft).",
  "fixes": {
   "stems": 0,
   "keys": 0,
   "option_order": 0,
   "option_text": 0,
-  "detail": "No stem, key or option needed a repair. The file asks forty statements twice on purpose, once with two assumptions to be judged and once with a single implicit or not-implicit claim, so the repeated statement is the design."
+  "detail": "No stem, key or option needed a repair. The file asks forty statements twice on purpose, once with two assumptions to be judged and once with a single implicit or not-implicit claim, so the repeated statement is the design. The wrong-choice sentence was rebuilt row by row: the earlier pass used three rotating generic sentences, which was too thin, so every row now carries its own."
  },
  "verified": {
   "rows": 80,
@@ -35,9 +35,13 @@
   "coverage": "PASS"
  },
  "word_floor": {
-  "en_min": 93,
-  "en_median": 122,
-  "as_min": 73,
-  "as_median": 96
+  "en_min": 81,
+  "en_median": 109,
+  "as_min": 64,
+  "as_median": 86
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 80,
+  "generic_clauses_left": 0
  }
 }
