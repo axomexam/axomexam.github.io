@@ -1,0 +1,500 @@
+{
+"0": [
+"The natural order is Seed → Sprout → Plant → Tree → Fruit, so the answer is 1, 2, 3, 4, 5.",
+"1, 2, 3, 5, 4 puts Fruit before Tree, but Tree comes first; 1, 2, 4, 3, 5 puts Tree before Plant, but Plant comes first; 1, 2, 4, 5, 3 puts Fruit before Plant, but Plant comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে গুটি → অংকুৰ → গছ → বৃক্ষ → ফল, গতিকে উত্তৰ 1, 2, 3, 4, 5।",
+"1, 2, 3, 5, 4 এ ফল ক বৃক্ষ ৰ আগত ৰাখে, কিন্তু বৃক্ষ আগত পৰে, 1, 2, 4, 3, 5 এ বৃক্ষ ক গছ ৰ আগত ৰাখে, কিন্তু গছ আগত পৰে, 1, 2, 4, 5, 3 এ ফল ক গছ ৰ আগত ৰাখে, কিন্তু গছ আগত পৰে।"
+],
+"1": [
+"The natural order is Seed → Sprout → Plant → Tree → Fruit, so the answer is 5, 1, 2, 3, 4.",
+"1, 2, 3, 4, 5 puts Fruit before Seed, but Seed comes first; 1, 2, 3, 5, 4 puts Tree before Seed, but Seed comes first; 1, 2, 4, 3, 5 puts Fruit before Tree, but Tree comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে গুটি → অংকুৰ → গছ → বৃক্ষ → ফল, গতিকে উত্তৰ 5, 1, 2, 3, 4।",
+"1, 2, 3, 4, 5 এ ফল ক গুটি ৰ আগত ৰাখে, কিন্তু গুটি আগত পৰে, 1, 2, 3, 5, 4 এ বৃক্ষ ক গুটি ৰ আগত ৰাখে, কিন্তু গুটি আগত পৰে, 1, 2, 4, 3, 5 এ ফল ক বৃক্ষ ৰ আগত ৰাখে, কিন্তু বৃক্ষ আগত পৰে।"
+],
+"2": [
+"The natural order is Seed → Sprout → Plant → Tree → Fruit, so the answer is 4, 5, 1, 2, 3.",
+"1, 2, 3, 4, 5 puts Fruit before Seed, but Seed comes first; 1, 2, 3, 5, 4 puts Fruit before Sprout, but Sprout comes first; 1, 2, 4, 3, 5 puts Tree before Seed, but Seed comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে গুটি → অংকুৰ → গছ → বৃক্ষ → ফল, গতিকে উত্তৰ 4, 5, 1, 2, 3।",
+"1, 2, 3, 4, 5 এ ফল ক গুটি ৰ আগত ৰাখে, কিন্তু গুটি আগত পৰে, 1, 2, 3, 5, 4 এ ফল ক অংকুৰ ৰ আগত ৰাখে, কিন্তু অংকুৰ আগত পৰে, 1, 2, 4, 3, 5 এ বৃক্ষ ক গুটি ৰ আগত ৰাখে, কিন্তু গুটি আগত পৰে।"
+],
+"3": [
+"The natural order is Baby → Child → Boy → Man → Old man, so the answer is 1, 2, 3, 4, 5.",
+"1, 2, 3, 5, 4 puts Old man before Man, but Man comes first; 1, 2, 4, 3, 5 puts Man before Boy, but Boy comes first; 1, 2, 4, 5, 3 puts Old man before Boy, but Boy comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে শিশু → ল'ৰা-ছোৱালী → ডেকা → পুৰুষ → বৃদ্ধ, গতিকে উত্তৰ 1, 2, 3, 4, 5।",
+"1, 2, 3, 5, 4 এ বৃদ্ধ ক পুৰুষ ৰ আগত ৰাখে, কিন্তু পুৰুষ আগত পৰে, 1, 2, 4, 3, 5 এ পুৰুষ ক ডেকা ৰ আগত ৰাখে, কিন্তু ডেকা আগত পৰে, 1, 2, 4, 5, 3 এ বৃদ্ধ ক ডেকা ৰ আগত ৰাখে, কিন্তু ডেকা আগত পৰে।"
+],
+"4": [
+"The natural order is Baby → Child → Boy → Man → Old man, so the answer is 5, 1, 2, 3, 4.",
+"1, 2, 3, 4, 5 puts Old man before Baby, but Baby comes first; 1, 2, 3, 5, 4 puts Man before Baby, but Baby comes first; 1, 2, 4, 3, 5 puts Old man before Man, but Man comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে শিশু → ল'ৰা-ছোৱালী → ডেকা → পুৰুষ → বৃদ্ধ, গতিকে উত্তৰ 5, 1, 2, 3, 4।",
+"1, 2, 3, 4, 5 এ বৃদ্ধ ক শিশু ৰ আগত ৰাখে, কিন্তু শিশু আগত পৰে, 1, 2, 3, 5, 4 এ পুৰুষ ক শিশু ৰ আগত ৰাখে, কিন্তু শিশু আগত পৰে, 1, 2, 4, 3, 5 এ বৃদ্ধ ক পুৰুষ ৰ আগত ৰাখে, কিন্তু পুৰুষ আগত পৰে।"
+],
+"5": [
+"The natural order is Baby → Child → Boy → Man → Old man, so the answer is 4, 5, 1, 2, 3.",
+"1, 2, 3, 4, 5 puts Old man before Baby, but Baby comes first; 1, 2, 3, 5, 4 puts Old man before Child, but Child comes first; 1, 2, 4, 3, 5 puts Man before Baby, but Baby comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে শিশু → ল'ৰা-ছোৱালী → ডেকা → পুৰুষ → বৃদ্ধ, গতিকে উত্তৰ 4, 5, 1, 2, 3।",
+"1, 2, 3, 4, 5 এ বৃদ্ধ ক শিশু ৰ আগত ৰাখে, কিন্তু শিশু আগত পৰে, 1, 2, 3, 5, 4 এ বৃদ্ধ ক ল'ৰা-ছোৱালী ৰ আগত ৰাখে, কিন্তু ল'ৰা-ছোৱালী আগত পৰে, 1, 2, 4, 3, 5 এ পুৰুষ ক শিশু ৰ আগত ৰাখে, কিন্তু শিশু আগত পৰে।"
+],
+"6": [
+"The natural order is Letter → Word → Sentence → Paragraph → Chapter, so the answer is 1, 2, 3, 4, 5.",
+"1, 2, 3, 5, 4 puts Chapter before Paragraph, but Paragraph comes first; 1, 2, 4, 3, 5 puts Paragraph before Sentence, but Sentence comes first; 1, 2, 4, 5, 3 puts Chapter before Sentence, but Sentence comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে আখৰ → শব্দ → বাক্য → অনুচ্ছেদ → অধ্যায়, গতিকে উত্তৰ 1, 2, 3, 4, 5।",
+"1, 2, 3, 5, 4 এ অধ্যায় ক অনুচ্ছেদ ৰ আগত ৰাখে, কিন্তু অনুচ্ছেদ আগত পৰে, 1, 2, 4, 3, 5 এ অনুচ্ছেদ ক বাক্য ৰ আগত ৰাখে, কিন্তু বাক্য আগত পৰে, 1, 2, 4, 5, 3 এ অধ্যায় ক বাক্য ৰ আগত ৰাখে, কিন্তু বাক্য আগত পৰে।"
+],
+"7": [
+"The natural order is Letter → Word → Sentence → Paragraph → Chapter, so the answer is 5, 1, 2, 3, 4.",
+"1, 2, 3, 4, 5 puts Chapter before Letter, but Letter comes first; 1, 2, 3, 5, 4 puts Paragraph before Letter, but Letter comes first; 1, 2, 4, 3, 5 puts Chapter before Paragraph, but Paragraph comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে আখৰ → শব্দ → বাক্য → অনুচ্ছেদ → অধ্যায়, গতিকে উত্তৰ 5, 1, 2, 3, 4।",
+"1, 2, 3, 4, 5 এ অধ্যায় ক আখৰ ৰ আগত ৰাখে, কিন্তু আখৰ আগত পৰে, 1, 2, 3, 5, 4 এ অনুচ্ছেদ ক আখৰ ৰ আগত ৰাখে, কিন্তু আখৰ আগত পৰে, 1, 2, 4, 3, 5 এ অধ্যায় ক অনুচ্ছেদ ৰ আগত ৰাখে, কিন্তু অনুচ্ছেদ আগত পৰে।"
+],
+"8": [
+"The natural order is Letter → Word → Sentence → Paragraph → Chapter, so the answer is 4, 5, 1, 2, 3.",
+"1, 2, 3, 4, 5 puts Chapter before Letter, but Letter comes first; 1, 2, 3, 5, 4 puts Chapter before Word, but Word comes first; 1, 2, 4, 3, 5 puts Paragraph before Letter, but Letter comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে আখৰ → শব্দ → বাক্য → অনুচ্ছেদ → অধ্যায়, গতিকে উত্তৰ 4, 5, 1, 2, 3।",
+"1, 2, 3, 4, 5 এ অধ্যায় ক আখৰ ৰ আগত ৰাখে, কিন্তু আখৰ আগত পৰে, 1, 2, 3, 5, 4 এ অধ্যায় ক শব্দ ৰ আগত ৰাখে, কিন্তু শব্দ আগত পৰে, 1, 2, 4, 3, 5 এ অনুচ্ছেদ ক আখৰ ৰ আগত ৰাখে, কিন্তু আখৰ আগত পৰে।"
+],
+"9": [
+"The natural order is Second → Minute → Hour → Day → Week, so the answer is 1, 2, 3, 4, 5.",
+"1, 2, 3, 5, 4 puts Week before Day, but Day comes first; 1, 2, 4, 3, 5 puts Day before Hour, but Hour comes first; 1, 2, 4, 5, 3 puts Week before Hour, but Hour comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে ছেকেণ্ড → মিনিট → ঘণ্টা → দিন → সপ্তাহ, গতিকে উত্তৰ 1, 2, 3, 4, 5।",
+"1, 2, 3, 5, 4 এ সপ্তাহ ক দিন ৰ আগত ৰাখে, কিন্তু দিন আগত পৰে, 1, 2, 4, 3, 5 এ দিন ক ঘণ্টা ৰ আগত ৰাখে, কিন্তু ঘণ্টা আগত পৰে, 1, 2, 4, 5, 3 এ সপ্তাহ ক ঘণ্টা ৰ আগত ৰাখে, কিন্তু ঘণ্টা আগত পৰে।"
+],
+"10": [
+"The natural order is Second → Minute → Hour → Day → Week, so the answer is 5, 1, 2, 3, 4.",
+"1, 2, 3, 4, 5 puts Week before Second, but Second comes first; 1, 2, 3, 5, 4 puts Day before Second, but Second comes first; 1, 2, 4, 3, 5 puts Week before Day, but Day comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে ছেকেণ্ড → মিনিট → ঘণ্টা → দিন → সপ্তাহ, গতিকে উত্তৰ 5, 1, 2, 3, 4।",
+"1, 2, 3, 4, 5 এ সপ্তাহ ক ছেকেণ্ড ৰ আগত ৰাখে, কিন্তু ছেকেণ্ড আগত পৰে, 1, 2, 3, 5, 4 এ দিন ক ছেকেণ্ড ৰ আগত ৰাখে, কিন্তু ছেকেণ্ড আগত পৰে, 1, 2, 4, 3, 5 এ সপ্তাহ ক দিন ৰ আগত ৰাখে, কিন্তু দিন আগত পৰে।"
+],
+"11": [
+"The natural order is Second → Minute → Hour → Day → Week, so the answer is 4, 5, 1, 2, 3.",
+"1, 2, 3, 4, 5 puts Week before Second, but Second comes first; 1, 2, 3, 5, 4 puts Week before Minute, but Minute comes first; 1, 2, 4, 3, 5 puts Day before Second, but Second comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে ছেকেণ্ড → মিনিট → ঘণ্টা → দিন → সপ্তাহ, গতিকে উত্তৰ 4, 5, 1, 2, 3।",
+"1, 2, 3, 4, 5 এ সপ্তাহ ক ছেকেণ্ড ৰ আগত ৰাখে, কিন্তু ছেকেণ্ড আগত পৰে, 1, 2, 3, 5, 4 এ সপ্তাহ ক মিনিট ৰ আগত ৰাখে, কিন্তু মিনিট আগত পৰে, 1, 2, 4, 3, 5 এ দিন ক ছেকেণ্ড ৰ আগত ৰাখে, কিন্তু ছেকেণ্ড আগত পৰে।"
+],
+"12": [
+"The natural order is Millimetre → Centimetre → Metre → Kilometre, so the answer is 1, 2, 3, 4.",
+"1, 2, 4, 3 puts Kilometre before Metre, but Metre comes first; 1, 3, 2, 4 puts Metre before Centimetre, but Centimetre comes first; 1, 3, 4, 2 puts Kilometre before Centimetre, but Centimetre comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে মিলিমিটাৰ → ছেন্টিমিটাৰ → মিটাৰ → কিলোমিটাৰ, গতিকে উত্তৰ 1, 2, 3, 4।",
+"1, 2, 4, 3 এ কিলোমিটাৰ ক মিটাৰ ৰ আগত ৰাখে, কিন্তু মিটাৰ আগত পৰে, 1, 3, 2, 4 এ মিটাৰ ক ছেন্টিমিটাৰ ৰ আগত ৰাখে, কিন্তু ছেন্টিমিটাৰ আগত পৰে, 1, 3, 4, 2 এ কিলোমিটাৰ ক ছেন্টিমিটাৰ ৰ আগত ৰাখে, কিন্তু ছেন্টিমিটাৰ আগত পৰে।"
+],
+"13": [
+"The natural order is Millimetre → Centimetre → Metre → Kilometre, so the answer is 4, 1, 2, 3.",
+"1, 2, 3, 4 puts Kilometre before Millimetre, but Millimetre comes first; 1, 2, 4, 3 puts Metre before Millimetre, but Millimetre comes first; 1, 3, 2, 4 puts Kilometre before Metre, but Metre comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে মিলিমিটাৰ → ছেন্টিমিটাৰ → মিটাৰ → কিলোমিটাৰ, গতিকে উত্তৰ 4, 1, 2, 3।",
+"1, 2, 3, 4 এ কিলোমিটাৰ ক মিলিমিটাৰ ৰ আগত ৰাখে, কিন্তু মিলিমিটাৰ আগত পৰে, 1, 2, 4, 3 এ মিটাৰ ক মিলিমিটাৰ ৰ আগত ৰাখে, কিন্তু মিলিমিটাৰ আগত পৰে, 1, 3, 2, 4 এ কিলোমিটাৰ ক মিটাৰ ৰ আগত ৰাখে, কিন্তু মিটাৰ আগত পৰে।"
+],
+"14": [
+"The natural order is Millimetre → Centimetre → Metre → Kilometre, so the answer is 3, 4, 1, 2.",
+"1, 2, 3, 4 puts Kilometre before Millimetre, but Millimetre comes first; 1, 2, 4, 3 puts Kilometre before Centimetre, but Centimetre comes first; 1, 3, 2, 4 puts Metre before Millimetre, but Millimetre comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে মিলিমিটাৰ → ছেন্টিমিটাৰ → মিটাৰ → কিলোমিটাৰ, গতিকে উত্তৰ 3, 4, 1, 2।",
+"1, 2, 3, 4 এ কিলোমিটাৰ ক মিলিমিটাৰ ৰ আগত ৰাখে, কিন্তু মিলিমিটাৰ আগত পৰে, 1, 2, 4, 3 এ কিলোমিটাৰ ক ছেন্টিমিটাৰ ৰ আগত ৰাখে, কিন্তু ছেন্টিমিটাৰ আগত পৰে, 1, 3, 2, 4 এ মিটাৰ ক মিলিমিটাৰ ৰ আগত ৰাখে, কিন্তু মিলিমিটাৰ আগত পৰে।"
+],
+"15": [
+"The natural order is Cotton → Thread → Cloth → Shirt, so the answer is 1, 2, 3, 4.",
+"1, 2, 4, 3 puts Shirt before Cloth, but Cloth comes first; 1, 3, 2, 4 puts Cloth before Thread, but Thread comes first; 1, 3, 4, 2 puts Shirt before Thread, but Thread comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে কপাহ → সূতা → কাপোৰ → চোলা, গতিকে উত্তৰ 1, 2, 3, 4।",
+"1, 2, 4, 3 এ চোলা ক কাপোৰ ৰ আগত ৰাখে, কিন্তু কাপোৰ আগত পৰে, 1, 3, 2, 4 এ কাপোৰ ক সূতা ৰ আগত ৰাখে, কিন্তু সূতা আগত পৰে, 1, 3, 4, 2 এ চোলা ক সূতা ৰ আগত ৰাখে, কিন্তু সূতা আগত পৰে।"
+],
+"16": [
+"The natural order is Cotton → Thread → Cloth → Shirt, so the answer is 4, 1, 2, 3.",
+"1, 2, 3, 4 puts Shirt before Cotton, but Cotton comes first; 1, 2, 4, 3 puts Cloth before Cotton, but Cotton comes first; 1, 3, 2, 4 puts Shirt before Cloth, but Cloth comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে কপাহ → সূতা → কাপোৰ → চোলা, গতিকে উত্তৰ 4, 1, 2, 3।",
+"1, 2, 3, 4 এ চোলা ক কপাহ ৰ আগত ৰাখে, কিন্তু কপাহ আগত পৰে, 1, 2, 4, 3 এ কাপোৰ ক কপাহ ৰ আগত ৰাখে, কিন্তু কপাহ আগত পৰে, 1, 3, 2, 4 এ চোলা ক কাপোৰ ৰ আগত ৰাখে, কিন্তু কাপোৰ আগত পৰে।"
+],
+"17": [
+"The natural order is Cotton → Thread → Cloth → Shirt, so the answer is 3, 4, 1, 2.",
+"1, 2, 3, 4 puts Shirt before Cotton, but Cotton comes first; 1, 2, 4, 3 puts Shirt before Thread, but Thread comes first; 1, 3, 2, 4 puts Cloth before Cotton, but Cotton comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে কপাহ → সূতা → কাপোৰ → চোলা, গতিকে উত্তৰ 3, 4, 1, 2।",
+"1, 2, 3, 4 এ চোলা ক কপাহ ৰ আগত ৰাখে, কিন্তু কপাহ আগত পৰে, 1, 2, 4, 3 এ চোলা ক সূতা ৰ আগত ৰাখে, কিন্তু সূতা আগত পৰে, 1, 3, 2, 4 এ কাপোৰ ক কপাহ ৰ আগত ৰাখে, কিন্তু কপাহ আগত পৰে।"
+],
+"18": [
+"The natural order is Egg → Larva → Pupa → Butterfly, so the answer is 1, 2, 3, 4.",
+"1, 2, 4, 3 puts Butterfly before Pupa, but Pupa comes first; 1, 3, 2, 4 puts Pupa before Larva, but Larva comes first; 1, 3, 4, 2 puts Butterfly before Larva, but Larva comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে কণী → লাৰ্ভা → পিউপা → পখিলা, গতিকে উত্তৰ 1, 2, 3, 4।",
+"1, 2, 4, 3 এ পখিলা ক পিউপা ৰ আগত ৰাখে, কিন্তু পিউপা আগত পৰে, 1, 3, 2, 4 এ পিউপা ক লাৰ্ভা ৰ আগত ৰাখে, কিন্তু লাৰ্ভা আগত পৰে, 1, 3, 4, 2 এ পখিলা ক লাৰ্ভা ৰ আগত ৰাখে, কিন্তু লাৰ্ভা আগত পৰে।"
+],
+"19": [
+"The natural order is Egg → Larva → Pupa → Butterfly, so the answer is 4, 1, 2, 3.",
+"1, 2, 3, 4 puts Butterfly before Egg, but Egg comes first; 1, 2, 4, 3 puts Pupa before Egg, but Egg comes first; 1, 3, 2, 4 puts Butterfly before Pupa, but Pupa comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে কণী → লাৰ্ভা → পিউপা → পখিলা, গতিকে উত্তৰ 4, 1, 2, 3।",
+"1, 2, 3, 4 এ পখিলা ক কণী ৰ আগত ৰাখে, কিন্তু কণী আগত পৰে, 1, 2, 4, 3 এ পিউপা ক কণী ৰ আগত ৰাখে, কিন্তু কণী আগত পৰে, 1, 3, 2, 4 এ পখিলা ক পিউপা ৰ আগত ৰাখে, কিন্তু পিউপা আগত পৰে।"
+],
+"20": [
+"The natural order is Egg → Larva → Pupa → Butterfly, so the answer is 3, 4, 1, 2.",
+"1, 2, 3, 4 puts Butterfly before Egg, but Egg comes first; 1, 2, 4, 3 puts Butterfly before Larva, but Larva comes first; 1, 3, 2, 4 puts Pupa before Egg, but Egg comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে কণী → লাৰ্ভা → পিউপা → পখিলা, গতিকে উত্তৰ 3, 4, 1, 2।",
+"1, 2, 3, 4 এ পখিলা ক কণী ৰ আগত ৰাখে, কিন্তু কণী আগত পৰে, 1, 2, 4, 3 এ পখিলা ক লাৰ্ভা ৰ আগত ৰাখে, কিন্তু লাৰ্ভা আগত পৰে, 1, 3, 2, 4 এ পিউপা ক কণী ৰ আগত ৰাখে, কিন্তু কণী আগত পৰে।"
+],
+"21": [
+"The natural order is Foundation → Walls → Roof → House, so the answer is 1, 2, 3, 4.",
+"1, 2, 4, 3 puts House before Roof, but Roof comes first; 1, 3, 2, 4 puts Roof before Walls, but Walls comes first; 1, 3, 4, 2 puts House before Walls, but Walls comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে মূলভূমি → বেৰ → চাল → ঘৰ, গতিকে উত্তৰ 1, 2, 3, 4।",
+"1, 2, 4, 3 এ ঘৰ ক চাল ৰ আগত ৰাখে, কিন্তু চাল আগত পৰে, 1, 3, 2, 4 এ চাল ক বেৰ ৰ আগত ৰাখে, কিন্তু বেৰ আগত পৰে, 1, 3, 4, 2 এ ঘৰ ক বেৰ ৰ আগত ৰাখে, কিন্তু বেৰ আগত পৰে।"
+],
+"22": [
+"The natural order is Foundation → Walls → Roof → House, so the answer is 4, 1, 2, 3.",
+"1, 2, 3, 4 puts House before Foundation, but Foundation comes first; 1, 2, 4, 3 puts Roof before Foundation, but Foundation comes first; 1, 3, 2, 4 puts House before Roof, but Roof comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে মূলভূমি → বেৰ → চাল → ঘৰ, গতিকে উত্তৰ 4, 1, 2, 3।",
+"1, 2, 3, 4 এ ঘৰ ক মূলভূমি ৰ আগত ৰাখে, কিন্তু মূলভূমি আগত পৰে, 1, 2, 4, 3 এ চাল ক মূলভূমি ৰ আগত ৰাখে, কিন্তু মূলভূমি আগত পৰে, 1, 3, 2, 4 এ ঘৰ ক চাল ৰ আগত ৰাখে, কিন্তু চাল আগত পৰে।"
+],
+"23": [
+"The natural order is Foundation → Walls → Roof → House, so the answer is 3, 4, 1, 2.",
+"1, 2, 3, 4 puts House before Foundation, but Foundation comes first; 1, 2, 4, 3 puts House before Walls, but Walls comes first; 1, 3, 2, 4 puts Roof before Foundation, but Foundation comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে মূলভূমি → বেৰ → চাল → ঘৰ, গতিকে উত্তৰ 3, 4, 1, 2।",
+"1, 2, 3, 4 এ ঘৰ ক মূলভূমি ৰ আগত ৰাখে, কিন্তু মূলভূমি আগত পৰে, 1, 2, 4, 3 এ ঘৰ ক বেৰ ৰ আগত ৰাখে, কিন্তু বেৰ আগত পৰে, 1, 3, 2, 4 এ চাল ক মূলভূমি ৰ আগত ৰাখে, কিন্তু মূলভূমি আগত পৰে।"
+],
+"24": [
+"The natural order is Village → Town → City → Metropolis, so the answer is 1, 2, 3, 4.",
+"1, 2, 4, 3 puts Metropolis before City, but City comes first; 1, 3, 2, 4 puts City before Town, but Town comes first; 1, 3, 4, 2 puts Metropolis before Town, but Town comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে গাঁও → চহৰ → নগৰ → মহানগৰ, গতিকে উত্তৰ 1, 2, 3, 4।",
+"1, 2, 4, 3 এ মহানগৰ ক নগৰ ৰ আগত ৰাখে, কিন্তু নগৰ আগত পৰে, 1, 3, 2, 4 এ নগৰ ক চহৰ ৰ আগত ৰাখে, কিন্তু চহৰ আগত পৰে, 1, 3, 4, 2 এ মহানগৰ ক চহৰ ৰ আগত ৰাখে, কিন্তু চহৰ আগত পৰে।"
+],
+"25": [
+"The natural order is Village → Town → City → Metropolis, so the answer is 4, 1, 2, 3.",
+"1, 2, 3, 4 puts Metropolis before Village, but Village comes first; 1, 2, 4, 3 puts City before Village, but Village comes first; 1, 3, 2, 4 puts Metropolis before City, but City comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে গাঁও → চহৰ → নগৰ → মহানগৰ, গতিকে উত্তৰ 4, 1, 2, 3।",
+"1, 2, 3, 4 এ মহানগৰ ক গাঁও ৰ আগত ৰাখে, কিন্তু গাঁও আগত পৰে, 1, 2, 4, 3 এ নগৰ ক গাঁও ৰ আগত ৰাখে, কিন্তু গাঁও আগত পৰে, 1, 3, 2, 4 এ মহানগৰ ক নগৰ ৰ আগত ৰাখে, কিন্তু নগৰ আগত পৰে।"
+],
+"26": [
+"The natural order is Village → Town → City → Metropolis, so the answer is 3, 4, 1, 2.",
+"1, 2, 3, 4 puts Metropolis before Village, but Village comes first; 1, 2, 4, 3 puts Metropolis before Town, but Town comes first; 1, 3, 2, 4 puts City before Village, but Village comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে গাঁও → চহৰ → নগৰ → মহানগৰ, গতিকে উত্তৰ 3, 4, 1, 2।",
+"1, 2, 3, 4 এ মহানগৰ ক গাঁও ৰ আগত ৰাখে, কিন্তু গাঁও আগত পৰে, 1, 2, 4, 3 এ মহানগৰ ক চহৰ ৰ আগত ৰাখে, কিন্তু চহৰ আগত পৰে, 1, 3, 2, 4 এ নগৰ ক গাঁও ৰ আগত ৰাখে, কিন্তু গাঁও আগত পৰে।"
+],
+"27": [
+"The natural order is Birth → Education → Job → Marriage → Retirement, so the answer is 1, 2, 3, 4, 5.",
+"1, 2, 3, 5, 4 puts Retirement before Marriage, but Marriage comes first; 1, 2, 4, 3, 5 puts Marriage before Job, but Job comes first; 1, 2, 4, 5, 3 puts Retirement before Job, but Job comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে জন্ম → শিক্ষা → চাকৰি → বিবাহ → অৱসৰ, গতিকে উত্তৰ 1, 2, 3, 4, 5।",
+"1, 2, 3, 5, 4 এ অৱসৰ ক বিবাহ ৰ আগত ৰাখে, কিন্তু বিবাহ আগত পৰে, 1, 2, 4, 3, 5 এ বিবাহ ক চাকৰি ৰ আগত ৰাখে, কিন্তু চাকৰি আগত পৰে, 1, 2, 4, 5, 3 এ অৱসৰ ক চাকৰি ৰ আগত ৰাখে, কিন্তু চাকৰি আগত পৰে।"
+],
+"28": [
+"The natural order is Birth → Education → Job → Marriage → Retirement, so the answer is 5, 1, 2, 3, 4.",
+"1, 2, 3, 4, 5 puts Retirement before Birth, but Birth comes first; 1, 2, 3, 5, 4 puts Marriage before Birth, but Birth comes first; 1, 2, 4, 3, 5 puts Retirement before Marriage, but Marriage comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে জন্ম → শিক্ষা → চাকৰি → বিবাহ → অৱসৰ, গতিকে উত্তৰ 5, 1, 2, 3, 4।",
+"1, 2, 3, 4, 5 এ অৱসৰ ক জন্ম ৰ আগত ৰাখে, কিন্তু জন্ম আগত পৰে, 1, 2, 3, 5, 4 এ বিবাহ ক জন্ম ৰ আগত ৰাখে, কিন্তু জন্ম আগত পৰে, 1, 2, 4, 3, 5 এ অৱসৰ ক বিবাহ ৰ আগত ৰাখে, কিন্তু বিবাহ আগত পৰে।"
+],
+"29": [
+"The natural order is Birth → Education → Job → Marriage → Retirement, so the answer is 4, 5, 1, 2, 3.",
+"1, 2, 3, 4, 5 puts Retirement before Birth, but Birth comes first; 1, 2, 3, 5, 4 puts Retirement before Education, but Education comes first; 1, 2, 4, 3, 5 puts Marriage before Birth, but Birth comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে জন্ম → শিক্ষা → চাকৰি → বিবাহ → অৱসৰ, গতিকে উত্তৰ 4, 5, 1, 2, 3।",
+"1, 2, 3, 4, 5 এ অৱসৰ ক জন্ম ৰ আগত ৰাখে, কিন্তু জন্ম আগত পৰে, 1, 2, 3, 5, 4 এ অৱসৰ ক শিক্ষা ৰ আগত ৰাখে, কিন্তু শিক্ষা আগত পৰে, 1, 2, 4, 3, 5 এ বিবাহ ক জন্ম ৰ আগত ৰাখে, কিন্তু জন্ম আগত পৰে।"
+],
+"30": [
+"The natural order is Sand → Pebble → Rock → Boulder, so the answer is 1, 2, 3, 4.",
+"1, 2, 4, 3 puts Boulder before Rock, but Rock comes first; 1, 3, 2, 4 puts Rock before Pebble, but Pebble comes first; 1, 3, 4, 2 puts Boulder before Pebble, but Pebble comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে বালি → সৰু শিল → পাথৰ → ডাঙৰ শিল, গতিকে উত্তৰ 1, 2, 3, 4।",
+"1, 2, 4, 3 এ ডাঙৰ শিল ক পাথৰ ৰ আগত ৰাখে, কিন্তু পাথৰ আগত পৰে, 1, 3, 2, 4 এ পাথৰ ক সৰু শিল ৰ আগত ৰাখে, কিন্তু সৰু শিল আগত পৰে, 1, 3, 4, 2 এ ডাঙৰ শিল ক সৰু শিল ৰ আগত ৰাখে, কিন্তু সৰু শিল আগত পৰে।"
+],
+"31": [
+"The natural order is Sand → Pebble → Rock → Boulder, so the answer is 4, 1, 2, 3.",
+"1, 2, 3, 4 puts Boulder before Sand, but Sand comes first; 1, 2, 4, 3 puts Rock before Sand, but Sand comes first; 1, 3, 2, 4 puts Boulder before Rock, but Rock comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে বালি → সৰু শিল → পাথৰ → ডাঙৰ শিল, গতিকে উত্তৰ 4, 1, 2, 3।",
+"1, 2, 3, 4 এ ডাঙৰ শিল ক বালি ৰ আগত ৰাখে, কিন্তু বালি আগত পৰে, 1, 2, 4, 3 এ পাথৰ ক বালি ৰ আগত ৰাখে, কিন্তু বালি আগত পৰে, 1, 3, 2, 4 এ ডাঙৰ শিল ক পাথৰ ৰ আগত ৰাখে, কিন্তু পাথৰ আগত পৰে।"
+],
+"32": [
+"The natural order is Sand → Pebble → Rock → Boulder, so the answer is 3, 4, 1, 2.",
+"1, 2, 3, 4 puts Boulder before Sand, but Sand comes first; 1, 2, 4, 3 puts Boulder before Pebble, but Pebble comes first; 1, 3, 2, 4 puts Rock before Sand, but Sand comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে বালি → সৰু শিল → পাথৰ → ডাঙৰ শিল, গতিকে উত্তৰ 3, 4, 1, 2।",
+"1, 2, 3, 4 এ ডাঙৰ শিল ক বালি ৰ আগত ৰাখে, কিন্তু বালি আগত পৰে, 1, 2, 4, 3 এ ডাঙৰ শিল ক সৰু শিল ৰ আগত ৰাখে, কিন্তু সৰু শিল আগত পৰে, 1, 3, 2, 4 এ পাথৰ ক বালি ৰ আগত ৰাখে, কিন্তু বালি আগত পৰে।"
+],
+"33": [
+"The natural order is Word → Phrase → Clause → Sentence, so the answer is 1, 2, 3, 4.",
+"1, 2, 4, 3 puts Sentence before Clause, but Clause comes first; 1, 3, 2, 4 puts Clause before Phrase, but Phrase comes first; 1, 3, 4, 2 puts Sentence before Phrase, but Phrase comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে শব্দ → বাক্যাংশ → উপবাক্য → বাক্য, গতিকে উত্তৰ 1, 2, 3, 4।",
+"1, 2, 4, 3 এ বাক্য ক উপবাক্য ৰ আগত ৰাখে, কিন্তু উপবাক্য আগত পৰে, 1, 3, 2, 4 এ উপবাক্য ক বাক্যাংশ ৰ আগত ৰাখে, কিন্তু বাক্যাংশ আগত পৰে, 1, 3, 4, 2 এ বাক্য ক বাক্যাংশ ৰ আগত ৰাখে, কিন্তু বাক্যাংশ আগত পৰে।"
+],
+"34": [
+"The natural order is Word → Phrase → Clause → Sentence, so the answer is 4, 1, 2, 3.",
+"1, 2, 3, 4 puts Sentence before Word, but Word comes first; 1, 2, 4, 3 puts Clause before Word, but Word comes first; 1, 3, 2, 4 puts Sentence before Clause, but Clause comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে শব্দ → বাক্যাংশ → উপবাক্য → বাক্য, গতিকে উত্তৰ 4, 1, 2, 3।",
+"1, 2, 3, 4 এ বাক্য ক শব্দ ৰ আগত ৰাখে, কিন্তু শব্দ আগত পৰে, 1, 2, 4, 3 এ উপবাক্য ক শব্দ ৰ আগত ৰাখে, কিন্তু শব্দ আগত পৰে, 1, 3, 2, 4 এ বাক্য ক উপবাক্য ৰ আগত ৰাখে, কিন্তু উপবাক্য আগত পৰে।"
+],
+"35": [
+"The natural order is Word → Phrase → Clause → Sentence, so the answer is 3, 4, 1, 2.",
+"1, 2, 3, 4 puts Sentence before Word, but Word comes first; 1, 2, 4, 3 puts Sentence before Phrase, but Phrase comes first; 1, 3, 2, 4 puts Clause before Word, but Word comes first.",
+"স্বাভাৱিক ক্ৰমটো হৈছে শব্দ → বাক্যাংশ → উপবাক্য → বাক্য, গতিকে উত্তৰ 3, 4, 1, 2।",
+"1, 2, 3, 4 এ বাক্য ক শব্দ ৰ আগত ৰাখে, কিন্তু শব্দ আগত পৰে, 1, 2, 4, 3 এ বাক্য ক বাক্যাংশ ৰ আগত ৰাখে, কিন্তু বাক্যাংশ আগত পৰে, 1, 3, 2, 4 এ উপবাক্য ক শব্দ ৰ আগত ৰাখে, কিন্তু শব্দ আগত পৰে।"
+],
+"36": [
+"The gaps between the letters grow by one, +2, +3 and +4, so the next step is +5 from J, which gives O.",
+"P would be a step of 6 from J, not 5; N would be a step of 4 from J, not 5; Q would be a step of 7 from J, not 5.",
+"আখৰবোৰৰ ব্যৱধান এটাকৈ বাঢ়ে, +2, +3 আৰু +4, গতিকে J ৰ পৰা পৰৱৰ্তী জাঁপ +5, অৰ্থাৎ O।",
+"P ৰ বাবে J ৰ পৰা জাঁপ 6 হব লাগে, 5 নহয়, N ৰ বাবে J ৰ পৰা জাঁপ 4 হব লাগে, 5 নহয়, Q ৰ বাবে J ৰ পৰা জাঁপ 7 হব লাগে, 5 নহয়।"
+],
+"37": [
+"The gaps between the letters grow by one, +2, +3 and +4, so the next step is +5 from K, which gives P.",
+"Q would be a step of 6 from K, not 5; O would be a step of 4 from K, not 5; R would be a step of 7 from K, not 5.",
+"আখৰবোৰৰ ব্যৱধান এটাকৈ বাঢ়ে, +2, +3 আৰু +4, গতিকে K ৰ পৰা পৰৱৰ্তী জাঁপ +5, অৰ্থাৎ P।",
+"Q ৰ বাবে K ৰ পৰা জাঁপ 6 হব লাগে, 5 নহয়, O ৰ বাবে K ৰ পৰা জাঁপ 4 হব লাগে, 5 নহয়, R ৰ বাবে K ৰ পৰা জাঁপ 7 হব লাগে, 5 নহয়।"
+],
+"38": [
+"The gaps between the letters grow by one, +2, +3 and +4, so the next step is +5 from L, which gives Q.",
+"R would be a step of 6 from L, not 5; P would be a step of 4 from L, not 5; S would be a step of 7 from L, not 5.",
+"আখৰবোৰৰ ব্যৱধান এটাকৈ বাঢ়ে, +2, +3 আৰু +4, গতিকে L ৰ পৰা পৰৱৰ্তী জাঁপ +5, অৰ্থাৎ Q।",
+"R ৰ বাবে L ৰ পৰা জাঁপ 6 হব লাগে, 5 নহয়, P ৰ বাবে L ৰ পৰা জাঁপ 4 হব লাগে, 5 নহয়, S ৰ বাবে L ৰ পৰা জাঁপ 7 হব লাগে, 5 নহয়।"
+],
+"39": [
+"The gaps between the letters grow by one, +2, +3 and +4, so the next step is +5 from M, which gives R.",
+"S would be a step of 6 from M, not 5; Q would be a step of 4 from M, not 5; T would be a step of 7 from M, not 5.",
+"আখৰবোৰৰ ব্যৱধান এটাকৈ বাঢ়ে, +2, +3 আৰু +4, গতিকে M ৰ পৰা পৰৱৰ্তী জাঁপ +5, অৰ্থাৎ R।",
+"S ৰ বাবে M ৰ পৰা জাঁপ 6 হব লাগে, 5 নহয়, Q ৰ বাবে M ৰ পৰা জাঁপ 4 হব লাগে, 5 নহয়, T ৰ বাবে M ৰ পৰা জাঁপ 7 হব লাগে, 5 নহয়।"
+],
+"40": [
+"The gaps between the letters grow by one, +2, +3 and +4, so the next step is +5 from N, which gives S.",
+"T would be a step of 6 from N, not 5; R would be a step of 4 from N, not 5; U would be a step of 7 from N, not 5.",
+"আখৰবোৰৰ ব্যৱধান এটাকৈ বাঢ়ে, +2, +3 আৰু +4, গতিকে N ৰ পৰা পৰৱৰ্তী জাঁপ +5, অৰ্থাৎ S।",
+"T ৰ বাবে N ৰ পৰা জাঁপ 6 হব লাগে, 5 নহয়, R ৰ বাবে N ৰ পৰা জাঁপ 4 হব লাগে, 5 নহয়, U ৰ বাবে N ৰ পৰা জাঁপ 7 হব লাগে, 5 নহয়।"
+],
+"41": [
+"The gaps between the letters grow by one, +2, +3 and +4, so the next step is +5 from O, which gives T.",
+"U would be a step of 6 from O, not 5; S would be a step of 4 from O, not 5; V would be a step of 7 from O, not 5.",
+"আখৰবোৰৰ ব্যৱধান এটাকৈ বাঢ়ে, +2, +3 আৰু +4, গতিকে O ৰ পৰা পৰৱৰ্তী জাঁপ +5, অৰ্থাৎ T।",
+"U ৰ বাবে O ৰ পৰা জাঁপ 6 হব লাগে, 5 নহয়, S ৰ বাবে O ৰ পৰা জাঁপ 4 হব লাগে, 5 নহয়, V ৰ বাবে O ৰ পৰা জাঁপ 7 হব লাগে, 5 নহয়।"
+],
+"42": [
+"The gaps between the letters grow by one, -2, -3 and -4, so the next step is -5 from L, which gives G.",
+"H would be a step of -4 from L, not -5; F would be a step of -6 from L, not -5; E would be a step of -7 from L, not -5.",
+"আখৰবোৰৰ ব্যৱধান এটাকৈ বাঢ়ে, -2, -3 আৰু -4, গতিকে L ৰ পৰা পৰৱৰ্তী জাঁপ -5, অৰ্থাৎ G।",
+"H ৰ বাবে L ৰ পৰা জাঁপ -4 হব লাগে, -5 নহয়, F ৰ বাবে L ৰ পৰা জাঁপ -6 হব লাগে, -5 নহয়, E ৰ বাবে L ৰ পৰা জাঁপ -7 হব লাগে, -5 নহয়।"
+],
+"43": [
+"The gaps between the letters grow by one, -2, -3 and -4, so the next step is -5 from M, which gives H.",
+"I would be a step of -4 from M, not -5; G would be a step of -6 from M, not -5; F would be a step of -7 from M, not -5.",
+"আখৰবোৰৰ ব্যৱধান এটাকৈ বাঢ়ে, -2, -3 আৰু -4, গতিকে M ৰ পৰা পৰৱৰ্তী জাঁপ -5, অৰ্থাৎ H।",
+"I ৰ বাবে M ৰ পৰা জাঁপ -4 হব লাগে, -5 নহয়, G ৰ বাবে M ৰ পৰা জাঁপ -6 হব লাগে, -5 নহয়, F ৰ বাবে M ৰ পৰা জাঁপ -7 হব লাগে, -5 নহয়।"
+],
+"44": [
+"The gaps between the letters grow by one, -2, -3 and -4, so the next step is -5 from N, which gives I.",
+"J would be a step of -4 from N, not -5; H would be a step of -6 from N, not -5; G would be a step of -7 from N, not -5.",
+"আখৰবোৰৰ ব্যৱধান এটাকৈ বাঢ়ে, -2, -3 আৰু -4, গতিকে N ৰ পৰা পৰৱৰ্তী জাঁপ -5, অৰ্থাৎ I।",
+"J ৰ বাবে N ৰ পৰা জাঁপ -4 হব লাগে, -5 নহয়, H ৰ বাবে N ৰ পৰা জাঁপ -6 হব লাগে, -5 নহয়, G ৰ বাবে N ৰ পৰা জাঁপ -7 হব লাগে, -5 নহয়।"
+],
+"45": [
+"The gaps between the letters grow by one, -2, -3 and -4, so the next step is -5 from O, which gives J.",
+"K would be a step of -4 from O, not -5; I would be a step of -6 from O, not -5; H would be a step of -7 from O, not -5.",
+"আখৰবোৰৰ ব্যৱধান এটাকৈ বাঢ়ে, -2, -3 আৰু -4, গতিকে O ৰ পৰা পৰৱৰ্তী জাঁপ -5, অৰ্থাৎ J।",
+"K ৰ বাবে O ৰ পৰা জাঁপ -4 হব লাগে, -5 নহয়, I ৰ বাবে O ৰ পৰা জাঁপ -6 হব লাগে, -5 নহয়, H ৰ বাবে O ৰ পৰা জাঁপ -7 হব লাগে, -5 নহয়।"
+],
+"46": [
+"The gaps between the letters grow by one, -2, -3 and -4, so the next step is -5 from P, which gives K.",
+"L would be a step of -4 from P, not -5; J would be a step of -6 from P, not -5; I would be a step of -7 from P, not -5.",
+"আখৰবোৰৰ ব্যৱধান এটাকৈ বাঢ়ে, -2, -3 আৰু -4, গতিকে P ৰ পৰা পৰৱৰ্তী জাঁপ -5, অৰ্থাৎ K।",
+"L ৰ বাবে P ৰ পৰা জাঁপ -4 হব লাগে, -5 নহয়, J ৰ বাবে P ৰ পৰা জাঁপ -6 হব লাগে, -5 নহয়, I ৰ বাবে P ৰ পৰা জাঁপ -7 হব লাগে, -5 নহয়।"
+],
+"47": [
+"The gaps between the letters grow by one, -2, -3 and -4, so the next step is -5 from Q, which gives L.",
+"M would be a step of -4 from Q, not -5; K would be a step of -6 from Q, not -5; J would be a step of -7 from Q, not -5.",
+"আখৰবোৰৰ ব্যৱধান এটাকৈ বাঢ়ে, -2, -3 আৰু -4, গতিকে Q ৰ পৰা পৰৱৰ্তী জাঁপ -5, অৰ্থাৎ L।",
+"M ৰ বাবে Q ৰ পৰা জাঁপ -4 হব লাগে, -5 নহয়, K ৰ বাবে Q ৰ পৰা জাঁপ -6 হব লাগে, -5 নহয়, J ৰ বাবে Q ৰ পৰা জাঁপ -7 হব লাগে, -5 নহয়।"
+],
+"48": [
+"Each pair starts four letters after the previous one, so after MN the next pair is QR.",
+"RS starts 5 letters after M, not 4; PQ starts 3 letters after M, not 4; QS starts in the right place but carries S where R belongs.",
+"প্ৰতিটো যোৰ আগৰটোৰ পৰা চাৰি আখৰ পিছত আৰম্ভ হয়, গতিকে MN ৰ পিছত QR।",
+"RS আৰম্ভ হয় M ৰ পৰা 5 আখৰ পিছত, 4 নহয়, PQ আৰম্ভ হয় M ৰ পৰা 3 আখৰ পিছত, 4 নহয়, QS ঠাইত আৰম্ভ হয়, কিন্তু R ৰ ঠাইত S লয়।"
+],
+"49": [
+"Each pair starts four letters after the previous one, so after NO the next pair is RS.",
+"ST starts 5 letters after N, not 4; QR starts 3 letters after N, not 4; RT starts in the right place but carries T where S belongs.",
+"প্ৰতিটো যোৰ আগৰটোৰ পৰা চাৰি আখৰ পিছত আৰম্ভ হয়, গতিকে NO ৰ পিছত RS।",
+"ST আৰম্ভ হয় N ৰ পৰা 5 আখৰ পিছত, 4 নহয়, QR আৰম্ভ হয় N ৰ পৰা 3 আখৰ পিছত, 4 নহয়, RT ঠাইত আৰম্ভ হয়, কিন্তু S ৰ ঠাইত T লয়।"
+],
+"50": [
+"Each pair starts four letters after the previous one, so after OP the next pair is ST.",
+"TU starts 5 letters after O, not 4; RS starts 3 letters after O, not 4; SU starts in the right place but carries U where T belongs.",
+"প্ৰতিটো যোৰ আগৰটোৰ পৰা চাৰি আখৰ পিছত আৰম্ভ হয়, গতিকে OP ৰ পিছত ST।",
+"TU আৰম্ভ হয় O ৰ পৰা 5 আখৰ পিছত, 4 নহয়, RS আৰম্ভ হয় O ৰ পৰা 3 আখৰ পিছত, 4 নহয়, SU ঠাইত আৰম্ভ হয়, কিন্তু T ৰ ঠাইত U লয়।"
+],
+"51": [
+"Each pair starts four letters after the previous one, so after PQ the next pair is TU.",
+"UV starts 5 letters after P, not 4; ST starts 3 letters after P, not 4; TV starts in the right place but carries V where U belongs.",
+"প্ৰতিটো যোৰ আগৰটোৰ পৰা চাৰি আখৰ পিছত আৰম্ভ হয়, গতিকে PQ ৰ পিছত TU।",
+"UV আৰম্ভ হয় P ৰ পৰা 5 আখৰ পিছত, 4 নহয়, ST আৰম্ভ হয় P ৰ পৰা 3 আখৰ পিছত, 4 নহয়, TV ঠাইত আৰম্ভ হয়, কিন্তু U ৰ ঠাইত V লয়।"
+],
+"52": [
+"Each pair starts four letters after the previous one, so after QR the next pair is UV.",
+"VW starts 5 letters after Q, not 4; TU starts 3 letters after Q, not 4; UW starts in the right place but carries W where V belongs.",
+"প্ৰতিটো যোৰ আগৰটোৰ পৰা চাৰি আখৰ পিছত আৰম্ভ হয়, গতিকে QR ৰ পিছত UV।",
+"VW আৰম্ভ হয় Q ৰ পৰা 5 আখৰ পিছত, 4 নহয়, TU আৰম্ভ হয় Q ৰ পৰা 3 আখৰ পিছত, 4 নহয়, UW ঠাইত আৰম্ভ হয়, কিন্তু V ৰ ঠাইত W লয়।"
+],
+"53": [
+"Each pair starts four letters after the previous one, so after RS the next pair is VW.",
+"WX starts 5 letters after R, not 4; UV starts 3 letters after R, not 4; VX starts in the right place but carries X where W belongs.",
+"প্ৰতিটো যোৰ আগৰটোৰ পৰা চাৰি আখৰ পিছত আৰম্ভ হয়, গতিকে RS ৰ পিছত VW।",
+"WX আৰম্ভ হয় R ৰ পৰা 5 আখৰ পিছত, 4 নহয়, UV আৰম্ভ হয় R ৰ পৰা 3 আখৰ পিছত, 4 নহয়, VX ঠাইত আৰম্ভ হয়, কিন্তু W ৰ ঠাইত X লয়।"
+],
+"54": [
+"Each pair starts four letters after the previous one, so after ST the next pair is WX.",
+"XY starts 5 letters after S, not 4; VW starts 3 letters after S, not 4; WY starts in the right place but carries Y where X belongs.",
+"প্ৰতিটো যোৰ আগৰটোৰ পৰা চাৰি আখৰ পিছত আৰম্ভ হয়, গতিকে ST ৰ পিছত WX।",
+"XY আৰম্ভ হয় S ৰ পৰা 5 আখৰ পিছত, 4 নহয়, VW আৰম্ভ হয় S ৰ পৰা 3 আখৰ পিছত, 4 নহয়, WY ঠাইত আৰম্ভ হয়, কিন্তু X ৰ ঠাইত Y লয়।"
+],
+"55": [
+"Each pair starts four letters after the previous one, so after TU the next pair is XY.",
+"YZ starts 5 letters after T, not 4; WX starts 3 letters after T, not 4; XZ starts in the right place but carries Z where Y belongs.",
+"প্ৰতিটো যোৰ আগৰটোৰ পৰা চাৰি আখৰ পিছত আৰম্ভ হয়, গতিকে TU ৰ পিছত XY।",
+"YZ আৰম্ভ হয় T ৰ পৰা 5 আখৰ পিছত, 4 নহয়, WX আৰম্ভ হয় T ৰ পৰা 3 আখৰ পিছত, 4 নহয়, XZ ঠাইত আৰম্ভ হয়, কিন্তু Y ৰ ঠাইত Z লয়।"
+],
+"56": [
+"The first letter moves one forward and the second one back at every step, so after DW comes EV.",
+"FU would need the first letter to move 2 and the second to move -2; EW would need the first letter to move 1 and the second to move 0; DV would need the first letter to move 0 and the second to move -1.",
+"প্ৰতিটো ধাপত প্ৰথম আখৰ এঘৰ আগবাঢ়ে আৰু দ্বিতীয়টো এঘৰ পিছলায়, গতিকে DW ৰ পিছত EV।",
+"FU ৰ বাবে প্ৰথম আখৰ 2 আৰু দ্বিতীয় আখৰ -2 ঘৰ যাব লাগে, EW ৰ বাবে প্ৰথম আখৰ 1 আৰু দ্বিতীয় আখৰ 0 ঘৰ যাব লাগে, DV ৰ বাবে প্ৰথম আখৰ 0 আৰু দ্বিতীয় আখৰ -1 ঘৰ যাব লাগে।"
+],
+"57": [
+"The first letter moves one forward and the second one back at every step, so after EV comes FU.",
+"GT would need the first letter to move 2 and the second to move -2; FV would need the first letter to move 1 and the second to move 0; EU would need the first letter to move 0 and the second to move -1.",
+"প্ৰতিটো ধাপত প্ৰথম আখৰ এঘৰ আগবাঢ়ে আৰু দ্বিতীয়টো এঘৰ পিছলায়, গতিকে EV ৰ পিছত FU।",
+"GT ৰ বাবে প্ৰথম আখৰ 2 আৰু দ্বিতীয় আখৰ -2 ঘৰ যাব লাগে, FV ৰ বাবে প্ৰথম আখৰ 1 আৰু দ্বিতীয় আখৰ 0 ঘৰ যাব লাগে, EU ৰ বাবে প্ৰথম আখৰ 0 আৰু দ্বিতীয় আখৰ -1 ঘৰ যাব লাগে।"
+],
+"58": [
+"The first letter moves one forward and the second one back at every step, so after FU comes GT.",
+"HS would need the first letter to move 2 and the second to move -2; GU would need the first letter to move 1 and the second to move 0; FT would need the first letter to move 0 and the second to move -1.",
+"প্ৰতিটো ধাপত প্ৰথম আখৰ এঘৰ আগবাঢ়ে আৰু দ্বিতীয়টো এঘৰ পিছলায়, গতিকে FU ৰ পিছত GT।",
+"HS ৰ বাবে প্ৰথম আখৰ 2 আৰু দ্বিতীয় আখৰ -2 ঘৰ যাব লাগে, GU ৰ বাবে প্ৰথম আখৰ 1 আৰু দ্বিতীয় আখৰ 0 ঘৰ যাব লাগে, FT ৰ বাবে প্ৰথম আখৰ 0 আৰু দ্বিতীয় আখৰ -1 ঘৰ যাব লাগে।"
+],
+"59": [
+"The first letter moves one forward and the second one back at every step, so after GT comes HS.",
+"IR would need the first letter to move 2 and the second to move -2; HT would need the first letter to move 1 and the second to move 0; GS would need the first letter to move 0 and the second to move -1.",
+"প্ৰতিটো ধাপত প্ৰথম আখৰ এঘৰ আগবাঢ়ে আৰু দ্বিতীয়টো এঘৰ পিছলায়, গতিকে GT ৰ পিছত HS।",
+"IR ৰ বাবে প্ৰথম আখৰ 2 আৰু দ্বিতীয় আখৰ -2 ঘৰ যাব লাগে, HT ৰ বাবে প্ৰথম আখৰ 1 আৰু দ্বিতীয় আখৰ 0 ঘৰ যাব লাগে, GS ৰ বাবে প্ৰথম আখৰ 0 আৰু দ্বিতীয় আখৰ -1 ঘৰ যাব লাগে।"
+],
+"60": [
+"The first letter moves one forward and the second one back at every step, so after HS comes IR.",
+"JQ would need the first letter to move 2 and the second to move -2; IS would need the first letter to move 1 and the second to move 0; HR would need the first letter to move 0 and the second to move -1.",
+"প্ৰতিটো ধাপত প্ৰথম আখৰ এঘৰ আগবাঢ়ে আৰু দ্বিতীয়টো এঘৰ পিছলায়, গতিকে HS ৰ পিছত IR।",
+"JQ ৰ বাবে প্ৰথম আখৰ 2 আৰু দ্বিতীয় আখৰ -2 ঘৰ যাব লাগে, IS ৰ বাবে প্ৰথম আখৰ 1 আৰু দ্বিতীয় আখৰ 0 ঘৰ যাব লাগে, HR ৰ বাবে প্ৰথম আখৰ 0 আৰু দ্বিতীয় আখৰ -1 ঘৰ যাব লাগে।"
+],
+"61": [
+"The first letter moves one forward and the second one back at every step, so after IR comes JQ.",
+"KP would need the first letter to move 2 and the second to move -2; JR would need the first letter to move 1 and the second to move 0; IQ would need the first letter to move 0 and the second to move -1.",
+"প্ৰতিটো ধাপত প্ৰথম আখৰ এঘৰ আগবাঢ়ে আৰু দ্বিতীয়টো এঘৰ পিছলায়, গতিকে IR ৰ পিছত JQ।",
+"KP ৰ বাবে প্ৰথম আখৰ 2 আৰু দ্বিতীয় আখৰ -2 ঘৰ যাব লাগে, JR ৰ বাবে প্ৰথম আখৰ 1 আৰু দ্বিতীয় আখৰ 0 ঘৰ যাব লাগে, IQ ৰ বাবে প্ৰথম আখৰ 0 আৰু দ্বিতীয় আখৰ -1 ঘৰ যাব লাগে।"
+],
+"62": [
+"The first letter moves one forward and the second one back at every step, so after JQ comes KP.",
+"LO would need the first letter to move 2 and the second to move -2; KQ would need the first letter to move 1 and the second to move 0; JP would need the first letter to move 0 and the second to move -1.",
+"প্ৰতিটো ধাপত প্ৰথম আখৰ এঘৰ আগবাঢ়ে আৰু দ্বিতীয়টো এঘৰ পিছলায়, গতিকে JQ ৰ পিছত KP।",
+"LO ৰ বাবে প্ৰথম আখৰ 2 আৰু দ্বিতীয় আখৰ -2 ঘৰ যাব লাগে, KQ ৰ বাবে প্ৰথম আখৰ 1 আৰু দ্বিতীয় আখৰ 0 ঘৰ যাব লাগে, JP ৰ বাবে প্ৰথম আখৰ 0 আৰু দ্বিতীয় আখৰ -1 ঘৰ যাব লাগে।"
+],
+"63": [
+"The first letter moves one forward and the second one back at every step, so after KP comes LO.",
+"MN would need the first letter to move 2 and the second to move -2; LP would need the first letter to move 1 and the second to move 0; KO would need the first letter to move 0 and the second to move -1.",
+"প্ৰতিটো ধাপত প্ৰথম আখৰ এঘৰ আগবাঢ়ে আৰু দ্বিতীয়টো এঘৰ পিছলায়, গতিকে KP ৰ পিছত LO।",
+"MN ৰ বাবে প্ৰথম আখৰ 2 আৰু দ্বিতীয় আখৰ -2 ঘৰ যাব লাগে, LP ৰ বাবে প্ৰথম আখৰ 1 আৰু দ্বিতীয় আখৰ 0 ঘৰ যাব লাগে, KO ৰ বাবে প্ৰথম আখৰ 0 আৰু দ্বিতীয় আখৰ -1 ঘৰ যাব লাগে।"
+],
+"64": [
+"The number rises by two and the letter moves two places forward, so after 8G comes 10I.",
+"11I would make the number step 3 and the letter step 2, not 2 and 2; 10J would make the number step 2 and the letter step 3, not 2 and 2; 9H would make the number step 1 and the letter step 1, not 2 and 2.",
+"সংখ্যাটো দুটা বাঢ়ে আৰু আখৰটো দুঘৰ আগবাঢ়ে, গতিকে 8G ৰ পিছত 10I।",
+"11I ৰ বাবে সংখ্যাৰ জাঁপ 3 আৰু আখৰৰ জাঁপ 2 হব লাগে, 2 আৰু 2 নহয়, 10J ৰ বাবে সংখ্যাৰ জাঁপ 2 আৰু আখৰৰ জাঁপ 3 হব লাগে, 2 আৰু 2 নহয়, 9H ৰ বাবে সংখ্যাৰ জাঁপ 1 আৰু আখৰৰ জাঁপ 1 হব লাগে, 2 আৰু 2 নহয়।"
+],
+"65": [
+"The number rises by two and the letter moves two places forward, so after 10H comes 12J.",
+"13J would make the number step 3 and the letter step 2, not 2 and 2; 12K would make the number step 2 and the letter step 3, not 2 and 2; 11I would make the number step 1 and the letter step 1, not 2 and 2.",
+"সংখ্যাটো দুটা বাঢ়ে আৰু আখৰটো দুঘৰ আগবাঢ়ে, গতিকে 10H ৰ পিছত 12J।",
+"13J ৰ বাবে সংখ্যাৰ জাঁপ 3 আৰু আখৰৰ জাঁপ 2 হব লাগে, 2 আৰু 2 নহয়, 12K ৰ বাবে সংখ্যাৰ জাঁপ 2 আৰু আখৰৰ জাঁপ 3 হব লাগে, 2 আৰু 2 নহয়, 11I ৰ বাবে সংখ্যাৰ জাঁপ 1 আৰু আখৰৰ জাঁপ 1 হব লাগে, 2 আৰু 2 নহয়।"
+],
+"66": [
+"The number rises by two and the letter moves two places forward, so after 12G comes 14I.",
+"15I would make the number step 3 and the letter step 2, not 2 and 2; 14J would make the number step 2 and the letter step 3, not 2 and 2; 13H would make the number step 1 and the letter step 1, not 2 and 2.",
+"সংখ্যাটো দুটা বাঢ়ে আৰু আখৰটো দুঘৰ আগবাঢ়ে, গতিকে 12G ৰ পিছত 14I।",
+"15I ৰ বাবে সংখ্যাৰ জাঁপ 3 আৰু আখৰৰ জাঁপ 2 হব লাগে, 2 আৰু 2 নহয়, 14J ৰ বাবে সংখ্যাৰ জাঁপ 2 আৰু আখৰৰ জাঁপ 3 হব লাগে, 2 আৰু 2 নহয়, 13H ৰ বাবে সংখ্যাৰ জাঁপ 1 আৰু আখৰৰ জাঁপ 1 হব লাগে, 2 আৰু 2 নহয়।"
+],
+"67": [
+"The number rises by two and the letter moves two places forward, so after 14I comes 16K.",
+"17K would make the number step 3 and the letter step 2, not 2 and 2; 16L would make the number step 2 and the letter step 3, not 2 and 2; 15J would make the number step 1 and the letter step 1, not 2 and 2.",
+"সংখ্যাটো দুটা বাঢ়ে আৰু আখৰটো দুঘৰ আগবাঢ়ে, গতিকে 14I ৰ পিছত 16K।",
+"17K ৰ বাবে সংখ্যাৰ জাঁপ 3 আৰু আখৰৰ জাঁপ 2 হব লাগে, 2 আৰু 2 নহয়, 16L ৰ বাবে সংখ্যাৰ জাঁপ 2 আৰু আখৰৰ জাঁপ 3 হব লাগে, 2 আৰু 2 নহয়, 15J ৰ বাবে সংখ্যাৰ জাঁপ 1 আৰু আখৰৰ জাঁপ 1 হব লাগে, 2 আৰু 2 নহয়।"
+],
+"68": [
+"The number rises by two and the letter moves two places forward, so after 16H comes 18J.",
+"19J would make the number step 3 and the letter step 2, not 2 and 2; 18K would make the number step 2 and the letter step 3, not 2 and 2; 17I would make the number step 1 and the letter step 1, not 2 and 2.",
+"সংখ্যাটো দুটা বাঢ়ে আৰু আখৰটো দুঘৰ আগবাঢ়ে, গতিকে 16H ৰ পিছত 18J।",
+"19J ৰ বাবে সংখ্যাৰ জাঁপ 3 আৰু আখৰৰ জাঁপ 2 হব লাগে, 2 আৰু 2 নহয়, 18K ৰ বাবে সংখ্যাৰ জাঁপ 2 আৰু আখৰৰ জাঁপ 3 হব লাগে, 2 আৰু 2 নহয়, 17I ৰ বাবে সংখ্যাৰ জাঁপ 1 আৰু আখৰৰ জাঁপ 1 হব লাগে, 2 আৰু 2 নহয়।"
+],
+"69": [
+"Each letter moves two places forward, so after G comes I.",
+"J would be a step of 3 from G, not 2; H would be a step of 1 from G, not 2; K would be a step of 4 from G, not 2.",
+"প্ৰতিটো আখৰ দুঘৰ আগবাঢ়ে, গতিকে G ৰ পিছত I।",
+"J ৰ বাবে G ৰ পৰা জাঁপ 3 হব লাগে, 2 নহয়, H ৰ বাবে G ৰ পৰা জাঁপ 1 হব লাগে, 2 নহয়, K ৰ বাবে G ৰ পৰা জাঁপ 4 হব লাগে, 2 নহয়।"
+],
+"70": [
+"Each letter moves two places forward, so after H comes J.",
+"K would be a step of 3 from H, not 2; I would be a step of 1 from H, not 2; L would be a step of 4 from H, not 2.",
+"প্ৰতিটো আখৰ দুঘৰ আগবাঢ়ে, গতিকে H ৰ পিছত J।",
+"K ৰ বাবে H ৰ পৰা জাঁপ 3 হব লাগে, 2 নহয়, I ৰ বাবে H ৰ পৰা জাঁপ 1 হব লাগে, 2 নহয়, L ৰ বাবে H ৰ পৰা জাঁপ 4 হব লাগে, 2 নহয়।"
+],
+"71": [
+"Each letter moves two places forward, so after I comes K.",
+"L would be a step of 3 from I, not 2; J would be a step of 1 from I, not 2; M would be a step of 4 from I, not 2.",
+"প্ৰতিটো আখৰ দুঘৰ আগবাঢ়ে, গতিকে I ৰ পিছত K।",
+"L ৰ বাবে I ৰ পৰা জাঁপ 3 হব লাগে, 2 নহয়, J ৰ বাবে I ৰ পৰা জাঁপ 1 হব লাগে, 2 নহয়, M ৰ বাবে I ৰ পৰা জাঁপ 4 হব লাগে, 2 নহয়।"
+],
+"72": [
+"Each letter moves two places forward, so after J comes L.",
+"M would be a step of 3 from J, not 2; K would be a step of 1 from J, not 2; N would be a step of 4 from J, not 2.",
+"প্ৰতিটো আখৰ দুঘৰ আগবাঢ়ে, গতিকে J ৰ পিছত L।",
+"M ৰ বাবে J ৰ পৰা জাঁপ 3 হব লাগে, 2 নহয়, K ৰ বাবে J ৰ পৰা জাঁপ 1 হব লাগে, 2 নহয়, N ৰ বাবে J ৰ পৰা জাঁপ 4 হব লাগে, 2 নহয়।"
+],
+"73": [
+"Each letter moves two places forward, so after K comes M.",
+"N would be a step of 3 from K, not 2; L would be a step of 1 from K, not 2; O would be a step of 4 from K, not 2.",
+"প্ৰতিটো আখৰ দুঘৰ আগবাঢ়ে, গতিকে K ৰ পিছত M।",
+"N ৰ বাবে K ৰ পৰা জাঁপ 3 হব লাগে, 2 নহয়, L ৰ বাবে K ৰ পৰা জাঁপ 1 হব লাগে, 2 নহয়, O ৰ বাবে K ৰ পৰা জাঁপ 4 হব লাগে, 2 নহয়।"
+],
+"74": [
+"Each letter moves two places forward, so after L comes N.",
+"O would be a step of 3 from L, not 2; M would be a step of 1 from L, not 2; P would be a step of 4 from L, not 2.",
+"প্ৰতিটো আখৰ দুঘৰ আগবাঢ়ে, গতিকে L ৰ পিছত N।",
+"O ৰ বাবে L ৰ পৰা জাঁপ 3 হব লাগে, 2 নহয়, M ৰ বাবে L ৰ পৰা জাঁপ 1 হব লাগে, 2 নহয়, P ৰ বাবে L ৰ পৰা জাঁপ 4 হব লাগে, 2 নহয়।"
+],
+"75": [
+"Each letter moves two places forward, so after M comes O.",
+"P would be a step of 3 from M, not 2; N would be a step of 1 from M, not 2; Q would be a step of 4 from M, not 2.",
+"প্ৰতিটো আখৰ দুঘৰ আগবাঢ়ে, গতিকে M ৰ পিছত O।",
+"P ৰ বাবে M ৰ পৰা জাঁপ 3 হব লাগে, 2 নহয়, N ৰ বাবে M ৰ পৰা জাঁপ 1 হব লাগে, 2 নহয়, Q ৰ বাবে M ৰ পৰা জাঁপ 4 হব লাগে, 2 নহয়।"
+],
+"76": [
+"Each letter moves two places forward, so after N comes P.",
+"Q would be a step of 3 from N, not 2; O would be a step of 1 from N, not 2; R would be a step of 4 from N, not 2.",
+"প্ৰতিটো আখৰ দুঘৰ আগবাঢ়ে, গতিকে N ৰ পিছত P।",
+"Q ৰ বাবে N ৰ পৰা জাঁপ 3 হব লাগে, 2 নহয়, O ৰ বাবে N ৰ পৰা জাঁপ 1 হব লাগে, 2 নহয়, R ৰ বাবে N ৰ পৰা জাঁপ 4 হব লাগে, 2 নহয়।"
+],
+"77": [
+"The first letter moves one forward and the second one back at every step, so after LO comes MN.",
+"NM would need the first letter to move 2 and the second to move -2; MO would need the first letter to move 1 and the second to move 0; LN would need the first letter to move 0 and the second to move -1.",
+"প্ৰতিটো ধাপত প্ৰথম আখৰ এঘৰ আগবাঢ়ে আৰু দ্বিতীয়টো এঘৰ পিছলায়, গতিকে LO ৰ পিছত MN।",
+"NM ৰ বাবে প্ৰথম আখৰ 2 আৰু দ্বিতীয় আখৰ -2 ঘৰ যাব লাগে, MO ৰ বাবে প্ৰথম আখৰ 1 আৰু দ্বিতীয় আখৰ 0 ঘৰ যাব লাগে, LN ৰ বাবে প্ৰথম আখৰ 0 আৰু দ্বিতীয় আখৰ -1 ঘৰ যাব লাগে।"
+],
+"78": [
+"The first letter moves one forward and the second one back at every step, so after MN comes NM.",
+"OL would need the first letter to move 2 and the second to move -2; NN would need the first letter to move 1 and the second to move 0; MM would need the first letter to move 0 and the second to move -1.",
+"প্ৰতিটো ধাপত প্ৰথম আখৰ এঘৰ আগবাঢ়ে আৰু দ্বিতীয়টো এঘৰ পিছলায়, গতিকে MN ৰ পিছত NM।",
+"OL ৰ বাবে প্ৰথম আখৰ 2 আৰু দ্বিতীয় আখৰ -2 ঘৰ যাব লাগে, NN ৰ বাবে প্ৰথম আখৰ 1 আৰু দ্বিতীয় আখৰ 0 ঘৰ যাব লাগে, MM ৰ বাবে প্ৰথম আখৰ 0 আৰু দ্বিতীয় আখৰ -1 ঘৰ যাব লাগে।"
+],
+"79": [
+"The first letter moves one forward and the second one back at every step, so after NM comes OL.",
+"PK would need the first letter to move 2 and the second to move -2; OM would need the first letter to move 1 and the second to move 0; NL would need the first letter to move 0 and the second to move -1.",
+"প্ৰতিটো ধাপত প্ৰথম আখৰ এঘৰ আগবাঢ়ে আৰু দ্বিতীয়টো এঘৰ পিছলায়, গতিকে NM ৰ পিছত OL।",
+"PK ৰ বাবে প্ৰথম আখৰ 2 আৰু দ্বিতীয় আখৰ -2 ঘৰ যাব লাগে, OM ৰ বাবে প্ৰথম আখৰ 1 আৰু দ্বিতীয় আখৰ 0 ঘৰ যাব লাগে, NL ৰ বাবে প্ৰথম আখৰ 0 আৰু দ্বিতীয় আখৰ -1 ঘৰ যাব লাগে।"
+],
+"80": [
+"The number rises by two and the letter moves two places forward, so after 18J comes 20L.",
+"21L would make the number step 3 and the letter step 2, not 2 and 2; 20M would make the number step 2 and the letter step 3, not 2 and 2; 19K would make the number step 1 and the letter step 1, not 2 and 2.",
+"সংখ্যাটো দুটা বাঢ়ে আৰু আখৰটো দুঘৰ আগবাঢ়ে, গতিকে 18J ৰ পিছত 20L।",
+"21L ৰ বাবে সংখ্যাৰ জাঁপ 3 আৰু আখৰৰ জাঁপ 2 হব লাগে, 2 আৰু 2 নহয়, 20M ৰ বাবে সংখ্যাৰ জাঁপ 2 আৰু আখৰৰ জাঁপ 3 হব লাগে, 2 আৰু 2 নহয়, 19K ৰ বাবে সংখ্যাৰ জাঁপ 1 আৰু আখৰৰ জাঁপ 1 হব লাগে, 2 আৰু 2 নহয়।"
+],
+"81": [
+"The number rises by two and the letter moves two places forward, so after 20G comes 22I.",
+"23I would make the number step 3 and the letter step 2, not 2 and 2; 22J would make the number step 2 and the letter step 3, not 2 and 2; 21H would make the number step 1 and the letter step 1, not 2 and 2.",
+"সংখ্যাটো দুটা বাঢ়ে আৰু আখৰটো দুঘৰ আগবাঢ়ে, গতিকে 20G ৰ পিছত 22I।",
+"23I ৰ বাবে সংখ্যাৰ জাঁপ 3 আৰু আখৰৰ জাঁপ 2 হব লাগে, 2 আৰু 2 নহয়, 22J ৰ বাবে সংখ্যাৰ জাঁপ 2 আৰু আখৰৰ জাঁপ 3 হব লাগে, 2 আৰু 2 নহয়, 21H ৰ বাবে সংখ্যাৰ জাঁপ 1 আৰু আখৰৰ জাঁপ 1 হব লাগে, 2 আৰু 2 নহয়।"
+],
+"82": [
+"The number rises by two and the letter moves two places forward, so after 22K comes 24M.",
+"25M would make the number step 3 and the letter step 2, not 2 and 2; 24N would make the number step 2 and the letter step 3, not 2 and 2; 23L would make the number step 1 and the letter step 1, not 2 and 2.",
+"সংখ্যাটো দুটা বাঢ়ে আৰু আখৰটো দুঘৰ আগবাঢ়ে, গতিকে 22K ৰ পিছত 24M।",
+"25M ৰ বাবে সংখ্যাৰ জাঁপ 3 আৰু আখৰৰ জাঁপ 2 হব লাগে, 2 আৰু 2 নহয়, 24N ৰ বাবে সংখ্যাৰ জাঁপ 2 আৰু আখৰৰ জাঁপ 3 হব লাগে, 2 আৰু 2 নহয়, 23L ৰ বাবে সংখ্যাৰ জাঁপ 1 আৰু আখৰৰ জাঁপ 1 হব লাগে, 2 আৰু 2 নহয়।"
+]
+}

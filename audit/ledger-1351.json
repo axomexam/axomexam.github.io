@@ -1,0 +1,47 @@
+{
+ "batch": 1351,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/verbal-reasoning/logical-sequence-words/question-001.json"
+ ],
+ "rows": 83,
+ "rows_below_35_before": 83,
+ "rows_below_35_after": 0,
+ "method": "Word rows are checked against the natural order of their own category; letter and number rows against the step or steps their own terms show. The wrong-choice sentence names the pair a wrong permutation inverts, or the step a wrong token would need.",
+ "key_check": "Seventy-two keys hold as they stood. Eleven rows needed repair: rows 30 to 32 numbered Stone below Pebble, which is the wrong way round, so Stone became Sand and the same key now holds; rows 69 to 76 read A, D, C, F, which has two readings (E by the alternating +3 and -1 steps, H by a further +2) and the key I matched neither, so the series is now a plain +2 run.",
+ "fixes": {
+  "stems": 11,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 0,
+  "detail": "Three word rows changed Stone to Sand in both languages (30-32) and eight letter series were rewritten (69-76). All 83 explanations rebuilt, 83 distinct wrong-choice clauses. Nothing removed."
+ },
+ "verified": {
+  "rows": 83,
+  "page_confirmed": 0,
+  "row_only": 83,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 83 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A20 B21 C21 D21, longest run 1",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 83 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 56,
+  "en_median": 80,
+  "as_min": 55,
+  "as_median": 73
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 83,
+  "generic_clauses_left": 0
+ }
+}

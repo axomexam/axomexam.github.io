@@ -1,0 +1,1088 @@
+{
+ "batch": 1351,
+ "file": "data/exams/dhs-dme-technical/logical-reasoning/verbal-reasoning/logical-sequence-words/question-001.json",
+ "date": "2026-12-30",
+ "count": 83,
+ "mode": "Word rows are checked against the natural order of their own category (plant growth, human life, writing units, time, length, shirt making, butterfly, house building, settlements, career, size, sentence parts); letter and number rows against the step or steps their own terms show.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Arrange the following words in the correct order (growth of a plant): 1. Seed, 2. Sprout, 3. Plant, 4. Tree, 5. Fruit.",
+   "answer": "1, 2, 3, 4, 5",
+   "rule": "The natural order is Seed → Sprout → Plant → Tree → Fruit, so the answer is 1, 2, 3, 4, 5. 1, 2, 3, 5, 4 puts Fruit before Tree, but Tree comes first; 1, 2, 4, 3, 5 puts Tree before Plant, but Plant comes first; 1, 2, 4, 5, 3 puts Fruit before Plant, but Plant comes first. Check: The natural order is Seed → Sprout → Plant → Tree → Fruit, so the answer is 1, 2, 3, 4, 5.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 1,
+   "question": "Arrange the following words in the correct order (growth of a plant): 1. Sprout, 2. Plant, 3. Tree, 4. Fruit, 5. Seed.",
+   "answer": "5, 1, 2, 3, 4",
+   "rule": "The natural order is Seed → Sprout → Plant → Tree → Fruit, so the answer is 5, 1, 2, 3, 4. 1, 2, 3, 4, 5 puts Fruit before Seed, but Seed comes first; 1, 2, 3, 5, 4 puts Tree before Seed, but Seed comes first; 1, 2, 4, 3, 5 puts Fruit before Tree, but Tree comes first. Check: The natural order is Seed → Sprout → Plant → Tree → Fruit, so the answer is 5, 1, 2, 3, 4.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 2,
+   "question": "Arrange the following words in the correct order (growth of a plant): 1. Plant, 2. Tree, 3. Fruit, 4. Seed, 5. Sprout.",
+   "answer": "4, 5, 1, 2, 3",
+   "rule": "The natural order is Seed → Sprout → Plant → Tree → Fruit, so the answer is 4, 5, 1, 2, 3. 1, 2, 3, 4, 5 puts Fruit before Seed, but Seed comes first; 1, 2, 3, 5, 4 puts Fruit before Sprout, but Sprout comes first; 1, 2, 4, 3, 5 puts Tree before Seed, but Seed comes first. Check: The natural order is Seed → Sprout → Plant → Tree → Fruit, so the answer is 4, 5, 1, 2, 3.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 3,
+   "question": "Arrange the following words in the correct order (stages of human life): 1. Baby, 2. Child, 3. Boy, 4. Man, 5. Old man.",
+   "answer": "1, 2, 3, 4, 5",
+   "rule": "The natural order is Baby → Child → Boy → Man → Old man, so the answer is 1, 2, 3, 4, 5. 1, 2, 3, 5, 4 puts Old man before Man, but Man comes first; 1, 2, 4, 3, 5 puts Man before Boy, but Boy comes first; 1, 2, 4, 5, 3 puts Old man before Boy, but Boy comes first. Check: The natural order is Baby → Child → Boy → Man → Old man, so the answer is 1, 2, 3, 4, 5.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 4,
+   "question": "Arrange the following words in the correct order (stages of human life): 1. Child, 2. Boy, 3. Man, 4. Old man, 5. Baby.",
+   "answer": "5, 1, 2, 3, 4",
+   "rule": "The natural order is Baby → Child → Boy → Man → Old man, so the answer is 5, 1, 2, 3, 4. 1, 2, 3, 4, 5 puts Old man before Baby, but Baby comes first; 1, 2, 3, 5, 4 puts Man before Baby, but Baby comes first; 1, 2, 4, 3, 5 puts Old man before Man, but Man comes first. Check: The natural order is Baby → Child → Boy → Man → Old man, so the answer is 5, 1, 2, 3, 4.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 5,
+   "question": "Arrange the following words in the correct order (stages of human life): 1. Boy, 2. Man, 3. Old man, 4. Baby, 5. Child.",
+   "answer": "4, 5, 1, 2, 3",
+   "rule": "The natural order is Baby → Child → Boy → Man → Old man, so the answer is 4, 5, 1, 2, 3. 1, 2, 3, 4, 5 puts Old man before Baby, but Baby comes first; 1, 2, 3, 5, 4 puts Old man before Child, but Child comes first; 1, 2, 4, 3, 5 puts Man before Baby, but Baby comes first. Check: The natural order is Baby → Child → Boy → Man → Old man, so the answer is 4, 5, 1, 2, 3.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 6,
+   "question": "Arrange the following words in the correct order (building blocks of writing): 1. Letter, 2. Word, 3. Sentence, 4. Paragraph, 5. Chapter.",
+   "answer": "1, 2, 3, 4, 5",
+   "rule": "The natural order is Letter → Word → Sentence → Paragraph → Chapter, so the answer is 1, 2, 3, 4, 5. 1, 2, 3, 5, 4 puts Chapter before Paragraph, but Paragraph comes first; 1, 2, 4, 3, 5 puts Paragraph before Sentence, but Sentence comes first; 1, 2, 4, 5, 3 puts Chapter before Sentence, but Sentence comes first. Check: The natural order is Letter → Word → Sentence → Paragraph → Chapter, so the answer is 1, 2, 3, 4, 5.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 7,
+   "question": "Arrange the following words in the correct order (building blocks of writing): 1. Word, 2. Sentence, 3. Paragraph, 4. Chapter, 5. Letter.",
+   "answer": "5, 1, 2, 3, 4",
+   "rule": "The natural order is Letter → Word → Sentence → Paragraph → Chapter, so the answer is 5, 1, 2, 3, 4. 1, 2, 3, 4, 5 puts Chapter before Letter, but Letter comes first; 1, 2, 3, 5, 4 puts Paragraph before Letter, but Letter comes first; 1, 2, 4, 3, 5 puts Chapter before Paragraph, but Paragraph comes first. Check: The natural order is Letter → Word → Sentence → Paragraph → Chapter, so the answer is 5, 1, 2, 3, 4.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 8,
+   "question": "Arrange the following words in the correct order (building blocks of writing): 1. Sentence, 2. Paragraph, 3. Chapter, 4. Letter, 5. Word.",
+   "answer": "4, 5, 1, 2, 3",
+   "rule": "The natural order is Letter → Word → Sentence → Paragraph → Chapter, so the answer is 4, 5, 1, 2, 3. 1, 2, 3, 4, 5 puts Chapter before Letter, but Letter comes first; 1, 2, 3, 5, 4 puts Chapter before Word, but Word comes first; 1, 2, 4, 3, 5 puts Paragraph before Letter, but Letter comes first. Check: The natural order is Letter → Word → Sentence → Paragraph → Chapter, so the answer is 4, 5, 1, 2, 3.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 9,
+   "question": "Arrange the following words in the correct order (units of time): 1. Second, 2. Minute, 3. Hour, 4. Day, 5. Week.",
+   "answer": "1, 2, 3, 4, 5",
+   "rule": "The natural order is Second → Minute → Hour → Day → Week, so the answer is 1, 2, 3, 4, 5. 1, 2, 3, 5, 4 puts Week before Day, but Day comes first; 1, 2, 4, 3, 5 puts Day before Hour, but Hour comes first; 1, 2, 4, 5, 3 puts Week before Hour, but Hour comes first. Check: The natural order is Second → Minute → Hour → Day → Week, so the answer is 1, 2, 3, 4, 5.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 10,
+   "question": "Arrange the following words in the correct order (units of time): 1. Minute, 2. Hour, 3. Day, 4. Week, 5. Second.",
+   "answer": "5, 1, 2, 3, 4",
+   "rule": "The natural order is Second → Minute → Hour → Day → Week, so the answer is 5, 1, 2, 3, 4. 1, 2, 3, 4, 5 puts Week before Second, but Second comes first; 1, 2, 3, 5, 4 puts Day before Second, but Second comes first; 1, 2, 4, 3, 5 puts Week before Day, but Day comes first. Check: The natural order is Second → Minute → Hour → Day → Week, so the answer is 5, 1, 2, 3, 4.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 11,
+   "question": "Arrange the following words in the correct order (units of time): 1. Hour, 2. Day, 3. Week, 4. Second, 5. Minute.",
+   "answer": "4, 5, 1, 2, 3",
+   "rule": "The natural order is Second → Minute → Hour → Day → Week, so the answer is 4, 5, 1, 2, 3. 1, 2, 3, 4, 5 puts Week before Second, but Second comes first; 1, 2, 3, 5, 4 puts Week before Minute, but Minute comes first; 1, 2, 4, 3, 5 puts Day before Second, but Second comes first. Check: The natural order is Second → Minute → Hour → Day → Week, so the answer is 4, 5, 1, 2, 3.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 12,
+   "question": "Arrange the following words in the correct order (units of length): 1. Millimetre, 2. Centimetre, 3. Metre, 4. Kilometre.",
+   "answer": "1, 2, 3, 4",
+   "rule": "The natural order is Millimetre → Centimetre → Metre → Kilometre, so the answer is 1, 2, 3, 4. 1, 2, 4, 3 puts Kilometre before Metre, but Metre comes first; 1, 3, 2, 4 puts Metre before Centimetre, but Centimetre comes first; 1, 3, 4, 2 puts Kilometre before Centimetre, but Centimetre comes first. Check: The natural order is Millimetre → Centimetre → Metre → Kilometre, so the answer is 1, 2, 3, 4.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 13,
+   "question": "Arrange the following words in the correct order (units of length): 1. Centimetre, 2. Metre, 3. Kilometre, 4. Millimetre.",
+   "answer": "4, 1, 2, 3",
+   "rule": "The natural order is Millimetre → Centimetre → Metre → Kilometre, so the answer is 4, 1, 2, 3. 1, 2, 3, 4 puts Kilometre before Millimetre, but Millimetre comes first; 1, 2, 4, 3 puts Metre before Millimetre, but Millimetre comes first; 1, 3, 2, 4 puts Kilometre before Metre, but Metre comes first. Check: The natural order is Millimetre → Centimetre → Metre → Kilometre, so the answer is 4, 1, 2, 3.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 14,
+   "question": "Arrange the following words in the correct order (units of length): 1. Metre, 2. Kilometre, 3. Millimetre, 4. Centimetre.",
+   "answer": "3, 4, 1, 2",
+   "rule": "The natural order is Millimetre → Centimetre → Metre → Kilometre, so the answer is 3, 4, 1, 2. 1, 2, 3, 4 puts Kilometre before Millimetre, but Millimetre comes first; 1, 2, 4, 3 puts Kilometre before Centimetre, but Centimetre comes first; 1, 3, 2, 4 puts Metre before Millimetre, but Millimetre comes first. Check: The natural order is Millimetre → Centimetre → Metre → Kilometre, so the answer is 3, 4, 1, 2.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 15,
+   "question": "Arrange the following words in the correct order (making a shirt): 1. Cotton, 2. Thread, 3. Cloth, 4. Shirt.",
+   "answer": "1, 2, 3, 4",
+   "rule": "The natural order is Cotton → Thread → Cloth → Shirt, so the answer is 1, 2, 3, 4. 1, 2, 4, 3 puts Shirt before Cloth, but Cloth comes first; 1, 3, 2, 4 puts Cloth before Thread, but Thread comes first; 1, 3, 4, 2 puts Shirt before Thread, but Thread comes first. Check: The natural order is Cotton → Thread → Cloth → Shirt, so the answer is 1, 2, 3, 4.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 16,
+   "question": "Arrange the following words in the correct order (making a shirt): 1. Thread, 2. Cloth, 3. Shirt, 4. Cotton.",
+   "answer": "4, 1, 2, 3",
+   "rule": "The natural order is Cotton → Thread → Cloth → Shirt, so the answer is 4, 1, 2, 3. 1, 2, 3, 4 puts Shirt before Cotton, but Cotton comes first; 1, 2, 4, 3 puts Cloth before Cotton, but Cotton comes first; 1, 3, 2, 4 puts Shirt before Cloth, but Cloth comes first. Check: The natural order is Cotton → Thread → Cloth → Shirt, so the answer is 4, 1, 2, 3.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 17,
+   "question": "Arrange the following words in the correct order (making a shirt): 1. Cloth, 2. Shirt, 3. Cotton, 4. Thread.",
+   "answer": "3, 4, 1, 2",
+   "rule": "The natural order is Cotton → Thread → Cloth → Shirt, so the answer is 3, 4, 1, 2. 1, 2, 3, 4 puts Shirt before Cotton, but Cotton comes first; 1, 2, 4, 3 puts Shirt before Thread, but Thread comes first; 1, 3, 2, 4 puts Cloth before Cotton, but Cotton comes first. Check: The natural order is Cotton → Thread → Cloth → Shirt, so the answer is 3, 4, 1, 2.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 18,
+   "question": "Arrange the following words in the correct order (life cycle of a butterfly): 1. Egg, 2. Larva, 3. Pupa, 4. Butterfly.",
+   "answer": "1, 2, 3, 4",
+   "rule": "The natural order is Egg → Larva → Pupa → Butterfly, so the answer is 1, 2, 3, 4. 1, 2, 4, 3 puts Butterfly before Pupa, but Pupa comes first; 1, 3, 2, 4 puts Pupa before Larva, but Larva comes first; 1, 3, 4, 2 puts Butterfly before Larva, but Larva comes first. Check: The natural order is Egg → Larva → Pupa → Butterfly, so the answer is 1, 2, 3, 4.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 19,
+   "question": "Arrange the following words in the correct order (life cycle of a butterfly): 1. Larva, 2. Pupa, 3. Butterfly, 4. Egg.",
+   "answer": "4, 1, 2, 3",
+   "rule": "The natural order is Egg → Larva → Pupa → Butterfly, so the answer is 4, 1, 2, 3. 1, 2, 3, 4 puts Butterfly before Egg, but Egg comes first; 1, 2, 4, 3 puts Pupa before Egg, but Egg comes first; 1, 3, 2, 4 puts Butterfly before Pupa, but Pupa comes first. Check: The natural order is Egg → Larva → Pupa → Butterfly, so the answer is 4, 1, 2, 3.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 20,
+   "question": "Arrange the following words in the correct order (life cycle of a butterfly): 1. Pupa, 2. Butterfly, 3. Egg, 4. Larva.",
+   "answer": "3, 4, 1, 2",
+   "rule": "The natural order is Egg → Larva → Pupa → Butterfly, so the answer is 3, 4, 1, 2. 1, 2, 3, 4 puts Butterfly before Egg, but Egg comes first; 1, 2, 4, 3 puts Butterfly before Larva, but Larva comes first; 1, 3, 2, 4 puts Pupa before Egg, but Egg comes first. Check: The natural order is Egg → Larva → Pupa → Butterfly, so the answer is 3, 4, 1, 2.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 21,
+   "question": "Arrange the following words in the correct order (building a house): 1. Foundation, 2. Walls, 3. Roof, 4. House.",
+   "answer": "1, 2, 3, 4",
+   "rule": "The natural order is Foundation → Walls → Roof → House, so the answer is 1, 2, 3, 4. 1, 2, 4, 3 puts House before Roof, but Roof comes first; 1, 3, 2, 4 puts Roof before Walls, but Walls comes first; 1, 3, 4, 2 puts House before Walls, but Walls comes first. Check: The natural order is Foundation → Walls → Roof → House, so the answer is 1, 2, 3, 4.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 22,
+   "question": "Arrange the following words in the correct order (building a house): 1. Walls, 2. Roof, 3. House, 4. Foundation.",
+   "answer": "4, 1, 2, 3",
+   "rule": "The natural order is Foundation → Walls → Roof → House, so the answer is 4, 1, 2, 3. 1, 2, 3, 4 puts House before Foundation, but Foundation comes first; 1, 2, 4, 3 puts Roof before Foundation, but Foundation comes first; 1, 3, 2, 4 puts House before Roof, but Roof comes first. Check: The natural order is Foundation → Walls → Roof → House, so the answer is 4, 1, 2, 3.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 23,
+   "question": "Arrange the following words in the correct order (building a house): 1. Roof, 2. House, 3. Foundation, 4. Walls.",
+   "answer": "3, 4, 1, 2",
+   "rule": "The natural order is Foundation → Walls → Roof → House, so the answer is 3, 4, 1, 2. 1, 2, 3, 4 puts House before Foundation, but Foundation comes first; 1, 2, 4, 3 puts House before Walls, but Walls comes first; 1, 3, 2, 4 puts Roof before Foundation, but Foundation comes first. Check: The natural order is Foundation → Walls → Roof → House, so the answer is 3, 4, 1, 2.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 24,
+   "question": "Arrange the following words in the correct order (increasing size of settlements): 1. Village, 2. Town, 3. City, 4. Metropolis.",
+   "answer": "1, 2, 3, 4",
+   "rule": "The natural order is Village → Town → City → Metropolis, so the answer is 1, 2, 3, 4. 1, 2, 4, 3 puts Metropolis before City, but City comes first; 1, 3, 2, 4 puts City before Town, but Town comes first; 1, 3, 4, 2 puts Metropolis before Town, but Town comes first. Check: The natural order is Village → Town → City → Metropolis, so the answer is 1, 2, 3, 4.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 25,
+   "question": "Arrange the following words in the correct order (increasing size of settlements): 1. Town, 2. City, 3. Metropolis, 4. Village.",
+   "answer": "4, 1, 2, 3",
+   "rule": "The natural order is Village → Town → City → Metropolis, so the answer is 4, 1, 2, 3. 1, 2, 3, 4 puts Metropolis before Village, but Village comes first; 1, 2, 4, 3 puts City before Village, but Village comes first; 1, 3, 2, 4 puts Metropolis before City, but City comes first. Check: The natural order is Village → Town → City → Metropolis, so the answer is 4, 1, 2, 3.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 26,
+   "question": "Arrange the following words in the correct order (increasing size of settlements): 1. City, 2. Metropolis, 3. Village, 4. Town.",
+   "answer": "3, 4, 1, 2",
+   "rule": "The natural order is Village → Town → City → Metropolis, so the answer is 3, 4, 1, 2. 1, 2, 3, 4 puts Metropolis before Village, but Village comes first; 1, 2, 4, 3 puts Metropolis before Town, but Town comes first; 1, 3, 2, 4 puts City before Village, but Village comes first. Check: The natural order is Village → Town → City → Metropolis, so the answer is 3, 4, 1, 2.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 27,
+   "question": "Arrange the following words in the correct order (stages of a career): 1. Birth, 2. Education, 3. Job, 4. Marriage, 5. Retirement.",
+   "answer": "1, 2, 3, 4, 5",
+   "rule": "The natural order is Birth → Education → Job → Marriage → Retirement, so the answer is 1, 2, 3, 4, 5. 1, 2, 3, 5, 4 puts Retirement before Marriage, but Marriage comes first; 1, 2, 4, 3, 5 puts Marriage before Job, but Job comes first; 1, 2, 4, 5, 3 puts Retirement before Job, but Job comes first. Check: The natural order is Birth → Education → Job → Marriage → Retirement, so the answer is 1, 2, 3, 4, 5.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 28,
+   "question": "Arrange the following words in the correct order (stages of a career): 1. Education, 2. Job, 3. Marriage, 4. Retirement, 5. Birth.",
+   "answer": "5, 1, 2, 3, 4",
+   "rule": "The natural order is Birth → Education → Job → Marriage → Retirement, so the answer is 5, 1, 2, 3, 4. 1, 2, 3, 4, 5 puts Retirement before Birth, but Birth comes first; 1, 2, 3, 5, 4 puts Marriage before Birth, but Birth comes first; 1, 2, 4, 3, 5 puts Retirement before Marriage, but Marriage comes first. Check: The natural order is Birth → Education → Job → Marriage → Retirement, so the answer is 5, 1, 2, 3, 4.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 29,
+   "question": "Arrange the following words in the correct order (stages of a career): 1. Job, 2. Marriage, 3. Retirement, 4. Birth, 5. Education.",
+   "answer": "4, 5, 1, 2, 3",
+   "rule": "The natural order is Birth → Education → Job → Marriage → Retirement, so the answer is 4, 5, 1, 2, 3. 1, 2, 3, 4, 5 puts Retirement before Birth, but Birth comes first; 1, 2, 3, 5, 4 puts Retirement before Education, but Education comes first; 1, 2, 4, 3, 5 puts Marriage before Birth, but Birth comes first. Check: The natural order is Birth → Education → Job → Marriage → Retirement, so the answer is 4, 5, 1, 2, 3.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 30,
+   "question": "Arrange the following words in the correct order (increasing size): 1. Sand, 2. Pebble, 3. Rock, 4. Boulder.",
+   "answer": "1, 2, 3, 4",
+   "rule": "The natural order is Sand → Pebble → Rock → Boulder, so the answer is 1, 2, 3, 4. 1, 2, 4, 3 puts Boulder before Rock, but Rock comes first; 1, 3, 2, 4 puts Rock before Pebble, but Pebble comes first; 1, 3, 4, 2 puts Boulder before Pebble, but Pebble comes first. Check: The natural order is Sand → Pebble → Rock → Boulder, so the answer is 1, 2, 3, 4.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 31,
+   "question": "Arrange the following words in the correct order (increasing size): 1. Pebble, 2. Rock, 3. Boulder, 4. Sand.",
+   "answer": "4, 1, 2, 3",
+   "rule": "The natural order is Sand → Pebble → Rock → Boulder, so the answer is 4, 1, 2, 3. 1, 2, 3, 4 puts Boulder before Sand, but Sand comes first; 1, 2, 4, 3 puts Rock before Sand, but Sand comes first; 1, 3, 2, 4 puts Boulder before Rock, but Rock comes first. Check: The natural order is Sand → Pebble → Rock → Boulder, so the answer is 4, 1, 2, 3.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 32,
+   "question": "Arrange the following words in the correct order (increasing size): 1. Rock, 2. Boulder, 3. Sand, 4. Pebble.",
+   "answer": "3, 4, 1, 2",
+   "rule": "The natural order is Sand → Pebble → Rock → Boulder, so the answer is 3, 4, 1, 2. 1, 2, 3, 4 puts Boulder before Sand, but Sand comes first; 1, 2, 4, 3 puts Boulder before Pebble, but Pebble comes first; 1, 3, 2, 4 puts Rock before Sand, but Sand comes first. Check: The natural order is Sand → Pebble → Rock → Boulder, so the answer is 3, 4, 1, 2.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 33,
+   "question": "Arrange the following words in the correct order (parts of a sentence): 1. Word, 2. Phrase, 3. Clause, 4. Sentence.",
+   "answer": "1, 2, 3, 4",
+   "rule": "The natural order is Word → Phrase → Clause → Sentence, so the answer is 1, 2, 3, 4. 1, 2, 4, 3 puts Sentence before Clause, but Clause comes first; 1, 3, 2, 4 puts Clause before Phrase, but Phrase comes first; 1, 3, 4, 2 puts Sentence before Phrase, but Phrase comes first. Check: The natural order is Word → Phrase → Clause → Sentence, so the answer is 1, 2, 3, 4.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 34,
+   "question": "Arrange the following words in the correct order (parts of a sentence): 1. Phrase, 2. Clause, 3. Sentence, 4. Word.",
+   "answer": "4, 1, 2, 3",
+   "rule": "The natural order is Word → Phrase → Clause → Sentence, so the answer is 4, 1, 2, 3. 1, 2, 3, 4 puts Sentence before Word, but Word comes first; 1, 2, 4, 3 puts Clause before Word, but Word comes first; 1, 3, 2, 4 puts Sentence before Clause, but Clause comes first. Check: The natural order is Word → Phrase → Clause → Sentence, so the answer is 4, 1, 2, 3.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 35,
+   "question": "Arrange the following words in the correct order (parts of a sentence): 1. Clause, 2. Sentence, 3. Word, 4. Phrase.",
+   "answer": "3, 4, 1, 2",
+   "rule": "The natural order is Word → Phrase → Clause → Sentence, so the answer is 3, 4, 1, 2. 1, 2, 3, 4 puts Sentence before Word, but Word comes first; 1, 2, 4, 3 puts Sentence before Phrase, but Phrase comes first; 1, 3, 2, 4 puts Clause before Word, but Word comes first. Check: The natural order is Word → Phrase → Clause → Sentence, so the answer is 3, 4, 1, 2.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 36,
+   "question": "Complete the sequence: A, C, F, J, ?",
+   "answer": "O",
+   "rule": "The gaps between the letters grow by one, +2, +3 and +4, so the next step is +5 from J, which gives O. P would be a step of 6 from J, not 5; N would be a step of 4 from J, not 5; Q would be a step of 7 from J, not 5. Check: The gaps between the letters grow by one, +2, +3 and +4, so the next step is +5 from J, which gives O.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 37,
+   "question": "Complete the sequence: B, D, G, K, ?",
+   "answer": "P",
+   "rule": "The gaps between the letters grow by one, +2, +3 and +4, so the next step is +5 from K, which gives P. Q would be a step of 6 from K, not 5; O would be a step of 4 from K, not 5; R would be a step of 7 from K, not 5. Check: The gaps between the letters grow by one, +2, +3 and +4, so the next step is +5 from K, which gives P.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 38,
+   "question": "Complete the sequence: C, E, H, L, ?",
+   "answer": "Q",
+   "rule": "The gaps between the letters grow by one, +2, +3 and +4, so the next step is +5 from L, which gives Q. R would be a step of 6 from L, not 5; P would be a step of 4 from L, not 5; S would be a step of 7 from L, not 5. Check: The gaps between the letters grow by one, +2, +3 and +4, so the next step is +5 from L, which gives Q.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 39,
+   "question": "Complete the sequence: D, F, I, M, ?",
+   "answer": "R",
+   "rule": "The gaps between the letters grow by one, +2, +3 and +4, so the next step is +5 from M, which gives R. S would be a step of 6 from M, not 5; Q would be a step of 4 from M, not 5; T would be a step of 7 from M, not 5. Check: The gaps between the letters grow by one, +2, +3 and +4, so the next step is +5 from M, which gives R.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 40,
+   "question": "Complete the sequence: E, G, J, N, ?",
+   "answer": "S",
+   "rule": "The gaps between the letters grow by one, +2, +3 and +4, so the next step is +5 from N, which gives S. T would be a step of 6 from N, not 5; R would be a step of 4 from N, not 5; U would be a step of 7 from N, not 5. Check: The gaps between the letters grow by one, +2, +3 and +4, so the next step is +5 from N, which gives S.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 41,
+   "question": "Complete the sequence: F, H, K, O, ?",
+   "answer": "T",
+   "rule": "The gaps between the letters grow by one, +2, +3 and +4, so the next step is +5 from O, which gives T. U would be a step of 6 from O, not 5; S would be a step of 4 from O, not 5; V would be a step of 7 from O, not 5. Check: The gaps between the letters grow by one, +2, +3 and +4, so the next step is +5 from O, which gives T.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 42,
+   "question": "Complete the sequence: U, S, P, L, ?",
+   "answer": "G",
+   "rule": "The gaps between the letters grow by one, -2, -3 and -4, so the next step is -5 from L, which gives G. H would be a step of -4 from L, not -5; F would be a step of -6 from L, not -5; E would be a step of -7 from L, not -5. Check: The gaps between the letters grow by one, -2, -3 and -4, so the next step is -5 from L, which gives G.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 43,
+   "question": "Complete the sequence: V, T, Q, M, ?",
+   "answer": "H",
+   "rule": "The gaps between the letters grow by one, -2, -3 and -4, so the next step is -5 from M, which gives H. I would be a step of -4 from M, not -5; G would be a step of -6 from M, not -5; F would be a step of -7 from M, not -5. Check: The gaps between the letters grow by one, -2, -3 and -4, so the next step is -5 from M, which gives H.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 44,
+   "question": "Complete the sequence: W, U, R, N, ?",
+   "answer": "I",
+   "rule": "The gaps between the letters grow by one, -2, -3 and -4, so the next step is -5 from N, which gives I. J would be a step of -4 from N, not -5; H would be a step of -6 from N, not -5; G would be a step of -7 from N, not -5. Check: The gaps between the letters grow by one, -2, -3 and -4, so the next step is -5 from N, which gives I.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 45,
+   "question": "Complete the sequence: X, V, S, O, ?",
+   "answer": "J",
+   "rule": "The gaps between the letters grow by one, -2, -3 and -4, so the next step is -5 from O, which gives J. K would be a step of -4 from O, not -5; I would be a step of -6 from O, not -5; H would be a step of -7 from O, not -5. Check: The gaps between the letters grow by one, -2, -3 and -4, so the next step is -5 from O, which gives J.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 46,
+   "question": "Complete the sequence: Y, W, T, P, ?",
+   "answer": "K",
+   "rule": "The gaps between the letters grow by one, -2, -3 and -4, so the next step is -5 from P, which gives K. L would be a step of -4 from P, not -5; J would be a step of -6 from P, not -5; I would be a step of -7 from P, not -5. Check: The gaps between the letters grow by one, -2, -3 and -4, so the next step is -5 from P, which gives K.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 47,
+   "question": "Complete the sequence: Z, X, U, Q, ?",
+   "answer": "L",
+   "rule": "The gaps between the letters grow by one, -2, -3 and -4, so the next step is -5 from Q, which gives L. M would be a step of -4 from Q, not -5; K would be a step of -6 from Q, not -5; J would be a step of -7 from Q, not -5. Check: The gaps between the letters grow by one, -2, -3 and -4, so the next step is -5 from Q, which gives L.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 48,
+   "question": "Complete the sequence: AB, EF, IJ, MN, ?",
+   "answer": "QR",
+   "rule": "Each pair starts four letters after the previous one, so after MN the next pair is QR. RS starts 5 letters after M, not 4; PQ starts 3 letters after M, not 4; QS starts in the right place but carries S where R belongs. Check: Each pair starts four letters after the previous one, so after MN the next pair is QR.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 49,
+   "question": "Complete the sequence: BC, FG, JK, NO, ?",
+   "answer": "RS",
+   "rule": "Each pair starts four letters after the previous one, so after NO the next pair is RS. ST starts 5 letters after N, not 4; QR starts 3 letters after N, not 4; RT starts in the right place but carries T where S belongs. Check: Each pair starts four letters after the previous one, so after NO the next pair is RS.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 50,
+   "question": "Complete the sequence: CD, GH, KL, OP, ?",
+   "answer": "ST",
+   "rule": "Each pair starts four letters after the previous one, so after OP the next pair is ST. TU starts 5 letters after O, not 4; RS starts 3 letters after O, not 4; SU starts in the right place but carries U where T belongs. Check: Each pair starts four letters after the previous one, so after OP the next pair is ST.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 51,
+   "question": "Complete the sequence: DE, HI, LM, PQ, ?",
+   "answer": "TU",
+   "rule": "Each pair starts four letters after the previous one, so after PQ the next pair is TU. UV starts 5 letters after P, not 4; ST starts 3 letters after P, not 4; TV starts in the right place but carries V where U belongs. Check: Each pair starts four letters after the previous one, so after PQ the next pair is TU.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 52,
+   "question": "Complete the sequence: EF, IJ, MN, QR, ?",
+   "answer": "UV",
+   "rule": "Each pair starts four letters after the previous one, so after QR the next pair is UV. VW starts 5 letters after Q, not 4; TU starts 3 letters after Q, not 4; UW starts in the right place but carries W where V belongs. Check: Each pair starts four letters after the previous one, so after QR the next pair is UV.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 53,
+   "question": "Complete the sequence: FG, JK, NO, RS, ?",
+   "answer": "VW",
+   "rule": "Each pair starts four letters after the previous one, so after RS the next pair is VW. WX starts 5 letters after R, not 4; UV starts 3 letters after R, not 4; VX starts in the right place but carries X where W belongs. Check: Each pair starts four letters after the previous one, so after RS the next pair is VW.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 54,
+   "question": "Complete the sequence: GH, KL, OP, ST, ?",
+   "answer": "WX",
+   "rule": "Each pair starts four letters after the previous one, so after ST the next pair is WX. XY starts 5 letters after S, not 4; VW starts 3 letters after S, not 4; WY starts in the right place but carries Y where X belongs. Check: Each pair starts four letters after the previous one, so after ST the next pair is WX.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 55,
+   "question": "Complete the sequence: HI, LM, PQ, TU, ?",
+   "answer": "XY",
+   "rule": "Each pair starts four letters after the previous one, so after TU the next pair is XY. YZ starts 5 letters after T, not 4; WX starts 3 letters after T, not 4; XZ starts in the right place but carries Z where Y belongs. Check: Each pair starts four letters after the previous one, so after TU the next pair is XY.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 56,
+   "question": "Complete the sequence: AZ, BY, CX, DW, ?",
+   "answer": "EV",
+   "rule": "The first letter moves one forward and the second one back at every step, so after DW comes EV. FU would need the first letter to move 2 and the second to move -2; EW would need the first letter to move 1 and the second to move 0; DV would need the first letter to move 0 and the second to move -1. Check: The first letter moves one forward and the second one back at every step, so after DW comes EV.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 57,
+   "question": "Complete the sequence: BY, CX, DW, EV, ?",
+   "answer": "FU",
+   "rule": "The first letter moves one forward and the second one back at every step, so after EV comes FU. GT would need the first letter to move 2 and the second to move -2; FV would need the first letter to move 1 and the second to move 0; EU would need the first letter to move 0 and the second to move -1. Check: The first letter moves one forward and the second one back at every step, so after EV comes FU.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 58,
+   "question": "Complete the sequence: CX, DW, EV, FU, ?",
+   "answer": "GT",
+   "rule": "The first letter moves one forward and the second one back at every step, so after FU comes GT. HS would need the first letter to move 2 and the second to move -2; GU would need the first letter to move 1 and the second to move 0; FT would need the first letter to move 0 and the second to move -1. Check: The first letter moves one forward and the second one back at every step, so after FU comes GT.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 59,
+   "question": "Complete the sequence: DW, EV, FU, GT, ?",
+   "answer": "HS",
+   "rule": "The first letter moves one forward and the second one back at every step, so after GT comes HS. IR would need the first letter to move 2 and the second to move -2; HT would need the first letter to move 1 and the second to move 0; GS would need the first letter to move 0 and the second to move -1. Check: The first letter moves one forward and the second one back at every step, so after GT comes HS.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 60,
+   "question": "Complete the sequence: EV, FU, GT, HS, ?",
+   "answer": "IR",
+   "rule": "The first letter moves one forward and the second one back at every step, so after HS comes IR. JQ would need the first letter to move 2 and the second to move -2; IS would need the first letter to move 1 and the second to move 0; HR would need the first letter to move 0 and the second to move -1. Check: The first letter moves one forward and the second one back at every step, so after HS comes IR.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 61,
+   "question": "Complete the sequence: FU, GT, HS, IR, ?",
+   "answer": "JQ",
+   "rule": "The first letter moves one forward and the second one back at every step, so after IR comes JQ. KP would need the first letter to move 2 and the second to move -2; JR would need the first letter to move 1 and the second to move 0; IQ would need the first letter to move 0 and the second to move -1. Check: The first letter moves one forward and the second one back at every step, so after IR comes JQ.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 62,
+   "question": "Complete the sequence: GT, HS, IR, JQ, ?",
+   "answer": "KP",
+   "rule": "The first letter moves one forward and the second one back at every step, so after JQ comes KP. LO would need the first letter to move 2 and the second to move -2; KQ would need the first letter to move 1 and the second to move 0; JP would need the first letter to move 0 and the second to move -1. Check: The first letter moves one forward and the second one back at every step, so after JQ comes KP.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 63,
+   "question": "Complete the sequence: HS, IR, JQ, KP, ?",
+   "answer": "LO",
+   "rule": "The first letter moves one forward and the second one back at every step, so after KP comes LO. MN would need the first letter to move 2 and the second to move -2; LP would need the first letter to move 1 and the second to move 0; KO would need the first letter to move 0 and the second to move -1. Check: The first letter moves one forward and the second one back at every step, so after KP comes LO.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 64,
+   "question": "Complete the sequence: 2A, 4C, 6E, 8G, ?",
+   "answer": "10I",
+   "rule": "The number rises by two and the letter moves two places forward, so after 8G comes 10I. 11I would make the number step 3 and the letter step 2, not 2 and 2; 10J would make the number step 2 and the letter step 3, not 2 and 2; 9H would make the number step 1 and the letter step 1, not 2 and 2. Check: The number rises by two and the letter moves two places forward, so after 8G comes 10I.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 65,
+   "question": "Complete the sequence: 4B, 6D, 8F, 10H, ?",
+   "answer": "12J",
+   "rule": "The number rises by two and the letter moves two places forward, so after 10H comes 12J. 13J would make the number step 3 and the letter step 2, not 2 and 2; 12K would make the number step 2 and the letter step 3, not 2 and 2; 11I would make the number step 1 and the letter step 1, not 2 and 2. Check: The number rises by two and the letter moves two places forward, so after 10H comes 12J.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 66,
+   "question": "Complete the sequence: 6A, 8C, 10E, 12G, ?",
+   "answer": "14I",
+   "rule": "The number rises by two and the letter moves two places forward, so after 12G comes 14I. 15I would make the number step 3 and the letter step 2, not 2 and 2; 14J would make the number step 2 and the letter step 3, not 2 and 2; 13H would make the number step 1 and the letter step 1, not 2 and 2. Check: The number rises by two and the letter moves two places forward, so after 12G comes 14I.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 67,
+   "question": "Complete the sequence: 8C, 10E, 12G, 14I, ?",
+   "answer": "16K",
+   "rule": "The number rises by two and the letter moves two places forward, so after 14I comes 16K. 17K would make the number step 3 and the letter step 2, not 2 and 2; 16L would make the number step 2 and the letter step 3, not 2 and 2; 15J would make the number step 1 and the letter step 1, not 2 and 2. Check: The number rises by two and the letter moves two places forward, so after 14I comes 16K.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 68,
+   "question": "Complete the sequence: 10B, 12D, 14F, 16H, ?",
+   "answer": "18J",
+   "rule": "The number rises by two and the letter moves two places forward, so after 16H comes 18J. 19J would make the number step 3 and the letter step 2, not 2 and 2; 18K would make the number step 2 and the letter step 3, not 2 and 2; 17I would make the number step 1 and the letter step 1, not 2 and 2. Check: The number rises by two and the letter moves two places forward, so after 16H comes 18J.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 69,
+   "question": "Complete the sequence: A, C, E, G, ?",
+   "answer": "I",
+   "rule": "Each letter moves two places forward, so after G comes I. J would be a step of 3 from G, not 2; H would be a step of 1 from G, not 2; K would be a step of 4 from G, not 2. Check: Each letter moves two places forward, so after G comes I.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 70,
+   "question": "Complete the sequence: B, D, F, H, ?",
+   "answer": "J",
+   "rule": "Each letter moves two places forward, so after H comes J. K would be a step of 3 from H, not 2; I would be a step of 1 from H, not 2; L would be a step of 4 from H, not 2. Check: Each letter moves two places forward, so after H comes J.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 71,
+   "question": "Complete the sequence: C, E, G, I, ?",
+   "answer": "K",
+   "rule": "Each letter moves two places forward, so after I comes K. L would be a step of 3 from I, not 2; J would be a step of 1 from I, not 2; M would be a step of 4 from I, not 2. Check: Each letter moves two places forward, so after I comes K.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 72,
+   "question": "Complete the sequence: D, F, H, J, ?",
+   "answer": "L",
+   "rule": "Each letter moves two places forward, so after J comes L. M would be a step of 3 from J, not 2; K would be a step of 1 from J, not 2; N would be a step of 4 from J, not 2. Check: Each letter moves two places forward, so after J comes L.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 73,
+   "question": "Complete the sequence: E, G, I, K, ?",
+   "answer": "M",
+   "rule": "Each letter moves two places forward, so after K comes M. N would be a step of 3 from K, not 2; L would be a step of 1 from K, not 2; O would be a step of 4 from K, not 2. Check: Each letter moves two places forward, so after K comes M.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 74,
+   "question": "Complete the sequence: F, H, J, L, ?",
+   "answer": "N",
+   "rule": "Each letter moves two places forward, so after L comes N. O would be a step of 3 from L, not 2; M would be a step of 1 from L, not 2; P would be a step of 4 from L, not 2. Check: Each letter moves two places forward, so after L comes N.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 75,
+   "question": "Complete the sequence: G, I, K, M, ?",
+   "answer": "O",
+   "rule": "Each letter moves two places forward, so after M comes O. P would be a step of 3 from M, not 2; N would be a step of 1 from M, not 2; Q would be a step of 4 from M, not 2. Check: Each letter moves two places forward, so after M comes O.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 76,
+   "question": "Complete the sequence: H, J, L, N, ?",
+   "answer": "P",
+   "rule": "Each letter moves two places forward, so after N comes P. Q would be a step of 3 from N, not 2; O would be a step of 1 from N, not 2; R would be a step of 4 from N, not 2. Check: Each letter moves two places forward, so after N comes P.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 77,
+   "question": "Complete the sequence: IR, JQ, KP, LO, ?",
+   "answer": "MN",
+   "rule": "The first letter moves one forward and the second one back at every step, so after LO comes MN. NM would need the first letter to move 2 and the second to move -2; MO would need the first letter to move 1 and the second to move 0; LN would need the first letter to move 0 and the second to move -1. Check: The first letter moves one forward and the second one back at every step, so after LO comes MN.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 78,
+   "question": "Complete the sequence: JQ, KP, LO, MN, ?",
+   "answer": "NM",
+   "rule": "The first letter moves one forward and the second one back at every step, so after MN comes NM. OL would need the first letter to move 2 and the second to move -2; NN would need the first letter to move 1 and the second to move 0; MM would need the first letter to move 0 and the second to move -1. Check: The first letter moves one forward and the second one back at every step, so after MN comes NM.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 79,
+   "question": "Complete the sequence: KP, LO, MN, NM, ?",
+   "answer": "OL",
+   "rule": "The first letter moves one forward and the second one back at every step, so after NM comes OL. PK would need the first letter to move 2 and the second to move -2; OM would need the first letter to move 1 and the second to move 0; NL would need the first letter to move 0 and the second to move -1. Check: The first letter moves one forward and the second one back at every step, so after NM comes OL.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 80,
+   "question": "Complete the sequence: 12D, 14F, 16H, 18J, ?",
+   "answer": "20L",
+   "rule": "The number rises by two and the letter moves two places forward, so after 18J comes 20L. 21L would make the number step 3 and the letter step 2, not 2 and 2; 20M would make the number step 2 and the letter step 3, not 2 and 2; 19K would make the number step 1 and the letter step 1, not 2 and 2. Check: The number rises by two and the letter moves two places forward, so after 18J comes 20L.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 81,
+   "question": "Complete the sequence: 14A, 16C, 18E, 20G, ?",
+   "answer": "22I",
+   "rule": "The number rises by two and the letter moves two places forward, so after 20G comes 22I. 23I would make the number step 3 and the letter step 2, not 2 and 2; 22J would make the number step 2 and the letter step 3, not 2 and 2; 21H would make the number step 1 and the letter step 1, not 2 and 2. Check: The number rises by two and the letter moves two places forward, so after 20G comes 22I.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 82,
+   "question": "Complete the sequence: 16E, 18G, 20I, 22K, ?",
+   "answer": "24M",
+   "rule": "The number rises by two and the letter moves two places forward, so after 22K comes 24M. 25M would make the number step 3 and the letter step 2, not 2 and 2; 24N would make the number step 2 and the letter step 3, not 2 and 2; 23L would make the number step 1 and the letter step 1, not 2 and 2. Check: The number rises by two and the letter moves two places forward, so after 22K comes 24M.",
+   "source": {
+    "title": "the series or word list this row states",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "corrections": [
+  {
+   "q": 30,
+   "before": "1. Stone among Pebble, Rock and Boulder, so the key 1, 2, 3, 4 claimed stone below pebble",
+   "after": "1. Sand, which is below pebble",
+   "why": "the size order was wrong and no option held the true order"
+  },
+  {
+   "q": 31,
+   "before": "1. Stone among Pebble, Rock and Boulder, so the key 1, 2, 3, 4 claimed stone below pebble",
+   "after": "1. Sand, which is below pebble",
+   "why": "the size order was wrong and no option held the true order"
+  },
+  {
+   "q": 32,
+   "before": "1. Stone among Pebble, Rock and Boulder, so the key 1, 2, 3, 4 claimed stone below pebble",
+   "after": "1. Sand, which is below pebble",
+   "why": "the size order was wrong and no option held the true order"
+  },
+  {
+   "q": 69,
+   "before": "the series had two readings (E by the alternating +3 and -1 steps, H by a further +2) and the key I matched neither",
+   "after": "a plain +2 series, whose only reading gives the key",
+   "why": "ambiguous series, key unreachable"
+  },
+  {
+   "q": 70,
+   "before": "the series had two readings (E by the alternating +3 and -1 steps, H by a further +2) and the key I matched neither",
+   "after": "a plain +2 series, whose only reading gives the key",
+   "why": "ambiguous series, key unreachable"
+  },
+  {
+   "q": 71,
+   "before": "the series had two readings (E by the alternating +3 and -1 steps, H by a further +2) and the key I matched neither",
+   "after": "a plain +2 series, whose only reading gives the key",
+   "why": "ambiguous series, key unreachable"
+  },
+  {
+   "q": 72,
+   "before": "the series had two readings (E by the alternating +3 and -1 steps, H by a further +2) and the key I matched neither",
+   "after": "a plain +2 series, whose only reading gives the key",
+   "why": "ambiguous series, key unreachable"
+  },
+  {
+   "q": 73,
+   "before": "the series had two readings (E by the alternating +3 and -1 steps, H by a further +2) and the key I matched neither",
+   "after": "a plain +2 series, whose only reading gives the key",
+   "why": "ambiguous series, key unreachable"
+  },
+  {
+   "q": 74,
+   "before": "the series had two readings (E by the alternating +3 and -1 steps, H by a further +2) and the key I matched neither",
+   "after": "a plain +2 series, whose only reading gives the key",
+   "why": "ambiguous series, key unreachable"
+  },
+  {
+   "q": 75,
+   "before": "the series had two readings (E by the alternating +3 and -1 steps, H by a further +2) and the key I matched neither",
+   "after": "a plain +2 series, whose only reading gives the key",
+   "why": "ambiguous series, key unreachable"
+  },
+  {
+   "q": 76,
+   "before": "the series had two readings (E by the alternating +3 and -1 steps, H by a further +2) and the key I matched neither",
+   "after": "a plain +2 series, whose only reading gives the key",
+   "why": "ambiguous series, key unreachable"
+  }
+ ],
+ "summary": {
+  "scanned": 83,
+  "confirmed_by_page": 0,
+  "confirmed_by_rule": 83,
+  "unverified_owner": 0,
+  "corrected_rows": 11,
+  "option_order_changed": 0,
+  "wrong_keys": 0,
+  "removed": 0
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 83,
+  "generic_clauses_left": 0
+ },
+ "limitation": "Sequence and ordering rows, so every verdict is by rule and none needs a page."
+}
