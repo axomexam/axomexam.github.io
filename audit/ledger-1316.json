@@ -1,0 +1,36 @@
+{
+ "batch": 1316,
+ "file": "data/exams/dhs-dme-technical/general-knowledge/geography/india-geography/question-001.json",
+ "date": "2026-12-29",
+ "questions": 391,
+ "explanation_rewrites": 136,
+ "subject": "DHS/DME technical geography, India geography: 391 questions.",
+ "key_check": "Every stem was read against its own option set. Eight keys are confirmed by an exact Wikipedia quote: Sambhar as the largest inland salt lake, Nathu La on the Sikkim-China border, Tehri on the Bhagirathi, Project Tiger from 1 April 1973, the Geological Survey of India from 4 March 1851 and Keibul Lamjao as the only floating national park. The production, population, boundary and institute rows stand as the standard reference states them. No key was changed.",
+ "wrong_keys": [],
+ "unverified": 383,
+ "structural_fixes": [
+  "136 rows failed the gate or the advice pass on tautological or too short explanations; each was rebuilt from its own row in both languages, naming that row of three other choices.",
+  "Row 349 was flagged off topic and crediting a wrong option; its fact now names rice cultivation, the stored answer, instead of the delta crops."
+ ],
+ "facts_needing_care": [
+  "Row 58: the northernmost point is given as Jammu and Kashmir, but since 2019 the ground lies in Ladakh, so the wording may need a review by the owner.",
+  "Row 50: eight states for the Tropic of Cancer follows the standard count; sources that treat Ladakh as separate differ."
+ ],
+ "gates": {
+  "audit_file": "PASS 391 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A96 B103 C93 D99, run 3",
+  "no_removal": "PASS 391 -> 391, 1564 -> 1564",
+  "verified_coverage": "PASS 391/391 listed, 8 by page, 383 row only",
+  "digits945": "PASS",
+  "scan_quality": "PASS"
+ },
+ "summary": {
+  "scanned": 391,
+  "page_confirmed": 8,
+  "rule_confirmed": 0,
+  "explanations_rebuilt": 136,
+  "removed": 0
+ }
+}
