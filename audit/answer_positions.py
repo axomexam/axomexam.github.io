@@ -125,12 +125,15 @@ def rebalance(doc, seed_extra=''):
     order = order[start:] + order[:start]
     moved = 0
     for q, target in zip(qs, order):
-        pairs = option_texts(q)
         cur = correct_index(q)
-        if cur == target or target >= len(pairs):
+        if cur == target or target >= len(q['options']):
             continue
-        pairs[cur], pairs[target] = pairs[target], pairs[cur]
-        set_option_texts(q, pairs)
+        if isinstance(q['options'], list) and all(isinstance(x, dict) for x in q['options']):
+            q['options'][cur], q['options'][target] = q['options'][target], q['options'][cur]
+        else:
+            pairs = option_texts(q)
+            pairs[cur], pairs[target] = pairs[target], pairs[cur]
+            set_option_texts(q, pairs)
         set_correct_index(q, target)
         moved += 1
     return moved

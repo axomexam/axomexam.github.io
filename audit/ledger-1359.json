@@ -1,0 +1,53 @@
+{
+ "batch": 1359,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/non-verbal-reasoning/mirror-water-image/question-001.json"
+ ],
+ "rows": 88,
+ "rows_below_35_before": 28,
+ "rows_below_35_after": 0,
+ "method": "Each option is the given drawing wrapped in a transform, so the net matrix of every option was composed from its translate/scale/rotate chain and compared with the reflection of the given drawing (x -> 100 - x for a mirror image, y -> 100 - y for a water image), the given drawing's own rotation included. Exactly one option matched in each of the 80 figure rows and it was the stored key; the eight text rows were settled by the same flips (H and 0 unchanged top to bottom, W -> M, 6 -> 9, CODE -> EDOC, TIME -> EMIT).",
+ "key_check": "88 rows, 0 key changes; 4 different transforms per row, so no two options show the same picture.",
+ "fixes": {
+  "stems": 0,
+  "keys": 0,
+  "option_order": 39,
+  "option_text": 0,
+  "detail": "Keys stood. 28 explanations were below the word floor and the rest named no wrong option; all 88 were rewritten from the row's own geometry (where the dot is, where the furthest-moving corner goes, what each wrong option actually does). Option order was rebalanced A22 B22 C22 D22, run 1."
+ },
+ "findings": [
+  {
+   "q": "tool",
+   "note": "audit/answer_positions.py --rebalance rebuilt each option as text only and dropped the fig of 39 rows in this file. Fixed to swap whole option objects; the file was restored from git and rebalanced again, 320 option figures intact."
+  }
+ ],
+ "verified": {
+  "rows": 88,
+  "page_confirmed": 0,
+  "row_only": 88,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 88 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A22 B22 C22 D22, longest run 1",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 88 rows, 0 reused cells",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 53,
+  "en_median": 170,
+  "as_min": 35,
+  "as_median": 125
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 88,
+  "generic_clauses_left": 0
+ }
+}
