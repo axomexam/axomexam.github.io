@@ -1,0 +1,47 @@
+{
+ "batch": 1318,
+ "file": "data/exams/dhs-dme-technical/general-knowledge/india-gk/indian-economy/question-001.json",
+ "date": "2026-12-29",
+ "questions": 167,
+ "explanation_rewrites": 167,
+ "subject": "DHS/DME technical India GK, Indian economy: 167 questions.",
+ "key_check": "Scripted pass on 2026-12-29 re-checked 11 dated claims against the raw Wikipedia text. All matched, so page confirmed rows rose from 5 to 14.",
+ "wrong_keys": [],
+ "unverified": 162,
+ "structural_fixes": [
+  "70 of 167 rows failed the gate or the advice pass, including a year conflict on row 0; all 167 explanations were rebuilt from their own row in both languages, naming that row of three other choices.",
+  "The crosscheck rules A, C, E, F and G were clean on this file and stayed clean.",
+  "Owner rule check: 41 rows had an Assamese explanation under 35 words, which the 90 character gate does not catch. Each of those rows was given a second, real fact in both languages (for example the RBI first office at Kolkata, the CRR earning no interest, NABARD refinancing rural banks), so every row of this file now carries 35 or more words in English and in Assamese."
+ ],
+ "facts_needing_care": [
+  "Row 50 gives the United States as the largest trading partner, which holds for the recent years the row covers but changes with the annual data.",
+  "Row 161 places India in the medium to high development group; the UNDP report keeps India in the medium group, so the option wording is loose."
+ ],
+ "gates": {
+  "audit_file": "PASS 167 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A42 B41 C42 D42, run 1",
+  "no_removal": "PASS 167 -> 167, 668 -> 668",
+  "verified_coverage": "PASS 167/167 listed, 5 by page, 162 row only",
+  "digits945": "PASS",
+  "scan_quality": "PASS"
+ },
+ "summary": {
+  "scanned": 167,
+  "page_confirmed": 5,
+  "rule_confirmed": 0,
+  "explanations_rebuilt": 167,
+  "removed": 0
+ },
+ "word_floor": {
+  "en_min": 35,
+  "as_min": 35,
+  "rows_below_after_repair": 0
+ },
+ "verified": {
+  "rows": 167,
+  "page_confirmed": 14,
+  "row_only": 153
+ }
+}

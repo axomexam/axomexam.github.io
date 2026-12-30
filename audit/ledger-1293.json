@@ -1,0 +1,39 @@
+{
+ "batch": 1293,
+ "file": "data/exams/dhs-dme-technical/logical-reasoning/analytical-critical-reasoning/decision-making-data-sufficiency/question-001.json",
+ "date": "2026-12-29",
+ "questions": 80,
+ "explanation_rewrites": 80,
+ "subject": "DHS/DME technical, analytical and critical reasoning, decision making and data sufficiency: 80 questions.",
+ "key_check": "All 80 keys were read against their own option sets and stood. The five shapes were checked one by one: where one statement is a solvable equation the key is statement I alone; where the total is given for a known count the key is statement II alone; where one statement gives a gap and the other a base the key is both together; and where both statements are descriptions the key is that even together they fail.",
+ "wrong_keys": [],
+ "structural_fixes": [],
+ "facts_needing_care": [
+  "Row 51 has x squared equal to 16 with x an integer, so x is plus or minus 4: two values, which is why the answer is that even both statements fail.",
+  "Row 52 gives digit sum 9 and digit difference 3, which leaves both 63 and 36, so the two-digit number is still not fixed.",
+  "Row 50 gives one angle of 60 degrees and one side of 10, which fixes neither the shape nor the area of the triangle.",
+  "Rows 45 to 54 are description-only pairs; the answer is not \"both together\" but \"even both together not sufficient\"."
+ ],
+ "gates": {
+  "audit_file": "PASS 80 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A19 B21 C20 D20",
+  "no_removal": "PASS 80 -> 80, 320 -> 320",
+  "verified_coverage": "PASS 80/80 by rule",
+  "digits945": "PASS",
+  "scan_quality": "PASS"
+ },
+ "summary": {
+  "scanned": 80,
+  "page_confirmed": 0,
+  "rule_confirmed": 80,
+  "explanations_rebuilt": 80,
+  "removed": 0
+ },
+ "detemplating": {
+  "date": "2026-12-29",
+  "why": "The first pass reused one framing for most rows, which read as a template rather than per-row prose.",
+  "what": "Framings now rotate within each shape and every row carries its own reason clause or its own computed figure."
+ }
+}

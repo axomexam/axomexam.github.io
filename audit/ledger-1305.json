@@ -1,0 +1,35 @@
+{
+ "batch": 1305,
+ "file": "data/exams/dhs-dme-technical/general-knowledge/assam-gk/assam-current-affairs/question-001.json",
+ "date": "2026-12-29",
+ "questions": 113,
+ "explanation_rewrites": 113,
+ "subject": "DHS/DME technical Assam GK, current affairs: 113 questions.",
+ "key_check": "All 113 keys were read before any text was written. The two office rows were checked against the holders in 2025 (Himanta Biswa Sarma as Chief Minister since 2021, Lakshman Prasad Acharya as Governor since 2023); the scheme rows against what each scheme does (Orunodoi cash transfer, Nijut Moina for girl students, Basundhara land rights, Mahila Udyamita for women entrepreneurs, Atmanirbhar Asom seed capital); the portal rows (Dharitree for land records, e district for certificates, Sewa Setu for services and grievances, e nam for temple slots); the year rows (delimitation 2023, district merger partly reversed, floods 2022 and 2024, Bihu UNESCO 2023); and the GI rows (Assam tea and muga silk). No key was wrong, so no key changed.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "13 rows failed on tautological or too short explanations and 58 more carried advisory warnings; all 113 explanations were rebuilt, each stating the completed sentence of its own row and naming its own three wrong choices."
+ ],
+ "facts_needing_care": [
+  "Rows 0 and 1 are dated as of 2025 in the stem; the office holders must be rechecked before the bank is reprinted.",
+  "Row 17 says the merger of four districts in 2023 was partly reversed, which is the position after 2024, not a full reversal.",
+  "Row 92 names two GI tags, Assam tea and muga silk, so a single-tag answer would be wrong."
+ ],
+ "gates": {
+  "audit_file": "PASS 113 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A29 B28 C28 D28, run 1",
+  "no_removal": "PASS 113 -> 113, 452 -> 452",
+  "verified_coverage": "PASS 113/113 by rule",
+  "digits945": "PASS",
+  "scan_quality": "PASS"
+ },
+ "summary": {
+  "scanned": 113,
+  "page_confirmed": 0,
+  "rule_confirmed": 113,
+  "explanations_rebuilt": 113,
+  "removed": 0
+ }
+}

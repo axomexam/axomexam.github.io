@@ -1,0 +1,34 @@
+{
+ "batch": 1323,
+ "date": "2026-12-29",
+ "files": [
+  "data/exams/dhs-dme-technical/general-knowledge/static-gk/inventions-discoveries/question-001.json"
+ ],
+ "rows": 169,
+ "rows_below_35_before": 169,
+ "rows_below_35_after": 0,
+ "method": "Every explanation now gives the finished statement, the year or place that fixes the credit, and a line on the wrong choices, closed by the Check sentence. Keys and options were not touched.",
+ "key_check": "Twenty two inventor and date claims were re-checked against the raw Wikipedia text: Bell in 1876, the Edison lamp of 1879, the Marconi signal of 1901, Baird in 1926, the Gutenberg Bible of 1455, the Watt condenser of 1769, Roentgen in 1895, Fleming in 1928, Jenner in 1796, Banting in 1923, the ABO groups of 1901, Janssen about 1590, the Lipperhey patent of 1608, Torricelli in 1643, Mendeleev in 1869, Priestley in 1774, Chadwick in 1932, Kilby in 1958, Bhatt and the USB standard, Drais in 1817, Riva-Rocci in 1896 and the Sholes patents of 1868. All matched. One crosscheck A hit was repaired: the Windows stem printed its own answer, so the stem now names the family of systems and the key stands.",
+ "verified": {
+  "rows": 169,
+  "page_confirmed": 22,
+  "row_only": 147
+ },
+ "gates": {
+  "audit_file": "PASS 169 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 169 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 36,
+  "en_median": 58,
+  "as_min": 35,
+  "as_median": 53
+ }
+}

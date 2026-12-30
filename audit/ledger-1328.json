@@ -1,0 +1,34 @@
+{
+ "batch": 1328,
+ "date": "2026-12-29",
+ "files": [
+  "data/exams/dhs-dme/general-knowledge/assam-history/question-001.json"
+ ],
+ "rows": 80,
+ "rows_below_35_before": 80,
+ "rows_below_35_after": 0,
+ "method": "Every explanation now gives the finished statement, the year, ruler or place that fixes the point, and a line on the wrong choices, closed by the Check sentence. Keys and options were not touched.",
+ "key_check": "Eighteen dated and named claims were re-checked against Wikipedia text: Sukapha in 1228, Saraighat in 1671 under Lachit, the paik system, Rudra Singha from 1696, Biswa Singha and the Koch line, Maniram Dewan in 1857, the Bharat Ratna of 1999, Kanaklata at Gohpur in 1942, Kushal Konwar in 1943, the Sahitya Sabha of 1917, the university of 1948, the movement of 1979, the accord of 1985 with the 1971 base year, the invasion of 1662 and the treaty of 1826. All matched.",
+ "verified": {
+  "rows": 80,
+  "page_confirmed": 18,
+  "row_only": 62
+ },
+ "gates": {
+  "audit_file": "PASS 80 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 80 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 52,
+  "en_median": 71,
+  "as_min": 36,
+  "as_median": 55
+ }
+}

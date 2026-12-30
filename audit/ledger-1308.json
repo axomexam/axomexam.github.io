@@ -1,0 +1,35 @@
+{
+ "batch": 1308,
+ "file": "data/exams/dhs-dme-technical/general-knowledge/assam-gk/assam-wildlife-environment/question-001.json",
+ "date": "2026-12-29",
+ "questions": 113,
+ "explanation_rewrites": 113,
+ "subject": "DHS/DME technical Assam GK, wildlife and environment: 113 questions.",
+ "key_check": "All 113 keys were read before any text was written. The park rows were checked against the record (Kaziranga a national park in 1974 and a World Heritage Site in 1985, lying in Golaghat and Nagaon, over 2,600 rhinos; Manas in Baksa as a tiger reserve and biosphere reserve with the pygmy hog; Pobitora in Morigaon with the densest rhino population; Orang in Darrang and Sonitpur; Dibru Saikhowa in Tinsukia with feral horses; Nameri in Sonitpur; Raimona declared in 2021 in Kokrajhar; Dehing Patkai called the Amazon of the East). The species rows were checked against their range and status, and the wetland rows against Deepor Beel as a Ramsar site of 2002 and Son Beel in Karimganj. No key was wrong, so no key changed.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "20 rows failed on tautological or too short explanations and 41 more carried advisory warnings; all 113 explanations were rebuilt, each stating the completed sentence of its own row and naming that row of three other choices."
+ ],
+ "facts_needing_care": [
+  "Rows 81 to 84 are negative in form (no coastline, no marine waters, no alpine zone, no desert); each stem carries the reason, so the answer repeats it.",
+  "Row 54 gives the IUCN status of the one horned rhinoceros as vulnerable, which is the current listing, not endangered.",
+  "Row 19 places Panidihing in Sivasagar, which is the older district name before Charaideo was carved out."
+ ],
+ "gates": {
+  "audit_file": "PASS 113 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A29 B28 C28 D28, run 1",
+  "no_removal": "PASS 113 -> 113, 452 -> 452",
+  "verified_coverage": "PASS 113/113 by rule",
+  "digits945": "PASS",
+  "scan_quality": "PASS"
+ },
+ "summary": {
+  "scanned": 113,
+  "page_confirmed": 0,
+  "rule_confirmed": 113,
+  "explanations_rebuilt": 113,
+  "removed": 0
+ }
+}

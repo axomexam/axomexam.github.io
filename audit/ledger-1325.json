@@ -1,0 +1,39 @@
+{
+ "batch": 1325,
+ "date": "2026-12-29",
+ "files": [
+  "data/exams/dhs-dme-technical/general-knowledge/static-gk/space-defence/question-001.json"
+ ],
+ "rows": 180,
+ "rows_below_35_before": 180,
+ "rows_below_35_after": 0,
+ "method": "Every explanation now gives the finished statement, the year, place or parent body that fixes the credit, and a line on the wrong choices, closed by the Check sentence. Keys and options were not touched.",
+ "key_check": "Sixteen dated and placed claims were re-checked against the raw Wikipedia text: the agency in 1969, Aryabhata in 1975, the Rohini flight of 1980, Chandrayaan-1 in 2008, Chandrayaan-3 in 2023, the Mars mission of 2013, Aditya-L1 in 2023, AstroSat in 2015, XPoSat in 2024, Sriharikota, Thiruvananthapuram, Rakesh Sharma in 1984, the Webb telescope in 2021, the Hubble telescope in 1990, the carrier of 2022 and the supersonic missile built with Russia. All matched.",
+ "fixes": {
+  "stems": 1,
+  "language": 1,
+  "detail": "The Webb row printed its own answer inside the stem, so the stem now names the infrared telescope at the L2 point. Its Assamese stem also carried a non ASCII digit, which was replaced. One Assamese explanation sat under the floor and gained the founding year of the agency."
+ },
+ "verified": {
+  "rows": 180,
+  "page_confirmed": 16,
+  "row_only": 164
+ },
+ "gates": {
+  "audit_file": "PASS 180 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 180 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 44,
+  "en_median": 59,
+  "as_min": 36,
+  "as_median": 45
+ }
+}

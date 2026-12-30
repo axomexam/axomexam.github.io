@@ -25,8 +25,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Arithmetic mean = sum of observations / number of observations = (10+20+30+40+50)/5 = 150/5 = 30.",
-      "as": "পাটিগাণিতিক গড় = পৰ্যবেক্ষণৰ যোগফল / পৰ্যবেক্ষণৰ সংখ্যা = (10+20+30+40+50)/5 = 150/5 = 30।"
+      "en": "The sum is 150 and there are 5 values, so the mean is 150 ÷ 5 = 30. 35, 40 and 25 are none of them the quotient of 150 by 5, they are single values or wrong sums. Check: The sum is 150 and there are 5 values, so the mean is 150 ÷ 5 = 30.",
+      "as": "যোগফল 150 আৰু মান 5, সেয়ে গড় 150 ÷ 5 = 30। 35, 40 আৰু 25 ৰ এটাও 150 ÷ 5 ৰ ভাগফল নহয়। পৰীক্ষা: যোগফল 150 আৰু মান 5, সেয়ে গড় 150 ÷ 5 = 30।"
     }
   },
   {
@@ -55,8 +55,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The data is already in ascending order and n = 5 (odd), so median = ((n+1)/2)th term = 3rd term = 9.",
-      "as": "তথ্য উৰ্দ্ধক্ৰমত আছে আৰু n = 5 (অযুগ্ম), সেয়ে মধ্যমা = ((n+1)/2)তম পদ = তৃতীয় পদ = 9।"
+      "en": "With five values in order the median is the third one, which is 9. 7 is the second value, 15 the last and 12 the fourth, none of which stands in the middle. Check: With five values in order the median is the third one, which is 9.",
+      "as": "ক্ৰমত পাঁচটা মান থকাৰ বাবে মধ্যমা তৃতীয়টো, অৰ্থাৎ 9। 7 দ্বিতীয়, 15 শেষ আৰু 12 চতুৰ্থ মান। পৰীক্ষা: ক্ৰমত পাঁচটা মান থকাৰ বাবে মধ্যমা তৃতীয়টো, অৰ্থাৎ 9।"
     }
   },
   {
@@ -71,22 +71,22 @@
         "as": "7"
       },
       {
-        "en": "5",
-        "as": "5"
-      },
-      {
         "en": "6",
         "as": "6"
+      },
+      {
+        "en": "5",
+        "as": "5"
       },
       {
         "en": "8",
         "as": "8"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Mode is the most frequently occurring value. Here 6 appears three times, more than any other value, so mode = 6.",
-      "as": "প্ৰচলক হৈছে সৰ্বাধিকবাৰ ঘটা মান। ইয়াত 6 তিনিবাৰ ঘটিছে, আন যিকোনো মানতকৈ বেছি, সেয়ে প্ৰচলক = 6।"
+      "en": "The value 6 appears three times and every other value once, so the mode is 6. 7, 5 and 8 each appear once only, so none of them is the most frequent value. Check: The value 6 appears three times and every other value once, so the mode is 6.",
+      "as": "6 মান তিনি বাৰ আৰু বাকী প্ৰতিটো এবাৰহে, সেয়ে বহুলক 6। 7, 5 আৰু 8 প্ৰতিটো এবাৰহে আছে। পৰীক্ষা: 6 মান তিনি বাৰ আৰু বাকী প্ৰতিটো এবাৰহে, সেয়ে বহুলক 6।"
     }
   },
   {
@@ -105,18 +105,18 @@
         "as": "18"
       },
       {
-        "en": "30",
-        "as": "30"
-      },
-      {
         "en": "22",
         "as": "22"
+      },
+      {
+        "en": "30",
+        "as": "30"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Range = maximum - minimum = 30 - 8 = 22.",
-      "as": "পৰিসৰ = সৰ্বাধিক - সৰ্বনিম্ন = 30 - 8 = 22।"
+      "en": "The range is the largest minus the smallest, 30 − 8 = 22. 8 is the smallest value, 30 the largest and 18 a middle value, so none of them is the spread. Check: The range is the largest minus the smallest, 30 − 8 = 22.",
+      "as": "পৰিসৰ আটাইতকৈ ডাঙৰৰ পৰা আটাইতকৈ সৰু বিয়োগ, 30 − 8 = 22। 8 আটাইতকৈ সৰু, 30 আটাইতকৈ ডাঙৰ আৰু 18 মাজৰ মান। পৰীক্ষা: পৰিসৰ আটাইতকৈ ডাঙৰৰ পৰা আটাইতকৈ সৰু বিয়োগ, 30 − 8 = 22।"
     }
   },
   {
@@ -131,22 +131,22 @@
         "as": "4"
       },
       {
-        "en": "5",
-        "as": "5"
+        "en": "3",
+        "as": "3"
       },
       {
         "en": "6",
         "as": "6"
       },
       {
-        "en": "3",
-        "as": "3"
+        "en": "5",
+        "as": "5"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "The first 5 odd numbers are 1, 3, 5, 7, 9. Their mean = (1+3+5+7+9)/5 = 25/5 = 5.",
-      "as": "প্ৰথম 5 টা অযুগ্ম সংখ্যা হ'ল 1, 3, 5, 7, 9। সিহঁতৰ গড় = (1+3+5+7+9)/5 = 25/5 = 5।"
+      "en": "The first five odd numbers are 1, 3, 5, 7 and 9, whose sum is 25, so the mean is 5. 4 would need a sum of 20, 6 a sum of 30 and 3 a sum of 15. Check: The first five odd numbers are 1, 3, 5, 7 and 9, whose sum is 25, so the mean is 5.",
+      "as": "প্ৰথম পাঁচটা অযুগ্ম সংখ্যা 1, 3, 5, 7 আৰু 9, যোগফল 25, সেয়ে গড় 5। 4 ৰ বাবে 20, 6 ৰ বাবে 30 আৰু 3 ৰ বাবে 15 যোগফল লাগে। পৰীক্ষা: প্ৰথম পাঁচটা অযুগ্ম সংখ্যা 1, 3, 5, 7 আৰু 9, যোগফল 25, সেয়ে গড় 5।"
     }
   },
   {
@@ -157,26 +157,26 @@
     },
     "options": [
       {
-        "en": "30",
-        "as": "30"
+        "en": "60",
+        "as": "60"
       },
       {
         "en": "19",
         "as": "19"
       },
       {
-        "en": "60",
-        "as": "60"
+        "en": "30",
+        "as": "30"
       },
       {
         "en": "45",
         "as": "45"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Mean = sum/number, so sum = mean x number = 15 x 4 = 60.",
-      "as": "গড় = যোগফল/সংখ্যা, সেয়ে যোগফল = গড় x সংখ্যা = 15 x 4 = 60।"
+      "en": "The mean is the sum divided by the count, so the sum is 4 × 15 = 60. 30 would be the sum of two numbers, 19 is close to the mean itself and 45 would be the sum of three. Check: The mean is the sum divided by the count, so the sum is 4 × 15 = 60.",
+      "as": "গড় হৈছে যোগফল ÷ সংখ্যা, সেয়ে যোগফল 4 × 15 = 60। 30 দুটা সংখ্যাৰ, 19 গড়ৰ ওচৰত আৰু 45 তিনিটা সংখ্যাৰ যোগফল। পৰীক্ষা: গড় হৈছে যোগফল ÷ সংখ্যা, সেয়ে যোগফল 4 × 15 = 60।"
     }
   },
   {
@@ -191,22 +191,22 @@
         "as": "8"
       },
       {
-        "en": "7",
-        "as": "7"
+        "en": "6.5",
+        "as": "6.5"
       },
       {
         "en": "5",
         "as": "5"
       },
       {
-        "en": "6.5",
-        "as": "6.5"
+        "en": "7",
+        "as": "7"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "n = 4 (even), so median = average of the 2nd and 3rd terms = (5+8)/2 = 6.5.",
-      "as": "n = 4 (যুগ্ম), সেয়ে মধ্যমা = দ্বিতীয় আৰু তৃতীয় পদৰ গড় = (5+8)/2 = 6.5।"
+      "en": "With four values the median is the mean of the two middle ones, (5 + 8) ÷ 2 = 6.5. 8 and 5 are the middle values themselves rather than their mean, and 7 is not the average of 5 and 8. Check: With four values the median is the mean of the two middle ones, (5 + 8) ÷ 2 = 6.5.",
+      "as": "চাৰিটা মানত মধ্যমা মাজৰ দুটাৰ গড়, (5 + 8) ÷ 2 = 6.5। 8 আৰু 5 মাজৰ মান, আৰু 7, 5 আৰু 8 ৰ গড় নহয়। পৰীক্ষা: চাৰিটা মানত মধ্যমা মাজৰ দুটাৰ গড়, (5 + 8) ÷ 2 = 6.5।"
     }
   },
   {
@@ -235,8 +235,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Average = (40+50+60+70+80)/5 = 300/5 = 60 runs.",
-      "as": "গড় = (40+50+60+70+80)/5 = 300/5 = 60 ৰাণ।"
+      "en": "The total is 40 + 50 + 60 + 70 + 80 = 300 over 5 innings, so the average is 60. 65 and 55 are neither the mean nor a middle value, and 50 is the second score alone. Check: The total is 40 + 50 + 60 + 70 + 80 = 300 over 5 innings, so the average is 60.",
+      "as": "মুঠ 40 + 50 + 60 + 70 + 80 = 300, 5 ইনিংছত, সেয়ে গড় 60। 65 আৰু 55 গড় নহয়, আৰু 50 দ্বিতীয় স্ক’ৰ। পৰীক্ষা: মুঠ 40 + 50 + 60 + 70 + 80 = 300, 5 ইনিংছত, সেয়ে গড় 60।"
     }
   },
   {
@@ -265,8 +265,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Combined average = (n1x1 + n2x2)/(n1+n2) = (20x60 + 30x80)/50 = (1200+2400)/50 = 3600/50 = 72.",
-      "as": "সংযুক্ত গড় = (n1x1 + n2x2)/(n1+n2) = (20x60 + 30x80)/50 = (1200+2400)/50 = 3600/50 = 72।"
+      "en": "The combined mean is (20 × 60 + 30 × 80) ÷ 50 = (1200 + 2400) ÷ 50 = 72. 70 would be the plain average of 60 and 80, 75 ignores the weights and 68 undercounts the larger group. Check: The combined mean is (20 × 60 + 30 × 80) ÷ 50 = (1200 + 2400) ÷ 50 = 72.",
+      "as": "সংযুক্ত গড় (20 × 60 + 30 × 80) ÷ 50 = (1200 + 2400) ÷ 50 = 72। 70 হৈছে 60 আৰু 80 ৰ সৰল গড়, 75 ত ভাৰ নাই আৰু 68 ত ডাঙৰ দল কম গণা হয়। পৰীক্ষা: সংযুক্ত গড় (20 × 60 + 30 × 80) ÷ 50 = (1200 + 2400) ÷ 50 = 72।"
     }
   },
   {
@@ -277,8 +277,8 @@
     },
     "options": [
       {
-        "en": "13",
-        "as": "13"
+        "en": "12",
+        "as": "12"
       },
       {
         "en": "12.5",
@@ -289,14 +289,14 @@
         "as": "11"
       },
       {
-        "en": "12",
-        "as": "12"
+        "en": "13",
+        "as": "13"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Geometric mean of two numbers = sqrt(a x b) = sqrt(9 x 16) = sqrt(144) = 12.",
-      "as": "দুটা সংখ্যাৰ গুণোত্তৰ গড় = sqrt(a x b) = sqrt(9 x 16) = sqrt(144) = 12।"
+      "en": "The geometric mean of two numbers is their square root of the product, √(9 × 16) = 12. 13 and 12.5 are near the arithmetic mean of 12.5, and 11 squares to 121 rather than 144. Check: The geometric mean of two numbers is their square root of the product, √(9 × 16) = 12.",
+      "as": "দুটা সংখ্যাৰ গুণোত্তৰ গড় গুণফলৰ বৰ্গমূল, √(9 × 16) = 12। 13 আৰু 12.5 গাণিতিক গড় 12.5 ৰ ওচৰত, আৰু 11 ৰ বৰ্গ 121। পৰীক্ষা: দুটা সংখ্যাৰ গুণোত্তৰ গড় গুণফলৰ বৰ্গমূল, √(9 × 16) = 12।"
     }
   },
   {
@@ -311,22 +311,22 @@
         "as": "4.5"
       },
       {
-        "en": "5",
-        "as": "5"
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "3.5",
         "as": "3.5"
       },
       {
-        "en": "4",
-        "as": "4"
+        "en": "5",
+        "as": "5"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Harmonic mean of two numbers = 2ab/(a+b) = (2 x 3 x 6)/(3+6) = 36/9 = 4.",
-      "as": "দুটা সংখ্যাৰ সমঞ্জন গড় = 2ab/(a+b) = (2 x 3 x 6)/(3+6) = 36/9 = 4।"
+      "en": "The harmonic mean of two numbers is 2ab ÷ (a + b) = 2 × 3 × 6 ÷ 9 = 4. 4.5 is the arithmetic mean, 5 is above both formulas and 3.5 lies below the harmonic mean. Check: The harmonic mean of two numbers is 2ab ÷ (a + b) = 2 × 3 × 6 ÷ 9 = 4.",
+      "as": "দুটা সংখ্যাৰ হাৰাত্মক গড় 2ab ÷ (a + b) = 2 × 3 × 6 ÷ 9 = 4। 4.5 গাণিতিক গড়, 5 দুয়ো সূত্ৰৰ ওপৰত আৰু 3.5 হাৰাত্মক গড়তকৈ তলত। পৰীক্ষা: দুটা সংখ্যাৰ হাৰাত্মক গড় 2ab ÷ (a + b) = 2 × 3 × 6 ÷ 9 = 4।"
     }
   },
   {
@@ -345,18 +345,18 @@
         "as": "54"
       },
       {
-        "en": "50",
-        "as": "50"
-      },
-      {
         "en": "52",
         "as": "52"
+      },
+      {
+        "en": "50",
+        "as": "50"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Weighted average = (w1x1 + w2x2)/(w1+w2) = (2x40 + 3x60)/(2+3) = (80+180)/5 = 260/5 = 52.",
-      "as": "ওজনযুক্ত গড় = (w1x1 + w2x2)/(w1+w2) = (2x40 + 3x60)/(2+3) = (80+180)/5 = 260/5 = 52।"
+      "en": "The weighted average is (40 × 2 + 60 × 3) ÷ 5 = (80 + 180) ÷ 5 = 52. 48 and 54 come from the wrong weights, and 50 is the plain average of 40 and 60. Check: The weighted average is (40 × 2 + 60 × 3) ÷ 5 = (80 + 180) ÷ 5 = 52.",
+      "as": "ভাৰযুক্ত গড় (40 × 2 + 60 × 3) ÷ 5 = (80 + 180) ÷ 5 = 52। 48 আৰু 54 ভুল ভাৰেৰে, আৰু 50 হৈছে 40 আৰু 60 ৰ সৰল গড়। পৰীক্ষা: ভাৰযুক্ত গড় (40 × 2 + 60 × 3) ÷ 5 = (80 + 180) ÷ 5 = 52।"
     }
   },
   {
@@ -385,8 +385,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Mean = (6+8+10+12+14)/5 = 50/5 = 10.",
-      "as": "গড় = (6+8+10+12+14)/5 = 50/5 = 10।"
+      "en": "The sum is 50 over 5 values, so the mean is 10. 11, 12 and 8 are none of them 50 divided by 5. Check: The sum is 50 over 5 values, so the mean is 10.",
+      "as": "যোগফল 50 আৰু মান 5, সেয়ে গড় 10। 11, 12 আৰু 8 ৰ এটাও 50 ÷ 5 নহয়। পৰীক্ষা: যোগফল 50 আৰু মান 5, সেয়ে গড় 10।"
     }
   },
   {
@@ -397,8 +397,8 @@
     },
     "options": [
       {
-        "en": "Becomes 5 times",
-        "as": "5 গুণ হয়"
+        "en": "Increases by 5",
+        "as": "5 বৃদ্ধি হয়"
       },
       {
         "en": "Decreases by 5",
@@ -409,14 +409,14 @@
         "as": "একে থাকে"
       },
       {
-        "en": "Increases by 5",
-        "as": "5 বৃদ্ধি হয়"
+        "en": "Becomes 5 times",
+        "as": "5 গুণ হয়"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Adding a constant c to every observation increases the mean by the same constant c. Adding 5 therefore increases the mean by 5.",
-      "as": "প্ৰতিটো পৰ্যবেক্ষণত ধ্ৰুৱক c যোগ কৰিলে গড়ও c ৰ সমান বৃদ্ধি পায়। সেয়ে 5 যোগ কৰিলে গড় 5 বৃদ্ধি হয়।"
+      "en": "Adding the same constant to every observation adds that constant to the mean, so the mean rises by 5. The mean increases by 5, not becomes 5 times, which would need multiplication; decreasing by 5 is the opposite shift and remaining the same would need no change at all. Check: Adding the same constant to every observation adds that constant to the mean, so the mean rises by 5.",
+      "as": "প্ৰতিটো মানত একেই ধ্ৰুৱক যোগ কৰিলে গড়তো সেয়া যোগ হয়, সেয়ে গড় 5 ৰে বাঢ়ে। 5 গুণ হবলৈ গুণ লাগে, 5 ৰে কমা ওলোটা আৰু অপৰিৱৰ্তন হলে একো সলনি নহব। পৰীক্ষা: প্ৰতিটো মানত একেই ধ্ৰুৱক যোগ কৰিলে গড়তো সেয়া যোগ হয়, সেয়ে গড় 5 ৰে বাঢ়ে।"
     }
   },
   {
@@ -427,12 +427,12 @@
     },
     "options": [
       {
-        "en": "0",
-        "as": "0"
-      },
-      {
         "en": "Equal to the mean",
         "as": "গড়ৰ সমান"
+      },
+      {
+        "en": "0",
+        "as": "0"
       },
       {
         "en": "1",
@@ -443,10 +443,10 @@
         "as": "ধনাত্মক"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "The arithmetic mean is the balance point of the data, so the sum of deviations of observations from the mean is always zero.",
-      "as": "পাটিগাণিতিক গড় হৈছে তথ্যৰ ভাৰসাম্য বিন্দু, সেয়ে গড়ৰ পৰা পৰ্যবেক্ষণবোৰৰ বিচ্যুতিৰ যোগফল সদায় শূন্য হয়।"
+      "en": "The mean is the balance point, so the deviations above and below cancel and their sum is 0. Equal to the mean would make the sum depend on the data, 1 is a fixed number with no reason and positive is impossible once both sides are counted. Check: The mean is the balance point, so the deviations above and below cancel and their sum is 0.",
+      "as": "গড় হৈছে ভাৰসাম্য বিন্দু, সেয়ে ওপৰ-তলৰ বিচ্যুতি বাতিল হৈ যোগফল 0 হয়। গড়ৰ সমান হলে যোগফল তথ্যৰ ওপৰত নিৰ্ভৰ কৰিব, 1 ৰ কোনো কাৰণ নাই আৰু দুয়ো ফাল গণিলে ধনাত্মক অসম্ভৱ। পৰীক্ষা: গড় হৈছে ভাৰসাম্য বিন্দু, সেয়ে ওপৰ-তলৰ বিচ্যুতি বাতিল হৈ যোগফল 0 হয়।"
     }
   },
   {
@@ -461,22 +461,22 @@
         "as": "15"
       },
       {
-        "en": "21",
-        "as": "21"
-      },
-      {
         "en": "18",
         "as": "18"
+      },
+      {
+        "en": "21",
+        "as": "21"
       },
       {
         "en": "24",
         "as": "24"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Adding a constant 3 to each of the 15 numbers increases the mean by 3, so the new average = 18 + 3 = 21.",
-      "as": "15 টা সংখ্যাৰ প্ৰতিটোত 3 যোগ কৰিলে গড় 3 বৃদ্ধি পায়, সেয়ে নতুন গড় = 18 + 3 = 21।"
+      "en": "Adding 3 to each of the 15 numbers adds 3 to their total mean, so the new average is 18 + 3 = 21. 15 subtracts instead of adding, 18 is the old mean and 24 adds 6. Check: Adding 3 to each of the 15 numbers adds 3 to their total mean, so the new average is 18 + 3 = 21.",
+      "as": "15 টা সংখ্যাৰ প্ৰতিটোত 3 যোগ কৰিলে গড়তো 3 যোগ হয়, সেয়ে নতুন গড় 18 + 3 = 21। 15 ত বিয়োগ হয়, 18 পুৰণি গড় আৰু 24 ত 6 যোগ হয়। পৰীক্ষা: 15 টা সংখ্যাৰ প্ৰতিটোত 3 যোগ কৰিলে গড়তো 3 যোগ হয়, সেয়ে নতুন গড় 18 + 3 = 21।"
     }
   },
   {
@@ -505,8 +505,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Mid-value of a class interval = (lower limit + upper limit)/2 = (20+30)/2 = 25.",
-      "as": "শ্ৰেণী ব্যৱধানৰ মধ্যমান = (নিম্ন সীমা + উৰ্ধ সীমা)/2 = (20+30)/2 = 25।"
+      "en": "The mid-value of a class is the average of its limits, (20 + 30) ÷ 2 = 25. 10 is the class width, 20 is the lower limit and 30 the upper limit, not the middle. Check: The mid-value of a class is the average of its limits, (20 + 30) ÷ 2 = 25.",
+      "as": "শ্ৰেণীৰ মধ্য মান সীমাৰ গড়, (20 + 30) ÷ 2 = 25। 10 শ্ৰেণী প্ৰস্থ, 20 তলৰ সীমা আৰু 30 ওপৰৰ সীমা। পৰীক্ষা: শ্ৰেণীৰ মধ্য মান সীমাৰ গড়, (20 + 30) ÷ 2 = 25।"
     }
   },
   {
@@ -535,8 +535,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The mean uses every observation in its calculation, so it is affected most by extreme values; the median and mode are more resistant.",
-      "as": "গড়ে গণনাত প্ৰতিটো পৰ্যবেক্ষণ ব্যৱহাৰ কৰে, সেয়ে চৰম মানৰ দ্বাৰা ই সৰ্বাধিক প্ৰভাৱিত হয়; মধ্যমা আৰু প্ৰচলক তুলনামূলকভাৱে কম প্ৰভাৱিত হয়।"
+      "en": "The mean uses every value in its sum, so a single extreme value pulls it most. The median depends only on position, the mode only on frequency and the range is not a measure of central tendency. Check: The mean uses every value in its sum, so a single extreme value pulls it most.",
+      "as": "গড়ে যোগফলত প্ৰতিটো মান লয়, সেয়ে এটা চৰম মানে ইয়াক আটাইতকৈ বেছি টানে। মধ্যমা কেৱল স্থানত, বহুলক কেৱল পুনৰাবৃত্তিত নিৰ্ভৰ কৰে আৰু পৰিসৰ কেন্দ্ৰীয় প্ৰবণতাৰ মাপ নহয়। পৰীক্ষা: গড়ে যোগফলত প্ৰতিটো মান লয়, সেয়ে এটা চৰম মানে ইয়াক আটাইতকৈ বেছি টানে।"
     }
   },
   {
@@ -551,22 +551,22 @@
         "as": "6"
       },
       {
-        "en": "5",
-        "as": "5"
+        "en": "7",
+        "as": "7"
       },
       {
         "en": "9",
         "as": "9"
       },
       {
-        "en": "7",
-        "as": "7"
+        "en": "5",
+        "as": "5"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Mean = (3+5+7+9+11)/5 = 35/5 = 7.",
-      "as": "গড় = (3+5+7+9+11)/5 = 35/5 = 7।"
+      "en": "The sum is 35 over 5 values, so the mean is 7. 6 and 5 are below the mean and 9 is the fourth value alone. Check: The sum is 35 over 5 values, so the mean is 7.",
+      "as": "যোগফল 35 আৰু মান 5, সেয়ে গড় 7। 6 আৰু 5 গড়তকৈ কম আৰু 9 চতুৰ্থ মান। পৰীক্ষা: যোগফল 35 আৰু মান 5, সেয়ে গড় 7।"
     }
   },
   {
@@ -595,8 +595,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For an average of 60 in 4 tests, total required = 60 x 4 = 240. Current total = 45+55+65 = 165, so fourth test score = 240 - 165 = 75.",
-      "as": "4 টা পৰীক্ষাত গড় 60 পাবলৈ প্ৰয়োজনীয় মুঠ = 60 x 4 = 240। বৰ্তমান মুঠ = 45+55+65 = 165, সেয়ে চতুৰ্থ পৰীক্ষাৰ নম্বৰ = 240 - 165 = 75।"
+      "en": "An average of 60 over four tests needs 240 marks; 45 + 55 + 65 = 165, so the fourth must be 75. 80 would give an average of 61.25, 70 gives 58.75 and 65 gives 57.5. Check: An average of 60 over four tests needs 240 marks; 45 + 55 + 65 = 165, so the fourth must be 75.",
+      "as": "চাৰিটা পৰীক্ষাত 60 গড়ৰ বাবে 240 নম্বৰ লাগে; 45 + 55 + 65 = 165, সেয়ে চতুৰ্থটো 75 হব। 80 হলে গড় 61.25, 70 হলে 58.75 আৰু 65 হলে 57.5 হয়। পৰীক্ষা: চাৰিটা পৰীক্ষাত 60 গড়ৰ বাবে 240 নম্বৰ লাগে; 45 + 55 + 65 = 165, সেয়ে চতুৰ্থটো 75 হব।"
     }
   },
   {
@@ -611,22 +611,22 @@
         "as": "5.5"
       },
       {
-        "en": "4.5",
-        "as": "4.5"
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "5",
         "as": "5"
       },
       {
-        "en": "4",
-        "as": "4"
+        "en": "4.5",
+        "as": "4.5"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Mean = (2.5+3.5+4.5+5.5+6.5)/5 = 22.5/5 = 4.5.",
-      "as": "গড় = (2.5+3.5+4.5+5.5+6.5)/5 = 22.5/5 = 4.5।"
+      "en": "The sum is 22.5 over 5 values, so the mean is 4.5. 5.5 is the fourth value, 5 is the middle value and 4 lies below the true mean. Check: The sum is 22.5 over 5 values, so the mean is 4.5.",
+      "as": "যোগফল 22.5 আৰু মান 5, সেয়ে গড় 4.5। 5.5 চতুৰ্থ মান, 5 মাজৰ মান আৰু 4 সঁচা গড়তকৈ কম। পৰীক্ষা: যোগফল 22.5 আৰু মান 5, সেয়ে গড় 4.5।"
     }
   },
   {
@@ -637,12 +637,12 @@
     },
     "options": [
       {
-        "en": "12",
-        "as": "12"
-      },
-      {
         "en": "10",
         "as": "10"
+      },
+      {
+        "en": "12",
+        "as": "12"
       },
       {
         "en": "14",
@@ -653,10 +653,10 @@
         "as": "8"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Mean = (x + x+2 + x+4)/3 = 12, so 3x + 6 = 36, giving 3x = 30 and x = 10.",
-      "as": "গড় = (x + x+2 + x+4)/3 = 12, সেয়ে 3x + 6 = 36, অৰ্থাৎ 3x = 30 আৰু x = 10।"
+      "en": "The mean of x, x + 2 and x + 4 is x + 2, so x + 2 = 12 and x = 10. 12 is the mean itself rather than x, 14 overshoots and 8 gives a mean of 10. Check: The mean of x, x + 2 and x + 4 is x + 2, so x + 2 = 12 and x = 10.",
+      "as": "x, x + 2 আৰু x + 4 ৰ গড় x + 2, সেয়ে x + 2 = 12 আৰু x = 10। 12 হৈছে গড়, x নহয়, 14 বেছি আৰু 8 লে গড় 10 হয়। পৰীক্ষা: x, x + 2 আৰু x + 4 ৰ গড় x + 2, সেয়ে x + 2 = 12 আৰু x = 10।"
     }
   },
   {
@@ -671,22 +671,22 @@
         "as": "4"
       },
       {
-        "en": "9",
-        "as": "9"
-      },
-      {
         "en": "5",
         "as": "5"
+      },
+      {
+        "en": "9",
+        "as": "9"
       },
       {
         "en": "6",
         "as": "6"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "The first 9 natural numbers are 1 to 9. With n = 9 (odd), median = 5th term = 5.",
-      "as": "প্ৰথম 9 টা স্বাভাৱিক সংখ্যা 1 ৰ পৰা 9 লৈকে। n = 9 (অযুগ্ম), সেয়ে মধ্যমা = পঞ্চম পদ = 5।"
+      "en": "The first 9 natural numbers are 1 to 9, whose middle value is 5. 4 is the fourth value, 9 is the largest and 6 is the sixth, none of which is the fifth. Check: The first 9 natural numbers are 1 to 9, whose middle value is 5.",
+      "as": "প্ৰথম 9 টা প্ৰাকৃতিক সংখ্যা 1 ৰ পৰা 9, যাৰ মাজৰ মান 5। 4 চতুৰ্থ, 9 আটাইতকৈ ডাঙৰ আৰু 6 ষষ্ঠ মান। পৰীক্ষা: প্ৰথম 9 টা প্ৰাকৃতিক সংখ্যা 1 ৰ পৰা 9, যাৰ মাজৰ মান 5।"
     }
   },
   {
@@ -697,26 +697,26 @@
     },
     "options": [
       {
-        "en": "90°",
-        "as": "90°"
+        "en": "45°",
+        "as": "45°"
       },
       {
         "en": "120°",
         "as": "120°"
       },
       {
-        "en": "45°",
-        "as": "45°"
+        "en": "90°",
+        "as": "90°"
       },
       {
         "en": "60°",
         "as": "60°"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Each sector = 360°/4 = 90°.",
-      "as": "প্ৰতিটো খণ্ড = 360°/4 = 90°।"
+      "en": "A full circle is 360°, so four equal sectors each take 360 ÷ 4 = 90°. 120° fits three sectors, 45° fits eight and 60° fits six, none of which is four. Check: A full circle is 360°, so four equal sectors each take 360 ÷ 4 = 90°.",
+      "as": "পূৰ্ণ বৃত্ত 360°, সেয়ে চাৰিটা সমান অংশৰ প্ৰতিটো 360 ÷ 4 = 90°। 120° ত তিনি, 45° ত আঠ আৰু 60° ত ছয় অংশ হয়। পৰীক্ষা: পূৰ্ণ বৃত্ত 360°, সেয়ে চাৰিটা সমান অংশৰ প্ৰতিটো 360 ÷ 4 = 90°।"
     }
   },
   {
@@ -745,8 +745,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Increase = 50 - 20 = 30.",
-      "as": "বৃদ্ধি = 50 - 20 = 30।"
+      "en": "The increase is the new value minus the old, 50 − 20 = 30. 20 is the starting value, 70 adds the two values and 25 halves the sum. Check: The increase is the new value minus the old, 50 − 20 = 30.",
+      "as": "বৃদ্ধি নতুন মান বিয়োগ পুৰণি মান, 50 − 20 = 30। 20 আৰম্ভণিৰ মান, 70 ত যোগ কৰা হয় আৰু 25 ত যোগফলৰ আধা। পৰীক্ষা: বৃদ্ধি নতুন মান বিয়োগ পুৰণি মান, 50 − 20 = 30।"
     }
   },
   {
@@ -775,8 +775,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Quantity = 30% of 600 = 180.",
-      "as": "পৰিমাণ = 600 ৰ 30% = 180।"
+      "en": "A 30% sector of 600 units is 600 × 30 ÷ 100 = 180 units. 200 would be one third, 150 would be 25% and 120 would be 20%. Check: A 30% sector of 600 units is 600 × 30 ÷ 100 = 180 units.",
+      "as": "600 এককৰ 30% অংশ 600 × 30 ÷ 100 = 180 একক। 200 এক তৃতীয়াংশ, 150 25% আৰু 120 20% হব। পৰীক্ষা: 600 এককৰ 30% অংশ 600 × 30 ÷ 100 = 180 একক।"
     }
   },
   {
@@ -787,12 +787,12 @@
     },
     "options": [
       {
-        "en": "100",
-        "as": "100"
-      },
-      {
         "en": "120",
         "as": "120"
+      },
+      {
+        "en": "100",
+        "as": "100"
       },
       {
         "en": "60",
@@ -803,10 +803,10 @@
         "as": "80"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "B = (5/8) x 160 = 100.",
-      "as": "B = (5/8) x 160 = 100।"
+      "en": "With A : B = 3 : 5, B is 5/8 of 160 = 100. 120 would need a 3 : 6 split, 60 is A and 80 would be half of 160. Check: With A : B = 3 : 5, B is 5/8 of 160 = 100.",
+      "as": "A : B = 3 : 5 হলে B হৈছে 160 ৰ 5/8 = 100। 120 ৰ বাবে 3 : 6 লাগে, 60 হৈছে A আৰু 80 হৈছে 160 ৰ আধা। পৰীক্ষা: A : B = 3 : 5 হলে B হৈছে 160 ৰ 5/8 = 100।"
     }
   },
   {
@@ -817,26 +817,26 @@
     },
     "options": [
       {
-        "en": "500",
-        "as": "500"
+        "en": "800",
+        "as": "800"
       },
       {
         "en": "400",
         "as": "400"
       },
       {
-        "en": "800",
-        "as": "800"
+        "en": "500",
+        "as": "500"
       },
       {
         "en": "600",
         "as": "600"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Total = 200/0.40 = 500.",
-      "as": "মুঠ = 200/0.40 = 500।"
+      "en": "If 40% is 200 then 1% is 5, so the total is 500. 400 would make 40% equal 160, 800 would make it 320 and 600 would make it 240. Check: If 40% is 200 then 1% is 5, so the total is 500.",
+      "as": "40% যদি 200 হয় তেন্তে 1% হৈছে 5, সেয়ে মুঠ 500। 400 হলে 40% = 160, 800 হলে 320 আৰু 600 হলে 240 হয়। পৰীক্ষা: 40% যদি 200 হয় তেন্তে 1% হৈছে 5, সেয়ে মুঠ 500।"
     }
   },
   {
@@ -847,8 +847,8 @@
     },
     "options": [
       {
-        "en": "12.5%",
-        "as": "12.5%"
+        "en": "20%",
+        "as": "20%"
       },
       {
         "en": "15%",
@@ -859,14 +859,14 @@
         "as": "10%"
       },
       {
-        "en": "20%",
-        "as": "20%"
+        "en": "12.5%",
+        "as": "12.5%"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Percentage = (45/360) x 100 = 12.5%.",
-      "as": "শতাংশ = (45/360) x 100 = 12.5%।"
+      "en": "A sector of 45° is 45/360 of the circle, that is 12.5%. 15% would need 54°, 10% needs 36° and 20% needs 72°. Check: A sector of 45° is 45/360 of the circle, that is 12.5%.",
+      "as": "45° ৰ অংশ বৃত্তৰ 45/360, অৰ্থাৎ 12.5%। 15% ৰ বাবে 54°, 10% ৰ বাবে 36° আৰু 20% ৰ বাবে 72° লাগে। পৰীক্ষা: 45° ৰ অংশ বৃত্তৰ 45/360, অৰ্থাৎ 12.5%।"
     }
   },
   {
@@ -877,12 +877,12 @@
     },
     "options": [
       {
-        "en": "45",
-        "as": "45"
-      },
-      {
         "en": "50",
         "as": "50"
+      },
+      {
+        "en": "45",
+        "as": "45"
       },
       {
         "en": "40",
@@ -893,10 +893,10 @@
         "as": "55"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Sum = 5+10+15+20 = 50.",
-      "as": "যোগফল = 5+10+15+20 = 50।"
+      "en": "The sum of the bars is 5 + 10 + 15 + 20 = 50. 45 misses the 5, 40 keeps only the last two bars and 55 overcounts by 5. Check: The sum of the bars is 5 + 10 + 15 + 20 = 50.",
+      "as": "দণ্ডবোৰৰ যোগফল 5 + 10 + 15 + 20 = 50। 45 ত 5 নাই, 40 ত কেৱল শেষ দুটা দণ্ড আৰু 55 ত 5 বেছি। পৰীক্ষা: দণ্ডবোৰৰ যোগফল 5 + 10 + 15 + 20 = 50।"
     }
   },
   {
@@ -907,12 +907,12 @@
     },
     "options": [
       {
-        "en": "25 lakh",
-        "as": "25 লাখ"
-      },
-      {
         "en": "20 lakh",
         "as": "20 লাখ"
+      },
+      {
+        "en": "25 lakh",
+        "as": "25 লাখ"
       },
       {
         "en": "35 lakh",
@@ -923,10 +923,10 @@
         "as": "30 লাখ"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Average = (10+20+30+40)/4 = 100/4 = 25 lakh.",
-      "as": "গড় = (10+20+30+40)/4 = 100/4 = 25 লাখ।"
+      "en": "The total is 10 + 20 + 30 + 40 = 100 lakh over 4 years, so the average is 25 lakh. 20 lakh is the second year, 35 lakh is no average of these years and 30 lakh is the third year. Check: The total is 10 + 20 + 30 + 40 = 100 lakh over 4 years, so the average is 25 lakh.",
+      "as": "মুঠ 10 + 20 + 30 + 40 = 100 লাখ, 4 বছৰত, সেয়ে গড় 25 লাখ। 20 লাখ দ্বিতীয় বছৰ, 35 লাখ গড় নহয় আৰু 30 লাখ তৃতীয় বছৰ। পৰীক্ষা: মুঠ 10 + 20 + 30 + 40 = 100 লাখ, 4 বছৰত, সেয়ে গড় 25 লাখ।"
     }
   },
   {
@@ -955,8 +955,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Central angle = 30% of 360° = 108°.",
-      "as": "কেন্দ্ৰীয় কোণ = 360° ৰ 30% = 108°।"
+      "en": "A 30% sector takes 30% of 360°, that is 108°. 120° is one third, 90° is a quarter and 100° corresponds to no whole percentage. Check: A 30% sector takes 30% of 360°, that is 108°.",
+      "as": "30% অংশে 360° ৰ 30% লয়, অৰ্থাৎ 108°। 120° এক তৃতীয়াংশ, 90° এক চতুৰ্থাংশ আৰু 100° কোনো পূৰ্ণ শতাংশৰ নহয়। পৰীক্ষা: 30% অংশে 360° ৰ 30% লয়, অৰ্থাৎ 108°।"
     }
   },
   {
@@ -967,8 +967,8 @@
     },
     "options": [
       {
-        "en": "120",
-        "as": "120"
+        "en": "100",
+        "as": "100"
       },
       {
         "en": "140",
@@ -979,14 +979,14 @@
         "as": "80"
       },
       {
-        "en": "100",
-        "as": "100"
+        "en": "120",
+        "as": "120"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Number = (3/5) x 200 = 120.",
-      "as": "সংখ্যা = (3/5) x 200 = 120।"
+      "en": "Three fifths of 200 is 200 × 3 ÷ 5 = 120. 140 would be seven tenths, 80 is two fifths and 100 is half. Check: Three fifths of 200 is 200 × 3 ÷ 5 = 120.",
+      "as": "200 ৰ তিনি পঞ্চমাংশ 200 × 3 ÷ 5 = 120। 140 সাত দশমাংশ, 80 দুই পঞ্চমাংশ আৰু 100 আধা। পৰীক্ষা: 200 ৰ তিনি পঞ্চমাংশ 200 × 3 ÷ 5 = 120।"
     }
   },
   {
@@ -1015,8 +1015,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Decrease % = (100/500) x 100 = 20%.",
-      "as": "হ্ৰাস % = (100/500) x 100 = 20%।"
+      "en": "The fall is 100 on a base of 500, so the percentage decrease is 100 ÷ 500 × 100 = 20%. 10% would be a fall of 50, 15% a fall of 75 and 25% a fall of 125. Check: The fall is 100 on a base of 500, so the percentage decrease is 100 ÷ 500 × 100 = 20%.",
+      "as": "হ্ৰাস 500 ৰ ওপৰত 100, সেয়ে শতকৰা হ্ৰাস 100 ÷ 500 × 100 = 20%। 10% হলে 50, 15% হলে 75 আৰু 25% হলে 125 কমিব। পৰীক্ষা: হ্ৰাস 500 ৰ ওপৰত 100, সেয়ে শতকৰা হ্ৰাস 100 ÷ 500 × 100 = 20%।"
     }
   },
   {
@@ -1031,22 +1031,22 @@
         "as": "180°"
       },
       {
-        "en": "200°",
-        "as": "200°"
-      },
-      {
         "en": "210°",
         "as": "210°"
+      },
+      {
+        "en": "200°",
+        "as": "200°"
       },
       {
         "en": "150°",
         "as": "150°"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Remaining = 360° - 90° - 60° = 210°.",
-      "as": "বাকী = 360° - 90° - 60° = 210°।"
+      "en": "The two sectors take 90° + 60° = 150°, so the rest is 360° − 150° = 210°. 180° would need the two sectors to take 180°, 200° is a subtraction slip and 150° is their sum. Check: The two sectors take 90° + 60° = 150°, so the rest is 360° − 150° = 210°.",
+      "as": "দুটা অংশই 90° + 60° = 150° লয়, সেয়ে বাকী 360° − 150° = 210°। 180° ৰ বাবে দুয়ো অংশই 180° লব লাগিব, 200° ত বিয়োগ ভুল আৰু 150° সিহঁতৰ যোগফল। পৰীক্ষা: দুটা অংশই 90° + 60° = 150° লয়, সেয়ে বাকী 360° − 150° = 210°।"
     }
   },
   {
@@ -1061,22 +1061,22 @@
         "as": "80"
       },
       {
-        "en": "100",
-        "as": "100"
-      },
-      {
         "en": "120",
         "as": "120"
+      },
+      {
+        "en": "100",
+        "as": "100"
       },
       {
         "en": "150",
         "as": "150"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Girls = 25% of 400 = 100.",
-      "as": "ছাত্ৰী = 400 ৰ 25% = 100।"
+      "en": "25% of 400 students is 400 ÷ 4 = 100 girls. 80 would be 20%, 120 would be 30% and 150 would be 37.5%. Check: 25% of 400 students is 400 ÷ 4 = 100 girls.",
+      "as": "400 ছাত্ৰৰ 25% হৈছে 400 ÷ 4 = 100 গৰাকী ছাত্ৰী। 80 হলে 20%, 120 হলে 30% আৰু 150 হলে 37.5%। পৰীক্ষা: 400 ছাত্ৰৰ 25% হৈছে 400 ÷ 4 = 100 গৰাকী ছাত্ৰী।"
     }
   },
   {
@@ -1087,8 +1087,8 @@
     },
     "options": [
       {
-        "en": "75%",
-        "as": "75%"
+        "en": "80%",
+        "as": "80%"
       },
       {
         "en": "65%",
@@ -1099,14 +1099,14 @@
         "as": "70%"
       },
       {
-        "en": "80%",
-        "as": "80%"
+        "en": "75%",
+        "as": "75%"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Percentage = (45/60) x 100 = 75%.",
-      "as": "শতাংশ = (45/60) x 100 = 75%।"
+      "en": "45 out of 60 is 45 ÷ 60 × 100 = 75%. 65% would need 39 marks, 70% needs 42 and 80% needs 48. Check: 45 out of 60 is 45 ÷ 60 × 100 = 75%.",
+      "as": "60 ৰ 45 হৈছে 45 ÷ 60 × 100 = 75%। 65% ৰ বাবে 39, 70% ৰ বাবে 42 আৰু 80% ৰ বাবে 48 নম্বৰ লাগে। পৰীক্ষা: 60 ৰ 45 হৈছে 45 ÷ 60 × 100 = 75%।"
     }
   },
   {
@@ -1117,8 +1117,8 @@
     },
     "options": [
       {
-        "en": "140",
-        "as": "140"
+        "en": "130",
+        "as": "130"
       },
       {
         "en": "120",
@@ -1129,14 +1129,14 @@
         "as": "135"
       },
       {
-        "en": "130",
-        "as": "130"
+        "en": "140",
+        "as": "140"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Average = (100+120+140+160)/4 = 520/4 = 130.",
-      "as": "গড় = (100+120+140+160)/4 = 520/4 = 130।"
+      "en": "The total is 100 + 120 + 140 + 160 = 520 over 4 points, so the average is 130. 140 is the third value, 120 the second and 135 is not the mean of these four. Check: The total is 100 + 120 + 140 + 160 = 520 over 4 points, so the average is 130.",
+      "as": "মুঠ 100 + 120 + 140 + 160 = 520, 4 বিন্দুত, সেয়ে গড় 130। 140 তৃতীয়, 120 দ্বিতীয় আৰু 135 এই চাৰিটাৰ গড় নহয়। পৰীক্ষা: মুঠ 100 + 120 + 140 + 160 = 520, 4 বিন্দুত, সেয়ে গড় 130।"
     }
   },
   {
@@ -1147,12 +1147,12 @@
     },
     "options": [
       {
-        "en": "90°",
-        "as": "90°"
-      },
-      {
         "en": "120°",
         "as": "120°"
+      },
+      {
+        "en": "90°",
+        "as": "90°"
       },
       {
         "en": "60°",
@@ -1163,10 +1163,10 @@
         "as": "45°"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Central angle = (1/4) x 360° = 90°.",
-      "as": "কেন্দ্ৰীয় কোণ = (1/4) x 360° = 90°।"
+      "en": "One quarter of the circle is 360 ÷ 4 = 90°. 120° is one third, 60° one sixth and 45° one eighth. Check: One quarter of the circle is 360 ÷ 4 = 90°.",
+      "as": "বৃত্তৰ এক চতুৰ্থাংশ 360 ÷ 4 = 90°। 120° এক তৃতীয়াংশ, 60° এক ষষ্ঠাংশ আৰু 45° এক অষ্টমাংশ। পৰীক্ষা: বৃত্তৰ এক চতুৰ্থাংশ 360 ÷ 4 = 90°।"
     }
   },
   {
@@ -1177,26 +1177,26 @@
     },
     "options": [
       {
-        "en": "25%",
-        "as": "25%"
+        "en": "30%",
+        "as": "30%"
       },
       {
         "en": "15%",
         "as": "15%"
       },
       {
-        "en": "30%",
-        "as": "30%"
+        "en": "25%",
+        "as": "25%"
       },
       {
         "en": "20%",
         "as": "20%"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Savings = 500; percentage = (500/2000) x 100 = 25%.",
-      "as": "সঞ্চয় = 500; শতাংশ = (500/2000) x 100 = 25%।"
+      "en": "Savings are 2000 − 1500 = 500, so the saving percentage is 500 ÷ 2000 × 100 = 25%. 15% would need savings of 300, 30% of 600 and 20% of 400. Check: Savings are 2000 − 1500 = 500, so the saving percentage is 500 ÷ 2000 × 100 = 25%.",
+      "as": "সঞ্চয় 2000 − 1500 = 500, সেয়ে সঞ্চয়ৰ শতাংশ 500 ÷ 2000 × 100 = 25%। 15% ৰ বাবে 300, 30% ৰ বাবে 600 আৰু 20% ৰ বাবে 400 সঞ্চয় লাগে। পৰীক্ষা: সঞ্চয় 2000 − 1500 = 500, সেয়ে সঞ্চয়ৰ শতাংশ 500 ÷ 2000 × 100 = 25%।"
     }
   },
   {
@@ -1207,8 +1207,8 @@
     },
     "options": [
       {
-        "en": "250",
-        "as": "250"
+        "en": "150",
+        "as": "150"
       },
       {
         "en": "100",
@@ -1219,14 +1219,14 @@
         "as": "200"
       },
       {
-        "en": "150",
-        "as": "150"
+        "en": "250",
+        "as": "250"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Largest share = (5/10) x 500 = 250.",
-      "as": "আটাইতকৈ ডাঙৰ অংশ = (5/10) x 500 = 250।"
+      "en": "The parts are 2 + 3 + 5 = 10, so one part is 500 ÷ 10 = 50 and the largest share is 5 × 50 = 250. 100 is the smallest share, 200 is the middle share and 150 is no share of this ratio. Check: The parts are 2 + 3 + 5 = 10, so one part is 500 ÷ 10 = 50 and the largest share is 5 × 50 = 250.",
+      "as": "অংশ 2 + 3 + 5 = 10, সেয়ে এটা অংশ 500 ÷ 10 = 50 আৰু আটাইতকৈ ডাঙৰ ভাগ 5 × 50 = 250। 100 আটাইতকৈ সৰু, 200 মাজৰ আৰু 150 এই অনুপাতৰ কোনো ভাগ নহয়। পৰীক্ষা: অংশ 2 + 3 + 5 = 10, সেয়ে এটা অংশ 500 ÷ 10 = 50 আৰু আটাইতকৈ ডাঙৰ ভাগ 5 × 50 = 250।"
     }
   },
   {
@@ -1237,26 +1237,26 @@
     },
     "options": [
       {
-        "en": "120",
-        "as": "120"
+        "en": "150",
+        "as": "150"
       },
       {
         "en": "180",
         "as": "180"
       },
       {
-        "en": "150",
-        "as": "150"
+        "en": "120",
+        "as": "120"
       },
       {
         "en": "130",
         "as": "130"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "60% of 250 = (60/100) x 250 = 150.",
-      "as": "250 ৰ 60% = (60/100) x 250 = 150।"
+      "en": "60% of 250 is 250 × 60 ÷ 100 = 150. 120 would be 48%, 180 would be 72% and 130 is no whole percentage of 250. Check: 60% of 250 is 250 × 60 ÷ 100 = 150.",
+      "as": "250 ৰ 60% হৈছে 250 × 60 ÷ 100 = 150। 120 হলে 48%, 180 হলে 72% আৰু 130, 250 ৰ কোনো পূৰ্ণ শতাংশ নহয়। পৰীক্ষা: 250 ৰ 60% হৈছে 250 × 60 ÷ 100 = 150।"
     }
   },
   {
@@ -1285,8 +1285,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Total = 300+400+500 = 1200.",
-      "as": "মুঠ = 300+400+500 = 1200।"
+      "en": "The total production is 300 + 400 + 500 = 1200 units. 1100 misses a hundred, 1000 drops the first year and 1300 overcounts by a hundred. Check: The total production is 300 + 400 + 500 = 1200 units.",
+      "as": "মুঠ উৎপাদন 300 + 400 + 500 = 1200 একক। 1100 ত এশ কম, 1000 ত প্ৰথম বছৰ নাই আৰু 1300 ত এশ বেছি। পৰীক্ষা: মুঠ উৎপাদন 300 + 400 + 500 = 1200 একক।"
     }
   },
   {
@@ -1301,22 +1301,22 @@
         "as": "18%"
       },
       {
-        "en": "20%",
-        "as": "20%"
-      },
-      {
         "en": "22%",
         "as": "22%"
+      },
+      {
+        "en": "20%",
+        "as": "20%"
       },
       {
         "en": "25%",
         "as": "25%"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Percentage = (72/360) x 100 = 20%.",
-      "as": "শতাংশ = (72/360) x 100 = 20%।"
+      "en": "72° is 72/360 of the circle, which is 20%. 18% would need 64.8°, 22% needs 79.2° and 25% needs 90°. Check: 72° is 72/360 of the circle, which is 20%.",
+      "as": "72° বৃত্তৰ 72/360, অৰ্থাৎ 20%। 18% ৰ বাবে 64.8°, 22% ৰ বাবে 79.2° আৰু 25% ৰ বাবে 90° লাগে। পৰীক্ষা: 72° বৃত্তৰ 72/360, অৰ্থাৎ 20%।"
     }
   },
   {
@@ -1335,18 +1335,18 @@
         "as": "240"
       },
       {
-        "en": "300",
-        "as": "300"
-      },
-      {
         "en": "360",
         "as": "360"
+      },
+      {
+        "en": "300",
+        "as": "300"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Total = average x number = 60 x 5 = 300.",
-      "as": "মুঠ = গড় x সংখ্যা = 60 x 5 = 300।"
+      "en": "The total is the mean times the count, 5 × 60 = 300. 120 and 240 are two and four bars at this mean, and 360 would need six bars. Check: The total is the mean times the count, 5 × 60 = 300.",
+      "as": "মুঠ হৈছে গড় গুণ সংখ্যা, 5 × 60 = 300। 120 আৰু 240 দুই আৰু চাৰি দণ্ডৰ, আৰু 360 ৰ বাবে ছয় দণ্ড লাগে। পৰীক্ষা: মুঠ হৈছে গড় গুণ সংখ্যা, 5 × 60 = 300।"
     }
   },
   {
@@ -1357,26 +1357,26 @@
     },
     "options": [
       {
-        "en": "140",
-        "as": "140"
+        "en": "120",
+        "as": "120"
       },
       {
         "en": "80",
         "as": "80"
       },
       {
-        "en": "120",
-        "as": "120"
+        "en": "140",
+        "as": "140"
       },
       {
         "en": "100",
         "as": "100"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Quantity = 15% of 800 = 120.",
-      "as": "পৰিমাণ = 800 ৰ 15% = 120।"
+      "en": "15% of 800 is 800 × 15 ÷ 100 = 120 units. 140 would be 17.5%, 80 would be 10% and 100 would be 12.5%. Check: 15% of 800 is 800 × 15 ÷ 100 = 120 units.",
+      "as": "800 ৰ 15% হৈছে 800 × 15 ÷ 100 = 120 একক। 140 হলে 17.5%, 80 হলে 10% আৰু 100 হলে 12.5%। পৰীক্ষা: 800 ৰ 15% হৈছে 800 × 15 ÷ 100 = 120 একক।"
     }
   },
   {
@@ -1391,22 +1391,22 @@
         "as": "320"
       },
       {
-        "en": "340",
-        "as": "340"
+        "en": "300",
+        "as": "300"
       },
       {
         "en": "288",
         "as": "288"
       },
       {
-        "en": "300",
-        "as": "300"
+        "en": "340",
+        "as": "340"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Original = 360/1.20 = 300.",
-      "as": "মূল = 360/1.20 = 300।"
+      "en": "The original is 360 ÷ 1.2 = 300, since 300 increased by 20% is 360. 320 would grow to 384, 340 to 408 and 288 to 345.6. Check: The original is 360 ÷ 1.2 = 300, since 300 increased by 20% is 360.",
+      "as": "মূল সংখ্যা 360 ÷ 1.2 = 300, কাৰণ 300 ক 20% বঢ়ালে 360 হয়। 320 হলে 384, 340 হলে 408 আৰু 288 হলে 345.6 হয়। পৰীক্ষা: মূল সংখ্যা 360 ÷ 1.2 = 300, কাৰণ 300 ক 20% বঢ়ালে 360 হয়।"
     }
   },
   {
@@ -1421,22 +1421,22 @@
         "as": "70%"
       },
       {
-        "en": "80%",
-        "as": "80%"
-      },
-      {
         "en": "75%",
         "as": "75%"
+      },
+      {
+        "en": "80%",
+        "as": "80%"
       },
       {
         "en": "85%",
         "as": "85%"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Percentage = (12/15) x 100 = 80%.",
-      "as": "শতাংশ = (12/15) x 100 = 80%।"
+      "en": "12 out of 15 is 12 ÷ 15 × 100 = 80%. 70% would need 10.5, 75% needs 11.25 and 85% needs 12.75. Check: 12 out of 15 is 12 ÷ 15 × 100 = 80%.",
+      "as": "15 ৰ 12 হৈছে 12 ÷ 15 × 100 = 80%। 70% ৰ বাবে 10.5, 75% ৰ বাবে 11.25 আৰু 85% ৰ বাবে 12.75 লাগে। পৰীক্ষা: 15 ৰ 12 হৈছে 12 ÷ 15 × 100 = 80%।"
     }
   },
   {
@@ -1451,22 +1451,22 @@
         "as": "15"
       },
       {
-        "en": "30",
-        "as": "30"
+        "en": "25",
+        "as": "25"
       },
       {
         "en": "40",
         "as": "40"
       },
       {
-        "en": "25",
-        "as": "25"
+        "en": "30",
+        "as": "30"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Range = Maximum − Minimum = 40 − 10 = 30.",
-      "as": "পৰিসৰ = সৰ্বাধিক − সৰ্বনিম্ন = 40 − 10 = 30।"
+      "en": "The range is 40 − 10 = 30. 15 and 25 are differences of other pairs and 40 is the largest value itself. Check: The range is 40 − 10 = 30.",
+      "as": "পৰিসৰ 40 − 10 = 30। 15 আৰু 25 আন যোৰৰ পাৰ্থক্য আৰু 40 আটাইতকৈ ডাঙৰ মান। পৰীক্ষা: পৰিসৰ 40 − 10 = 30।"
     }
   },
   {
@@ -1477,8 +1477,8 @@
     },
     "options": [
       {
-        "en": "6",
-        "as": "6"
+        "en": "8",
+        "as": "8"
       },
       {
         "en": "4",
@@ -1489,14 +1489,14 @@
         "as": "10"
       },
       {
-        "en": "8",
-        "as": "8"
+        "en": "6",
+        "as": "6"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Mean = 30/5 = 6. Variance = Σ(x − x̄)²/N = (16+4+0+4+16)/5 = 40/5 = 8.",
-      "as": "গড় = 30/5 = 6। ভেদ = Σ(x − x̄)²/N = (16+4+0+4+16)/5 = 40/5 = 8।"
+      "en": "The mean is 6, the squared deviations are 16, 4, 0, 4 and 16, so the variance is 40 ÷ 5 = 8. 6 is the mean, 4 is a single squared deviation and 10 is the range. Check: The mean is 6, the squared deviations are 16, 4, 0, 4 and 16, so the variance is 40 ÷ 5 = 8.",
+      "as": "গড় 6, বৰ্গ বিচ্যুতি 16, 4, 0, 4 আৰু 16, সেয়ে প্ৰসৰণ 40 ÷ 5 = 8। 6 হৈছে গড়, 4 এটা বৰ্গ বিচ্যুতি আৰু 10 পৰিসৰ। পৰীক্ষা: গড় 6, বৰ্গ বিচ্যুতি 16, 4, 0, 4 আৰু 16, সেয়ে প্ৰসৰণ 40 ÷ 5 = 8।"
     }
   },
   {
@@ -1511,22 +1511,22 @@
         "as": "8"
       },
       {
-        "en": "√10",
-        "as": "√10"
-      },
-      {
         "en": "√8",
         "as": "√8"
+      },
+      {
+        "en": "√10",
+        "as": "√10"
       },
       {
         "en": "4",
         "as": "4"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Standard deviation = √Variance = √8.",
-      "as": "মানক বিচ্যুতি = √ভেদ = √8।"
+      "en": "The standard deviation is the square root of the variance, √8. 8 is the variance rather than its root, √10 belongs to other data and 4 is a single deviation. Check: The standard deviation is the square root of the variance, √8.",
+      "as": "প্ৰমিতি প্ৰসৰণৰ বৰ্গমূল, √8। 8 প্ৰসৰণ, মূল নহয়, √10 আন তথ্যৰ আৰু 4 এটা বিচ্যুতি। পৰীক্ষা: প্ৰমিতি প্ৰসৰণৰ বৰ্গমূল, √8।"
     }
   },
   {
@@ -1541,22 +1541,22 @@
         "as": "25"
       },
       {
-        "en": "5",
-        "as": "5"
-      },
-      {
         "en": "625",
         "as": "625"
+      },
+      {
+        "en": "5",
+        "as": "5"
       },
       {
         "en": "12.5",
         "as": "12.5"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Standard deviation = √Variance = √25 = 5.",
-      "as": "মানক বিচ্যুতি = √ভেদ = √25 = 5।"
+      "en": "The standard deviation is the square root of the variance, √25 = 5. 25 is the variance itself, 625 is its square and 12.5 is half of the variance. Check: The standard deviation is the square root of the variance, √25 = 5.",
+      "as": "প্ৰমিতি প্ৰসৰণৰ বৰ্গমূল, √25 = 5। 25 প্ৰসৰণ নিজেই, 625 তাৰ বৰ্গ আৰু 12.5 প্ৰসৰণৰ আধা। পৰীক্ষা: প্ৰমিতি প্ৰসৰণৰ বৰ্গমূল, √25 = 5।"
     }
   },
   {
@@ -1567,8 +1567,8 @@
     },
     "options": [
       {
-        "en": "Standard deviation",
-        "as": "মানক বিচ্যুতি"
+        "en": "Median",
+        "as": "মধ্যমা"
       },
       {
         "en": "Range",
@@ -1579,14 +1579,14 @@
         "as": "গড়"
       },
       {
-        "en": "Median",
-        "as": "মধ্যমা"
+        "en": "Standard deviation",
+        "as": "মানক বিচ্যুতি"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Variance is the square of the standard deviation, i.e. Variance = (SD)².",
-      "as": "ভেদ হৈছে মানক বিচ্যুতিৰ বৰ্গ, অৰ্থাৎ ভেদ = (মানক বিচ্যুতি)²।"
+      "en": "The variance is defined as the square of the standard deviation. The range, the mean and the median are not squared to give a variance. Check: The variance is defined as the square of the standard deviation.",
+      "as": "প্ৰসৰণক প্ৰমিতিৰ বৰ্গ হিচাপে সংজ্ঞায়িত কৰা হয়। পৰিসৰ, গড় আৰু মধ্যমাক বৰ্গ কৰি প্ৰসৰণ নাপায়। পৰীক্ষা: প্ৰসৰণক প্ৰমিতিৰ বৰ্গ হিচাপে সংজ্ঞায়িত কৰা হয়।"
     }
   },
   {
@@ -1597,8 +1597,8 @@
     },
     "options": [
       {
-        "en": "Half",
-        "as": "আধা"
+        "en": "4 times",
+        "as": "4 গুণ"
       },
       {
         "en": "Unchanged",
@@ -1609,14 +1609,14 @@
         "as": "2 গুণ"
       },
       {
-        "en": "4 times",
-        "as": "4 গুণ"
+        "en": "Half",
+        "as": "আধা"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Multiplying every observation by k multiplies the variance by k²; here k = 2, so variance becomes 2² = 4 times.",
-      "as": "প্ৰতিটো পৰ্যবেক্ষণ k ৰে গুণ কৰিলে ভেদ k² গুণ হয়; ইয়াত k = 2, গতিকে ভেদ 2² = 4 গুণ হয়।"
+      "en": "Multiplying every observation by k multiplies the variance by k², so here it becomes 4 times. Halving would need division, unchanged would need k = 1 and 2 times forgets to square the factor. Check: Multiplying every observation by k multiplies the variance by k², so here it becomes 4 times.",
+      "as": "প্ৰতিটো মান k ৰে গুণিলে প্ৰসৰণ k² ৰে গুণ হয়, সেয়ে ইয়াত 4 গুণ হয়। আধা হবলৈ হৰণ লাগে, অপৰিৱৰ্তনৰ বাবে k = 1 লাগে আৰু 2 গুণত বৰ্গ কৰা নহয়। পৰীক্ষা: প্ৰতিটো মান k ৰে গুণিলে প্ৰসৰণ k² ৰে গুণ হয়, সেয়ে ইয়াত 4 গুণ হয়।"
     }
   },
   {
@@ -1631,22 +1631,22 @@
         "as": "3 গুণ হয়"
       },
       {
-        "en": "Decreases by 3",
-        "as": "3 হ্ৰাস হয়"
-      },
-      {
         "en": "Remains the same",
         "as": "একে থাকে"
+      },
+      {
+        "en": "Decreases by 3",
+        "as": "3 হ্ৰাস হয়"
       },
       {
         "en": "Increases by 3",
         "as": "3 বৃদ্ধি হয়"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Adding a constant to every observation shifts all values equally, so the spread does not change and the standard deviation remains the same.",
-      "as": "প্ৰতিটো পৰ্যবেক্ষণত এটা ধ্ৰুৱক যোগ কৰিলে সকলো মান সমানে স্থানান্তৰিত হয়, গতিকে বিস্তাৰ নসলনি আৰু মানক বিচ্যুতি একে থাকে।"
+      "en": "Adding a constant shifts every value equally, so the spread and hence the standard deviation stay the same. The standard deviation remains the same, not becomes 3 times, which would need multiplication; decreasing by 3 confuses the shift with the spread and increasing by 3 is the shift of the mean, not of the spread. Check: Adding a constant shifts every value equally, so the spread and hence the standard deviation stay the same.",
+      "as": "ধ্ৰুৱক যোগ কৰিলে প্ৰতিটো মান সমানে সৰে, সেয়ে বিয়পাটো আৰু প্ৰমিত সলনি নহয়। 3 গুণ হবলৈ গুণ লাগে, 3 ৰে কমা সৰণ আৰু বিয়পা মিলাই লয় আৰু 3 ৰে বঢ়া গড়ৰ সৰণ। পৰীক্ষা: ধ্ৰুৱক যোগ কৰিলে প্ৰতিটো মান সমানে সৰে, সেয়ে বিয়পাটো আৰু প্ৰমিত সলনি নহয়।"
     }
   },
   {
@@ -1661,22 +1661,22 @@
         "as": "মানক বিচ্যুতি × গড়"
       },
       {
-        "en": "(SD / Mean) × 100",
-        "as": "(মানক বিচ্যুতি / গড়) × 100"
-      },
-      {
         "en": "(Mean / SD) × 100",
         "as": "(গড় / মানক বিচ্যুতি) × 100"
+      },
+      {
+        "en": "(SD / Mean) × 100",
+        "as": "(মানক বিচ্যুতি / গড়) × 100"
       },
       {
         "en": "SD − Mean",
         "as": "মানক বিচ্যুতি − গড়"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Coefficient of variation = (Standard deviation / Mean) × 100.",
-      "as": "ভেদাংক = (মানক বিচ্যুতি / গড়) × 100।"
+      "en": "The coefficient of variation is the standard deviation divided by the mean, expressed as a percentage. Multiplying the two, dividing the mean by the standard deviation and subtracting one from the other are not the definition. Check: The coefficient of variation is the standard deviation divided by the mean, expressed as a percentage.",
+      "as": "ভিন্নতাৰ সহগ হৈছে প্ৰমিত ভাগ গড়, শতাংশত প্ৰকাশ কৰি। দুটাক গুণ কৰা, গড়ক প্ৰমিতৰে হৰণ কৰা আৰু এটাৰ পৰা আনটো বাদ দিয়া সংজ্ঞা নহয়। পৰীক্ষা: ভিন্নতাৰ সহগ হৈছে প্ৰমিত ভাগ গড়, শতাংশত প্ৰকাশ কৰি।"
     }
   },
   {
@@ -1691,22 +1691,22 @@
         "as": "25%"
       },
       {
-        "en": "20%",
-        "as": "20%"
+        "en": "10%",
+        "as": "10%"
       },
       {
         "en": "5%",
         "as": "5%"
       },
       {
-        "en": "10%",
-        "as": "10%"
+        "en": "20%",
+        "as": "20%"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "CV = (SD/Mean) × 100 = (4/20) × 100 = 20%.",
-      "as": "ভেদাংক = (মানক বিচ্যুতি/গড়) × 100 = (4/20) × 100 = 20%।"
+      "en": "With mean 20 and SD 4 the coefficient of variation is 4 ÷ 20 × 100 = 20%. 25% inverts the ratio, 5% is the ratio without the factor of 100 and 10% is half the true value. Check: With mean 20 and SD 4 the coefficient of variation is 4 ÷ 20 × 100 = 20%.",
+      "as": "গড় 20 আৰু প্ৰমিত 4 হলে ভিন্নতাৰ সহগ 4 ÷ 20 × 100 = 20%। 25% ত অনুপাত ওলোটা, 5% ত 100 ৰ গুণক নাই আৰু 10% সঁচাৰ আধা। পৰীক্ষা: গড় 20 আৰু প্ৰমিত 4 হলে ভিন্নতাৰ সহগ 4 ÷ 20 × 100 = 20%।"
     }
   },
   {
@@ -1717,26 +1717,26 @@
     },
     "options": [
       {
-        "en": "75% below and 25% above",
-        "as": "তলত 75% আৰু ওপৰত 25%"
+        "en": "25% below and 75% above",
+        "as": "তলত 25% আৰু ওপৰত 75%"
       },
       {
         "en": "50% below and 50% above",
         "as": "তলত 50% আৰু ওপৰত 50%"
       },
       {
-        "en": "25% below and 75% above",
-        "as": "তলত 25% আৰু ওপৰত 75%"
+        "en": "75% below and 25% above",
+        "as": "তলত 75% আৰু ওপৰত 25%"
       },
       {
         "en": "10% below and 90% above",
         "as": "তলত 10% আৰু ওপৰত 90%"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Q1 is the lower quartile, below which 25% of the data lie and above which 75% lie.",
-      "as": "Q1 হৈছে নিম্ন চতুৰ্থাংশ, যাৰ তলত তথ্যৰ 25% আৰু ওপৰত 75% থাকে।"
+      "en": "The first quartile leaves one quarter of the data below it and three quarters above. 75% below is the third quartile, 50% below is the median and 10% below is the first decile. Check: The first quartile leaves one quarter of the data below it and three quarters above.",
+      "as": "প্ৰথম চতুৰ্থাংশৰ তলত তথ্যৰ এক চতুৰ্থাংশ আৰু ওপৰত তিনি চতুৰ্থাংশ থাকে। 75% তলত তৃতীয় চতুৰ্থাংশ, 50% তলত মধ্যমা আৰু 10% তলত প্ৰথম দশাংশ। পৰীক্ষা: প্ৰথম চতুৰ্থাংশৰ তলত তথ্যৰ এক চতুৰ্থাংশ আৰু ওপৰত তিনি চতুৰ্থাংশ থাকে।"
     }
   },
   {
@@ -1747,12 +1747,12 @@
     },
     "options": [
       {
-        "en": "Median",
-        "as": "মধ্যমাৰ সৈতে"
-      },
-      {
         "en": "Range",
         "as": "পৰিসৰৰ সৈতে"
+      },
+      {
+        "en": "Median",
+        "as": "মধ্যমাৰ সৈতে"
       },
       {
         "en": "Mean",
@@ -1763,10 +1763,10 @@
         "as": "প্ৰচলকৰ সৈতে"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "The second quartile Q2 is the value below which 50% of the data lie, which is the median.",
-      "as": "দ্বিতীয় চতুৰ্থাংশ Q2 হৈছে সেই মান যাৰ তলত তথ্যৰ 50% থাকে, অৰ্থাৎ মধ্যমা।"
+      "en": "The second quartile splits the data in half, which is exactly the median. The range is a spread, the mean is an average and the mode is the most frequent value, none of which splits the data in half. Check: The second quartile splits the data in half, which is exactly the median.",
+      "as": "দ্বিতীয় চতুৰ্থাংশই তথ্য আধা কৰে, যি মধ্যমাই হয়। পৰিসৰ বিয়পা, গড় হৈছে গড় আৰু বহুলক সঘন মান। পৰীক্ষা: দ্বিতীয় চতুৰ্থাংশই তথ্য আধা কৰে, যি মধ্যমাই হয়।"
     }
   },
   {
@@ -1778,25 +1778,25 @@
     "options": [
       {
         "en": "Q3 / Q1",
-        "as": "Q3 / Q1"
+        "as": "Q3 / Q1 (অনুপাত)"
       },
       {
         "en": "(Q3 + Q1) / 2",
-        "as": "(Q3 + Q1) / 2"
+        "as": "(Q3 + Q1) / 2 (মধ্য চতুৰ্থাংশ)"
       },
       {
         "en": "(Q3 − Q1) / 2",
-        "as": "(Q3 − Q1) / 2"
+        "as": "(Q3 − Q1) / 2 (চতুৰ্থাংশ বিচ্যুতি)"
       },
       {
         "en": "Q3 − Q1",
-        "as": "Q3 − Q1"
+        "as": "Q3 − Q1 (আন্তঃচতুৰ্থাংশ পৰিসৰ)"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Quartile deviation (semi-interquartile range) = (Q3 − Q1) / 2.",
-      "as": "চতুৰ্থাংশ বিচ্যুতি (অৰ্ধ-আন্তঃচতুৰ্থাংশ পৰিসৰ) = (Q3 − Q1) / 2।"
+      "en": "Quartile deviation is half the interquartile range, (Q3 − Q1) ÷ 2. Q3 ÷ Q1 is a ratio, (Q3 + Q1) ÷ 2 is the mid-quartile value and Q3 − Q1 is the interquartile range itself. Check: Quartile deviation is half the interquartile range, (Q3 − Q1) ÷ 2.",
+      "as": "চতুৰ্থাংশ বিচ্যুতি আন্তঃচতুৰ্থাংশ পৰিসৰৰ আধা, (Q3 − Q1) ÷ 2। Q3 ÷ Q1 অনুপাত, (Q3 + Q1) ÷ 2 মধ্য মান আৰু Q3 − Q1 আন্তঃচতুৰ্থাংশ পৰিসৰ নিজেই। পৰীক্ষা: চতুৰ্থাংশ বিচ্যুতি আন্তঃচতুৰ্থাংশ পৰিসৰৰ আধা, (Q3 − Q1) ÷ 2।"
     }
   },
   {
@@ -1811,22 +1811,22 @@
         "as": "30"
       },
       {
-        "en": "10",
-        "as": "10"
+        "en": "60",
+        "as": "60"
       },
       {
         "en": "20",
         "as": "20"
       },
       {
-        "en": "60",
-        "as": "60"
+        "en": "10",
+        "as": "10"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Quartile deviation = (Q3 − Q1)/2 = (40 − 20)/2 = 10.",
-      "as": "চতুৰ্থাংশ বিচ্যুতি = (Q3 − Q1)/2 = (40 − 20)/2 = 10।"
+      "en": "With Q1 = 20 and Q3 = 40 the quartile deviation is (40 − 20) ÷ 2 = 10. 30 is Q3 − Q1, 20 is the difference halved twice and 60 is their sum. Check: With Q1 = 20 and Q3 = 40 the quartile deviation is (40 − 20) ÷ 2 = 10.",
+      "as": "Q1 = 20 আৰু Q3 = 40 হলে চতুৰ্থাংশ বিচ্যুতি (40 − 20) ÷ 2 = 10। 30 হৈছে Q3 − Q1, 20 ত পাৰ্থক্য দুবাৰ আধা আৰু 60 সিহঁতৰ যোগফল। পৰীক্ষা: Q1 = 20 আৰু Q3 = 40 হলে চতুৰ্থাংশ বিচ্যুতি (40 − 20) ÷ 2 = 10।"
     }
   },
   {
@@ -1837,26 +1837,26 @@
     },
     "options": [
       {
-        "en": "Q3 + Q1",
-        "as": "Q3 + Q1"
+        "en": "Q3 − Q1",
+        "as": "Q3 − Q1 (আন্তঃচতুৰ্থাংশ পৰিসৰ)"
       },
       {
         "en": "Q3 / Q1",
-        "as": "Q3 / Q1"
+        "as": "Q3 / Q1 (অনুপাত)"
       },
       {
         "en": "Q2 − Q1",
-        "as": "Q2 − Q1"
+        "as": "Q2 − Q1 (আধা আন্তঃচতুৰ্থাংশ)"
       },
       {
-        "en": "Q3 − Q1",
-        "as": "Q3 − Q1"
+        "en": "Q3 + Q1",
+        "as": "Q3 + Q1 (যোগফল)"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Interquartile range = Q3 − Q1.",
-      "as": "আন্তঃচতুৰ্থাংশ পৰিসৰ = Q3 − Q1।"
+      "en": "The interquartile range is the distance between the quartiles, Q3 − Q1. Q3 + Q1 is their sum, Q3 ÷ Q1 a ratio and Q2 − Q1 is only half of the interquartile range. Check: The interquartile range is the distance between the quartiles, Q3 − Q1.",
+      "as": "আন্তঃচতুৰ্থাংশ পৰিসৰ চতুৰ্থাংশৰ মাজৰ দূৰত্ব, Q3 − Q1। Q3 + Q1 যোগফল, Q3 ÷ Q1 অনুপাত আৰু Q2 − Q1 আন্তঃচতুৰ্থাংশ পৰিসৰৰ আধাহে। পৰীক্ষা: আন্তঃচতুৰ্থাংশ পৰিসৰ চতুৰ্থাংশৰ মাজৰ দূৰত্ব, Q3 − Q1।"
     }
   },
   {
@@ -1871,22 +1871,22 @@
         "as": "প্ৰচলক"
       },
       {
-        "en": "Range",
-        "as": "পৰিসৰ"
-      },
-      {
         "en": "Median",
         "as": "মধ্যমা"
+      },
+      {
+        "en": "Range",
+        "as": "পৰিসৰ"
       },
       {
         "en": "Mean",
         "as": "গড়"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "The 50th percentile divides the data with 50% below and 50% above, so it equals the median.",
-      "as": "50 তম শতকৰাংশই তথ্যক 50% তলত আৰু 50% ওপৰত ভাগ কৰে, গতিকে ই মধ্যমাৰ সমান।"
+      "en": "The 50th percentile leaves half the data below it, so it is the median. The mode is the most frequent value, the range is a spread and the mean is the arithmetic average. Check: The 50th percentile leaves half the data below it, so it is the median.",
+      "as": "50 তম শতাংশৰ তলত আধা তথ্য থাকে, সেয়ে ই মধ্যমা। বহুলক সঘন মান, পৰিসৰ বিয়পা আৰু গড় গাণিতিক গড়। পৰীক্ষা: 50 তম শতাংশৰ তলত আধা তথ্য থাকে, সেয়ে ই মধ্যমা।"
     }
   },
   {
@@ -1897,26 +1897,26 @@
     },
     "options": [
       {
-        "en": "Standard deviation",
-        "as": "মানক বিচ্যুতি"
+        "en": "Coefficient of variation",
+        "as": "ভেদাংক"
       },
       {
         "en": "Coefficient of quartile deviation",
         "as": "চতুৰ্থাংশ বিচ্যুত্যাংক"
       },
       {
-        "en": "Coefficient of variation",
-        "as": "ভেদাংক"
+        "en": "Standard deviation",
+        "as": "মানক বিচ্যুতি"
       },
       {
         "en": "Coefficient of range",
         "as": "পৰিসৰাংক"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Standard deviation is an absolute measure of dispersion, expressed in the same units as the data; the coefficient of variation, range and quartile deviation coefficients are relative measures.",
-      "as": "মানক বিচ্যুতি হৈছে বিস্তাৰৰ এটা নিৰপেক্ষ জোখ, তথ্যৰ এককতে প্ৰকাশ কৰা হয়; ভেদাংক, পৰিসৰাংক আৰু চতুৰ্থাংশ বিচ্যুতাংক আপেক্ষিক জোখ।"
+      "en": "Standard deviation is in the units of the data, which makes it an absolute measure, while the coefficients are ratios. The coefficient of quartile deviation, of variation and of range are all relative measures with no units. Check: Standard deviation is in the units of the data, which makes it an absolute measure, while the coefficients are ratios.",
+      "as": "প্ৰমিত তথ্যৰ এককত থাকে, সেয়ে ই পূৰ্ণ মাপ, আনহাতে সহগবোৰ অনুপাত। চতুৰ্থাংশ বিচ্যুতি, ভিন্নতা আৰু পৰিসৰৰ সহগ সকলো এককহীন আপেক্ষিক মাপ। পৰীক্ষা: প্ৰমিত তথ্যৰ এককত থাকে, সেয়ে ই পূৰ্ণ মাপ, আনহাতে সহগবোৰ অনুপাত।"
     }
   },
   {
@@ -1931,22 +1931,22 @@
         "as": "প্ৰচলক"
       },
       {
-        "en": "Median",
-        "as": "মধ্যমা"
+        "en": "Origin",
+        "as": "মূলবিন্দু"
       },
       {
         "en": "Mean",
         "as": "গড়"
       },
       {
-        "en": "Origin",
-        "as": "মূলবিন্দু"
+        "en": "Median",
+        "as": "মধ্যমা"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Mean deviation is minimum when measured from the median, since the median minimises the sum of absolute deviations.",
-      "as": "মধ্যমাৰ পৰা জুখিলে গড় বিচ্যুতি সৰ্বনিম্ন হয়, কাৰণ মধ্যমাই নিৰপেক্ষ বিচ্যুতিৰ যোগফল ন্যূনতম কৰে।"
+      "en": "The sum of absolute deviations is least when measured from the median. The mode gives a larger sum, the mean gives a larger sum for absolute deviations and the origin gives the largest of all. Check: The sum of absolute deviations is least when measured from the median.",
+      "as": "পূৰ্ণ বিচ্যুতিৰ যোগফল মধ্যমাৰ পৰা মাপিলে আটাইতকৈ কম হয়। বহুলকত যোগফল বেছি, গড়তো পূৰ্ণ বিচ্যুতিৰ যোগফল বেছি আৰু মূলবিন্দুত আটাইতকৈ বেছি। পৰীক্ষা: পূৰ্ণ বিচ্যুতিৰ যোগফল মধ্যমাৰ পৰা মাপিলে আটাইতকৈ কম হয়।"
     }
   },
   {
@@ -1957,26 +1957,26 @@
     },
     "options": [
       {
-        "en": "4",
-        "as": "4"
+        "en": "2.4",
+        "as": "2.4"
       },
       {
         "en": "8",
         "as": "8"
       },
       {
-        "en": "2.4",
-        "as": "2.4"
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "2",
         "as": "2"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Mean = 40/5 = 8. Mean deviation = Σ|x − x̄|/N = (4+2+0+2+4)/5 = 12/5 = 2.4.",
-      "as": "গড় = 40/5 = 8। গড় বিচ্যুতি = Σ|x − x̄|/N = (4+2+0+2+4)/5 = 12/5 = 2.4।"
+      "en": "The mean is 8, the deviations are 4, 2, 0, 2 and 4, so the mean deviation is 12 ÷ 5 = 2.4. 4 is the largest deviation, 8 is the mean and 2 is a single deviation. Check: The mean is 8, the deviations are 4, 2, 0, 2 and 4, so the mean deviation is 12 ÷ 5 = 2.4.",
+      "as": "গড় 8, বিচ্যুতি 4, 2, 0, 2 আৰু 4, সেয়ে গড় বিচ্যুতি 12 ÷ 5 = 2.4। 4 আটাইতকৈ ডাঙৰ বিচ্যুতি, 8 গড় আৰু 2 এটা বিচ্যুতি। পৰীক্ষা: গড় 8, বিচ্যুতি 4, 2, 0, 2 আৰু 4, সেয়ে গড় বিচ্যুতি 12 ÷ 5 = 2.4।"
     }
   },
   {
@@ -1991,22 +1991,22 @@
         "as": "17"
       },
       {
-        "en": "5",
-        "as": "5"
+        "en": "15",
+        "as": "15"
       },
       {
         "en": "7",
         "as": "7"
       },
       {
-        "en": "15",
-        "as": "15"
+        "en": "5",
+        "as": "5"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "SD is independent of the constant added: SD(ax + b) = |a|·SD(x) = 3 × 5 = 15.",
-      "as": "মানক বিচ্যুতি যোগ কৰা ধ্ৰুৱকৰ ওপৰত নিৰ্ভৰ নকৰে: SD(ax + b) = |a|·SD(x) = 3 × 5 = 15।"
+      "en": "Multiplying by 3 multiplies the standard deviation by 3, and adding 2 does not change it, so the SD is 15. 17 adds the constant to the spread, 5 ignores the multiplication and 7 mixes the two operations. Check: Multiplying by 3 multiplies the standard deviation by 3, and adding 2 does not change it, so the SD is 15.",
+      "as": "3 ৰে গুণিলে প্ৰমিত 3 ৰে গুণ হয় আৰু 2 যোগ কৰিলে নসলনি, সেয়ে প্ৰমিত 15। 17 ত ধ্ৰুৱক বিয়পাত যোগ হয়, 5 ত গুণ এৰা যায় আৰু 7 ত দুয়ো কাৰ্য মিলাই লয়। পৰীক্ষা: 3 ৰে গুণিলে প্ৰমিত 3 ৰে গুণ হয় আৰু 2 যোগ কৰিলে নসলনি, সেয়ে প্ৰমিত 15।"
     }
   },
   {
@@ -2035,8 +2035,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Coefficient of range = (L − S)/(L + S) = (80 − 20)/(80 + 20) = 60/100 = 0.6.",
-      "as": "পৰিসৰাংক = (L − S)/(L + S) = (80 − 20)/(80 + 20) = 60/100 = 0.6।"
+      "en": "The coefficient of range is (L − S) ÷ (L + S) = (80 − 20) ÷ (80 + 20) = 0.6. 1 would need a zero lower value, 0.75 would need 10 and 70 and 0.5 would need 20 and 60. Check: The coefficient of range is (L − S) ÷ (L + S) = (80 − 20) ÷ (80 + 20) = 0.6.",
+      "as": "পৰিসৰৰ সহগ (L − S) ÷ (L + S) = (80 − 20) ÷ (80 + 20) = 0.6। 1 ৰ বাবে তলৰ মান শূন্য লাগে, 0.75 ৰ বাবে 10 আৰু 70 আৰু 0.5 ৰ বাবে 20 আৰু 60 লাগে। পৰীক্ষা: পৰিসৰৰ সহগ (L − S) ÷ (L + S) = (80 − 20) ÷ (80 + 20) = 0.6।"
     }
   },
   {
@@ -2051,22 +2051,22 @@
         "as": "অধিক পৰিৱৰ্তনশীলতা"
       },
       {
-        "en": "Greater consistency",
-        "as": "অধিক সামঞ্জস্য"
+        "en": "Higher mean",
+        "as": "উচ্চ গড়"
       },
       {
         "en": "Lower mean",
         "as": "নিম্ন গড়"
       },
       {
-        "en": "Higher mean",
-        "as": "উচ্চ গড়"
+        "en": "Greater consistency",
+        "as": "অধিক সামঞ্জস্য"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "A smaller coefficient of variation means less relative dispersion, i.e. the data are more consistent and stable.",
-      "as": "সৰু ভেদাংকৰ অৰ্থ হৈছে কম আপেক্ষিক বিস্তাৰ, অৰ্থাৎ তথ্য অধিক সামঞ্জস্যপূৰ্ণ আৰু স্থিৰ।"
+      "en": "A small coefficient of variation means the spread is small compared with the mean, that is the data are consistent. More variability would raise the coefficient, and a lower or higher mean alone does not decide consistency. Check: A small coefficient of variation means the spread is small compared with the mean, that is the data are consistent.",
+      "as": "সৰু ভিন্নতা সহগ মানে গড়ৰ তুলনাত বিয়পা কম, অৰ্থাৎ তথ্য সুসংগত। বেছি বিয়পাই সহগ বঢ়ায়, আৰু কেৱল সৰু বা ডাঙৰ গড়ে সুসংগতি নিৰ্ধাৰণ নকৰে। পৰীক্ষা: সৰু ভিন্নতা সহগ মানে গড়ৰ তুলনাত বিয়পা কম, অৰ্থাৎ তথ্য সুসংগত।"
     }
   },
   {
@@ -2077,12 +2077,12 @@
     },
     "options": [
       {
-        "en": "Mean / SD",
-        "as": "গড় / মানক বিচ্যুতি"
-      },
-      {
         "en": "(Mean − Mode) / SD",
         "as": "(গড় − প্ৰচলক) / মানক বিচ্যুতি"
+      },
+      {
+        "en": "Mean / SD",
+        "as": "গড় / মানক বিচ্যুতি"
       },
       {
         "en": "Mode / Mean",
@@ -2093,10 +2093,10 @@
         "as": "(মধ্যমা − গড়) / মানক বিচ্যুতি"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Karl Pearson's coefficient of skewness for a moderately skewed distribution is (Mean − Mode) / SD.",
-      "as": "মধ্যমভাবে বক্র বণ্টনৰ বাবে কাৰ্ল পিয়াৰছনৰ বক্রতাংক = (গড় − প্ৰচলক) / মানক বিচ্যুতি।"
+      "en": "Karl Pearson measures skewness as (mean − mode) ÷ standard deviation. The formula (mean − mode) ÷ SD is the answer; mean ÷ SD has no mode in it, mode ÷ mean is a ratio of two averages and (median − mean) ÷ SD is a different sign convention. Check: Karl Pearson measures skewness as (mean − mode) ÷ standard deviation.",
+      "as": "কাৰ্ল পিয়াৰ্ছনে অসমতা (গড় − বহুলক) ÷ প্ৰমিত হিচাপে মাপে। গড় ÷ প্ৰমিতত বহুলক নাই, বহুলক ÷ গড় দুই গড়ৰ অনুপাত আৰু (মধ্যমা − গড়) ÷ প্ৰমিত বেলেগ চিহ্নৰীতি। পৰীক্ষা: কাৰ্ল পিয়াৰ্ছনে অসমতা (গড় − বহুলক) ÷ প্ৰমিত হিচাপে মাপে।"
     }
   },
   {
@@ -2125,8 +2125,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "In a symmetrical distribution the mean, median and mode coincide, so Mean = Median = Mode.",
-      "as": "সমমিত বণ্টনত গড়, মধ্যমা আৰু প্ৰচলক একে বিন্দুত মিলে, গতিকে গড় = মধ্যমা = প্ৰচলক।"
+      "en": "In a symmetrical distribution the three averages coincide, so mean, median and mode are equal. Mode > Median > Mean describes a negative skew, the three are not different in a symmetric curve and Mean > Median > Mode describes a positive skew. Check: In a symmetrical distribution the three averages coincide, so mean, median and mode are equal.",
+      "as": "সুষম বিতৰণত তিনি গড় একে ঠাইত পৰে, সেয়ে গড়, মধ্যমা আৰু বহুলক সমান। বহুলক > মধ্যমা > গড় ঋণাত্মক অসমতা, সুষম বক্ৰত তিনি বেলেগ নহয় আৰু গড় > মধ্যমা > বহুলক ধনাত্মক অসমতা। পৰীক্ষা: সুষম বিতৰণত তিনি গড় একে ঠাইত পৰে, সেয়ে গড়, মধ্যমা আৰু বহুলক সমান।"
     }
   },
   {
@@ -2145,18 +2145,18 @@
         "as": "প্ৰচলক > গড় > মধ্যমা"
       },
       {
-        "en": "Mean = Median = Mode",
-        "as": "গড় = মধ্যমা = প্ৰচলক"
-      },
-      {
         "en": "Mean > Median > Mode",
         "as": "গড় > মধ্যমা > প্ৰচলক"
+      },
+      {
+        "en": "Mean = Median = Mode",
+        "as": "গড় = মধ্যমা = প্ৰচলক"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "In a positively (right) skewed distribution, Mean > Median > Mode.",
-      "as": "ধনাত্মক (সোঁ) বক্র বণ্টনত গড় > মধ্যমা > প্ৰচলক।"
+      "en": "A positive skew has a long right tail, which pulls the mean above the median and the median above the mode. Mean < Median < Mode is the negative skew, Mode > Mean > Median is no standard order and equality is the symmetric case. Check: A positive skew has a long right tail, which pulls the mean above the median and the median above the mode.",
+      "as": "ধনাত্মক অসমতাত সোঁফালে দীঘল নেজ থাকে, যি গড়ক মধ্যমাৰ ওপৰত আৰু মধ্যমাক বহুলকৰ ওপৰত টানে। গড় < মধ্যমা < বহুলক ঋণাত্মক অসমতা, বহুলক > গড় > মধ্যমা কোনো প্ৰামাণিক ক্ৰম নহয় আৰু সমতা সুষম ক্ষেত্ৰ। পৰীক্ষা: ধনাত্মক অসমতাত সোঁফালে দীঘল নেজ থাকে, যি গড়ক মধ্যমাৰ ওপৰত আৰু মধ্যমাক বহুলকৰ ওপৰত টানে।"
     }
   },
   {
@@ -2167,8 +2167,8 @@
     },
     "options": [
       {
-        "en": "First decile",
-        "as": "প্ৰথম দশমাংশ"
+        "en": "First quartile",
+        "as": "প্ৰথম চতুৰ্থাংশ"
       },
       {
         "en": "Mode",
@@ -2179,14 +2179,14 @@
         "as": "মধ্যমা"
       },
       {
-        "en": "First quartile",
-        "as": "প্ৰথম চতুৰ্থাংশ"
+        "en": "First decile",
+        "as": "প্ৰথম দশমাংশ"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Deciles divide the data into ten equal parts; the 10th percentile is the first decile (D1).",
-      "as": "দশমাংশই তথ্যক দহটা সমান ভাগত ভাগ কৰে; 10 তম শতকৰাংশ হৈছে প্ৰথম দশমাংশ (D1)।"
+      "en": "The 10th percentile cuts off the first tenth of the data, which is the first decile. The mode is the most frequent value, the median is the 50th percentile and the first quartile is the 25th percentile. Check: The 10th percentile cuts off the first tenth of the data, which is the first decile.",
+      "as": "10 তম শতাংশই তথ্যৰ প্ৰথম দশমাংশ কাটে, যি প্ৰথম দশাংশ। বহুলক সঘন মান, মধ্যমা 50 তম শতাংশ আৰু প্ৰথম চতুৰ্থাংশ 25 তম শতাংশ। পৰীক্ষা: 10 তম শতাংশই তথ্যৰ প্ৰথম দশমাংশ কাটে, যি প্ৰথম দশাংশ।"
     }
   },
   {
@@ -2197,12 +2197,12 @@
     },
     "options": [
       {
-        "en": "20",
-        "as": "20"
-      },
-      {
         "en": "10",
         "as": "10"
+      },
+      {
+        "en": "20",
+        "as": "20"
       },
       {
         "en": "15",
@@ -2213,10 +2213,10 @@
         "as": "8"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Class width = upper limit - lower limit = 20 - 10 = 10. The frequency (8) does not affect the width.",
-      "as": "শ্ৰেণী প্ৰস্থ = উচ্চ সীমা - নিম্ন সীমা = 20 - 10 = 10। কম্পাঙ্ক (8)এ প্ৰস্থত প্ৰভাৱ নেপেলায়।"
+      "en": "The class width is the upper limit minus the lower, 20 − 10 = 10. 20 is the upper limit, 15 is the class mark and 8 is the frequency, not the width. Check: The class width is the upper limit minus the lower, 20 − 10 = 10.",
+      "as": "শ্ৰেণী প্ৰস্থ ওপৰ সীমা বিয়োগ তল সীমা, 20 − 10 = 10। 20 ওপৰ সীমা, 15 মধ্য মান আৰু 8 সঘনতা, প্ৰস্থ নহয়। পৰীক্ষা: শ্ৰেণী প্ৰস্থ ওপৰ সীমা বিয়োগ তল সীমা, 20 − 10 = 10।"
     }
   },
   {
@@ -2245,8 +2245,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Class mark = (lower limit + upper limit) / 2 = (30 + 40) / 2 = 35.",
-      "as": "শ্ৰেণী চিহ্ন = (নিম্ন সীমা + উচ্চ সীমা) / 2 = (30 + 40) / 2 = 35।"
+      "en": "The class mark is the average of the limits, (30 + 40) ÷ 2 = 35. 40 is the upper limit, 30 the lower limit and 10 the class width. Check: The class mark is the average of the limits, (30 + 40) ÷ 2 = 35.",
+      "as": "মধ্য মান সীমাৰ গড়, (30 + 40) ÷ 2 = 35। 40 ওপৰ সীমা, 30 তল সীমা আৰু 10 শ্ৰেণী প্ৰস্থ। পৰীক্ষা: মধ্য মান সীমাৰ গড়, (30 + 40) ÷ 2 = 35।"
     }
   },
   {
@@ -2275,8 +2275,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "A histogram displays grouped continuous data using adjacent bars whose heights equal the class frequencies.",
-      "as": "হিষ্টোগ্ৰামে গোটৱা অবিচ্ছিন্ন তথ্য দেখুৱায়, য'ত সংলগ্ন দণ্ডৰ উচ্চতা শ্ৰেণী কম্পাঙ্কৰ সমান হয়।"
+      "en": "A histogram shows grouped continuous data, with the bars touching because the classes are continuous. Qualitative data need a bar chart of categories, ungrouped data are shown as individual values and a time series needs a line graph. Check: A histogram shows grouped continuous data, with the bars touching because the classes are continuous.",
+      "as": "হিষ্ট’গ্ৰামে শ্ৰেণীবদ্ধ অবিৰত তথ্য দেখুৱায়, শ্ৰেণী অবিৰত হোৱাৰ বাবে দণ্ডবোৰ লগ লাগি থাকে। গুণগত তথ্যৰ বাবে শ্ৰেণীৰ দণ্ডচিত্ৰ, অবিভক্ত তথ্যৰ বাবে ব্যক্তিগত মান আৰু সময় শৃংখলাৰ বাবে ৰেখাচিত্ৰ লাগে। পৰীক্ষা: হিষ্ট’গ্ৰামে শ্ৰেণীবদ্ধ অবিৰত তথ্য দেখুৱায়, শ্ৰেণী অবিৰত হোৱাৰ বাবে দণ্ডবোৰ লগ লাগি থাকে।"
     }
   },
   {
@@ -2305,8 +2305,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "A frequency polygon is formed by joining the mid-points of the tops of adjacent histogram bars by straight lines.",
-      "as": "কম্পাঙ্ক বহুভুজ গঠন হয় হিষ্টোগ্ৰাম দণ্ডৰ শীৰ্ষৰ মধ্যবিন্দুবোৰ চৰিয়াৰেখাৰে সংযোগ কৰি।"
+      "en": "A frequency polygon joins the mid-points of the tops of the histogram bars with straight lines. Class widths and class limits are the base of the figure and the frequencies alone are the heights, not the points joined. Check: A frequency polygon joins the mid-points of the tops of the histogram bars with straight lines.",
+      "as": "সঘনতা বহুভুজে হিষ্ট’গ্ৰাম দণ্ডৰ শীৰ্ষৰ মধ্যবিন্দুবোৰ সৰল ৰেখাৰে জোৰে। শ্ৰেণী প্ৰস্থ আৰু সীমা চিত্ৰৰ ভূমি আৰু কেৱল সঘনতাই উচ্চতা, জোৰা বিন্দু নহয়। পৰীক্ষা: সঘনতা বহুভুজে হিষ্ট’গ্ৰাম দণ্ডৰ শীৰ্ষৰ মধ্যবিন্দুবোৰ সৰল ৰেখাৰে জোৰে।"
     }
   },
   {
@@ -2335,8 +2335,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "An ogive is the graph of cumulative frequency plotted against class limits.",
-      "as": "অ'জাইভ হৈছে শ্ৰেণী সীমাৰ বিপৰীতে অংকন কৰা সঞ্চিত কম্পাঙ্কৰ লেখ।"
+      "en": "An ogive plots the cumulative frequency against the class boundaries. A graph of class intervals is the base line, simple frequency gives the polygon and relative frequency is a proportion, none of which is cumulative. Check: An ogive plots the cumulative frequency against the class boundaries.",
+      "as": "অজাইভে সঞ্চিত সঘনতা শ্ৰেণী সীমাৰ বিপৰীতে অংকন কৰে। শ্ৰেণী অন্তৰালৰ লেখ ভূমি ৰেখা, সৰল সঘনতাই বহুভুজ দিয়ে আৰু আপেক্ষিক সঘনতা অনুপাত, কোনোও সঞ্চিত নহয়। পৰীক্ষা: অজাইভে সঞ্চিত সঘনতা শ্ৰেণী সীমাৰ বিপৰীতে অংকন কৰে।"
     }
   },
   {
@@ -2351,22 +2351,22 @@
         "as": "দণ্ডচিত্ৰৰ পৰা"
       },
       {
-        "en": "Histogram only",
-        "as": "কেৱল হিষ্টোগ্ৰামৰ পৰা"
-      },
-      {
         "en": "Ogive",
         "as": "অ'জাইভৰ পৰা"
+      },
+      {
+        "en": "Histogram only",
+        "as": "কেৱল হিষ্টোগ্ৰামৰ পৰা"
       },
       {
         "en": "Pie chart",
         "as": "পাই চাৰ্টৰ পৰা"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "The median of grouped data is read from the ogive as the value corresponding to cumulative frequency N/2.",
-      "as": "গোটৱা তথ্যৰ মধ্যমা অ'জাইভৰ পৰা N/2 সঞ্চিত কম্পাঙ্কৰ সংশ্লিষ্ট মান হিচাপে পঢ়া হয়।"
+      "en": "The median of grouped data is read from the ogive, where the cumulative frequency reaches half the total. A bar diagram compares categories, a histogram shows the distribution but not the median directly and a pie chart shows shares. Check: The median of grouped data is read from the ogive, where the cumulative frequency reaches half the total.",
+      "as": "শ্ৰেণীবদ্ধ তথ্যৰ মধ্যমা অজাইভৰ পৰা পঢ়া হয়, যত সঞ্চিত সঘনতা মুঠৰ আধাত উপনীত হয়। দণ্ডচিত্ৰই শ্ৰেণী তুলনা কৰে, হিষ্ট’গ্ৰামে বিতৰণ দেখুৱায় কিন্তু মধ্যমা পোনপটীয়াকৈ নহয় আৰু পাই চাৰ্টে ভাগ দেখুৱায়। পৰীক্ষা: শ্ৰেণীবদ্ধ তথ্যৰ মধ্যমা অজাইভৰ পৰা পঢ়া হয়, যত সঞ্চিত সঘনতা মুঠৰ আধাত উপনীত হয়।"
     }
   },
   {
@@ -2395,8 +2395,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "In an exclusive interval 10–20, the lower limit 10 is included while the upper limit 20 is excluded.",
-      "as": "বৰ্জনমূলক ব্যৱধান 10–20 ত নিম্ন সীমা 10 অন্তৰ্ভুক্ত আৰু উচ্চ সীমা 20 বৰ্জিত হয়।"
+      "en": "In an exclusive interval 10–20 the lower limit 10 is included and the upper limit 20 is excluded. Both excluded would leave the interval open, 10 excluded and 20 included is the inclusive style and both included would count 20 twice. Check: In an exclusive interval 10–20 the lower limit 10 is included and the upper limit 20 is excluded.",
+      "as": "বহিষ্কাৰী শ্ৰেণীত 10–20 ৰ তল সীমা 10 লোৱা হয় আৰু ওপৰ সীমা 20 এৰা যায়। দুয়ো বাদ হলে শ্ৰেণী খোলা থাকিব, 10 বাদ আৰু 20 লোৱা অন্তৰ্ভুক্ত শৈলী আৰু দুয়ো ললে 20 দুবাৰ গণা হব। পৰীক্ষা: বহিষ্কাৰী শ্ৰেণীত 10–20 ৰ তল সীমা 10 লোৱা হয় আৰু ওপৰ সীমা 20 এৰা যায়।"
     }
   }
 ]

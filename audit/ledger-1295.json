@@ -1,0 +1,33 @@
+{
+ "batch": 1295,
+ "file": "data/exams/dhs-dme-technical/logical-reasoning/analytical-critical-reasoning/statement-course-of-action/question-001.json",
+ "date": "2026-12-29",
+ "questions": 80,
+ "explanation_rewrites": 80,
+ "subject": "DHS/DME technical, analytical and critical reasoning, statement and course of action: 80 questions.",
+ "key_check": "Each course was classified on its own before the key was opened. The row verdict was then built from the two classifications and compared with the stored answer: 80 of 80 agreed.",
+ "wrong_keys": [],
+ "structural_fixes": [],
+ "facts_needing_care": [
+  "Row 2 answers only course II, because closing the school is the absurd course and home counselling is the sound one.",
+  "Row 6 in the air pollution set rejects running factories only at night: moving the smoke to another hour is not a remedy.",
+  "Row 12 in the traffic set rejects a Sunday car ban, since the jams are on working days."
+ ],
+ "gates": {
+  "audit_file": "PASS 80 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A19 B21 C20 D20",
+  "no_removal": "PASS 80 -> 80, 320 -> 320",
+  "verified_coverage": "PASS 80/80 by rule",
+  "digits945": "PASS",
+  "scan_quality": "PASS"
+ },
+ "summary": {
+  "scanned": 80,
+  "page_confirmed": 0,
+  "rule_confirmed": 80,
+  "explanations_rebuilt": 80,
+  "removed": 0
+ }
+}

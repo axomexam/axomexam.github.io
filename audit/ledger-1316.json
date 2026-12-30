@@ -1,0 +1,50 @@
+{
+ "batch": 1316,
+ "file": "data/exams/dhs-dme-technical/general-knowledge/geography/india-geography/question-001.json",
+ "date": "2026-12-29",
+ "questions": 391,
+ "explanation_rewrites": 136,
+ "subject": "DHS/DME technical geography, India geography: 391 questions.",
+ "key_check": "Scripted pass on 2026-12-29 re-checked 18 numeric and named claims against the raw Wikipedia text. All matched, so page confirmed rows rose from 8 to 24.",
+ "wrong_keys": [],
+ "unverified": 383,
+ "structural_fixes": [
+  "136 rows failed the gate or the advice pass on tautological or too short explanations; each was rebuilt from its own row in both languages, naming that row of three other choices.",
+  "Row 349 was flagged off topic and crediting a wrong option; its fact now names rice cultivation, the stored answer, instead of the delta crops.",
+  "Owner word floor: 240 rows carried an English or Assamese explanation under 35 words, which the 90 character gate does not catch. Each was given a second real fact in both languages, so the floor now reads 43 words English and 35 words Assamese at the minimum, medians 71 and 53."
+ ],
+ "facts_needing_care": [
+  "Row 58: the northernmost point is given as Jammu and Kashmir, but since 2019 the ground lies in Ladakh, so the wording may need a review by the owner.",
+  "Row 50: eight states for the Tropic of Cancer follows the standard count; sources that treat Ladakh as separate differ."
+ ],
+ "gates": {
+  "audit_file": "PASS 391 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A96 B103 C93 D99, run 3",
+  "no_removal": "PASS 391 -> 391, 1564 -> 1564",
+  "verified_coverage": "PASS 391/391 listed, 8 by page, 383 row only",
+  "digits945": "PASS",
+  "scan_quality": "PASS"
+ },
+ "summary": {
+  "scanned": 391,
+  "page_confirmed": 8,
+  "rule_confirmed": 0,
+  "explanations_rebuilt": 136,
+  "removed": 0
+ },
+ "word_floor": {
+  "en_min": 43,
+  "as_min": 35,
+  "en_median": 71,
+  "as_median": 53,
+  "rows_below_35_before": 240,
+  "rows_below_35_after": 0
+ },
+ "verified": {
+  "rows": 391,
+  "page_confirmed": 24,
+  "row_only": 367
+ }
+}

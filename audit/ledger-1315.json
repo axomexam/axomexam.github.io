@@ -1,0 +1,53 @@
+{
+ "batch": 1315,
+ "file": "data/exams/dhs-dme-technical/general-knowledge/geography/assam-geography/question-001.json",
+ "date": "2026-12-29",
+ "questions": 304,
+ "explanation_rewrites": 115,
+ "subject": "DHS/DME technical geography, Assam geography: 304 questions.",
+ "key_check": "Every stem was read against its own option set, and a second scripted pass on 2026-12-29 re-checked 24 numeric and named claims against the raw Wikipedia text. 23 rows now carry an exact quote: 35 districts, 78,438 sq km, literacy 72.19 per cent and sex ratio 958 from the 2011 census, Kaziranga from 1974, Digboi, Deepor Beel as a Ramsar site from 19 August 2002, Tocklai at Jorhat, the Guwahati refinery built with Romanian help, Raimona in Kokrajhar and the eight national parks listed in the protected areas table. No key was changed.",
+ "wrong_keys": [],
+ "unverified": 298,
+ "structural_fixes": [
+  "115 rows failed the gate or the advice pass on tautological or too short explanations; each was rebuilt from its own row in both languages, naming that row of three other choices.",
+  "Row 26 failed crosscheck A because the answer word Barak sat in the stem as the valley name; the stem was reworded to name the Surma instead and the options are untouched.",
+  "Row 5 had Assamese numerals in the stem, which fails LANG.as_non_ascii_digits; the stem now uses ASCII digits.",
+  "Owner word floor: 198 rows carried an English or Assamese explanation under 35 words while passing the 90 character gate. Each was given a second real fact in both languages, so the floor now reads 43 words English and 35 words Assamese, medians 69 and 53."
+ ],
+ "facts_needing_care": [
+  "Row 30: the protected areas page lead still says seven national parks, while its own table lists eight, the eighth being Sikna Jwhwlao in Kokrajhar and Chirang. The stored answer of eight rests on the table.",
+  "Row 114: the Pobitora sanctuary page is a stub and does not carry the highest density claim, so this row stays row only.",
+  "Row 181: the 2,800 mm average rainfall is not stated on the Assam page, so this row stays row only.",
+  "Row 196: the Hollong as state tree was not found on the Assam page, so this row stays row only."
+ ],
+ "gates": {
+  "audit_file": "PASS 304 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A77 B75 C76 D76, run 3",
+  "no_removal": "PASS 304 -> 304, 1216 -> 1216",
+  "verified_coverage": "PASS 304/304 listed, 6 by page, 298 row only",
+  "digits945": "PASS",
+  "scan_quality": "PASS"
+ },
+ "summary": {
+  "scanned": 304,
+  "page_confirmed": 6,
+  "rule_confirmed": 0,
+  "explanations_rebuilt": 115,
+  "removed": 0
+ },
+ "word_floor": {
+  "en_min": 43,
+  "as_min": 35,
+  "en_median": 69,
+  "as_median": 53,
+  "rows_below_35_before": 198,
+  "rows_below_35_after": 0
+ },
+ "verified": {
+  "rows": 304,
+  "page_confirmed": 23,
+  "row_only": 281
+ }
+}

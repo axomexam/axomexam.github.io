@@ -1,0 +1,34 @@
+{
+ "batch": 1320,
+ "date": "2026-12-29",
+ "files": [
+  "data/exams/dhs-dme-technical/general-knowledge/static-gk/miscellaneous-static-gk/question-001.json"
+ ],
+ "rows": 168,
+ "rows_below_35_before": 168,
+ "rows_below_35_after": 0,
+ "method": "Every explanation was rebuilt from the finished statement, a real second fact and a line on the wrong choices, closed by the Check sentence. Keys and options were not touched.",
+ "key_check": "Twenty four dated and named claims were re-checked against the raw Wikipedia text, including Sucheta Kripalani and Uttar Pradesh in 1963, Meira Kumar in 2009, Fathima Beevi in 1989, Bachendri Pal in 1984, Arati Saha in 1959, Reita Faria in 1966, Bhanu Athaiya for Gandhi, C.V. Raman in 1930, the first Jnanpith in 1965, Bharat Ratna in 1954, Aryabhata in 1975, Smiling Buddha in 1974, the first train of 1853, IIT Kharagpur in 1951, Anna Chandy in 1959, V.S. Ramadevi in 1990, Leila Seth in 1991, and the national symbols of river, dolphin and elephant. One premise failed: the bank row called the Bank of Hindustan the first bank of India while the page lists it as the third oldest, so the stem now names the 1770 Calcutta bank of Alexander and Company and the key stands.",
+ "verified": {
+  "rows": 168,
+  "page_confirmed": 24,
+  "row_only": 144
+ },
+ "gates": {
+  "audit_file": "PASS 168 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 168 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 52,
+  "en_median": 69,
+  "as_min": 35,
+  "as_median": 47
+ }
+}

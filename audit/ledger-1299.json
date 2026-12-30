@@ -1,0 +1,35 @@
+{
+ "batch": 1299,
+ "file": "data/exams/dhs-dme/elementary-mathematics/arithmetic/question-001.json",
+ "date": "2026-12-29",
+ "questions": 80,
+ "explanation_rewrites": 80,
+ "subject": "DHS/DME elementary mathematics, arithmetic: 80 questions.",
+ "key_check": "Each row was worked out from scratch and only then compared with the stored key: HCF and LCM products, unit digit cycles, place value, BODMAS order, interest formulas and their inverses, mixture ratios, percentage change, averages with one value removed, age equations, and profit and discount. 80 of 80 agreed.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "Four option fields held the interest formulas in English in the Assamese slot; each now carries an Assamese gloss."
+ ],
+ "facts_needing_care": [
+  "Row 8 adds the remainder after the LCM, so the answer is 60 + 5 = 65, not the LCM itself.",
+  "Row 22 is a trap: the smallest five-digit number 10000 and the largest four-digit number 9999 differ by 1.",
+  "Row 60 shows a 20% rise then a 20% fall is a 4% net fall, since 1.2 × 0.8 = 0.96."
+ ],
+ "gates": {
+  "audit_file": "PASS 80 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A20 B20 C20 D20, run 4",
+  "no_removal": "PASS 80 -> 80, 320 -> 320",
+  "verified_coverage": "PASS 80/80 by rule",
+  "digits945": "PASS",
+  "scan_quality": "PASS"
+ },
+ "summary": {
+  "scanned": 80,
+  "page_confirmed": 0,
+  "rule_confirmed": 80,
+  "explanations_rebuilt": 80,
+  "removed": 0
+ }
+}

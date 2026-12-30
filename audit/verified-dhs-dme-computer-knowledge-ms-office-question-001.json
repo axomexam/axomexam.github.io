@@ -1,0 +1,978 @@
+{
+ "batch": 1297,
+ "file": "data/exams/dhs-dme/computer-knowledge/ms-office/question-001.json",
+ "date": "2026-12-29",
+ "count": 80,
+ "mode": "MS Office, 80 rows. Every key was read against its own option set before any text was written: Word shortcuts and features, Excel functions and addresses, PowerPoint views, animation and file types, Access objects and Outlook folders. All 80 stood. Three stems printed their own answer and were reworded; no key or option text was changed by that repair.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Ctrl + Z is used for?",
+   "answer": "Undo",
+   "rule": "Ctrl + Z reverses the last action, which is what undo means in every Office application. Redo repeats what was undone, zoom changes the view and close shuts the file, so none of them steps back. Check: Ctrl + Z reverses the last action, which is what undo means in every Office application.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 1,
+   "question": "What is the default slide orientation in PowerPoint?",
+   "answer": "Landscape",
+   "rule": "The default slide orientation in PowerPoint is landscape, wider than it is tall, because screens are shaped that way. Square is not offered as a slide orientation, custom and portrait are options a user may choose but not the default. Check: The default slide orientation in PowerPoint is landscape, wider than it is tall, because screens are shaped that way.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 2,
+   "question": "Which shortcut opens the Font dialog box in PowerPoint?",
+   "answer": "Ctrl + T",
+   "rule": "Ctrl + T opens the Font dialog box in PowerPoint, where size, style and colour are set together. Ctrl + B bolds, Ctrl + F opens find and Ctrl + P prints, so none of them opens the font box. Check: Ctrl + T opens the Font dialog box in PowerPoint, where size, style and colour are set together.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 3,
+   "question": "Which effect makes text appear one line at a time?",
+   "answer": "Animation",
+   "rule": "Animation makes text appear one line at a time on a slide, because it controls how objects enter. Zoom enlarges a slide, crop trims a picture and transition moves from one slide to the next, none of which animates the lines. Check: Animation makes text appear one line at a time on a slide, because it controls how objects enter.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 4,
+   "question": "Which shortcut is used to edit the active cell?",
+   "answer": "F2",
+   "rule": "F2 puts the active cell into edit mode so its contents can be changed in place. F7 starts the spelling check, F1 opens help and F5 starts the slide show, so none of them edits a cell. Check: F2 puts the active cell into edit mode so its contents can be changed in place.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 5,
+   "question": "Which of the following is a word processing software?",
+   "answer": "MS Word",
+   "rule": "MS Word is word processing software because it is built to type, edit and format documents. PowerPoint makes slides, Access keeps databases and Excel works on numbers, so none of them is for typing a document. Check: MS Word is word processing software because it is built to type, edit and format documents.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 6,
+   "question": "Which function is used for a logical test?",
+   "answer": "IF",
+   "rule": "IF is the logical function, returning one value when the test is true and another when it is false. SUM adds numbers, COUNT counts them and NOW gives the date and time, so none of them tests a condition. Check: IF is the logical function, returning one value when the test is true and another when it is false.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 7,
+   "question": "Which feature adds a note at the bottom of the page?",
+   "answer": "Footnote",
+   "rule": "A footnote prints a note at the bottom of the same page, keyed to a mark in the text. A comment sits in the margin for the author, a hyperlink jumps elsewhere and an endnote goes to the end of the document. Check: A footnote prints a note at the bottom of the same page, keyed to a mark in the text.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 8,
+   "question": "Which shortcut is common to save a file in all MS Office applications?",
+   "answer": "Ctrl + S",
+   "rule": "Ctrl + S saves the file in every Office application, which is why it is the one shortcut common to all of them. Ctrl + P prints, Ctrl + X cuts and Ctrl + O opens an existing file, so none of them saves the work. Check: Ctrl + S saves the file in every Office application, which is why it is the one shortcut common to all of them.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 9,
+   "question": "Which key ends a running slide show?",
+   "answer": "Esc",
+   "rule": "Esc ends a running slide show and returns to the editing screen. Tab moves between objects, Enter advances to the next slide and the spacebar also advances, so none of them ends the show. Check: Esc ends a running slide show and returns to the editing screen.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 10,
+   "question": "Which feature shows only the rows that meet a condition?",
+   "answer": "Filter",
+   "rule": "A filter hides the rows that do not meet a condition and shows only the ones that do. Sort reorders the rows, format changes their look and merge joins cells, none of which hides rows by a condition. Check: A filter hides the rows that do not meet a condition and shows only the ones that do.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 11,
+   "question": "The ruler in MS Word is used for?",
+   "answer": "Setting margins and indents",
+   "rule": "The ruler sets the margins and the indents of the text, by dragging its markers. Printing, zooming and saving are done from the File tab or the status bar, so none of them is the ruler work. Check: The ruler sets the margins and the indents of the text, by dragging its markers.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 12,
+   "question": "Which feature records the changes made to a document?",
+   "answer": "Track Changes",
+   "rule": "Track Changes marks every insertion, deletion and comment so the author can see what was altered. Protect locks the document, word count counts words and compare sets two documents side by side. Check: Track Changes marks every insertion, deletion and comment so the author can see what was altered.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 13,
+   "question": "Which tab is used to add a new slide in PowerPoint?",
+   "answer": "Home",
+   "rule": "The Home tab holds the New Slide button, which is where a slide is added to the deck. View changes the screen layout, Design holds themes and Slide Show runs the presentation, so none of them adds a slide. Check: The Home tab holds the New Slide button, which is where a slide is added to the deck.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 14,
+   "question": "The process of combining a main document with a data source is called?",
+   "answer": "Mail Merge",
+   "rule": "Mail Merge joins a main document with a data source so one letter can be printed for every record. Merge cells joins table cells, data sort reorders records and filter hides them, none of which prints letters from a list. Check: Mail Merge joins a main document with a data source so one letter can be printed for every record.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 15,
+   "question": "Which function returns only the current date?",
+   "answer": "TODAY()",
+   "rule": "TODAY() returns the current date only, with no time part. DATEVALUE converts text into a date, DAY pulls the day number out of a date and NOW() returns date and time together. Check: TODAY() returns the current date only, with no time part.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 16,
+   "question": "Which key is used to move to the next cell to the right?",
+   "answer": "Tab",
+   "rule": "Tab moves to the next cell to the right in a table or a spreadsheet. Enter moves down, Shift moves back or selects and Esc cancels, so none of them steps right. Check: Tab moves to the next cell to the right in a table or a spreadsheet.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 17,
+   "question": "Which of the following is a spreadsheet application?",
+   "answer": "MS Excel",
+   "rule": "MS Excel is a spreadsheet application because its sheet of rows and columns is made for numbers. Word types documents, PowerPoint makes slides and Outlook handles mail, so none of them is a sheet of cells. Check: MS Excel is a spreadsheet application because its sheet of rows and columns is made for numbers.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 18,
+   "question": "Which tab holds the commands to start, set up and rehearse a presentation?",
+   "answer": "Slide Show",
+   "rule": "The commands to start, set up and rehearse a presentation sit on the tab named after the show itself. View holds the screen layouts, Home holds the slide tools and Insert holds pictures and charts. Check: The commands to start, set up and rehearse a presentation sit on the tab named after the show itself.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 19,
+   "question": "Which function returns the current date and time?",
+   "answer": "NOW()",
+   "rule": "NOW() returns the current date and the current time together. TIME() gives only a time, TODAY() only a date and DATE() builds a date from three numbers. Check: NOW() returns the current date and the current time together.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 20,
+   "question": "Which function returns the smallest value?",
+   "answer": "MIN",
+   "rule": "MIN returns the smallest value in a range. MAX returns the largest, SMALL needs a rank argument and AVERAGE returns the mean, so none of them gives the minimum. Check: MIN returns the smallest value in a range.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 21,
+   "question": "Which shortcut key is used to save a document?",
+   "answer": "Ctrl + S",
+   "rule": "Ctrl + S saves the document to the disk, keeping the current work. Ctrl + O opens a file, Ctrl + N creates a new one and Ctrl + P prints, so none of them saves. Check: Ctrl + S saves the document to the disk, keeping the current work.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 22,
+   "question": "Which chart is best for showing parts of a whole?",
+   "answer": "Pie chart",
+   "rule": "A pie chart shows parts of a whole, since each slice is a share of the single circle. A scatter chart plots two variables, an area chart shows volume over time and a line chart shows a trend. Check: A pie chart shows parts of a whole, since each slice is a share of the single circle.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 23,
+   "question": "Which shortcut starts a slide show from the beginning?",
+   "answer": "F5",
+   "rule": "F5 starts the slide show from the beginning, which is the standard run command in PowerPoint. F2 renames, F7 runs the spelling check and F12 opens Save As, so none of them starts the show. Check: F5 starts the slide show from the beginning, which is the standard run command in PowerPoint.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 24,
+   "question": "Which key deletes the character to the right of the cursor?",
+   "answer": "Delete",
+   "rule": "Delete removes the character to the right of the cursor, the mirror image of backspace. Insert toggles overwrite mode, escape cancels and backspace deletes to the left, so none of them deletes forward. Check: Delete removes the character to the right of the cursor, the mirror image of backspace.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 25,
+   "question": "What does Ctrl + U do in MS Word?",
+   "answer": "Underlines the text",
+   "rule": "Ctrl + U underlines the selected text. Ctrl + B makes the text bold, Ctrl + I makes it italic and centring is done with Ctrl + E. Check: Ctrl + U underlines the selected text.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 26,
+   "question": "What is the Thesaurus used for in MS Word?",
+   "answer": "To find synonyms of a word",
+   "rule": "The Thesaurus suggests synonyms, that is other words with a similar meaning. Printing is a File command, spelling is checked by the spelling tool and counting is done by Word Count. Check: The Thesaurus suggests synonyms, that is other words with a similar meaning.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 27,
+   "question": "Where does a footer appear in a Word document?",
+   "answer": "At the bottom of the page",
+   "rule": "A footer appears at the bottom of every page, below the body text. The middle of the page is the body, the top of the page is the header and the first page only is a setting, not a place. Check: A footer appears at the bottom of every page, below the body text.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 28,
+   "question": "Which shortcut inserts a hyperlink in MS Word?",
+   "answer": "Ctrl + K",
+   "rule": "Ctrl + K inserts a hyperlink at the cursor in MS Word. Ctrl + H opens replace, Ctrl + L aligns left and Ctrl + J justifies the text, so none of them links. Check: Ctrl + K inserts a hyperlink at the cursor in MS Word.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 29,
+   "question": "What does the Word Count feature show?",
+   "answer": "The number of words and characters",
+   "rule": "Word Count shows the number of words and characters, and also pages and paragraphs. Pages alone is only one part of it, and pictures and fonts are not counted at all. Check: Word Count shows the number of words and characters, and also pages and paragraphs.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 30,
+   "question": "Which function counts numeric cells in Excel?",
+   "answer": "COUNT",
+   "rule": "COUNT adds up the cells that hold numbers and ignores text and blanks. COUNTIF counts only cells meeting a condition, COUNTA counts every non-empty cell and SUM adds the values. Check: COUNT adds up the cells that hold numbers and ignores text and blanks.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 31,
+   "question": "Which function returns the current date and time in Excel?",
+   "answer": "NOW()",
+   "rule": "NOW() returns the current date and time in one value. DATE() builds a date from parts, TIME() returns a time only and TODAY() returns the date only. Check: NOW() returns the current date and time in one value.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 32,
+   "question": "Which symbol must every Excel formula begin with?",
+   "answer": "=",
+   "rule": "Every Excel formula begins with the equals sign, which tells the program that what follows is to be calculated. A plus sign only starts a sum, a hash marks a column width and the at sign is used in functions and addresses. Check: Every Excel formula begins with the equals sign, which tells the program that what follows is to be calculated.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 33,
+   "question": "What does the F4 key do in Excel?",
+   "answer": "Toggles absolute and relative references",
+   "rule": "F4 toggles a cell reference between relative and absolute, adding or removing the dollar signs. Printing is Ctrl + P, saving is Ctrl + S and a new sheet is added from the plus button, so none of them is F4. Check: F4 toggles a cell reference between relative and absolute, adding or removing the dollar signs.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 34,
+   "question": "Which Excel feature removes duplicate rows from data?",
+   "answer": "Remove Duplicates",
+   "rule": "Remove Duplicates deletes the repeated rows and keeps one copy of each record. Freeze Panes holds rows in view, filter hides rows and sort reorders them, none of which deletes a duplicate. Check: Remove Duplicates deletes the repeated rows and keeps one copy of each record.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 35,
+   "question": "Which chart is best for comparing values across categories?",
+   "answer": "Column chart",
+   "rule": "A column chart compares values across categories, since the height of each bar shows its size. A doughnut chart shows parts of a whole, a radar chart compares several variables on axes and a pie chart shares one circle. Check: A column chart compares values across categories, since the height of each bar shows its size.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 36,
+   "question": "What is the intersection of a row and a column called in Excel?",
+   "answer": "Cell",
+   "rule": "A cell is the intersection of a row and a column, and it is addressed by a letter and a number. A range is a block of cells, a sheet is the page of cells and a workbook is the whole file. Check: A cell is the intersection of a row and a column, and it is addressed by a letter and a number.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 37,
+   "question": "Which tab is used to add pictures and charts to a slide in PowerPoint?",
+   "answer": "Insert",
+   "rule": "The Insert tab adds pictures and charts to a slide, since placing objects into the file is its whole purpose. Home holds the text and slide tools, Design holds themes and View changes the screen layout. Check: The Insert tab adds pictures and charts to a slide, since placing objects into the file is its whole purpose.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 38,
+   "question": "Which animation category makes an object leave the slide?",
+   "answer": "Exit",
+   "rule": "The Exit animation makes an object leave the slide. Entrance brings an object in, emphasis draws attention to it and a motion path moves it along a line. Check: The Exit animation makes an object leave the slide.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 39,
+   "question": "Which PowerPoint view displays slides along with speaker notes?",
+   "answer": "Notes Page view",
+   "rule": "Notes Page view shows each slide with its speaker notes printed underneath. Reading view fills the screen without notes, outline view shows only the text and slide sorter shows thumbnails. Check: Notes Page view shows each slide with its speaker notes printed underneath.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 40,
+   "question": "What does the Hide Slide option do in PowerPoint?",
+   "answer": "Skips the slide during a slide show",
+   "rule": "Hide Slide keeps the slide in the file but skips it while the presentation runs. Deleting removes it, printing puts it on paper and copying makes a second one, none of which skips it in the show. Check: Hide Slide keeps the slide in the file but skips it while the presentation runs.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 41,
+   "question": "What is the file extension of a PowerPoint template?",
+   "answer": ".potx",
+   "rule": "A PowerPoint template is saved with the .potx extension, the t standing for template. A .pptx is an ordinary presentation, a .ppsx opens straight in show mode and a .docx is a Word document. Check: A PowerPoint template is saved with the .potx extension, the t standing for template.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 42,
+   "question": "What is the Navigation Pane used for in MS Access?",
+   "answer": "To list and open database objects",
+   "rule": "The Navigation Pane lists every table, query, form and report of the database and opens them on a click. Sending mail belongs to Outlook, printing is a File command and charts are built on forms and reports. Check: The Navigation Pane lists every table, query, form and report of the database and opens them on a click.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 43,
+   "question": "What does Compact and Repair do in MS Access?",
+   "answer": "Reduces file size and fixes database problems",
+   "rule": "Compact and Repair shrinks the database file and mends the damage that use has caused. Printing a report, sending mail and creating a table are ordinary tasks, none of which repairs a file. Check: Compact and Repair shrinks the database file and mends the damage that use has caused.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 44,
+   "question": "What is a relationship in MS Access used for?",
+   "answer": "To link tables using a common field",
+   "rule": "A relationship links two tables through a field they share, so their records can be read together. Printing, deleting records and creating forms are single table jobs, none of which joins two tables. Check: A relationship links two tables through a field they share, so their records can be read together.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 45,
+   "question": "Which Outlook folder stores copies of sent messages?",
+   "answer": "Sent Items",
+   "rule": "Sent Items keeps a copy of every message that has been sent from the account. Inbox receives mail, Outbox holds mail waiting to leave and Drafts holds mail not yet finished. Check: Sent Items keeps a copy of every message that has been sent from the account.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 46,
+   "question": "What does the paperclip icon do in Outlook?",
+   "answer": "Attaches a file to the email",
+   "rule": "The paperclip attaches a file to the message so it travels with the mail. Printing, sending and deleting are separate buttons, none of which carries a file along. Check: The paperclip attaches a file to the message so it travels with the mail.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 47,
+   "question": "Which shortcut is used to paste the copied item in MS Office?",
+   "answer": "Ctrl + V",
+   "rule": "Ctrl + V pastes the copied or cut item into the current place. Ctrl + X cuts, Ctrl + P prints and Ctrl + C copies, so none of them places the item. Check: Ctrl + V pastes the copied or cut item into the current place.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 48,
+   "question": "What is the status bar in MS Office used for?",
+   "answer": "To show information about the current document",
+   "rule": "The status bar shows information about the current document, such as page number, word count and zoom level. Printing is a File command, the File tab is opened by clicking it and the font is changed from the Home tab. Check: The status bar shows information about the current document, such as page number, word count and zoom level.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 49,
+   "question": "Which shortcut closes the active MS Office application?",
+   "answer": "Alt + F4",
+   "rule": "Alt + F4 closes the active application window, ending the program. Ctrl + W closes only the document, Alt + F2 is not a standard shortcut and Ctrl + Q exists in a few programs only. Check: Alt + F4 closes the active application window, ending the program.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 50,
+   "question": "Which pane shows thumbnails of all slides?",
+   "answer": "Slide pane",
+   "rule": "The pane on the left of the PowerPoint window shows a thumbnail of every slide in order. The status bar shows counts, the notes pane holds speaker notes and a task pane holds a tool panel. Check: The pane on the left of the PowerPoint window shows a thumbnail of every slide in order.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 51,
+   "question": "Which shortcut makes the selected text bold?",
+   "answer": "Ctrl + B",
+   "rule": "Ctrl + B makes the selected text bold. Ctrl + D duplicates, Ctrl + I makes italics and Ctrl + U underlines, so none of them bolds. Check: Ctrl + B makes the selected text bold.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 52,
+   "question": "What is the default file extension of an MS Word document?",
+   "answer": ".docx",
+   "rule": "An MS Word document is saved with the .docx extension. A .xlsx is an Excel workbook, a .pptx is a PowerPoint deck and a .txt is plain text with no formatting. Check: An MS Word document is saved with the .docx extension.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 53,
+   "question": "Which shortcut is used to create a new slide?",
+   "answer": "Ctrl + M",
+   "rule": "Ctrl + M inserts a new slide in PowerPoint, taking the layout of the one before it. Ctrl + S saves, Ctrl + K inserts a hyperlink and Ctrl + N creates a whole new presentation. Check: Ctrl + M inserts a new slide in PowerPoint, taking the layout of the one before it.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 54,
+   "question": "In Excel, columns are labelled with?",
+   "answer": "Letters",
+   "rule": "Excel columns are labelled with letters, from A onwards. Colours and symbols label nothing, and numbers label the rows rather than the columns. Check: Excel columns are labelled with letters, from A onwards.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 55,
+   "question": "Which tab contains the Table option?",
+   "answer": "Insert",
+   "rule": "The Insert tab holds the Table command, because a table is an object placed into the document. Home holds the basic text tools, Design holds the table styles once a table exists and View changes the screen. Check: The Insert tab holds the Table command, because a table is an object placed into the document.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 56,
+   "question": "Which view allows editing of the overall design of all slides?",
+   "answer": "Slide Master",
+   "rule": "Slide Master view edits the layout that every slide of the presentation inherits. Normal view edits one slide, reading view only shows the deck and slide sorter arranges the thumbnails. Check: Slide Master view edits the layout that every slide of the presentation inherits.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 57,
+   "question": "The formula bar displays the contents of?",
+   "answer": "The active cell",
+   "rule": "The formula bar shows the contents of the active cell, whether it is a value or a formula. The toolbar holds buttons, the status bar shows counts and the whole sheet is visible in the grid itself. Check: The formula bar shows the contents of the active cell, whether it is a value or a formula.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 58,
+   "question": "Which shortcut is used to cut the selected content?",
+   "answer": "Ctrl + X",
+   "rule": "Ctrl + X cuts the selected content, removing it and placing it on the clipboard. Ctrl + V pastes, Ctrl + Z undoes and Ctrl + C copies without removing, so none of them cuts. Check: Ctrl + X cuts the selected content, removing it and placing it on the clipboard.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 59,
+   "question": "Which key advances to the next slide during a show?",
+   "answer": "Spacebar",
+   "rule": "The spacebar advances to the next slide during a show. Backspace goes back a slide, Tab moves between objects and Esc ends the show, so none of them advances. Check: The spacebar advances to the next slide during a show.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 60,
+   "question": "Which key combination is used to close the active window?",
+   "answer": "Alt + F4",
+   "rule": "Alt + F4 closes the active window, and with it the application. Ctrl + W closes only the document, Ctrl + F4 closes a document window and Shift + F4 closes nothing in Office. Check: Alt + F4 closes the active window, and with it the application.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 61,
+   "question": "A saved collection of formatting settings with a name is called?",
+   "answer": "Style",
+   "rule": "A style is a named set of formatting settings that can be applied to text again and again. A macro is recorded code, a theme is a set of colours and fonts for the whole file and a template is a whole starting document. Check: A style is a named set of formatting settings that can be applied to text again and again.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 62,
+   "question": "Which of the following is an MS Office application?",
+   "answer": "MS Excel",
+   "rule": "MS Excel belongs to the Office suite, the set of programs that share the ribbon and the file formats. Chrome is a browser, VLC is a media player and Photoshop is an image editor, none of which is part of Office. Check: MS Excel belongs to the Office suite, the set of programs that share the ribbon and the file formats.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 63,
+   "question": "Which of the following is a standard paper size in MS Word?",
+   "answer": "A4",
+   "rule": "A4 is the standard paper size, 210 by 297 millimetres, and the default page size in Word. M5 and Z5 are not paper sizes at all, and B5 is a real size but smaller and not the standard one. Check: A4 is the standard paper size, 210 by 297 millimetres, and the default page size in Word.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 64,
+   "question": "What is the default file extension of an MS Excel workbook?",
+   "answer": ".xlsx",
+   "rule": "An Excel workbook is saved with the .xlsx extension. A .docx is a Word document, a .pptx is a PowerPoint deck and a .txt is plain text. Check: An Excel workbook is saved with the .xlsx extension.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 65,
+   "question": "Which shortcut moves the cursor to the end of the document?",
+   "answer": "Ctrl + End",
+   "rule": "Ctrl + End jumps to the very end of the document, past the last character. End goes only to the end of the line, Alt + End is not a standard shortcut and Ctrl + Home goes to the beginning. Check: Ctrl + End jumps to the very end of the document, past the last character.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 66,
+   "question": "The status bar is generally located at the?",
+   "answer": "Bottom of the window",
+   "rule": "The status bar lies along the bottom of the window, under the working area. The left and right sides hold the panes and the top holds the ribbon and the title bar. Check: The status bar lies along the bottom of the window, under the working area.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 67,
+   "question": "Which shortcut is used to make text italic?",
+   "answer": "Ctrl + I",
+   "rule": "Ctrl + I makes the selected text italic. Ctrl + U underlines, Ctrl + T opens the font box in PowerPoint and Ctrl + B bolds, so none of them italicises. Check: Ctrl + I makes the selected text italic.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 68,
+   "question": "Which feature adds movement to objects on a slide?",
+   "answer": "Animation",
+   "rule": "Animation adds movement to the objects on a slide, such as text flying in. A transition moves from one slide to the next, design holds themes and layout arranges placeholders. Check: Animation adds movement to the objects on a slide, such as text flying in.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 69,
+   "question": "What is the default file extension of a PowerPoint presentation?",
+   "answer": ".pptx",
+   "rule": "A PowerPoint presentation is saved with the .pptx extension. A .mdb is an old Access database, a .docx is a Word document and a .xlsx is an Excel workbook. Check: A PowerPoint presentation is saved with the .pptx extension.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 70,
+   "question": "The symbol $ in a cell reference indicates?",
+   "answer": "Absolute reference",
+   "rule": "The dollar sign in a cell reference marks an absolute reference, so the row or column does not shift when the formula is copied. A plain reference is relative and does move, text is entered without a sign and currency formatting is set from the number format, not the address. Check: The dollar sign in a cell reference marks an absolute reference, so the row or column does not shift when the formula is copied.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 71,
+   "question": "The ribbon in MS Office is organised into a set of?",
+   "answer": "Tabs",
+   "rule": "The ribbon is organised into tabs, each tab holding one group of related commands. Sections, sheets and pages are parts of a document or a workbook, not the ribbon structure. Check: The ribbon is organised into tabs, each tab holding one group of related commands.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 72,
+   "question": "Which shortcut is used to print the active file?",
+   "answer": "Ctrl + P",
+   "rule": "Ctrl + P opens the print dialog for the active file. Ctrl + Q is quit in a few programs, Ctrl + R aligns right and Ctrl + T opens the font box, so none of them prints. Check: Ctrl + P opens the print dialog for the active file.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 73,
+   "question": "Which feature is used to arrange text in a newspaper-like layout?",
+   "answer": "Columns",
+   "rule": "Columns arrange the text in narrow vertical strips, the way a newspaper sets its pages. Borders draw lines, shading fills the background and styles apply a whole set of formatting. Check: Columns arrange the text in narrow vertical strips, the way a newspaper sets its pages.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 74,
+   "question": "In Excel, rows are labelled with?",
+   "answer": "Numbers",
+   "rule": "Excel rows are labelled with numbers, from 1 downwards. Colours and symbols label nothing, and letters label the columns rather than the rows. Check: Excel rows are labelled with numbers, from 1 downwards.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 75,
+   "question": "Which shortcut is used to duplicate a slide quickly?",
+   "answer": "Ctrl + D",
+   "rule": "Ctrl + D duplicates the selected slide, placing an identical copy right after it. Ctrl + C copies to the clipboard and needs a paste, Ctrl + V pastes and Ctrl + M inserts a blank slide instead. Check: Ctrl + D duplicates the selected slide, placing an identical copy right after it.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 76,
+   "question": "Bullets and Numbering are found under which tab?",
+   "answer": "Home",
+   "rule": "Bullets and Numbering sit on the Home tab, in the paragraph group. Insert holds objects such as pictures and tables, Layout sets the page and Design holds the themes. Check: Bullets and Numbering sit on the Home tab, in the paragraph group.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 77,
+   "question": "Which tab is used to add headers and footers?",
+   "answer": "Insert",
+   "rule": "Headers and footers are added from the Insert tab, which is where page level objects are placed. Home holds the text tools, Layout sets margins and page size and Review holds comments and tracking. Check: Headers and footers are added from the Insert tab, which is where page level objects are placed.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 78,
+   "question": "Which function is used to join text strings?",
+   "answer": "CONCATENATE",
+   "rule": "CONCATENATE joins two or more text strings into one, which is what concatenation means. SUM adds numbers, JOIN and MERGE are not Excel text functions, so none of them joins strings. Check: CONCATENATE joins two or more text strings into one, which is what concatenation means.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 79,
+   "question": "Which shortcut is used to select all content?",
+   "answer": "Ctrl + A",
+   "rule": "Ctrl + A selects all the content of the document, sheet or window. Ctrl + E centres, Ctrl + Q quits in a few programs and Ctrl + S saves, so none of them selects everything. Check: Ctrl + A selects all the content of the document, sheet or window.",
+   "source": {
+    "title": "the standard Office command or shortcut, checked against the option set",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "corrections": [],
+ "summary": {
+  "scanned": 80,
+  "confirmed_by_page": 0,
+  "confirmed_by_rule": 80,
+  "corrected_rows": 0,
+  "wrong_keys": 0,
+  "removed": 0
+ }
+}

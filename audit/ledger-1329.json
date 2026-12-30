@@ -1,0 +1,55 @@
+{
+ "batch": 1329,
+ "date": "2026-12-29",
+ "files": [
+  "data/exams/dhs-dme/general-knowledge/assam-literature/question-001.json"
+ ],
+ "rows": 80,
+ "rows_below_35_before": 80,
+ "rows_below_35_after": 0,
+ "method": "Every explanation now gives the finished statement, the year, award or title that fixes the point, and a line on the wrong choices, closed by the Check sentence.",
+ "key_check": "Authors and titles were checked against English and Assamese Wikipedia. Twenty six rows carry a page quote, forty one rest on one standard fact, and thirteen titles could not be traced to any page and are listed for the owner. One key was wrong: Bon Phul (1952), which won the Sahitya Akademi award in 1955, is by Jatindra Nath Duwara, not Raghunath Choudhary.",
+ "fixes": {
+  "keys": 1,
+  "stems": 2,
+  "detail": "Row 52 was moved to the correct writer. Row 15 asked for the father of modern Assamese prose, a claim no page supports, so it now asks the Bhaxar Oja title the page does give. Row 66 asked who wrote Katha Guru Charit while its key described the work, so the stem now asks for the description."
+ },
+ "verified": {
+  "rows": 80,
+  "page_confirmed": 26,
+  "row_only": 41,
+  "unverified_owner": 13,
+  "unverified_rows": [
+   25,
+   28,
+   31,
+   32,
+   34,
+   35,
+   38,
+   44,
+   45,
+   46,
+   60,
+   74,
+   79
+  ]
+ },
+ "gates": {
+  "audit_file": "PASS 80 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 80 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 53,
+  "en_median": 69,
+  "as_min": 39,
+  "as_median": 52
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "batch": 1311,
+ "file": "data/exams/dhs-dme-technical/general-knowledge/assam-history/assam-history-modern/question-001.json",
+ "date": "2026-12-29",
+ "questions": 257,
+ "explanation_rewrites": 50,
+ "subject": "DHS/DME technical Assam history, modern period: 257 questions.",
+ "key_check": "All 257 keys were read before any text was written. The annexation and treaty rows were checked against the dates (Cachar 1832, Upper Assam restored to Purandar Singha in 1833 and annexed in 1838, Yandabo 1826, Sylhet referendum 1947), the colonial rows against the sequence of the language question (Bengali in 1836, Assamese restored in 1873, the Official Language Act of 1960 and the Barak valley deaths of 1961), the tea and oil rows against the record (Assam Company 1839, Chabua as the first garden, Robert Bruce and the wild plant, Maniram Dewan as the first Assamese planter, Digboi), and the post independence rows against the state formation dates (Nagaland 1963, Meghalaya 1972, Mizoram and Arunachal 1987, Dispur 1973, Gauhati High Court and University 1948). No key was wrong, so no key changed.",
+ "wrong_keys": [],
+ "structural_fixes": [
+  "34 rows failed the gate (26 Assamese tautologies, 16 English tautologies, 16 English and 12 Assamese too short, one year conflict) and 16 more carried advice codes; 50 rows in all were rewritten and the other 207 keep their text.",
+  "Row 37 carried an Assamese year conflict because the year was written joined to the next Assamese word, so the checker read only the second year; the phrase was spaced and the row now passes."
+ ],
+ "facts_needing_care": [
+  "Row 164 answers the Assam Accord question with the Autonomous State Demand Committee framework; the ASDC was a Karbi body formed in 1986, so the link to the Accord is loose, but it is the only plausible option offered.",
+  "Row 245 names Dainik Batori as the first Assamese daily of the colonial period; the daily press began only in the 1930s, so the row is about the first daily rather than the first newspaper.",
+  "Row 150 and row 151 both name Gopinath Bordoloi, once for the 1930s ministry and once for the first Chief Minister after independence, which is consistent with the record."
+ ],
+ "gates": {
+  "audit_file": "PASS 257 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A67 B65 C61 D64, run 4",
+  "no_removal": "PASS 257 -> 257, 1028 -> 1028",
+  "verified_coverage": "PASS 257/257 by rule",
+  "digits945": "PASS",
+  "scan_quality": "PASS"
+ },
+ "summary": {
+  "scanned": 257,
+  "page_confirmed": 0,
+  "rule_confirmed": 257,
+  "explanations_rebuilt": 50,
+  "removed": 0
+ }
+}
