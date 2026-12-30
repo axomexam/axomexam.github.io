@@ -317,7 +317,8 @@ def render(h, rows, lang, path):
     elif old_count != len(rows) and 'exam-wise-mock-test/' not in path:
         raise ValueError('Question count heading not recognized')
     # Some Assamese editions use local option letters and show the English stem.
-    local_labels = lang == 'as' and bool(re.search(r'<div\b[^>]*>\s*\(ক\)\s', h[start:end]))
+    # Diagram keys occupy a separate div, so their closing tag follows the letter.
+    local_labels = lang == 'as' and bool(re.search(r'<div\b[^>]*>\s*\(ক\)(?=\s|</div>)', h[start:end]))
     body = ''.join(card(row, lang, i, local_labels) for i, row in enumerate(rows, 1))
     seen = 0
 

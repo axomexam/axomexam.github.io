@@ -57,6 +57,18 @@ class SyncTests(unittest.TestCase):
         self.put(f, {'questions': [dict(ROW, correct=1), dict(ROW, correct=0)]})
         self.assertTrue(all('B) ' in h and '<span>C) ' not in h for h in sync.plan(tasks).values()))
 
+    def test_assamese_figure_keys_survive_a_second_sync(self):
+        row = dict(ROW, options=[
+            {'en': str(i), 'as': str(i), 'fig': f'<svg><circle cx="8" cy="8" r="{i}"/></svg>'}
+            for i in range(1, 5)])
+        self.put('set.json', [row])
+        rows = sync.questions(['set.json'])
+        page = HTML.replace('old answer', '(ক) old answer')
+        new = sync.render(page, rows, 'as', 'as/exams/demo/index.html')
+        self.assertIn('class="nv-fig-key">(ক)</div>', new)
+        self.assertIn('গ) 3</span>', new)
+        self.assertEqual(new, sync.render(new, rows, 'as', 'as/exams/demo/index.html'))
+
     def test_nested_mapping_and_split_bank(self):
         self.put('data/categories.json', {'categories': [{'id': 'gk', 'contentLayout': 'flat',
             'subcategories': [{'id': 'history', 'sections': [{'id': 'era', 'topics': [{'id': 'king'}]}]}]}]})
