@@ -1,0 +1,43 @@
+{
+ "batch": 1338,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/rrb-ntpc/reasoning/analytical-logical-reasoning/decision-making-data-sufficiency/question-001.json"
+ ],
+ "rows": 80,
+ "rows_below_35_before": 80,
+ "rows_below_35_after": 0,
+ "method": "Each data-sufficiency row was solved from I alone, from II alone and from both, and the explanation gives the figure that settles it. Each situation row is explained by the duty of the office: stop the harm, verify before acting, inform the higher authority, keep the record.",
+ "key_check": "Every row was worked again: the pipes, the percentages, the perimeters, the ages and the digit puzzles from their own numbers, and the eighteen situation rows against the duty of the office. Five keys were wrong and are repaired below, and one row had a statement that decided nothing but was keyed as if the pair did.",
+ "fixes": {
+  "stems": 6,
+  "keys": 5,
+  "option_order": 0,
+  "option_text": 0,
+  "detail": "Row 27 said the year is 1900, which answers the question by itself; row 28 gave the circumference, which gives the radius; row 41 gave the volume, which gives the edge; row 59 said the opposite angles are equal, which also proves a parallelogram; in all four II alone was sufficient, so II was replaced with data that leaves the answer open. Row 38 put 3 o'clock in the stem, so both statements were redundant and the time was moved into I. Row 62 gave a digit sum of 9 and a difference of 3, which fits both 63 and 36, and now says the number is a multiple of 13, which fixes 26. Option orders were rebalanced to a run of one."
+ },
+ "verified": {
+  "rows": 80,
+  "page_confirmed": 0,
+  "row_only": 80,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 80 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A20 B20 C20 D20, longest run 1",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 80 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 138,
+  "en_median": 171,
+  "as_min": 106,
+  "as_median": 134
+ }
+}
