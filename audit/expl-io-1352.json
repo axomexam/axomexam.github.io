@@ -1,0 +1,506 @@
+{
+"0": [
+"Step 2 has put 12 23 in the first 2 places and leaves the rest as they were, so step 2 reads 12 23 67 45 89.",
+"For the input 45 12 67 23 89 at step 2, 12 23 45 67 89 has 45 at place 3, where 67 belongs; 12 45 67 23 89 has 45 at place 2, where 23 belongs; 45 12 67 23 89 has 45 at place 1, where 12 belongs.",
+"2 নম্বৰ ধাপত 12 23 প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ 12 23 67 45 89।",
+"ইনপুট 45 12 67 23 89 ৰ 2 নম্বৰ ধাপ ৰ বাবে, 12 23 45 67 89 ত 3 নম্বৰ স্থানত 45 আছে, যত 67 থকা উচিত, 12 45 67 23 89 ত 2 নম্বৰ স্থানত 45 আছে, যত 23 থকা উচিত, 45 12 67 23 89 ত 1 নম্বৰ স্থানত 45 আছে, যত 12 থকা উচিত।"
+],
+"1": [
+"Step 3 has put 12 23 45 in the first 3 places and leaves the rest as they were, so step 3 reads 12 23 45 67 89.",
+"For the input 45 12 67 23 89 at step 3, 12 23 67 45 89 has 67 at place 3, where 45 belongs; 45 12 67 23 89 has 45 at place 1, where 12 belongs; 89 67 45 23 12 has 89 at place 1, where 12 belongs.",
+"3 নম্বৰ ধাপত 12 23 45 প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ 12 23 45 67 89।",
+"ইনপুট 45 12 67 23 89 ৰ 3 নম্বৰ ধাপ ৰ বাবে, 12 23 67 45 89 ত 3 নম্বৰ স্থানত 67 আছে, যত 45 থকা উচিত, 45 12 67 23 89 ত 1 নম্বৰ স্থানত 45 আছে, যত 12 থকা উচিত, 89 67 45 23 12 ত 1 নম্বৰ স্থানত 89 আছে, যত 12 থকা উচিত।"
+],
+"2": [
+"Step 2 has put 12 34 in the first 2 places and leaves the rest as they were, so step 2 reads 12 34 78 56 90.",
+"For the input 34 78 12 56 90 at step 2, 12 34 56 78 90 has 56 at place 3, where 78 belongs; 12 78 34 56 90 has 78 at place 2, where 34 belongs; 34 78 12 56 90 has 34 at place 1, where 12 belongs.",
+"2 নম্বৰ ধাপত 12 34 প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ 12 34 78 56 90।",
+"ইনপুট 34 78 12 56 90 ৰ 2 নম্বৰ ধাপ ৰ বাবে, 12 34 56 78 90 ত 3 নম্বৰ স্থানত 56 আছে, যত 78 থকা উচিত, 12 78 34 56 90 ত 2 নম্বৰ স্থানত 78 আছে, যত 34 থকা উচিত, 34 78 12 56 90 ত 1 নম্বৰ স্থানত 34 আছে, যত 12 থকা উচিত।"
+],
+"3": [
+"Step 3 has put 12 34 56 in the first 3 places and leaves the rest as they were, so step 3 reads 12 34 56 78 90.",
+"For the input 34 78 12 56 90 at step 3, 12 34 78 56 90 has 78 at place 3, where 56 belongs; 34 78 12 56 90 has 34 at place 1, where 12 belongs; 90 78 56 34 12 has 90 at place 1, where 12 belongs.",
+"3 নম্বৰ ধাপত 12 34 56 প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ 12 34 56 78 90।",
+"ইনপুট 34 78 12 56 90 ৰ 3 নম্বৰ ধাপ ৰ বাবে, 12 34 78 56 90 ত 3 নম্বৰ স্থানত 78 আছে, যত 56 থকা উচিত, 34 78 12 56 90 ত 1 নম্বৰ স্থানত 34 আছে, যত 12 থকা উচিত, 90 78 56 34 12 ত 1 নম্বৰ স্থানত 90 আছে, যত 12 থকা উচিত।"
+],
+"4": [
+"Step 2 has put 18 25 in the first 2 places and leaves the rest as they were, so step 2 reads 18 25 63 47 82.",
+"For the input 25 63 18 47 82 at step 2, 18 25 47 63 82 has 47 at place 3, where 63 belongs; 18 63 25 47 82 has 63 at place 2, where 25 belongs; 25 63 18 47 82 has 25 at place 1, where 18 belongs.",
+"2 নম্বৰ ধাপত 18 25 প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ 18 25 63 47 82।",
+"ইনপুট 25 63 18 47 82 ৰ 2 নম্বৰ ধাপ ৰ বাবে, 18 25 47 63 82 ত 3 নম্বৰ স্থানত 47 আছে, যত 63 থকা উচিত, 18 63 25 47 82 ত 2 নম্বৰ স্থানত 63 আছে, যত 25 থকা উচিত, 25 63 18 47 82 ত 1 নম্বৰ স্থানত 25 আছে, যত 18 থকা উচিত।"
+],
+"5": [
+"Step 3 has put 18 25 47 in the first 3 places and leaves the rest as they were, so step 3 reads 18 25 47 63 82.",
+"For the input 25 63 18 47 82 at step 3, 18 25 63 47 82 has 63 at place 3, where 47 belongs; 25 63 18 47 82 has 25 at place 1, where 18 belongs; 82 63 47 25 18 has 82 at place 1, where 18 belongs.",
+"3 নম্বৰ ধাপত 18 25 47 প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ 18 25 47 63 82।",
+"ইনপুট 25 63 18 47 82 ৰ 3 নম্বৰ ধাপ ৰ বাবে, 18 25 63 47 82 ত 3 নম্বৰ স্থানত 63 আছে, যত 47 থকা উচিত, 25 63 18 47 82 ত 1 নম্বৰ স্থানত 25 আছে, যত 18 থকা উচিত, 82 63 47 25 18 ত 1 নম্বৰ স্থানত 82 আছে, যত 18 থকা উচিত।"
+],
+"6": [
+"Step 2 has put 16 29 in the first 2 places and leaves the rest as they were, so step 2 reads 16 29 74 51 38.",
+"For the input 51 29 74 16 38 at step 2, 16 29 38 51 74 has 38 at place 3, where 74 belongs; 51 29 74 16 38 has 51 at place 1, where 16 belongs; 74 51 38 29 16 has 74 at place 1, where 16 belongs.",
+"2 নম্বৰ ধাপত 16 29 প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ 16 29 74 51 38।",
+"ইনপুট 51 29 74 16 38 ৰ 2 নম্বৰ ধাপ ৰ বাবে, 16 29 38 51 74 ত 3 নম্বৰ স্থানত 38 আছে, যত 74 থকা উচিত, 51 29 74 16 38 ত 1 নম্বৰ স্থানত 51 আছে, যত 16 থকা উচিত, 74 51 38 29 16 ত 1 নম্বৰ স্থানত 74 আছে, যত 16 থকা উচিত।"
+],
+"7": [
+"Step 3 has put 16 29 38 in the first 3 places and leaves the rest as they were, so step 3 reads 16 29 38 51 74.",
+"For the input 51 29 74 16 38 at step 3, 16 29 74 51 38 has 74 at place 3, where 38 belongs; 51 29 74 16 38 has 51 at place 1, where 16 belongs; 74 51 38 29 16 has 74 at place 1, where 16 belongs.",
+"3 নম্বৰ ধাপত 16 29 38 প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ 16 29 38 51 74।",
+"ইনপুট 51 29 74 16 38 ৰ 3 নম্বৰ ধাপ ৰ বাবে, 16 29 74 51 38 ত 3 নম্বৰ স্থানত 74 আছে, যত 38 থকা উচিত, 51 29 74 16 38 ত 1 নম্বৰ স্থানত 51 আছে, যত 16 থকা উচিত, 74 51 38 29 16 ত 1 নম্বৰ স্থানত 74 আছে, যত 16 থকা উচিত।"
+],
+"8": [
+"Step 2 has put 11 24 in the first 2 places and leaves the rest as they were, so step 2 reads 11 24 55 68 93.",
+"For the input 68 24 55 11 93 at step 2, 68 24 55 11 93 has 68 at place 1, where 11 belongs; 93 68 55 24 11 has 93 at place 1, where 11 belongs; 24 11 55 68 93 has 24 at place 1, where 11 belongs.",
+"2 নম্বৰ ধাপত 11 24 প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ 11 24 55 68 93।",
+"ইনপুট 68 24 55 11 93 ৰ 2 নম্বৰ ধাপ ৰ বাবে, 68 24 55 11 93 ত 1 নম্বৰ স্থানত 68 আছে, যত 11 থকা উচিত, 93 68 55 24 11 ত 1 নম্বৰ স্থানত 93 আছে, যত 11 থকা উচিত, 24 11 55 68 93 ত 1 নম্বৰ স্থানত 24 আছে, যত 11 থকা উচিত।"
+],
+"9": [
+"Step 3 has put 11 24 55 in the first 3 places and leaves the rest as they were, so step 3 reads 11 24 55 68 93.",
+"For the input 68 24 55 11 93 at step 3, 68 24 55 11 93 has 68 at place 1, where 11 belongs; 93 68 55 24 11 has 93 at place 1, where 11 belongs; 24 11 55 68 93 has 24 at place 1, where 11 belongs.",
+"3 নম্বৰ ধাপত 11 24 55 প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ 11 24 55 68 93।",
+"ইনপুট 68 24 55 11 93 ৰ 3 নম্বৰ ধাপ ৰ বাবে, 68 24 55 11 93 ত 1 নম্বৰ স্থানত 68 আছে, যত 11 থকা উচিত, 93 68 55 24 11 ত 1 নম্বৰ স্থানত 93 আছে, যত 11 থকা উচিত, 24 11 55 68 93 ত 1 নম্বৰ স্থানত 24 আছে, যত 11 থকা উচিত।"
+],
+"10": [
+"Step 2 has put 17 31 in the first 2 places and leaves the rest as they were, so step 2 reads 17 31 40 62 85.",
+"For the input 40 85 17 62 31 at step 2, 17 85 40 62 31 has 85 at place 2, where 31 belongs; 40 85 17 62 31 has 40 at place 1, where 17 belongs; 85 62 40 31 17 has 85 at place 1, where 17 belongs.",
+"2 নম্বৰ ধাপত 17 31 প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ 17 31 40 62 85।",
+"ইনপুট 40 85 17 62 31 ৰ 2 নম্বৰ ধাপ ৰ বাবে, 17 85 40 62 31 ত 2 নম্বৰ স্থানত 85 আছে, যত 31 থকা উচিত, 40 85 17 62 31 ত 1 নম্বৰ স্থানত 40 আছে, যত 17 থকা উচিত, 85 62 40 31 17 ত 1 নম্বৰ স্থানত 85 আছে, যত 17 থকা উচিত।"
+],
+"11": [
+"Step 3 has put 17 31 40 in the first 3 places and leaves the rest as they were, so step 3 reads 17 31 40 62 85.",
+"For the input 40 85 17 62 31 at step 3, 40 85 17 62 31 has 40 at place 1, where 17 belongs; 85 62 40 31 17 has 85 at place 1, where 17 belongs; 31 17 40 62 85 has 31 at place 1, where 17 belongs.",
+"3 নম্বৰ ধাপত 17 31 40 প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ 17 31 40 62 85।",
+"ইনপুট 40 85 17 62 31 ৰ 3 নম্বৰ ধাপ ৰ বাবে, 40 85 17 62 31 ত 1 নম্বৰ স্থানত 40 আছে, যত 17 থকা উচিত, 85 62 40 31 17 ত 1 নম্বৰ স্থানত 85 আছে, যত 17 থকা উচিত, 31 17 40 62 85 ত 1 নম্বৰ স্থানত 31 আছে, যত 17 থকা উচিত।"
+],
+"12": [
+"Step 2 has put 19 27 in the first 2 places and leaves the rest as they were, so step 2 reads 19 27 46 88 72.",
+"For the input 19 72 46 88 27 at step 2, 19 72 46 88 27 has 72 at place 2, where 27 belongs; 19 27 46 72 88 has 72 at place 4, where 88 belongs; 88 72 46 27 19 has 88 at place 1, where 19 belongs.",
+"2 নম্বৰ ধাপত 19 27 প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ 19 27 46 88 72।",
+"ইনপুট 19 72 46 88 27 ৰ 2 নম্বৰ ধাপ ৰ বাবে, 19 72 46 88 27 ত 2 নম্বৰ স্থানত 72 আছে, যত 27 থকা উচিত, 19 27 46 72 88 ত 4 নম্বৰ স্থানত 72 আছে, যত 88 থকা উচিত, 88 72 46 27 19 ত 1 নম্বৰ স্থানত 88 আছে, যত 19 থকা উচিত।"
+],
+"13": [
+"Step 3 has put 19 27 46 in the first 3 places and leaves the rest as they were, so step 3 reads 19 27 46 88 72.",
+"For the input 19 72 46 88 27 at step 3, 19 27 46 72 88 has 72 at place 4, where 88 belongs; 19 72 46 88 27 has 72 at place 2, where 27 belongs; 88 72 46 27 19 has 88 at place 1, where 19 belongs.",
+"3 নম্বৰ ধাপত 19 27 46 প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ 19 27 46 88 72।",
+"ইনপুট 19 72 46 88 27 ৰ 3 নম্বৰ ধাপ ৰ বাবে, 19 27 46 72 88 ত 4 নম্বৰ স্থানত 72 আছে, যত 88 থকা উচিত, 19 72 46 88 27 ত 2 নম্বৰ স্থানত 72 আছে, যত 27 থকা উচিত, 88 72 46 27 19 ত 1 নম্বৰ স্থানত 88 আছে, যত 19 থকা উচিত।"
+],
+"14": [
+"Step 2 has put 14 33 in the first 2 places and leaves the rest as they were, so step 2 reads 14 33 91 57 65.",
+"For the input 57 33 91 14 65 at step 2, 14 33 57 91 65 has 57 at place 3, where 91 belongs; 14 33 57 65 91 has 57 at place 3, where 91 belongs; 57 33 91 14 65 has 57 at place 1, where 14 belongs.",
+"2 নম্বৰ ধাপত 14 33 প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ 14 33 91 57 65।",
+"ইনপুট 57 33 91 14 65 ৰ 2 নম্বৰ ধাপ ৰ বাবে, 14 33 57 91 65 ত 3 নম্বৰ স্থানত 57 আছে, যত 91 থকা উচিত, 14 33 57 65 91 ত 3 নম্বৰ স্থানত 57 আছে, যত 91 থকা উচিত, 57 33 91 14 65 ত 1 নম্বৰ স্থানত 57 আছে, যত 14 থকা উচিত।"
+],
+"15": [
+"Step 3 has put 14 33 57 in the first 3 places and leaves the rest as they were, so step 3 reads 14 33 57 91 65.",
+"For the input 57 33 91 14 65 at step 3, 14 33 57 65 91 has 65 at place 4, where 91 belongs; 14 33 91 57 65 has 91 at place 3, where 57 belongs; 57 33 91 14 65 has 57 at place 1, where 14 belongs.",
+"3 নম্বৰ ধাপত 14 33 57 প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ 14 33 57 91 65।",
+"ইনপুট 57 33 91 14 65 ৰ 3 নম্বৰ ধাপ ৰ বাবে, 14 33 57 65 91 ত 4 নম্বৰ স্থানত 65 আছে, যত 91 থকা উচিত, 14 33 91 57 65 ত 3 নম্বৰ স্থানত 91 আছে, যত 57 থকা উচিত, 57 33 91 14 65 ত 1 নম্বৰ স্থানত 57 আছে, যত 14 থকা উচিত।"
+],
+"16": [
+"Step 2 has put 89 67 in the first 2 places and leaves the rest as they were, so step 2 reads 89 67 12 23 45.",
+"For the input 45 12 67 23 89 at step 2, 89 12 67 23 45 has 12 at place 2, where 67 belongs; 89 67 45 23 12 has 45 at place 3, where 12 belongs; 45 12 67 23 89 has 45 at place 1, where 89 belongs.",
+"2 নম্বৰ ধাপত 89 67 প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ 89 67 12 23 45।",
+"ইনপুট 45 12 67 23 89 ৰ 2 নম্বৰ ধাপ ৰ বাবে, 89 12 67 23 45 ত 2 নম্বৰ স্থানত 12 আছে, যত 67 থকা উচিত, 89 67 45 23 12 ত 3 নম্বৰ স্থানত 45 আছে, যত 12 থকা উচিত, 45 12 67 23 89 ত 1 নম্বৰ স্থানত 45 আছে, যত 89 থকা উচিত।"
+],
+"17": [
+"Step 2 has put 90 78 in the first 2 places and leaves the rest as they were, so step 2 reads 90 78 12 56 34.",
+"For the input 34 78 12 56 90 at step 2, 90 78 56 12 34 has 56 at place 3, where 12 belongs; 90 78 56 34 12 has 56 at place 3, where 12 belongs; 34 78 12 56 90 has 34 at place 1, where 90 belongs.",
+"2 নম্বৰ ধাপত 90 78 প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ 90 78 12 56 34।",
+"ইনপুট 34 78 12 56 90 ৰ 2 নম্বৰ ধাপ ৰ বাবে, 90 78 56 12 34 ত 3 নম্বৰ স্থানত 56 আছে, যত 12 থকা উচিত, 90 78 56 34 12 ত 3 নম্বৰ স্থানত 56 আছে, যত 12 থকা উচিত, 34 78 12 56 90 ত 1 নম্বৰ স্থানত 34 আছে, যত 90 থকা উচিত।"
+],
+"18": [
+"Step 2 has put 82 63 in the first 2 places and leaves the rest as they were, so step 2 reads 82 63 18 47 25.",
+"For the input 25 63 18 47 82 at step 2, 82 63 47 18 25 has 47 at place 3, where 18 belongs; 82 63 47 25 18 has 47 at place 3, where 18 belongs; 25 63 18 47 82 has 25 at place 1, where 82 belongs.",
+"2 নম্বৰ ধাপত 82 63 প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ 82 63 18 47 25।",
+"ইনপুট 25 63 18 47 82 ৰ 2 নম্বৰ ধাপ ৰ বাবে, 82 63 47 18 25 ত 3 নম্বৰ স্থানত 47 আছে, যত 18 থকা উচিত, 82 63 47 25 18 ত 3 নম্বৰ স্থানত 47 আছে, যত 18 থকা উচিত, 25 63 18 47 82 ত 1 নম্বৰ স্থানত 25 আছে, যত 82 থকা উচিত।"
+],
+"19": [
+"Step 2 has put 74 51 in the first 2 places and leaves the rest as they were, so step 2 reads 74 51 29 16 38.",
+"For the input 51 29 74 16 38 at step 2, 74 29 51 16 38 has 29 at place 2, where 51 belongs; 74 51 38 16 29 has 38 at place 3, where 29 belongs; 74 51 38 29 16 has 38 at place 3, where 29 belongs.",
+"2 নম্বৰ ধাপত 74 51 প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ 74 51 29 16 38।",
+"ইনপুট 51 29 74 16 38 ৰ 2 নম্বৰ ধাপ ৰ বাবে, 74 29 51 16 38 ত 2 নম্বৰ স্থানত 29 আছে, যত 51 থকা উচিত, 74 51 38 16 29 ত 3 নম্বৰ স্থানত 38 আছে, যত 29 থকা উচিত, 74 51 38 29 16 ত 3 নম্বৰ স্থানত 38 আছে, যত 29 থকা উচিত।"
+],
+"20": [
+"Step 2 has put 93 68 in the first 2 places and leaves the rest as they were, so step 2 reads 93 68 55 11 24.",
+"For the input 68 24 55 11 93 at step 2, 93 24 55 11 68 has 24 at place 2, where 68 belongs; 93 68 55 24 11 has 24 at place 4, where 11 belongs; 68 24 55 11 93 has 68 at place 1, where 93 belongs.",
+"2 নম্বৰ ধাপত 93 68 প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ 93 68 55 11 24।",
+"ইনপুট 68 24 55 11 93 ৰ 2 নম্বৰ ধাপ ৰ বাবে, 93 24 55 11 68 ত 2 নম্বৰ স্থানত 24 আছে, যত 68 থকা উচিত, 93 68 55 24 11 ত 4 নম্বৰ স্থানত 24 আছে, যত 11 থকা উচিত, 68 24 55 11 93 ত 1 নম্বৰ স্থানত 68 আছে, যত 93 থকা উচিত।"
+],
+"21": [
+"The input 45 12 67 23 89 has 5 numbers, which need 4 placements, because the last number falls into place by itself, so the arrangement is complete in 4 steps.",
+"For the input 45 12 67 23 89 at the step count, 5 counts the last number, which needs no step; 6 counts the last number, which needs no step; 3 stops before the last placement, leaving two numbers out of order.",
+"দিয়া 45 12 67 23 89 ত 5 টা সংখ্যা আছে, সজাবলৈ 4 টা স্থাপন লাগে, কাৰণ শেষটো নিজে ঠাইত পৰে, গতিকে 4 ধাপত সজা হয়।",
+"ইনপুট 45 12 67 23 89 ৰ ধাপৰ সংখ্যা ৰ বাবে, 5 এ শেষ সংখ্যাটোকো ধৰে, যাৰ বাবে ধাপ নালাগে, 6 এ শেষ সংখ্যাটোকো ধৰে, যাৰ বাবে ধাপ নালাগে, 3 এ শেষ স্থাপনৰ আগতে ৰয়, দুটা সংখ্যা অসজোৱাকৈ থাকে।"
+],
+"22": [
+"The input 34 78 12 56 90 has 5 numbers, which need 4 placements, because the last number falls into place by itself, so the arrangement is complete in 4 steps.",
+"For the input 34 78 12 56 90 at the step count, 5 counts the last number, which needs no step; 6 counts the last number, which needs no step; 3 stops before the last placement, leaving two numbers out of order.",
+"দিয়া 34 78 12 56 90 ত 5 টা সংখ্যা আছে, সজাবলৈ 4 টা স্থাপন লাগে, কাৰণ শেষটো নিজে ঠাইত পৰে, গতিকে 4 ধাপত সজা হয়।",
+"ইনপুট 34 78 12 56 90 ৰ ধাপৰ সংখ্যা ৰ বাবে, 5 এ শেষ সংখ্যাটোকো ধৰে, যাৰ বাবে ধাপ নালাগে, 6 এ শেষ সংখ্যাটোকো ধৰে, যাৰ বাবে ধাপ নালাগে, 3 এ শেষ স্থাপনৰ আগতে ৰয়, দুটা সংখ্যা অসজোৱাকৈ থাকে।"
+],
+"23": [
+"The input 25 63 18 47 82 has 5 numbers, which need 4 placements, because the last number falls into place by itself, so the arrangement is complete in 4 steps.",
+"For the input 25 63 18 47 82 at the step count, 5 counts the last number, which needs no step; 6 counts the last number, which needs no step; 3 stops before the last placement, leaving two numbers out of order.",
+"দিয়া 25 63 18 47 82 ত 5 টা সংখ্যা আছে, সজাবলৈ 4 টা স্থাপন লাগে, কাৰণ শেষটো নিজে ঠাইত পৰে, গতিকে 4 ধাপত সজা হয়।",
+"ইনপুট 25 63 18 47 82 ৰ ধাপৰ সংখ্যা ৰ বাবে, 5 এ শেষ সংখ্যাটোকো ধৰে, যাৰ বাবে ধাপ নালাগে, 6 এ শেষ সংখ্যাটোকো ধৰে, যাৰ বাবে ধাপ নালাগে, 3 এ শেষ স্থাপনৰ আগতে ৰয়, দুটা সংখ্যা অসজোৱাকৈ থাকে।"
+],
+"24": [
+"The input 51 29 74 16 38 has 5 numbers, which need 4 placements, because the last number falls into place by itself, so the arrangement is complete in 4 steps.",
+"For the input 51 29 74 16 38 at the step count, 5 counts the last number, which needs no step; 6 counts the last number, which needs no step; 3 stops before the last placement, leaving two numbers out of order.",
+"দিয়া 51 29 74 16 38 ত 5 টা সংখ্যা আছে, সজাবলৈ 4 টা স্থাপন লাগে, কাৰণ শেষটো নিজে ঠাইত পৰে, গতিকে 4 ধাপত সজা হয়।",
+"ইনপুট 51 29 74 16 38 ৰ ধাপৰ সংখ্যা ৰ বাবে, 5 এ শেষ সংখ্যাটোকো ধৰে, যাৰ বাবে ধাপ নালাগে, 6 এ শেষ সংখ্যাটোকো ধৰে, যাৰ বাবে ধাপ নালাগে, 3 এ শেষ স্থাপনৰ আগতে ৰয়, দুটা সংখ্যা অসজোৱাকৈ থাকে।"
+],
+"25": [
+"Step 2 has put apple, banana in the first 2 places and leaves the rest as they were, so step 2 reads apple, banana, mango, grape, cherry.",
+"For the input apple, mango, banana, grape, cherry at step 2, apple, banana, cherry, grape, mango has cherry at place 3, where mango belongs; apple, mango, banana, grape, cherry has mango at place 2, where banana belongs; banana, apple, mango, grape, cherry has banana at place 1, where apple belongs.",
+"2 নম্বৰ ধাপত apple, banana প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ apple, banana, mango, grape, cherry।",
+"ইনপুট apple, mango, banana, grape, cherry ৰ 2 নম্বৰ ধাপ ৰ বাবে, apple, banana, cherry, grape, mango ত 3 নম্বৰ স্থানত cherry আছে, যত mango থকা উচিত, apple, mango, banana, grape, cherry ত 2 নম্বৰ স্থানত mango আছে, যত banana থকা উচিত, banana, apple, mango, grape, cherry ত 1 নম্বৰ স্থানত banana আছে, যত apple থকা উচিত।"
+],
+"26": [
+"Step 3 has put apple, banana, cherry in the first 3 places and leaves the rest as they were, so step 3 reads apple, banana, cherry, grape, mango.",
+"For the input apple, mango, banana, grape, cherry at step 3, apple, banana, mango, grape, cherry has mango at place 3, where cherry belongs; apple, mango, banana, grape, cherry has mango at place 2, where banana belongs; banana, apple, cherry, grape, mango has banana at place 1, where apple belongs.",
+"3 নম্বৰ ধাপত apple, banana, cherry প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ apple, banana, cherry, grape, mango।",
+"ইনপুট apple, mango, banana, grape, cherry ৰ 3 নম্বৰ ধাপ ৰ বাবে, apple, banana, mango, grape, cherry ত 3 নম্বৰ স্থানত mango আছে, যত cherry থকা উচিত, apple, mango, banana, grape, cherry ত 2 নম্বৰ স্থানত mango আছে, যত banana থকা উচিত, banana, apple, cherry, grape, mango ত 1 নম্বৰ স্থানত banana আছে, যত apple থকা উচিত।"
+],
+"27": [
+"Step 2 has put daisy, lily in the first 2 places and leaves the rest as they were, so step 2 reads daisy, lily, lotus, rose, tulip.",
+"For the input rose, lily, lotus, daisy, tulip at step 2, rose, lily, lotus, daisy, tulip has rose at place 1, where daisy belongs; lily, daisy, lotus, rose, tulip has lily at place 1, where daisy belongs; daisy, lotus, lily, rose, tulip has lotus at place 2, where lily belongs.",
+"2 নম্বৰ ধাপত daisy, lily প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ daisy, lily, lotus, rose, tulip।",
+"ইনপুট rose, lily, lotus, daisy, tulip ৰ 2 নম্বৰ ধাপ ৰ বাবে, rose, lily, lotus, daisy, tulip ত 1 নম্বৰ স্থানত rose আছে, যত daisy থকা উচিত, lily, daisy, lotus, rose, tulip ত 1 নম্বৰ স্থানত lily আছে, যত daisy থকা উচিত, daisy, lotus, lily, rose, tulip ত 2 নম্বৰ স্থানত lotus আছে, যত lily থকা উচিত।"
+],
+"28": [
+"Step 3 has put daisy, lily, lotus in the first 3 places and leaves the rest as they were, so step 3 reads daisy, lily, lotus, rose, tulip.",
+"For the input rose, lily, lotus, daisy, tulip at step 3, rose, lily, lotus, daisy, tulip has rose at place 1, where daisy belongs; lily, daisy, lotus, rose, tulip has lily at place 1, where daisy belongs; daisy, lotus, lily, rose, tulip has lotus at place 2, where lily belongs.",
+"3 নম্বৰ ধাপত daisy, lily, lotus প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ daisy, lily, lotus, rose, tulip।",
+"ইনপুট rose, lily, lotus, daisy, tulip ৰ 3 নম্বৰ ধাপ ৰ বাবে, rose, lily, lotus, daisy, tulip ত 1 নম্বৰ স্থানত rose আছে, যত daisy থকা উচিত, lily, daisy, lotus, rose, tulip ত 1 নম্বৰ স্থানত lily আছে, যত daisy থকা উচিত, daisy, lotus, lily, rose, tulip ত 2 নম্বৰ স্থানত lotus আছে, যত lily থকা উচিত।"
+],
+"29": [
+"Step 2 has put bag, book in the first 2 places and leaves the rest as they were, so step 2 reads bag, book, pen, copy, scale.",
+"For the input pen, book, bag, copy, scale at step 2, bag, book, copy, pen, scale has copy at place 3, where pen belongs; pen, book, bag, copy, scale has pen at place 1, where bag belongs; book, bag, pen, copy, scale has book at place 1, where bag belongs.",
+"2 নম্বৰ ধাপত bag, book প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ bag, book, pen, copy, scale।",
+"ইনপুট pen, book, bag, copy, scale ৰ 2 নম্বৰ ধাপ ৰ বাবে, bag, book, copy, pen, scale ত 3 নম্বৰ স্থানত copy আছে, যত pen থকা উচিত, pen, book, bag, copy, scale ত 1 নম্বৰ স্থানত pen আছে, যত bag থকা উচিত, book, bag, pen, copy, scale ত 1 নম্বৰ স্থানত book আছে, যত bag থকা উচিত।"
+],
+"30": [
+"Step 3 has put bag, book, copy in the first 3 places and leaves the rest as they were, so step 3 reads bag, book, copy, pen, scale.",
+"For the input pen, book, bag, copy, scale at step 3, bag, book, pen, copy, scale has pen at place 3, where copy belongs; pen, book, bag, copy, scale has pen at place 1, where bag belongs; book, bag, copy, pen, scale has book at place 1, where bag belongs.",
+"3 নম্বৰ ধাপত bag, book, copy প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ bag, book, copy, pen, scale।",
+"ইনপুট pen, book, bag, copy, scale ৰ 3 নম্বৰ ধাপ ৰ বাবে, bag, book, pen, copy, scale ত 3 নম্বৰ স্থানত pen আছে, যত copy থকা উচিত, pen, book, bag, copy, scale ত 1 নম্বৰ স্থানত pen আছে, যত bag থকা উচিত, book, bag, copy, pen, scale ত 1 নম্বৰ স্থানত book আছে, যত bag থকা উচিত।"
+],
+"31": [
+"Step 2 has put black, blue in the first 2 places and leaves the rest as they were, so step 2 reads black, blue, green, red, white.",
+"For the input red, blue, green, black, white at step 2, red, blue, green, black, white has red at place 1, where black belongs; blue, black, green, red, white has blue at place 1, where black belongs; black, green, blue, red, white has green at place 2, where blue belongs.",
+"2 নম্বৰ ধাপত black, blue প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ black, blue, green, red, white।",
+"ইনপুট red, blue, green, black, white ৰ 2 নম্বৰ ধাপ ৰ বাবে, red, blue, green, black, white ত 1 নম্বৰ স্থানত red আছে, যত black থকা উচিত, blue, black, green, red, white ত 1 নম্বৰ স্থানত blue আছে, যত black থকা উচিত, black, green, blue, red, white ত 2 নম্বৰ স্থানত green আছে, যত blue থকা উচিত।"
+],
+"32": [
+"Step 3 has put black, blue, green in the first 3 places and leaves the rest as they were, so step 3 reads black, blue, green, red, white.",
+"For the input red, blue, green, black, white at step 3, red, blue, green, black, white has red at place 1, where black belongs; blue, black, green, red, white has blue at place 1, where black belongs; black, green, blue, red, white has green at place 2, where blue belongs.",
+"3 নম্বৰ ধাপত black, blue, green প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ black, blue, green, red, white।",
+"ইনপুট red, blue, green, black, white ৰ 3 নম্বৰ ধাপ ৰ বাবে, red, blue, green, black, white ত 1 নম্বৰ স্থানত red আছে, যত black থকা উচিত, blue, black, green, red, white ত 1 নম্বৰ স্থানত blue আছে, যত black থকা উচিত, black, green, blue, red, white ত 2 নম্বৰ স্থানত green আছে, যত blue থকা উচিত।"
+],
+"33": [
+"Step 2 has put 14 22 in the first 2 places and leaves the rest as they were, so step 2 reads 14 22 58 76 41.",
+"For the input 22 58 14 76 41 at step 2, 14 22 41 76 58 has 41 at place 3, where 58 belongs; 14 58 22 76 41 has 58 at place 2, where 22 belongs; 14 22 41 58 76 has 41 at place 3, where 58 belongs.",
+"2 নম্বৰ ধাপত 14 22 প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ 14 22 58 76 41।",
+"ইনপুট 22 58 14 76 41 ৰ 2 নম্বৰ ধাপ ৰ বাবে, 14 22 41 76 58 ত 3 নম্বৰ স্থানত 41 আছে, যত 58 থকা উচিত, 14 58 22 76 41 ত 2 নম্বৰ স্থানত 58 আছে, যত 22 থকা উচিত, 14 22 41 58 76 ত 3 নম্বৰ স্থানত 41 আছে, যত 58 থকা উচিত।"
+],
+"34": [
+"Step 3 has put 14 22 41 in the first 3 places and leaves the rest as they were, so step 3 reads 14 22 41 76 58.",
+"For the input 22 58 14 76 41 at step 3, 14 22 41 58 76 has 58 at place 4, where 76 belongs; 14 22 58 76 41 has 58 at place 3, where 41 belongs; 22 58 14 76 41 has 22 at place 1, where 14 belongs.",
+"3 নম্বৰ ধাপত 14 22 41 প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ 14 22 41 76 58।",
+"ইনপুট 22 58 14 76 41 ৰ 3 নম্বৰ ধাপ ৰ বাবে, 14 22 41 58 76 ত 4 নম্বৰ স্থানত 58 আছে, যত 76 থকা উচিত, 14 22 58 76 41 ত 3 নম্বৰ স্থানত 58 আছে, যত 41 থকা উচিত, 22 58 14 76 41 ত 1 নম্বৰ স্থানত 22 আছে, যত 14 থকা উচিত।"
+],
+"35": [
+"Step 1 has put 14 in the first 1 place and leaves the rest as they were, so step 1 reads 14 58 22 76 41.",
+"For the input 22 58 14 76 41 at step 1, 14 22 58 76 41 has 22 at place 2, where 58 belongs; 22 58 14 76 41 has 22 at place 1, where 14 belongs; 14 22 41 76 58 has 22 at place 2, where 58 belongs.",
+"1 নম্বৰ ধাপত 14 প্ৰথম 1 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 1 নম্বৰ ধাপ 14 58 22 76 41।",
+"ইনপুট 22 58 14 76 41 ৰ 1 নম্বৰ ধাপ ৰ বাবে, 14 22 58 76 41 ত 2 নম্বৰ স্থানত 22 আছে, যত 58 থকা উচিত, 22 58 14 76 41 ত 1 নম্বৰ স্থানত 22 আছে, যত 14 থকা উচিত, 14 22 41 76 58 ত 2 নম্বৰ স্থানত 22 আছে, যত 58 থকা উচিত।"
+],
+"36": [
+"The final step is the full ascending order, 14 22 41 58 76.",
+"For the input 22 58 14 76 41 at the final step, 76 58 41 22 14 has 76 at place 1, where 14 belongs; 14 58 22 76 41 has 58 at place 2, where 22 belongs; 14 22 58 76 41 has 58 at place 3, where 41 belongs.",
+"শেষ ধাপত গোটেই শাৰীটো সৰুৰ পৰা ডাঙলৈ ক্ৰমত, 14 22 41 58 76।",
+"ইনপুট 22 58 14 76 41 ৰ শেষ ধাপ ৰ বাবে, 76 58 41 22 14 ত 1 নম্বৰ স্থানত 76 আছে, যত 14 থকা উচিত, 14 58 22 76 41 ত 2 নম্বৰ স্থানত 58 আছে, যত 22 থকা উচিত, 14 22 58 76 41 ত 3 নম্বৰ স্থানত 58 আছে, যত 41 থকা উচিত।"
+],
+"37": [
+"Step 2 has put 12 27 in the first 2 places and leaves the rest as they were, so step 2 reads 12 27 85 39 63.",
+"For the input 63 27 85 39 12 at step 2, 12 27 39 85 63 has 39 at place 3, where 85 belongs; 12 27 39 63 85 has 39 at place 3, where 85 belongs; 63 27 85 39 12 has 63 at place 1, where 12 belongs.",
+"2 নম্বৰ ধাপত 12 27 প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ 12 27 85 39 63।",
+"ইনপুট 63 27 85 39 12 ৰ 2 নম্বৰ ধাপ ৰ বাবে, 12 27 39 85 63 ত 3 নম্বৰ স্থানত 39 আছে, যত 85 থকা উচিত, 12 27 39 63 85 ত 3 নম্বৰ স্থানত 39 আছে, যত 85 থকা উচিত, 63 27 85 39 12 ত 1 নম্বৰ স্থানত 63 আছে, যত 12 থকা উচিত।"
+],
+"38": [
+"Step 3 has put 12 27 39 in the first 3 places and leaves the rest as they were, so step 3 reads 12 27 39 85 63.",
+"For the input 63 27 85 39 12 at step 3, 12 27 39 63 85 has 63 at place 4, where 85 belongs; 12 27 85 39 63 has 85 at place 3, where 39 belongs; 63 27 85 39 12 has 63 at place 1, where 12 belongs.",
+"3 নম্বৰ ধাপত 12 27 39 প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ 12 27 39 85 63।",
+"ইনপুট 63 27 85 39 12 ৰ 3 নম্বৰ ধাপ ৰ বাবে, 12 27 39 63 85 ত 4 নম্বৰ স্থানত 63 আছে, যত 85 থকা উচিত, 12 27 85 39 63 ত 3 নম্বৰ স্থানত 85 আছে, যত 39 থকা উচিত, 63 27 85 39 12 ত 1 নম্বৰ স্থানত 63 আছে, যত 12 থকা উচিত।"
+],
+"39": [
+"Step 1 has put 12 in the first 1 place and leaves the rest as they were, so step 1 reads 12 27 85 39 63.",
+"For the input 63 27 85 39 12 at step 1, 63 27 85 39 12 has 63 at place 1, where 12 belongs; 12 27 39 85 63 has 39 at place 3, where 85 belongs; 85 63 39 27 12 has 85 at place 1, where 12 belongs.",
+"1 নম্বৰ ধাপত 12 প্ৰথম 1 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 1 নম্বৰ ধাপ 12 27 85 39 63।",
+"ইনপুট 63 27 85 39 12 ৰ 1 নম্বৰ ধাপ ৰ বাবে, 63 27 85 39 12 ত 1 নম্বৰ স্থানত 63 আছে, যত 12 থকা উচিত, 12 27 39 85 63 ত 3 নম্বৰ স্থানত 39 আছে, যত 85 থকা উচিত, 85 63 39 27 12 ত 1 নম্বৰ স্থানত 85 আছে, যত 12 থকা উচিত।"
+],
+"40": [
+"The final step is the full ascending order, 12 27 39 63 85.",
+"For the input 63 27 85 39 12 at the final step, 85 63 39 27 12 has 85 at place 1, where 12 belongs; 12 27 85 39 63 has 85 at place 3, where 39 belongs; 63 27 85 39 12 has 63 at place 1, where 12 belongs.",
+"শেষ ধাপত গোটেই শাৰীটো সৰুৰ পৰা ডাঙলৈ ক্ৰমত, 12 27 39 63 85।",
+"ইনপুট 63 27 85 39 12 ৰ শেষ ধাপ ৰ বাবে, 85 63 39 27 12 ত 1 নম্বৰ স্থানত 85 আছে, যত 12 থকা উচিত, 12 27 85 39 63 ত 3 নম্বৰ স্থানত 85 আছে, যত 39 থকা উচিত, 63 27 85 39 12 ত 1 নম্বৰ স্থানত 63 আছে, যত 12 থকা উচিত।"
+],
+"41": [
+"Step 2 has put 19 32 in the first 2 places and leaves the rest as they were, so step 2 reads 19 32 66 48 74.",
+"For the input 48 19 66 32 74 at step 2, 19 32 48 66 74 has 48 at place 3, where 66 belongs; 19 48 66 32 74 has 48 at place 2, where 32 belongs; 48 19 66 32 74 has 48 at place 1, where 19 belongs.",
+"2 নম্বৰ ধাপত 19 32 প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ 19 32 66 48 74।",
+"ইনপুট 48 19 66 32 74 ৰ 2 নম্বৰ ধাপ ৰ বাবে, 19 32 48 66 74 ত 3 নম্বৰ স্থানত 48 আছে, যত 66 থকা উচিত, 19 48 66 32 74 ত 2 নম্বৰ স্থানত 48 আছে, যত 32 থকা উচিত, 48 19 66 32 74 ত 1 নম্বৰ স্থানত 48 আছে, যত 19 থকা উচিত।"
+],
+"42": [
+"Step 3 has put 19 32 48 in the first 3 places and leaves the rest as they were, so step 3 reads 19 32 48 66 74.",
+"For the input 48 19 66 32 74 at step 3, 19 32 66 48 74 has 66 at place 3, where 48 belongs; 48 19 66 32 74 has 48 at place 1, where 19 belongs; 74 66 48 32 19 has 74 at place 1, where 19 belongs.",
+"3 নম্বৰ ধাপত 19 32 48 প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ 19 32 48 66 74।",
+"ইনপুট 48 19 66 32 74 ৰ 3 নম্বৰ ধাপ ৰ বাবে, 19 32 66 48 74 ত 3 নম্বৰ স্থানত 66 আছে, যত 48 থকা উচিত, 48 19 66 32 74 ত 1 নম্বৰ স্থানত 48 আছে, যত 19 থকা উচিত, 74 66 48 32 19 ত 1 নম্বৰ স্থানত 74 আছে, যত 19 থকা উচিত।"
+],
+"43": [
+"Step 1 has put 19 in the first 1 place and leaves the rest as they were, so step 1 reads 19 48 66 32 74.",
+"For the input 48 19 66 32 74 at step 1, 19 32 66 48 74 has 32 at place 2, where 48 belongs; 48 19 66 32 74 has 48 at place 1, where 19 belongs; 19 32 48 66 74 has 32 at place 2, where 48 belongs.",
+"1 নম্বৰ ধাপত 19 প্ৰথম 1 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 1 নম্বৰ ধাপ 19 48 66 32 74।",
+"ইনপুট 48 19 66 32 74 ৰ 1 নম্বৰ ধাপ ৰ বাবে, 19 32 66 48 74 ত 2 নম্বৰ স্থানত 32 আছে, যত 48 থকা উচিত, 48 19 66 32 74 ত 1 নম্বৰ স্থানত 48 আছে, যত 19 থকা উচিত, 19 32 48 66 74 ত 2 নম্বৰ স্থানত 32 আছে, যত 48 থকা উচিত।"
+],
+"44": [
+"The final step is the full ascending order, 19 32 48 66 74.",
+"For the input 48 19 66 32 74 at the final step, 74 66 48 32 19 has 74 at place 1, where 19 belongs; 19 48 66 32 74 has 48 at place 2, where 32 belongs; 19 32 66 48 74 has 66 at place 3, where 48 belongs.",
+"শেষ ধাপত গোটেই শাৰীটো সৰুৰ পৰা ডাঙলৈ ক্ৰমত, 19 32 48 66 74।",
+"ইনপুট 48 19 66 32 74 ৰ শেষ ধাপ ৰ বাবে, 74 66 48 32 19 ত 1 নম্বৰ স্থানত 74 আছে, যত 19 থকা উচিত, 19 48 66 32 74 ত 2 নম্বৰ স্থানত 48 আছে, যত 32 থকা উচিত, 19 32 66 48 74 ত 3 নম্বৰ স্থানত 66 আছে, যত 48 থকা উচিত।"
+],
+"45": [
+"Step 2 has put 15 24 in the first 2 places and leaves the rest as they were, so step 2 reads 15 24 81 59 36.",
+"For the input 36 81 24 59 15 at step 2, 15 24 36 59 81 has 36 at place 3, where 81 belongs; 15 81 24 59 36 has 81 at place 2, where 24 belongs; 36 81 24 59 15 has 36 at place 1, where 15 belongs.",
+"2 নম্বৰ ধাপত 15 24 প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ 15 24 81 59 36।",
+"ইনপুট 36 81 24 59 15 ৰ 2 নম্বৰ ধাপ ৰ বাবে, 15 24 36 59 81 ত 3 নম্বৰ স্থানত 36 আছে, যত 81 থকা উচিত, 15 81 24 59 36 ত 2 নম্বৰ স্থানত 81 আছে, যত 24 থকা উচিত, 36 81 24 59 15 ত 1 নম্বৰ স্থানত 36 আছে, যত 15 থকা উচিত।"
+],
+"46": [
+"Step 3 has put 15 24 36 in the first 3 places and leaves the rest as they were, so step 3 reads 15 24 36 59 81.",
+"For the input 36 81 24 59 15 at step 3, 15 24 81 59 36 has 81 at place 3, where 36 belongs; 36 81 24 59 15 has 36 at place 1, where 15 belongs; 81 59 36 24 15 has 81 at place 1, where 15 belongs.",
+"3 নম্বৰ ধাপত 15 24 36 প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ 15 24 36 59 81।",
+"ইনপুট 36 81 24 59 15 ৰ 3 নম্বৰ ধাপ ৰ বাবে, 15 24 81 59 36 ত 3 নম্বৰ স্থানত 81 আছে, যত 36 থকা উচিত, 36 81 24 59 15 ত 1 নম্বৰ স্থানত 36 আছে, যত 15 থকা উচিত, 81 59 36 24 15 ত 1 নম্বৰ স্থানত 81 আছে, যত 15 থকা উচিত।"
+],
+"47": [
+"Step 1 has put 15 in the first 1 place and leaves the rest as they were, so step 1 reads 15 81 24 59 36.",
+"For the input 36 81 24 59 15 at step 1, 15 24 81 59 36 has 24 at place 2, where 81 belongs; 36 81 24 59 15 has 36 at place 1, where 15 belongs; 15 24 36 59 81 has 24 at place 2, where 81 belongs.",
+"1 নম্বৰ ধাপত 15 প্ৰথম 1 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 1 নম্বৰ ধাপ 15 81 24 59 36।",
+"ইনপুট 36 81 24 59 15 ৰ 1 নম্বৰ ধাপ ৰ বাবে, 15 24 81 59 36 ত 2 নম্বৰ স্থানত 24 আছে, যত 81 থকা উচিত, 36 81 24 59 15 ত 1 নম্বৰ স্থানত 36 আছে, যত 15 থকা উচিত, 15 24 36 59 81 ত 2 নম্বৰ স্থানত 24 আছে, যত 81 থকা উচিত।"
+],
+"48": [
+"The final step is the full ascending order, 15 24 36 59 81.",
+"For the input 36 81 24 59 15 at the final step, 81 59 36 24 15 has 81 at place 1, where 15 belongs; 15 81 24 59 36 has 81 at place 2, where 24 belongs; 15 24 81 59 36 has 81 at place 3, where 36 belongs.",
+"শেষ ধাপত গোটেই শাৰীটো সৰুৰ পৰা ডাঙলৈ ক্ৰমত, 15 24 36 59 81।",
+"ইনপুট 36 81 24 59 15 ৰ শেষ ধাপ ৰ বাবে, 81 59 36 24 15 ত 1 নম্বৰ স্থানত 81 আছে, যত 15 থকা উচিত, 15 81 24 59 36 ত 2 নম্বৰ স্থানত 81 আছে, যত 24 থকা উচিত, 15 24 81 59 36 ত 3 নম্বৰ স্থানত 81 আছে, যত 36 থকা উচিত।"
+],
+"49": [
+"Step 2 has put 17 28 in the first 2 places and leaves the rest as they were, so step 2 reads 17 28 44 63 71.",
+"For the input 71 44 28 63 17 at step 2, 17 44 28 63 71 has 44 at place 2, where 28 belongs; 71 44 28 63 17 has 71 at place 1, where 17 belongs; 71 63 44 28 17 has 71 at place 1, where 17 belongs.",
+"2 নম্বৰ ধাপত 17 28 প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ 17 28 44 63 71।",
+"ইনপুট 71 44 28 63 17 ৰ 2 নম্বৰ ধাপ ৰ বাবে, 17 44 28 63 71 ত 2 নম্বৰ স্থানত 44 আছে, যত 28 থকা উচিত, 71 44 28 63 17 ত 1 নম্বৰ স্থানত 71 আছে, যত 17 থকা উচিত, 71 63 44 28 17 ত 1 নম্বৰ স্থানত 71 আছে, যত 17 থকা উচিত।"
+],
+"50": [
+"Step 3 has put 17 28 44 in the first 3 places and leaves the rest as they were, so step 3 reads 17 28 44 63 71.",
+"For the input 71 44 28 63 17 at step 3, 71 44 28 63 17 has 71 at place 1, where 17 belongs; 71 63 44 28 17 has 71 at place 1, where 17 belongs; 28 17 44 63 71 has 28 at place 1, where 17 belongs.",
+"3 নম্বৰ ধাপত 17 28 44 প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ 17 28 44 63 71।",
+"ইনপুট 71 44 28 63 17 ৰ 3 নম্বৰ ধাপ ৰ বাবে, 71 44 28 63 17 ত 1 নম্বৰ স্থানত 71 আছে, যত 17 থকা উচিত, 71 63 44 28 17 ত 1 নম্বৰ স্থানত 71 আছে, যত 17 থকা উচিত, 28 17 44 63 71 ত 1 নম্বৰ স্থানত 28 আছে, যত 17 থকা উচিত।"
+],
+"51": [
+"Step 1 has put 17 in the first 1 place and leaves the rest as they were, so step 1 reads 17 44 28 63 71.",
+"For the input 71 44 28 63 17 at step 1, 17 28 44 63 71 has 28 at place 2, where 44 belongs; 71 44 28 63 17 has 71 at place 1, where 17 belongs; 71 63 44 28 17 has 71 at place 1, where 17 belongs.",
+"1 নম্বৰ ধাপত 17 প্ৰথম 1 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 1 নম্বৰ ধাপ 17 44 28 63 71।",
+"ইনপুট 71 44 28 63 17 ৰ 1 নম্বৰ ধাপ ৰ বাবে, 17 28 44 63 71 ত 2 নম্বৰ স্থানত 28 আছে, যত 44 থকা উচিত, 71 44 28 63 17 ত 1 নম্বৰ স্থানত 71 আছে, যত 17 থকা উচিত, 71 63 44 28 17 ত 1 নম্বৰ স্থানত 71 আছে, যত 17 থকা উচিত।"
+],
+"52": [
+"The final step is the full ascending order, 17 28 44 63 71.",
+"For the input 71 44 28 63 17 at the final step, 71 63 44 28 17 has 71 at place 1, where 17 belongs; 17 44 28 63 71 has 44 at place 2, where 28 belongs; 71 44 28 63 17 has 71 at place 1, where 17 belongs.",
+"শেষ ধাপত গোটেই শাৰীটো সৰুৰ পৰা ডাঙলৈ ক্ৰমত, 17 28 44 63 71।",
+"ইনপুট 71 44 28 63 17 ৰ শেষ ধাপ ৰ বাবে, 71 63 44 28 17 ত 1 নম্বৰ স্থানত 71 আছে, যত 17 থকা উচিত, 17 44 28 63 71 ত 2 নম্বৰ স্থানত 44 আছে, যত 28 থকা উচিত, 71 44 28 63 17 ত 1 নম্বৰ স্থানত 71 আছে, যত 17 থকা উচিত।"
+],
+"53": [
+"Step 2 has put 16 42 in the first 2 places and leaves the rest as they were, so step 2 reads 16 42 87 53 69.",
+"For the input 53 16 87 42 69 at step 2, 16 42 53 87 69 has 53 at place 3, where 87 belongs; 16 53 87 42 69 has 53 at place 2, where 42 belongs; 16 42 53 69 87 has 53 at place 3, where 87 belongs.",
+"2 নম্বৰ ধাপত 16 42 প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ 16 42 87 53 69।",
+"ইনপুট 53 16 87 42 69 ৰ 2 নম্বৰ ধাপ ৰ বাবে, 16 42 53 87 69 ত 3 নম্বৰ স্থানত 53 আছে, যত 87 থকা উচিত, 16 53 87 42 69 ত 2 নম্বৰ স্থানত 53 আছে, যত 42 থকা উচিত, 16 42 53 69 87 ত 3 নম্বৰ স্থানত 53 আছে, যত 87 থকা উচিত।"
+],
+"54": [
+"Step 3 has put 16 42 53 in the first 3 places and leaves the rest as they were, so step 3 reads 16 42 53 87 69.",
+"For the input 53 16 87 42 69 at step 3, 16 42 53 69 87 has 69 at place 4, where 87 belongs; 16 42 87 53 69 has 87 at place 3, where 53 belongs; 53 16 87 42 69 has 53 at place 1, where 16 belongs.",
+"3 নম্বৰ ধাপত 16 42 53 প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ 16 42 53 87 69।",
+"ইনপুট 53 16 87 42 69 ৰ 3 নম্বৰ ধাপ ৰ বাবে, 16 42 53 69 87 ত 4 নম্বৰ স্থানত 69 আছে, যত 87 থকা উচিত, 16 42 87 53 69 ত 3 নম্বৰ স্থানত 87 আছে, যত 53 থকা উচিত, 53 16 87 42 69 ত 1 নম্বৰ স্থানত 53 আছে, যত 16 থকা উচিত।"
+],
+"55": [
+"Step 1 has put 16 in the first 1 place and leaves the rest as they were, so step 1 reads 16 53 87 42 69.",
+"For the input 53 16 87 42 69 at step 1, 16 42 87 53 69 has 42 at place 2, where 53 belongs; 53 16 87 42 69 has 53 at place 1, where 16 belongs; 16 42 53 87 69 has 42 at place 2, where 53 belongs.",
+"1 নম্বৰ ধাপত 16 প্ৰথম 1 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 1 নম্বৰ ধাপ 16 53 87 42 69।",
+"ইনপুট 53 16 87 42 69 ৰ 1 নম্বৰ ধাপ ৰ বাবে, 16 42 87 53 69 ত 2 নম্বৰ স্থানত 42 আছে, যত 53 থকা উচিত, 53 16 87 42 69 ত 1 নম্বৰ স্থানত 53 আছে, যত 16 থকা উচিত, 16 42 53 87 69 ত 2 নম্বৰ স্থানত 42 আছে, যত 53 থকা উচিত।"
+],
+"56": [
+"The final step is the full ascending order, 16 42 53 69 87.",
+"For the input 53 16 87 42 69 at the final step, 87 69 53 42 16 has 87 at place 1, where 16 belongs; 16 53 87 42 69 has 53 at place 2, where 42 belongs; 16 42 87 53 69 has 87 at place 3, where 53 belongs.",
+"শেষ ধাপত গোটেই শাৰীটো সৰুৰ পৰা ডাঙলৈ ক্ৰমত, 16 42 53 69 87।",
+"ইনপুট 53 16 87 42 69 ৰ শেষ ধাপ ৰ বাবে, 87 69 53 42 16 ত 1 নম্বৰ স্থানত 87 আছে, যত 16 থকা উচিত, 16 53 87 42 69 ত 2 নম্বৰ স্থানত 53 আছে, যত 42 থকা উচিত, 16 42 87 53 69 ত 3 নম্বৰ স্থানত 87 আছে, যত 53 থকা উচিত।"
+],
+"57": [
+"Step 2 has put 29 38 in the first 2 places and leaves the rest as they were, so step 2 reads 29 38 64 91 55.",
+"For the input 29 64 38 91 55 at step 2, 29 38 55 91 64 has 55 at place 3, where 64 belongs; 29 64 38 91 55 has 64 at place 2, where 38 belongs; 29 38 55 64 91 has 55 at place 3, where 64 belongs.",
+"2 নম্বৰ ধাপত 29 38 প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ 29 38 64 91 55।",
+"ইনপুট 29 64 38 91 55 ৰ 2 নম্বৰ ধাপ ৰ বাবে, 29 38 55 91 64 ত 3 নম্বৰ স্থানত 55 আছে, যত 64 থকা উচিত, 29 64 38 91 55 ত 2 নম্বৰ স্থানত 64 আছে, যত 38 থকা উচিত, 29 38 55 64 91 ত 3 নম্বৰ স্থানত 55 আছে, যত 64 থকা উচিত।"
+],
+"58": [
+"Step 3 has put 29 38 55 in the first 3 places and leaves the rest as they were, so step 3 reads 29 38 55 91 64.",
+"For the input 29 64 38 91 55 at step 3, 29 38 55 64 91 has 64 at place 4, where 91 belongs; 29 38 64 91 55 has 64 at place 3, where 55 belongs; 29 64 38 91 55 has 64 at place 2, where 38 belongs.",
+"3 নম্বৰ ধাপত 29 38 55 প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ 29 38 55 91 64।",
+"ইনপুট 29 64 38 91 55 ৰ 3 নম্বৰ ধাপ ৰ বাবে, 29 38 55 64 91 ত 4 নম্বৰ স্থানত 64 আছে, যত 91 থকা উচিত, 29 38 64 91 55 ত 3 নম্বৰ স্থানত 64 আছে, যত 55 থকা উচিত, 29 64 38 91 55 ত 2 নম্বৰ স্থানত 64 আছে, যত 38 থকা উচিত।"
+],
+"59": [
+"Step 1 has put 29 in the first 1 place and leaves the rest as they were, so step 1 reads 29 64 38 91 55.",
+"For the input 64 29 38 91 55 at step 1, 29 38 64 91 55 has 38 at place 2, where 64 belongs; 29 38 55 91 64 has 38 at place 2, where 64 belongs; 91 64 55 38 29 has 91 at place 1, where 29 belongs.",
+"1 নম্বৰ ধাপত 29 প্ৰথম 1 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 1 নম্বৰ ধাপ 29 64 38 91 55।",
+"ইনপুট 64 29 38 91 55 ৰ 1 নম্বৰ ধাপ ৰ বাবে, 29 38 64 91 55 ত 2 নম্বৰ স্থানত 38 আছে, যত 64 থকা উচিত, 29 38 55 91 64 ত 2 নম্বৰ স্থানত 38 আছে, যত 64 থকা উচিত, 91 64 55 38 29 ত 1 নম্বৰ স্থানত 91 আছে, যত 29 থকা উচিত।"
+],
+"60": [
+"The final step is the full ascending order, 29 38 55 64 91.",
+"For the input 29 64 38 91 55 at the final step, 91 64 55 38 29 has 91 at place 1, where 29 belongs; 29 64 38 91 55 has 64 at place 2, where 38 belongs; 29 38 64 91 55 has 64 at place 3, where 55 belongs.",
+"শেষ ধাপত গোটেই শাৰীটো সৰুৰ পৰা ডাঙলৈ ক্ৰমত, 29 38 55 64 91।",
+"ইনপুট 29 64 38 91 55 ৰ শেষ ধাপ ৰ বাবে, 91 64 55 38 29 ত 1 নম্বৰ স্থানত 91 আছে, যত 29 থকা উচিত, 29 64 38 91 55 ত 2 নম্বৰ স্থানত 64 আছে, যত 38 থকা উচিত, 29 38 64 91 55 ত 3 নম্বৰ স্থানত 64 আছে, যত 55 থকা উচিত।"
+],
+"61": [
+"Step 2 has put 13 34 in the first 2 places and leaves the rest as they were, so step 2 reads 13 34 82 68 47.",
+"For the input 82 47 13 68 34 at step 2, 13 34 47 68 82 has 47 at place 3, where 82 belongs; 13 47 82 68 34 has 47 at place 2, where 34 belongs; 82 47 13 68 34 has 82 at place 1, where 13 belongs.",
+"2 নম্বৰ ধাপত 13 34 প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ 13 34 82 68 47।",
+"ইনপুট 82 47 13 68 34 ৰ 2 নম্বৰ ধাপ ৰ বাবে, 13 34 47 68 82 ত 3 নম্বৰ স্থানত 47 আছে, যত 82 থকা উচিত, 13 47 82 68 34 ত 2 নম্বৰ স্থানত 47 আছে, যত 34 থকা উচিত, 82 47 13 68 34 ত 1 নম্বৰ স্থানত 82 আছে, যত 13 থকা উচিত।"
+],
+"62": [
+"Step 3 has put 13 34 47 in the first 3 places and leaves the rest as they were, so step 3 reads 13 34 47 68 82.",
+"For the input 82 47 13 68 34 at step 3, 13 34 82 68 47 has 82 at place 3, where 47 belongs; 82 47 13 68 34 has 82 at place 1, where 13 belongs; 82 68 47 34 13 has 82 at place 1, where 13 belongs.",
+"3 নম্বৰ ধাপত 13 34 47 প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ 13 34 47 68 82।",
+"ইনপুট 82 47 13 68 34 ৰ 3 নম্বৰ ধাপ ৰ বাবে, 13 34 82 68 47 ত 3 নম্বৰ স্থানত 82 আছে, যত 47 থকা উচিত, 82 47 13 68 34 ত 1 নম্বৰ স্থানত 82 আছে, যত 13 থকা উচিত, 82 68 47 34 13 ত 1 নম্বৰ স্থানত 82 আছে, যত 13 থকা উচিত।"
+],
+"63": [
+"Step 1 has put 13 in the first 1 place and leaves the rest as they were, so step 1 reads 13 47 82 68 34.",
+"For the input 82 47 13 68 34 at step 1, 13 34 82 68 47 has 34 at place 2, where 47 belongs; 82 47 13 68 34 has 82 at place 1, where 13 belongs; 13 34 47 68 82 has 34 at place 2, where 47 belongs.",
+"1 নম্বৰ ধাপত 13 প্ৰথম 1 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 1 নম্বৰ ধাপ 13 47 82 68 34।",
+"ইনপুট 82 47 13 68 34 ৰ 1 নম্বৰ ধাপ ৰ বাবে, 13 34 82 68 47 ত 2 নম্বৰ স্থানত 34 আছে, যত 47 থকা উচিত, 82 47 13 68 34 ত 1 নম্বৰ স্থানত 82 আছে, যত 13 থকা উচিত, 13 34 47 68 82 ত 2 নম্বৰ স্থানত 34 আছে, যত 47 থকা উচিত।"
+],
+"64": [
+"The final step is the full ascending order, 13 34 47 68 82.",
+"For the input 82 47 13 68 34 at the final step, 82 68 47 34 13 has 82 at place 1, where 13 belongs; 13 47 82 68 34 has 47 at place 2, where 34 belongs; 13 34 82 68 47 has 82 at place 3, where 47 belongs.",
+"শেষ ধাপত গোটেই শাৰীটো সৰুৰ পৰা ডাঙলৈ ক্ৰমত, 13 34 47 68 82।",
+"ইনপুট 82 47 13 68 34 ৰ শেষ ধাপ ৰ বাবে, 82 68 47 34 13 ত 1 নম্বৰ স্থানত 82 আছে, যত 13 থকা উচিত, 13 47 82 68 34 ত 2 নম্বৰ স্থানত 47 আছে, যত 34 থকা উচিত, 13 34 82 68 47 ত 3 নম্বৰ স্থানত 82 আছে, যত 47 থকা উচিত।"
+],
+"65": [
+"Step 3 has put 76 58 41 in the first 3 places and leaves the rest as they were, so step 3 reads 76 58 41 22 14.",
+"For the input 22 58 14 76 41 at step 3, 76 58 14 22 41 has 14 at place 3, where 41 belongs; 22 58 14 76 41 has 22 at place 1, where 76 belongs; 14 22 41 58 76 has 14 at place 1, where 76 belongs.",
+"3 নম্বৰ ধাপত 76 58 41 প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ 76 58 41 22 14।",
+"ইনপুট 22 58 14 76 41 ৰ 3 নম্বৰ ধাপ ৰ বাবে, 76 58 14 22 41 ত 3 নম্বৰ স্থানত 14 আছে, যত 41 থকা উচিত, 22 58 14 76 41 ত 1 নম্বৰ স্থানত 22 আছে, যত 76 থকা উচিত, 14 22 41 58 76 ত 1 নম্বৰ স্থানত 14 আছে, যত 76 থকা উচিত।"
+],
+"66": [
+"Step 3 has put 85 63 39 in the first 3 places and leaves the rest as they were, so step 3 reads 85 63 39 27 12.",
+"For the input 63 27 85 39 12 at step 3, 85 63 27 39 12 has 27 at place 3, where 39 belongs; 85 27 63 39 12 has 27 at place 2, where 63 belongs; 63 27 85 39 12 has 63 at place 1, where 85 belongs.",
+"3 নম্বৰ ধাপত 85 63 39 প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ 85 63 39 27 12।",
+"ইনপুট 63 27 85 39 12 ৰ 3 নম্বৰ ধাপ ৰ বাবে, 85 63 27 39 12 ত 3 নম্বৰ স্থানত 27 আছে, যত 39 থকা উচিত, 85 27 63 39 12 ত 2 নম্বৰ স্থানত 27 আছে, যত 63 থকা উচিত, 63 27 85 39 12 ত 1 নম্বৰ স্থানত 63 আছে, যত 85 থকা উচিত।"
+],
+"67": [
+"Step 3 has put 74 66 48 in the first 3 places and leaves the rest as they were, so step 3 reads 74 66 48 32 19.",
+"For the input 48 19 66 32 74 at step 3, 74 66 19 32 48 has 19 at place 3, where 48 belongs; 74 19 66 32 48 has 19 at place 2, where 66 belongs; 48 19 66 32 74 has 48 at place 1, where 74 belongs.",
+"3 নম্বৰ ধাপত 74 66 48 প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ 74 66 48 32 19।",
+"ইনপুট 48 19 66 32 74 ৰ 3 নম্বৰ ধাপ ৰ বাবে, 74 66 19 32 48 ত 3 নম্বৰ স্থানত 19 আছে, যত 48 থকা উচিত, 74 19 66 32 48 ত 2 নম্বৰ স্থানত 19 আছে, যত 66 থকা উচিত, 48 19 66 32 74 ত 1 নম্বৰ স্থানত 48 আছে, যত 74 থকা উচিত।"
+],
+"68": [
+"Step 3 has put 81 59 36 in the first 3 places and leaves the rest as they were, so step 3 reads 81 59 36 24 15.",
+"For the input 36 81 24 59 15 at step 3, 81 59 24 36 15 has 24 at place 3, where 36 belongs; 81 36 24 59 15 has 36 at place 2, where 59 belongs; 36 81 24 59 15 has 36 at place 1, where 81 belongs.",
+"3 নম্বৰ ধাপত 81 59 36 প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ 81 59 36 24 15।",
+"ইনপুট 36 81 24 59 15 ৰ 3 নম্বৰ ধাপ ৰ বাবে, 81 59 24 36 15 ত 3 নম্বৰ স্থানত 24 আছে, যত 36 থকা উচিত, 81 36 24 59 15 ত 2 নম্বৰ স্থানত 36 আছে, যত 59 থকা উচিত, 36 81 24 59 15 ত 1 নম্বৰ স্থানত 36 আছে, যত 81 থকা উচিত।"
+],
+"69": [
+"Step 3 has put 71 63 44 in the first 3 places and leaves the rest as they were, so step 3 reads 71 63 44 28 17.",
+"For the input 71 44 28 63 17 at step 3, 71 63 28 44 17 has 28 at place 3, where 44 belongs; 71 44 28 63 17 has 44 at place 2, where 63 belongs; 17 28 44 63 71 has 17 at place 1, where 71 belongs.",
+"3 নম্বৰ ধাপত 71 63 44 প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ 71 63 44 28 17।",
+"ইনপুট 71 44 28 63 17 ৰ 3 নম্বৰ ধাপ ৰ বাবে, 71 63 28 44 17 ত 3 নম্বৰ স্থানত 28 আছে, যত 44 থকা উচিত, 71 44 28 63 17 ত 2 নম্বৰ স্থানত 44 আছে, যত 63 থকা উচিত, 17 28 44 63 71 ত 1 নম্বৰ স্থানত 17 আছে, যত 71 থকা উচিত।"
+],
+"70": [
+"Step 2 has put ant, cat in the first 2 places and leaves the rest as they were, so step 2 reads ant, cat, dog, fox, hen.",
+"For the input cat, dog, ant, fox, hen at step 2, ant, dog, cat, fox, hen has dog at place 2, where cat belongs; cat, dog, ant, fox, hen has cat at place 1, where ant belongs; cat, ant, dog, fox, hen has cat at place 1, where ant belongs.",
+"2 নম্বৰ ধাপত ant, cat প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ ant, cat, dog, fox, hen।",
+"ইনপুট cat, dog, ant, fox, hen ৰ 2 নম্বৰ ধাপ ৰ বাবে, ant, dog, cat, fox, hen ত 2 নম্বৰ স্থানত dog আছে, যত cat থকা উচিত, cat, dog, ant, fox, hen ত 1 নম্বৰ স্থানত cat আছে, যত ant থকা উচিত, cat, ant, dog, fox, hen ত 1 নম্বৰ স্থানত cat আছে, যত ant থকা উচিত।"
+],
+"71": [
+"Step 3 has put ant, cat, dog in the first 3 places and leaves the rest as they were, so step 3 reads ant, cat, dog, fox, hen.",
+"For the input cat, dog, ant, fox, hen at step 3, cat, dog, ant, fox, hen has cat at place 1, where ant belongs; cat, ant, dog, fox, hen has cat at place 1, where ant belongs; ant, dog, cat, fox, hen has dog at place 2, where cat belongs.",
+"3 নম্বৰ ধাপত ant, cat, dog প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ ant, cat, dog, fox, hen।",
+"ইনপুট cat, dog, ant, fox, hen ৰ 3 নম্বৰ ধাপ ৰ বাবে, cat, dog, ant, fox, hen ত 1 নম্বৰ স্থানত cat আছে, যত ant থকা উচিত, cat, ant, dog, fox, hen ত 1 নম্বৰ স্থানত cat আছে, যত ant থকা উচিত, ant, dog, cat, fox, hen ত 2 নম্বৰ স্থানত dog আছে, যত cat থকা উচিত।"
+],
+"72": [
+"Step 2 has put moon, sea in the first 2 places and leaves the rest as they were, so step 2 reads moon, sea, star, sky, sun.",
+"For the input sun, moon, star, sky, sea at step 2, moon, sea, sky, star, sun has sky at place 3, where star belongs; moon, sun, star, sky, sea has sun at place 2, where sea belongs; sun, moon, star, sky, sea has sun at place 1, where moon belongs.",
+"2 নম্বৰ ধাপত moon, sea প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ moon, sea, star, sky, sun।",
+"ইনপুট sun, moon, star, sky, sea ৰ 2 নম্বৰ ধাপ ৰ বাবে, moon, sea, sky, star, sun ত 3 নম্বৰ স্থানত sky আছে, যত star থকা উচিত, moon, sun, star, sky, sea ত 2 নম্বৰ স্থানত sun আছে, যত sea থকা উচিত, sun, moon, star, sky, sea ত 1 নম্বৰ স্থানত sun আছে, যত moon থকা উচিত।"
+],
+"73": [
+"Step 3 has put moon, sea, sky in the first 3 places and leaves the rest as they were, so step 3 reads moon, sea, sky, star, sun.",
+"For the input sun, moon, star, sky, sea at step 3, moon, sea, star, sky, sun has star at place 3, where sky belongs; sun, moon, star, sky, sea has sun at place 1, where moon belongs; sea, moon, sky, star, sun has sea at place 1, where moon belongs.",
+"3 নম্বৰ ধাপত moon, sea, sky প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ moon, sea, sky, star, sun।",
+"ইনপুট sun, moon, star, sky, sea ৰ 3 নম্বৰ ধাপ ৰ বাবে, moon, sea, star, sky, sun ত 3 নম্বৰ স্থানত star আছে, যত sky থকা উচিত, sun, moon, star, sky, sea ত 1 নম্বৰ স্থানত sun আছে, যত moon থকা উচিত, sea, moon, sky, star, sun ত 1 নম্বৰ স্থানত sea আছে, যত moon থকা উচিত।"
+],
+"74": [
+"Step 2 has put copper, gold in the first 2 places and leaves the rest as they were, so step 2 reads copper, gold, iron, silver, zinc.",
+"For the input gold, silver, iron, copper, zinc at step 2, copper, silver, iron, gold, zinc has silver at place 2, where gold belongs; gold, silver, iron, copper, zinc has gold at place 1, where copper belongs; gold, copper, iron, silver, zinc has gold at place 1, where copper belongs.",
+"2 নম্বৰ ধাপত copper, gold প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ copper, gold, iron, silver, zinc।",
+"ইনপুট gold, silver, iron, copper, zinc ৰ 2 নম্বৰ ধাপ ৰ বাবে, copper, silver, iron, gold, zinc ত 2 নম্বৰ স্থানত silver আছে, যত gold থকা উচিত, gold, silver, iron, copper, zinc ত 1 নম্বৰ স্থানত gold আছে, যত copper থকা উচিত, gold, copper, iron, silver, zinc ত 1 নম্বৰ স্থানত gold আছে, যত copper থকা উচিত।"
+],
+"75": [
+"Step 3 has put copper, gold, iron in the first 3 places and leaves the rest as they were, so step 3 reads copper, gold, iron, silver, zinc.",
+"For the input gold, silver, iron, copper, zinc at step 3, gold, silver, iron, copper, zinc has gold at place 1, where copper belongs; gold, copper, iron, silver, zinc has gold at place 1, where copper belongs; copper, iron, gold, silver, zinc has iron at place 2, where gold belongs.",
+"3 নম্বৰ ধাপত copper, gold, iron প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ copper, gold, iron, silver, zinc।",
+"ইনপুট gold, silver, iron, copper, zinc ৰ 3 নম্বৰ ধাপ ৰ বাবে, gold, silver, iron, copper, zinc ত 1 নম্বৰ স্থানত gold আছে, যত copper থকা উচিত, gold, copper, iron, silver, zinc ত 1 নম্বৰ স্থানত gold আছে, যত copper থকা উচিত, copper, iron, gold, silver, zinc ত 2 নম্বৰ স্থানত iron আছে, যত gold থকা উচিত।"
+],
+"76": [
+"Step 2 has put five, four in the first 2 places and leaves the rest as they were, so step 2 reads five, four, three, two, one.",
+"For the input one, two, three, four, five at step 2, five, four, one, two, three has one at place 3, where three belongs; five, two, three, four, one has two at place 2, where four belongs; five, four, one, three, two has one at place 3, where three belongs.",
+"2 নম্বৰ ধাপত five, four প্ৰথম 2 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 2 নম্বৰ ধাপ five, four, three, two, one।",
+"ইনপুট one, two, three, four, five ৰ 2 নম্বৰ ধাপ ৰ বাবে, five, four, one, two, three ত 3 নম্বৰ স্থানত one আছে, যত three থকা উচিত, five, two, three, four, one ত 2 নম্বৰ স্থানত two আছে, যত four থকা উচিত, five, four, one, three, two ত 3 নম্বৰ স্থানত one আছে, যত three থকা উচিত।"
+],
+"77": [
+"Step 3 has put five, four, one in the first 3 places and leaves the rest as they were, so step 3 reads five, four, one, two, three.",
+"For the input one, two, three, four, five at step 3, five, four, one, three, two has three at place 4, where two belongs; five, four, three, two, one has three at place 3, where one belongs; one, two, three, four, five has one at place 1, where five belongs.",
+"3 নম্বৰ ধাপত five, four, one প্ৰথম 3 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 3 নম্বৰ ধাপ five, four, one, two, three।",
+"ইনপুট one, two, three, four, five ৰ 3 নম্বৰ ধাপ ৰ বাবে, five, four, one, three, two ত 4 নম্বৰ স্থানত three আছে, যত two থকা উচিত, five, four, three, two, one ত 3 নম্বৰ স্থানত three আছে, যত one থকা উচিত, one, two, three, four, five ত 1 নম্বৰ স্থানত one আছে, যত five থকা উচিত।"
+],
+"78": [
+"Step 4 has put 14 22 41 58 in the first 4 places and leaves the rest as they were, so step 4 reads 14 22 41 58 76.",
+"For the input 22 58 14 76 41 at step 4, 14 22 41 76 58 has 76 at place 4, where 58 belongs; 14 22 58 76 41 has 58 at place 3, where 41 belongs; 22 58 14 76 41 has 22 at place 1, where 14 belongs.",
+"4 নম্বৰ ধাপত 14 22 41 58 প্ৰথম 4 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 4 নম্বৰ ধাপ 14 22 41 58 76।",
+"ইনপুট 22 58 14 76 41 ৰ 4 নম্বৰ ধাপ ৰ বাবে, 14 22 41 76 58 ত 4 নম্বৰ স্থানত 76 আছে, যত 58 থকা উচিত, 14 22 58 76 41 ত 3 নম্বৰ স্থানত 58 আছে, যত 41 থকা উচিত, 22 58 14 76 41 ত 1 নম্বৰ স্থানত 22 আছে, যত 14 থকা উচিত।"
+],
+"79": [
+"Step 4 has put 12 27 39 63 in the first 4 places and leaves the rest as they were, so step 4 reads 12 27 39 63 85.",
+"For the input 63 27 85 39 12 at step 4, 12 27 39 85 63 has 85 at place 4, where 63 belongs; 12 27 85 39 63 has 85 at place 3, where 39 belongs; 63 27 85 39 12 has 63 at place 1, where 12 belongs.",
+"4 নম্বৰ ধাপত 12 27 39 63 প্ৰথম 4 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 4 নম্বৰ ধাপ 12 27 39 63 85।",
+"ইনপুট 63 27 85 39 12 ৰ 4 নম্বৰ ধাপ ৰ বাবে, 12 27 39 85 63 ত 4 নম্বৰ স্থানত 85 আছে, যত 63 থকা উচিত, 12 27 85 39 63 ত 3 নম্বৰ স্থানত 85 আছে, যত 39 থকা উচিত, 63 27 85 39 12 ত 1 নম্বৰ স্থানত 63 আছে, যত 12 থকা উচিত।"
+],
+"80": [
+"Step 4 has put 19 32 48 66 in the first 4 places and leaves the rest as they were, so step 4 reads 19 32 48 66 74.",
+"For the input 48 19 66 32 74 at step 4, 19 32 66 48 74 has 66 at place 3, where 48 belongs; 48 19 66 32 74 has 48 at place 1, where 19 belongs; 32 19 48 66 74 has 32 at place 1, where 19 belongs.",
+"4 নম্বৰ ধাপত 19 32 48 66 প্ৰথম 4 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 4 নম্বৰ ধাপ 19 32 48 66 74।",
+"ইনপুট 48 19 66 32 74 ৰ 4 নম্বৰ ধাপ ৰ বাবে, 19 32 66 48 74 ত 3 নম্বৰ স্থানত 66 আছে, যত 48 থকা উচিত, 48 19 66 32 74 ত 1 নম্বৰ স্থানত 48 আছে, যত 19 থকা উচিত, 32 19 48 66 74 ত 1 নম্বৰ স্থানত 32 আছে, যত 19 থকা উচিত।"
+],
+"81": [
+"Step 4 has put 15 24 36 59 in the first 4 places and leaves the rest as they were, so step 4 reads 15 24 36 59 81.",
+"For the input 36 81 24 59 15 at step 4, 15 24 81 59 36 has 81 at place 3, where 36 belongs; 36 81 24 59 15 has 36 at place 1, where 15 belongs; 24 15 36 59 81 has 24 at place 1, where 15 belongs.",
+"4 নম্বৰ ধাপত 15 24 36 59 প্ৰথম 4 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 4 নম্বৰ ধাপ 15 24 36 59 81।",
+"ইনপুট 36 81 24 59 15 ৰ 4 নম্বৰ ধাপ ৰ বাবে, 15 24 81 59 36 ত 3 নম্বৰ স্থানত 81 আছে, যত 36 থকা উচিত, 36 81 24 59 15 ত 1 নম্বৰ স্থানত 36 আছে, যত 15 থকা উচিত, 24 15 36 59 81 ত 1 নম্বৰ স্থানত 24 আছে, যত 15 থকা উচিত।"
+],
+"82": [
+"Step 4 has put 17 28 44 63 in the first 4 places and leaves the rest as they were, so step 4 reads 17 28 44 63 71.",
+"For the input 71 44 28 63 17 at step 4, 71 44 28 63 17 has 71 at place 1, where 17 belongs; 28 17 44 63 71 has 28 at place 1, where 17 belongs; 17 44 28 63 71 has 44 at place 2, where 28 belongs.",
+"4 নম্বৰ ধাপত 17 28 44 63 প্ৰথম 4 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 4 নম্বৰ ধাপ 17 28 44 63 71।",
+"ইনপুট 71 44 28 63 17 ৰ 4 নম্বৰ ধাপ ৰ বাবে, 71 44 28 63 17 ত 1 নম্বৰ স্থানত 71 আছে, যত 17 থকা উচিত, 28 17 44 63 71 ত 1 নম্বৰ স্থানত 28 আছে, যত 17 থকা উচিত, 17 44 28 63 71 ত 2 নম্বৰ স্থানত 44 আছে, যত 28 থকা উচিত।"
+],
+"83": [
+"Step 4 has put 16 42 53 69 in the first 4 places and leaves the rest as they were, so step 4 reads 16 42 53 69 87.",
+"For the input 53 16 87 42 69 at step 4, 16 42 53 87 69 has 87 at place 4, where 69 belongs; 16 42 87 53 69 has 87 at place 3, where 53 belongs; 53 16 87 42 69 has 53 at place 1, where 16 belongs.",
+"4 নম্বৰ ধাপত 16 42 53 69 প্ৰথম 4 টা স্থানত ৰাখি বাকীবোৰ আগৰ দৰে ৰয়, গতিকে 4 নম্বৰ ধাপ 16 42 53 69 87।",
+"ইনপুট 53 16 87 42 69 ৰ 4 নম্বৰ ধাপ ৰ বাবে, 16 42 53 87 69 ত 4 নম্বৰ স্থানত 87 আছে, যত 69 থকা উচিত, 16 42 87 53 69 ত 3 নম্বৰ স্থানত 87 আছে, যত 53 থকা উচিত, 53 16 87 42 69 ত 1 নম্বৰ স্থানত 53 আছে, যত 16 থকা উচিত।"
+]
+}

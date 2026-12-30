@@ -1,0 +1,47 @@
+{
+ "batch": 1352,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/verbal-reasoning/input-output/question-001.json"
+ ],
+ "rows": 84,
+ "rows_below_35_before": 84,
+ "rows_below_35_after": 0,
+ "method": "Each row replayed on the machine it names: a selection pass swaps the smallest (or largest) of the rest into the next place, one place per step; word rows are the same machine on alphabetical order. The wrong-choice sentence names the first place where a wrong option puts the wrong item, or why a wrong step count fails.",
+ "key_check": "The whole file was replayed by script and all 84 keys matched. One row was degenerate: row 59 asked step 1 of an input whose smallest number already stood first, so step 1 was the input and the answer sat in the stem; the input is now 64 29 38 91 55.",
+ "fixes": {
+  "stems": 1,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 0,
+  "detail": "Row 59 input changed in both languages. All 84 explanations rebuilt, 84 distinct wrong-choice clauses. Nothing removed."
+ },
+ "verified": {
+  "rows": 84,
+  "page_confirmed": 0,
+  "row_only": 84,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 84 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A21 B21 C21 D21, longest run 1",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 84 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 78,
+  "en_median": 105,
+  "as_min": 83,
+  "as_median": 104
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 84,
+  "generic_clauses_left": 0
+ }
+}
