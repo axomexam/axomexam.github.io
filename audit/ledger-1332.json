@@ -1,0 +1,47 @@
+{
+ "batch": 1332,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme/general-knowledge/indian-history/question-001.json"
+ ],
+ "rows": 80,
+ "rows_below_35_before": 80,
+ "rows_below_35_after": 0,
+ "method": "Each explanation gives the finished statement, the ruler, year or book that fixes the point, a line on the wrong choices and the Check sentence.",
+ "key_check": "Thirty rows carry a Wikipedia quote, among them the Saka era of Kanishka, Kalinga in 261 BC, the Jallianwala order of Dyer, the rupee of Sher Shah, Sukapha in 1228, Khanwa in 1527, Saraighat, Yandabo, Sankardeva of 1449, the Rang Ghar of Pramatta Singha, Vasco da Gama in 1498, the second Tarain of 1192 and the first Tirthankara. No key was wrong.",
+ "fixes": {
+  "stems": 2,
+  "option_text": 0,
+  "option_order": 2,
+  "detail": "Row 26 asked again the crossing that row 9 already asks, so it now asks for the range as a feature of the map. Row 76 asked again what the treaty led to, which row 31 covers, so it now asks for the war itself. Rows 40 and 61 were moved out of two runs of six D answers, and the spread now reads 26, 26, 25 and 22 per cent."
+ },
+ "verified": {
+  "rows": 80,
+  "page_confirmed": 31,
+  "row_only": 45,
+  "unverified_owner": 4,
+  "unverified_rows": [
+   3,
+   27,
+   39,
+   47
+  ]
+ },
+ "gates": {
+  "audit_file": "PASS 80 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A21 B21 C20 D18, longest run 3",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 80 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 57,
+  "en_median": 73,
+  "as_min": 36,
+  "as_median": 54
+ }
+}
