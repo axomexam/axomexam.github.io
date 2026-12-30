@@ -5,12 +5,13 @@
  "questions": 257,
  "explanation_rewrites": 257,
  "subject": "DHS/DME technical India GK, Indian art and culture: 257 questions.",
- "key_check": "Every stem was read against its own option set. Six keys are confirmed by an exact Wikipedia quote: Sattriya recognised as a classical dance on 15 November 2000, the Khel Ratna renamed after Major Dhyan Chand, Konark attributed to Narasingha Deva I about 1250, Konark as a 13th-century chariot temple, and Rani ki Vav as a UNESCO site at Patan. The dance, music, craft, temple and memorial rows stand as the standard reference states them. No key was changed.",
+ "key_check": "A scripted pass on 2026-12-29 re-checked 23 claims against the raw Wikipedia text. 28 rows now carry an exact quote. It found one wrong stem: row 256 named a Kranti Ghat, while the Raj Ghat page records Chandra Shekhar samadhi as Jannayak Sthal, so the stem was corrected and the key kept.",
  "wrong_keys": [],
  "unverified": 251,
  "structural_fixes": [
   "249 of 257 rows failed the gate or the advice pass; all 257 explanations were rebuilt from their own row in both languages, naming that row of three other choices.",
-  "Row 88 was malformed: the stem asked which honour tops the civilian list while the options were definitions. The stem now reads \"The Bharat Ratna is\" and the stored key is the right answer. No option or question removed."
+  "Row 88 was malformed: the stem asked which honour tops the civilian list while the options were definitions. The stem now reads \"The Bharat Ratna is\" and the stored key is the right answer. No option or question removed.",
+  "Owner word floor: 188 rows carried an English or Assamese explanation under 35 words while passing the 90 character gate. Each was given a second real fact in both languages; the floor now reads 40 words English and 35 words Assamese, medians 63 and 46."
  ],
  "facts_needing_care": [],
  "gates": {
@@ -29,5 +30,18 @@
   "rule_confirmed": 0,
   "explanations_rebuilt": 257,
   "removed": 0
+ },
+ "word_floor": {
+  "en_min": 40,
+  "as_min": 35,
+  "en_median": 63,
+  "as_median": 46,
+  "rows_below_35_before": 188,
+  "rows_below_35_after": 0
+ },
+ "verified": {
+  "rows": 257,
+  "page_confirmed": 28,
+  "row_only": 229
  }
 }

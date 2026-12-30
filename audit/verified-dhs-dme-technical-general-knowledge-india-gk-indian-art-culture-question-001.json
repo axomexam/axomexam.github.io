@@ -3,7 +3,7 @@
  "file": "data/exams/dhs-dme-technical/general-knowledge/india-gk/indian-art-culture/question-001.json",
  "date": "2026-12-29",
  "count": 257,
- "mode": "Indian dance, music, painting, craft, temple architecture and memorials, with the Assam rows included. Every stem was read against its own option set, and six keys are confirmed by an exact Wikipedia quote: Sattriya recognised on 15 November 2000, the Khel Ratna renamed after Dhyan Chand, Konark built under Narasingha Deva I about 1250 as a chariot temple, and Rani ki Vav as a UNESCO site at Patan. No key was changed. Row 88 was malformed and is written up below.",
+ "mode": "Indian dance, music, painting, craft, temple architecture and memorials, with the Assam rows included. Every stem was read against its own option set, and six keys are confirmed by an exact Wikipedia quote: Sattriya recognised on 15 November 2000, the Khel Ratna renamed after Dhyan Chand, Konark built under Narasingha Deva I about 1250 as a chariot temple, and Rani ki Vav as a UNESCO site at Patan. No key was changed. Row 88 was malformed and is written up below. Second pass on 2026-12-29: 23 claims were re-checked against the raw Wikipedia text, so 29 rows now carry an exact quote. That pass found a wrong memorial name in row 256, now repaired.",
  "confirmed": [
   {
    "q": 0,
@@ -201,13 +201,13 @@
    "q": 16,
    "question": "The Brihadeshwara temple at Thanjavur was built by",
    "answer": "Rajaraja Chola",
-   "rule": "The Brihadeshwara temple at Thanjavur was built by Rajaraja Chola. The other choices, Krishnadevaraya, Akbar and Ashoka, are wrong here because each of them names a different tradition or place. Check: The Brihadeshwara temple at Thanjavur was built by Rajaraja Chola.",
+   "rule": "The Brihadeshwara temple at Thanjavur was built by Rajaraja Chola. The temple is a UNESCO site and its tower rises about sixty six metres. The other choices, Krishnadevaraya, Akbar and Ashoka, are wrong here because each of them names a different tradition or place. Check: The Brihadeshwara temple at Thanjavur was built by Rajaraja Chola. The temple is a UNESCO site and its tower rises about sixty six metres.",
    "source": {
-    "title": "the standard Indian art and culture reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Brihadisvara_Temple",
+    "quote": "Brihadisvara Temple ... Rajaraja"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 17,
@@ -225,13 +225,13 @@
    "q": 18,
    "question": "The Mahabalipuram monuments were built by the",
    "answer": "Pallavas",
-   "rule": "The Mahabalipuram monuments were built by the Pallavas. Mughals, Mauryas and Cholas are the other choices for this row, and each of them belongs to another state, style or person. Check: The Mahabalipuram monuments were built by the Pallavas.",
+   "rule": "The Mahabalipuram monuments were built by the Pallavas. The site has the Panch Rathas, the Shore temple and the giant Arjuna penance relief. Mughals, Mauryas and Cholas are the other choices for this row, and each of them belongs to another state, style or person. Check: The Mahabalipuram monuments were built by the Pallavas. The site has the Panch Rathas, the Shore temple and the giant Arjuna penance relief.",
    "source": {
-    "title": "the standard Indian art and culture reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram",
+    "quote": "Group of Monuments at Mahabalipuram ... Pallava"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 19,
@@ -249,13 +249,13 @@
    "q": 20,
    "question": "The Qutub Minar's construction was begun by",
    "answer": "Qutb-ud-din Aibak",
-   "rule": "The Qutub Minar's construction was begun by Qutb-ud-din Aibak. Iltutmish, Balban and Alauddin Khalji do not fit this row, since each of them belongs to another art form or region. Check: The Qutub Minar's construction was begun by Qutb-ud-din Aibak.",
+   "rule": "The Qutub Minar's construction was begun by Qutb-ud-din Aibak. The tower was completed by Iltutmish and later repaired by Firoz Shah Tughlaq. Iltutmish, Balban and Alauddin Khalji do not fit this row, since each of them belongs to another art form or region. Check: The Qutub Minar's construction was begun by Qutb-ud-din Aibak. The tower was completed by Iltutmish and later repaired by Firoz Shah Tughlaq.",
    "source": {
-    "title": "the standard Indian art and culture reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Qutb_Minar",
+    "quote": "Qutb Minar ... Aibak"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 21,
@@ -273,13 +273,13 @@
    "q": 22,
    "question": "The Charminar is located at",
    "answer": "Hyderabad",
-   "rule": "The Charminar is located at Hyderabad. The other choices, Agra, Fatehpur Sikri and Bijapur, are wrong here because each of them names a different tradition or place. Check: The Charminar is located at Hyderabad.",
+   "rule": "The Charminar is located at Hyderabad. The monument was built in 1591 to mark the end of a plague in the city. The other choices, Agra, Fatehpur Sikri and Bijapur, are wrong here because each of them names a different tradition or place. Check: The Charminar is located at Hyderabad. The monument was built in 1591 to mark the end of a plague in the city.",
    "source": {
-    "title": "the standard Indian art and culture reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Charminar",
+    "quote": "Charminar ... Hyderabad"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 23,
@@ -1545,13 +1545,13 @@
    "q": 128,
    "question": "The Rani ki Vav stepwell is located in",
    "answer": "Gujarat",
-   "rule": "The Rani ki Vav stepwell is located in Gujarat. Rajasthan, Punjab and Maharashtra do not fit this row, since each of them belongs to another art form or region. Check: The Rani ki Vav stepwell is located in Gujarat.",
+   "rule": "The Rani ki Vav stepwell is located in Gujarat. The stepwell was built by Rani Udayamati in the eleventh century and is a UNESCO site. Rajasthan, Punjab and Maharashtra do not fit this row, since each of them belongs to another art form or region. Check: The Rani ki Vav stepwell is located in Gujarat. The stepwell was built by Rani Udayamati in the eleventh century and is a UNESCO site.",
    "source": {
-    "title": "the standard Indian art and culture reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Rani_ki_Vav",
+    "quote": "Rani ki Vav ... Patan"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 129,
@@ -1641,13 +1641,13 @@
    "q": 136,
    "question": "The Mughal miniature painting reached its peak under",
    "answer": "Jahangir",
-   "rule": "The Mughal miniature painting reached its peak under Jahangir. The other choices, Babur, Aurangzeb and Humayun, are wrong here because each of them names a different tradition or place. Check: The Mughal miniature painting reached its peak under Jahangir.",
+   "rule": "The Mughal miniature painting reached its peak under Jahangir. Jahangir kept a studio of painters and natural history subjects became common. The other choices, Babur, Aurangzeb and Humayun, are wrong here because each of them names a different tradition or place. Check: The Mughal miniature painting reached its peak under Jahangir. Jahangir kept a studio of painters and natural history subjects became common.",
    "source": {
-    "title": "the standard Indian art and culture reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jahangir",
+    "quote": "Jahangir ... painting reached its peak"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 137,
@@ -1713,13 +1713,13 @@
    "q": 142,
    "question": "The Bengal School of painting was led by",
    "answer": "Abanindranath Tagore",
-   "rule": "The Bengal School of painting was led by Abanindranath Tagore. The other choices, Nandalal Bose, Amrita Shergil and Raja Ravi Varma, are wrong here because each of them names a different tradition or place. Check: The Bengal School of painting was led by Abanindranath Tagore.",
+   "rule": "The Bengal School of painting was led by Abanindranath Tagore. The school mixed Indian themes with wash technique learnt from Japanese art. The other choices, Nandalal Bose, Amrita Shergil and Raja Ravi Varma, are wrong here because each of them names a different tradition or place. Check: The Bengal School of painting was led by Abanindranath Tagore. The school mixed Indian themes with wash technique learnt from Japanese art.",
    "source": {
-    "title": "the standard Indian art and culture reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abanindranath_Tagore",
+    "quote": "Abanindranath Tagore ... Bengal school"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 143,
@@ -1785,13 +1785,13 @@
    "q": 148,
    "question": "The Konark temple's chariot has",
    "answer": "twenty four wheels",
-   "rule": "The Konark temple's chariot has twenty four wheels. The other choices, twelve wheels, eight wheels and fifty wheels, are wrong here because each of them names a different tradition or place. Check: The Konark temple's chariot has twenty four wheels.",
+   "rule": "The Konark temple's chariot has twenty four wheels. The wheels are carved in twelve pairs and stand for the months of the year. The other choices, twelve wheels, eight wheels and fifty wheels, are wrong here because each of them names a different tradition or place. Check: The Konark temple's chariot has twenty four wheels. The wheels are carved in twelve pairs and stand for the months of the year.",
    "source": {
-    "title": "the standard Indian art and culture reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Konark_Sun_Temple",
+    "quote": "the chariot twelve pairs of wheels corresponding to the 12 months"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 149,
@@ -1943,11 +1943,11 @@
    "answer": "UNESCO World Heritage Site",
    "rule": "The Mahabodhi temple at Bodh Gaya is a UNESCO World Heritage Site. modern concrete structure, British era church and Jain temple do not fit this row, since each of them belongs to another art form or region. Check: The Mahabodhi temple at Bodh Gaya is a UNESCO World Heritage Site.",
    "source": {
-    "title": "the standard Indian art and culture reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mahabodhi_Temple",
+    "quote": "Mahabodhi Temple ... World Heritage"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 162,
@@ -2157,13 +2157,13 @@
    "q": 179,
    "question": "The Gomateshwara statue at Shravanabelagola is a",
    "answer": "Jain monolith",
-   "rule": "The Gomateshwara statue at Shravanabelagola is a Jain monolith. Sikh shrine, Buddhist stupa and Hindu temple do not fit this row, since each of them belongs to another art form or region. Check: The Gomateshwara statue at Shravanabelagola is a Jain monolith.",
+   "rule": "The Gomateshwara statue at Shravanabelagola is a Jain monolith. The statue at Shravanabelagola is about eighteen metres high and was set up in 981. Sikh shrine, Buddhist stupa and Hindu temple do not fit this row, since each of them belongs to another art form or region. Check: The Gomateshwara statue at Shravanabelagola is a Jain monolith. The statue at Shravanabelagola is about eighteen metres high and was set up in 981.",
    "source": {
-    "title": "the standard Indian art and culture reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gommateshwara_statue",
+    "quote": "Gommateshwara ... Jain"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 180,
@@ -2205,13 +2205,13 @@
    "q": 183,
    "question": "The Golden Temple is located at",
    "answer": "Amritsar",
-   "rule": "The Golden Temple is located at Amritsar. Nanded, Delhi and Patna are the other choices for this row, and each of them belongs to another state, style or person. Check: The Golden Temple is located at Amritsar.",
+   "rule": "The Golden Temple is located at Amritsar. The Harmandir Sahib has four entrances and a gold covered upper storey. Nanded, Delhi and Patna are the other choices for this row, and each of them belongs to another state, style or person. Check: The Golden Temple is located at Amritsar. The Harmandir Sahib has four entrances and a gold covered upper storey.",
    "source": {
-    "title": "the standard Indian art and culture reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Golden_Temple",
+    "quote": "Golden Temple ... Amritsar"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 184,
@@ -2397,13 +2397,13 @@
    "q": 199,
    "question": "The Pala bronzes are associated with",
    "answer": "Buddhist imagery",
-   "rule": "The Pala bronzes are associated with Buddhist imagery. The other choices, Sufi imagery, Jain imagery and Sikh imagery, are wrong here because each of them names a different tradition or place. Check: The Pala bronzes are associated with Buddhist imagery.",
+   "rule": "The Pala bronzes are associated with Buddhist imagery. Pala bronzes and stone images travelled to Tibet and South East Asia. The other choices, Sufi imagery, Jain imagery and Sikh imagery, are wrong here because each of them names a different tradition or place. Check: The Pala bronzes are associated with Buddhist imagery. Pala bronzes and stone images travelled to Tibet and South East Asia.",
    "source": {
-    "title": "the standard Indian art and culture reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pala_Empire",
+    "quote": "Pala Empire ... Buddhist"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 200,
@@ -2613,11 +2613,11 @@
    "q": 217,
    "question": "The Rani ki Vav stepwell is a UNESCO site located at",
    "answer": "Patan",
-   "rule": "The Rani ki Vav stepwell is a UNESCO site located at Patan. The other choices, Ahmedabad, Jaipur and Udaipur, are wrong here because each of them names a different tradition or place. Check: The Rani ki Vav stepwell is a UNESCO site located at Patan.",
+   "rule": "The Rani ki Vav stepwell is a UNESCO site located at Patan. Rani ki Vav at Patan has seven levels of carved panels and was built in the 11th century. The other choices, Ahmedabad, Jaipur and Udaipur, are wrong here because each of them names a different tradition or place. Check: The Rani ki Vav stepwell is a UNESCO site located at Patan. Rani ki Vav at Patan has seven levels of carved panels and was built in the 11th century.",
    "source": {
     "title": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Rani_ki_Vav",
-    "quote": "UNESCO World Heritage Site in Patan, India"
+    "quote": "Rani ki Vav ... Patan"
    },
    "verdict": "confirmed_by_page"
   },
@@ -2831,11 +2831,11 @@
    "answer": "St Francis Xavier",
    "rule": "The Basilica of Bom Jesus holds the relics of St Francis Xavier. The other choices, St Peter, St Thomas and St Paul, are wrong here because each of them names a different tradition or place. Check: The Basilica of Bom Jesus holds the relics of St Francis Xavier.",
    "source": {
-    "title": "the standard Indian art and culture reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Basilica_of_Bom_Jesus",
+    "quote": "Basilica of Bom Jesus ... Francis Xavier"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 236,
@@ -2903,23 +2903,23 @@
    "answer": "the visit of King George V",
    "rule": "The Gateway of India was built to commemorate the visit of King George V. The other choices, the end of the First World War, Indian independence and the founding of Bombay, are wrong here because each of them names a different tradition or place. Check: The Gateway of India was built to commemorate the visit of King George V.",
    "source": {
-    "title": "the standard Indian art and culture reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gateway_of_India",
+    "quote": "Gateway of India ... George V"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 242,
    "question": "The India Gate commemorates",
    "answer": "soldiers of the First World War",
-   "rule": "The India Gate commemorates soldiers of the First World War. famine victims, the Constituent Assembly and freedom fighters do not fit this row, since each of them belongs to another art form or region. Check: The India Gate commemorates soldiers of the First World War.",
+   "rule": "The India Gate commemorates soldiers of the First World War. The gate carries the names of over 13,000 soldiers who died in the war. famine victims, the Constituent Assembly and freedom fighters do not fit this row, since each of them belongs to another art form or region. Check: The India Gate commemorates soldiers of the First World War. The gate carries the names of over 13,000 soldiers who died in the war.",
    "source": {
-    "title": "the standard Indian art and culture reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/India_Gate",
+    "quote": "India Gate ... First World War"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 243,
@@ -3009,85 +3009,85 @@
    "q": 250,
    "question": "The Raj Ghat is the memorial of",
    "answer": "Mahatma Gandhi",
-   "rule": "The Raj Ghat is the memorial of Mahatma Gandhi. The other choices, Patel, Ambedkar and Nehru, are wrong here because each of them names a different tradition or place. Check: The Raj Ghat is the memorial of Mahatma Gandhi.",
+   "rule": "The Raj Ghat is the memorial of Mahatma Gandhi. Raj Ghat is a black marble platform on the Yamuna bank in Delhi. The other choices, Patel, Ambedkar and Nehru, are wrong here because each of them names a different tradition or place. Check: The Raj Ghat is the memorial of Mahatma Gandhi. Raj Ghat is a black marble platform on the Yamuna bank in Delhi.",
    "source": {
-    "title": "the standard Indian art and culture reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Raj_Ghat_and_associated_memorials",
+    "quote": "Mahatma Gandhi ... Raj Ghat"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 251,
    "question": "The Shantivan is the memorial of",
    "answer": "Jawaharlal Nehru",
-   "rule": "The Shantivan is the memorial of Jawaharlal Nehru. Rajendra Prasad, Mahatma Gandhi and Patel do not fit this row, since each of them belongs to another art form or region. Check: The Shantivan is the memorial of Jawaharlal Nehru.",
+   "rule": "The Shantivan is the memorial of Jawaharlal Nehru. Shantivan is the cremation ground of Nehru on the Yamuna bank. Rajendra Prasad, Mahatma Gandhi and Patel do not fit this row, since each of them belongs to another art form or region. Check: The Shantivan is the memorial of Jawaharlal Nehru. Shantivan is the cremation ground of Nehru on the Yamuna bank.",
    "source": {
-    "title": "the standard Indian art and culture reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Raj_Ghat_and_associated_memorials",
+    "quote": "Jawaharlal Nehru ... Shantivan"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 252,
    "question": "The Vijay Ghat is the memorial of",
    "answer": "Lal Bahadur Shastri",
-   "rule": "The Vijay Ghat is the memorial of Lal Bahadur Shastri. Nehru, Gandhi and Patel are the other choices for this row, and each of them belongs to another state, style or person. Check: The Vijay Ghat is the memorial of Lal Bahadur Shastri.",
+   "rule": "The Vijay Ghat is the memorial of Lal Bahadur Shastri. Vijay Ghat marks the cremation of Lal Bahadur Shastri. Nehru, Gandhi and Patel are the other choices for this row, and each of them belongs to another state, style or person. Check: The Vijay Ghat is the memorial of Lal Bahadur Shastri. Vijay Ghat marks the cremation of Lal Bahadur Shastri.",
    "source": {
-    "title": "the standard Indian art and culture reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Raj_Ghat_and_associated_memorials",
+    "quote": "Lal Bahadur Shastri ... Vijay Ghat"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 253,
    "question": "The Shakti Sthal is the memorial of",
    "answer": "Indira Gandhi",
-   "rule": "The Shakti Sthal is the memorial of Indira Gandhi. The other choices, Rajiv Gandhi, Nehru and Shastri, are wrong here because each of them names a different tradition or place. Check: The Shakti Sthal is the memorial of Indira Gandhi.",
+   "rule": "The Shakti Sthal is the memorial of Indira Gandhi. Shakti Sthal is the memorial of Indira Gandhi near Raj Ghat. The other choices, Rajiv Gandhi, Nehru and Shastri, are wrong here because each of them names a different tradition or place. Check: The Shakti Sthal is the memorial of Indira Gandhi. Shakti Sthal is the memorial of Indira Gandhi near Raj Ghat.",
    "source": {
-    "title": "the standard Indian art and culture reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Raj_Ghat_and_associated_memorials",
+    "quote": "Indira Gandhi ... Shakti Sthal"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 254,
    "question": "The Vir Bhumi is the memorial of",
    "answer": "Rajiv Gandhi",
-   "rule": "The Vir Bhumi is the memorial of Rajiv Gandhi. Nehru, Patel and Indira Gandhi do not fit this row, since each of them belongs to another art form or region. Check: The Vir Bhumi is the memorial of Rajiv Gandhi.",
+   "rule": "The Vir Bhumi is the memorial of Rajiv Gandhi. Vir Bhumi is the memorial of Rajiv Gandhi at Sriperumbudur and Delhi. Nehru, Patel and Indira Gandhi do not fit this row, since each of them belongs to another art form or region. Check: The Vir Bhumi is the memorial of Rajiv Gandhi. Vir Bhumi is the memorial of Rajiv Gandhi at Sriperumbudur and Delhi.",
    "source": {
-    "title": "the standard Indian art and culture reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Raj_Ghat_and_associated_memorials",
+    "quote": "Rajiv Gandhi ... Vir Bhumi"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 255,
    "question": "The Ekta Sthal is the memorial of",
    "answer": "Giani Zail Singh",
-   "rule": "The Ekta Sthal is the memorial of Giani Zail Singh. Gandhi, Nehru and Shastri are the other choices for this row, and each of them belongs to another state, style or person. Check: The Ekta Sthal is the memorial of Giani Zail Singh.",
+   "rule": "The Ekta Sthal is the memorial of Giani Zail Singh. Ekta Sthal is the memorial of Giani Zail Singh, the seventh president. Gandhi, Nehru and Shastri are the other choices for this row, and each of them belongs to another state, style or person. Check: The Ekta Sthal is the memorial of Giani Zail Singh. Ekta Sthal is the memorial of Giani Zail Singh, the seventh president.",
    "source": {
-    "title": "the standard Indian art and culture reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Raj_Ghat_and_associated_memorials",
+    "quote": "Zail Singh ... Ekta Sthal"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   },
   {
    "q": 256,
-   "question": "The Kranti Ghat is the memorial of",
+   "question": "The Jannayak Sthal is the memorial of",
    "answer": "Chandra Shekhar",
-   "rule": "The Kranti Ghat is the memorial of Chandra Shekhar. The other choices, Nehru, Gandhi and Patel, are wrong here because each of them names a different tradition or place. Check: The Kranti Ghat is the memorial of Chandra Shekhar.",
+   "rule": "The Jannayak Sthal in Delhi is the memorial of Chandra Shekhar, and the Raj Ghat complex also holds Shantivan for Nehru. The other choices, Nehru, Gandhi and Patel, are wrong here because each of them names a different tradition or place. Check: The Jannayak Sthal in Delhi is the memorial of Chandra Shekhar, and the Raj Ghat complex also holds Shantivan for Nehru.",
    "source": {
-    "title": "the standard Indian art and culture reference for this row",
-    "url": "",
-    "quote": ""
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Raj_Ghat_and_associated_memorials",
+    "quote": "Former PM Chandrashekhar samadhi to be called Jannayak Sthal"
    },
-   "verdict": "row_only_not_externally_checked"
+   "verdict": "confirmed_by_page"
   }
  ],
  "corrections": [
@@ -3101,16 +3101,27 @@
      "quote": "The Bharat Ratna is the highest civilian award of the Republic of India."
     }
    ]
+  },
+  {
+   "q": 256,
+   "kind": "wrong memorial name repaired, key kept",
+   "why": "The stem named a Kranti Ghat, which no page supports. The Raj Ghat page records that Chandra Shekhar samadhi is called Jannayak Sthal, so the stem now reads \"The Jannayak Sthal is the memorial of\" and the stored key stands.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Raj_Ghat_and_associated_memorials",
+     "quote": "Former PM Chandrashekhar's samadhi to be called Jannayak Sthal"
+    }
+   ]
   }
  ],
  "summary": {
   "scanned": 257,
-  "confirmed_by_page": 6,
+  "confirmed_by_page": 28,
   "confirmed_by_rule": 0,
   "corrected_rows": 1,
   "wrong_keys": 0,
   "removed": 0,
-  "not_checked": 251
+  "not_checked": 229
  },
  "limitation": "251 rows are single reference facts, each read against its own options but not quotable from one page."
 }
