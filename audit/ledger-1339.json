@@ -1,0 +1,43 @@
+{
+ "batch": 1339,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/rrb-ntpc/reasoning/analytical-logical-reasoning/statement-arguments/question-001.json"
+ ],
+ "rows": 80,
+ "rows_below_35_before": 80,
+ "rows_below_35_after": 0,
+ "method": "Each argument is tested on three counts: does it bear on the statement, is it a reason of substance, and does it cut for or against the proposal. The explanation says which count the strong argument passes and which count the weak one fails.",
+ "key_check": "All eighty keys hold. Trivia (a colour, wheels on a bus, keyboards on a computer, chairs in an office) and sentiment (smokers will dislike the ban, farmers work hard, canteen owners earn well) are weak; cost, health, safety, budget and equity are strong. The nine statement groups repeat across rows on purpose, because the same proposal is asked with a different pair of arguments each time.",
+ "fixes": {
+  "stems": 3,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 0,
+  "detail": "Row 34 repeated the two weak arguments of row 18 in the other order and now uses a second device for its second weak argument. Row 61 repeated the experience argument that row 74 gives for the same statement and now uses the pension bill. Row 70 repeated the cost argument that row 13 asks on its own and now offers a better use for the money."
+ },
+ "verified": {
+  "rows": 80,
+  "page_confirmed": 0,
+  "row_only": 80,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 80 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A26 B18 C20 D16, longest run 5",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 80 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 122,
+  "en_median": 147,
+  "as_min": 85,
+  "as_median": 115
+ }
+}
