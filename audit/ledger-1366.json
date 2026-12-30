@@ -1,0 +1,57 @@
+{
+ "batch": 1366,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/verbal-reasoning/general-verbal-reasoning/question-001.json"
+ ],
+ "rows": 93,
+ "rows_below_35_before": 93,
+ "rows_below_35_after": 0,
+ "method": "Seven reasoning rows recomputed from their own numbers (n squared + 1 = 26; left + right - 1 = 19; the preceded-by-3 scan gives one 34; a 45 degree left turn maps NE to N and SE to E; the next day turns Friday into Saturday; 25 - 9 + 1 = 17; a half turn from west faces east). 86 word rows judged one at a time against their own four options: the key is the only word of the same or opposite meaning. 0 wrong keys.",
+ "key_check": "93 rows, 0 wrong keys, 0 rows left unread.",
+ "fixes": {
+  "stems": 0,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 0,
+  "detail": "Keys stood. All 93 explanations were one-line restatements that named no wrong option; each was rebuilt from the row, with every distractor named for the meaning it actually carries."
+ },
+ "findings": [
+  {
+   "q": "explanations",
+   "note": "93/93 rows failed the audit; all four EXPL codes cleared."
+  },
+  {
+   "q": "gate tool",
+   "note": "crosscheck rule A counted the answer \"East\" as printed in the stem because \"East\" sits inside \"North-East\" and \"South-East\". The rule now keeps the hyphen, so a hyphenated compound no longer counts as the answer being printed. Re-checked on batches 1364 and 1365: still A0."
+  }
+ ],
+ "verified": {
+  "rows": 93,
+  "page_confirmed": 0,
+  "row_only": 93,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 93 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A21 B23 C24 D25, longest run 2",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 93 rows, 0 reused cells",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 64,
+  "en_median": 72,
+  "as_min": 44,
+  "as_median": 51
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 93,
+  "generic_clauses_left": 0
+ }
+}

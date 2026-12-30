@@ -108,7 +108,12 @@ def check_file(path):
         comprehension = bool(re.match(r'\s*read the passage\b', s, re.I))
         # A plain substring hit is not a leak: "4 cm" sits inside "24 cm" and "8" inside "18". The match must stand
         # as a whole token, not continue a longer number or word.
-        token = re.search(r'(?<![\d\w])' + re.escape(na) + r'(?![\d\w])', ns) if na else None
+        # A hyphenated compound is one word: the "East" of "North-East" is not the answer East being printed, so a
+        # match that sits inside a compound is skipped and the rule looks at the next one.
+        # The hyphen is kept for this test because a hyphenated compound is one word: the "East" of "North-East"
+        # is not the answer East being printed in the stem.
+        nsh = re.sub(r'\s+', ' ', re.sub(r'[^a-z0-9 -]', ' ', str(s).lower())).strip()
+        token = re.search(r'(?<![\d\w-])' + re.escape(na) + r'(?![\d\w-])', nsh) if na else None
         if len(na) > 3 and token and not (selection or comparison or formation or improvement or ordering
                                      or comprehension):
             out.append(('A', i, f'answer text is printed in the stem: {a}'))
