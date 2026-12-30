@@ -11,7 +11,8 @@
  "structural_fixes": [
   "115 rows failed the gate or the advice pass on tautological or too short explanations; each was rebuilt from its own row in both languages, naming that row of three other choices.",
   "Row 26 failed crosscheck A because the answer word Barak sat in the stem as the valley name; the stem was reworded to name the Surma instead and the options are untouched.",
-  "Row 5 had Assamese numerals in the stem, which fails LANG.as_non_ascii_digits; the stem now uses ASCII digits."
+  "Row 5 had Assamese numerals in the stem, which fails LANG.as_non_ascii_digits; the stem now uses ASCII digits.",
+  "Owner word floor: 198 rows carried an English or Assamese explanation under 35 words while passing the 90 character gate. Each was given a second real fact in both languages, so the floor now reads 43 words English and 35 words Assamese, medians 69 and 53."
  ],
  "facts_needing_care": [
   "Row 96: 72.19 per cent against 73.18 per cent on the Wikipedia page; the census figure is kept.",
@@ -33,5 +34,13 @@
   "rule_confirmed": 0,
   "explanations_rebuilt": 115,
   "removed": 0
+ },
+ "word_floor": {
+  "en_min": 43,
+  "as_min": 35,
+  "en_median": 69,
+  "as_median": 53,
+  "rows_below_35_before": 198,
+  "rows_below_35_after": 0
  }
 }
