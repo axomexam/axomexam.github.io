@@ -1,0 +1,1169 @@
+{
+ "batch": 1368,
+ "file": "data/exams/dhs-dme-technical/numerical-aptitude/algebra-geometry/mensuration-3d/question-001.json",
+ "date": "2026-12-30",
+ "count": 93,
+ "mode": "Every row recomputed from its own dimensions with π = 22/7: cube s³ and 6s², cuboid lbh and 2(lb + bh + hl), cylinder πr²h and 2πrh, cone (1/3)πr²h and πrl, sphere 4πr² and (4/3)πr³, hemisphere 3πr² and (2/3)πr³, triangular prism (1/2 b h)L, square pyramid (1/3)s²h, cube diagonal s√3, cuboid diagonal √(l² + b² + h²), the cube law for scaling and for recasting. 0 wrong keys.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "The volume of a cylinder of radius 7 cm and height 10 cm is (take π = 22/7)",
+   "answer": "1540 cm³",
+   "rule": "πr²h = 22/7 × 7² × 10 = 1540",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 1,
+   "question": "The total surface area of a cube of side 5 cm is",
+   "answer": "150 cm²",
+   "rule": "6 × side² = 6 × 5² = 150",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 2,
+   "question": "Find the volume of a cube of side 4 cm.",
+   "answer": "64",
+   "rule": "side³ = 4³ = 64",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 3,
+   "question": "Find the total surface area of a cube of side 4 cm.",
+   "answer": "96",
+   "rule": "6 × side² = 6 × 4² = 96",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 4,
+   "question": "Find the volume of a cube of side 6 cm.",
+   "answer": "216",
+   "rule": "side³ = 6³ = 216",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 5,
+   "question": "Find the total surface area of a cube of side 6 cm.",
+   "answer": "216",
+   "rule": "6 × side² = 6 × 6² = 216",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 6,
+   "question": "Find the volume of a cube of side 9 cm.",
+   "answer": "729",
+   "rule": "side³ = 9³ = 729",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 7,
+   "question": "Find the total surface area of a cube of side 9 cm.",
+   "answer": "486",
+   "rule": "6 × side² = 6 × 9² = 486",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 8,
+   "question": "Find the volume of a cube of side 12 cm.",
+   "answer": "1728",
+   "rule": "side³ = 12³ = 1728",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 9,
+   "question": "Find the total surface area of a cube of side 12 cm.",
+   "answer": "864",
+   "rule": "6 × side² = 6 × 12² = 864",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 10,
+   "question": "Find the volume of a cube of side 15 cm.",
+   "answer": "3375",
+   "rule": "side³ = 15³ = 3375",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 11,
+   "question": "Find the total surface area of a cube of side 15 cm.",
+   "answer": "1350",
+   "rule": "6 × side² = 6 × 15² = 1350",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 12,
+   "question": "Find the volume of a cuboid of dimensions 12 cm × 9 cm × 8 cm.",
+   "answer": "864",
+   "rule": "l × b × h = 12 × 9 × 8 = 864",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 13,
+   "question": "Find the total surface area of a cuboid of dimensions 12 cm × 9 cm × 8 cm.",
+   "answer": "552",
+   "rule": "2(lb + bh + hl) = 2(12×9 + 9×8 + 8×12) = 552",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 14,
+   "question": "Find the volume of a cuboid of dimensions 15 cm × 10 cm × 6 cm.",
+   "answer": "900",
+   "rule": "l × b × h = 15 × 10 × 6 = 900",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 15,
+   "question": "Find the total surface area of a cuboid of dimensions 15 cm × 10 cm × 6 cm.",
+   "answer": "600",
+   "rule": "2(lb + bh + hl) = 2(15×10 + 10×6 + 6×15) = 600",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 16,
+   "question": "Find the volume of a cuboid of dimensions 20 cm × 12 cm × 10 cm.",
+   "answer": "2400",
+   "rule": "l × b × h = 20 × 12 × 10 = 2400",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 17,
+   "question": "Find the total surface area of a cuboid of dimensions 20 cm × 12 cm × 10 cm.",
+   "answer": "1120",
+   "rule": "2(lb + bh + hl) = 2(20×12 + 12×10 + 10×20) = 1120",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 18,
+   "question": "Find the volume of a cuboid of dimensions 18 cm × 14 cm × 5 cm.",
+   "answer": "1260",
+   "rule": "l × b × h = 18 × 14 × 5 = 1260",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 19,
+   "question": "Find the total surface area of a cuboid of dimensions 18 cm × 14 cm × 5 cm.",
+   "answer": "824",
+   "rule": "2(lb + bh + hl) = 2(18×14 + 14×5 + 5×18) = 824",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 20,
+   "question": "Find the volume of a cylinder of radius 7 cm and height 10 cm. (π = 22/7)",
+   "answer": "1540",
+   "rule": "πr²h = 22/7 × 7² × 10 = 1540",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 21,
+   "question": "Find the curved surface area of a cylinder of radius 7 cm and height 10 cm. (π = 22/7)",
+   "answer": "440",
+   "rule": "2πrh = 2 × 22/7 × 7 × 10 = 440",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 22,
+   "question": "Find the volume of a cylinder of radius 14 cm and height 15 cm. (π = 22/7)",
+   "answer": "9240",
+   "rule": "πr²h = 22/7 × 14² × 15 = 9240",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 23,
+   "question": "Find the curved surface area of a cylinder of radius 14 cm and height 15 cm. (π = 22/7)",
+   "answer": "1320",
+   "rule": "2πrh = 2 × 22/7 × 14 × 15 = 1320",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 24,
+   "question": "Find the volume of a cylinder of radius 21 cm and height 20 cm. (π = 22/7)",
+   "answer": "27720",
+   "rule": "πr²h = 22/7 × 21² × 20 = 27720",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 25,
+   "question": "Find the curved surface area of a cylinder of radius 21 cm and height 20 cm. (π = 22/7)",
+   "answer": "2640",
+   "rule": "2πrh = 2 × 22/7 × 21 × 20 = 2640",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 26,
+   "question": "Find the volume of a cylinder of radius 7 cm and height 24 cm. (π = 22/7)",
+   "answer": "3696",
+   "rule": "πr²h = 22/7 × 7² × 24 = 3696",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 27,
+   "question": "Find the curved surface area of a cylinder of radius 7 cm and height 24 cm. (π = 22/7)",
+   "answer": "1056",
+   "rule": "2πrh = 2 × 22/7 × 7 × 24 = 1056",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 28,
+   "question": "Find the volume of a cone of radius 7 cm and height 24 cm. (π = 22/7)",
+   "answer": "1232",
+   "rule": "(1/3)πr²h = 22/7 × 7² × 24 ÷ 3 = 1232",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 29,
+   "question": "Find the curved surface area of a cone of radius 7 cm and slant height 25 cm. (π = 22/7)",
+   "answer": "550",
+   "rule": "πrl = 22/7 × 7 × 25 = 550",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 30,
+   "question": "Find the volume of a cone of radius 14 cm and height 48 cm. (π = 22/7)",
+   "answer": "9856",
+   "rule": "(1/3)πr²h = 22/7 × 14² × 48 ÷ 3 = 9856",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 31,
+   "question": "Find the curved surface area of a cone of radius 14 cm and slant height 50 cm. (π = 22/7)",
+   "answer": "2200",
+   "rule": "πrl = 22/7 × 14 × 50 = 2200",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 32,
+   "question": "Find the volume of a cone of radius 21 cm and height 28 cm. (π = 22/7)",
+   "answer": "12936",
+   "rule": "(1/3)πr²h = 22/7 × 21² × 28 ÷ 3 = 12936",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 33,
+   "question": "Find the curved surface area of a cone of radius 21 cm and slant height 35 cm. (π = 22/7)",
+   "answer": "2310",
+   "rule": "πrl = 22/7 × 21 × 35 = 2310",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 34,
+   "question": "Find the volume of a cone of radius 9 cm and height 12 cm. (π = 22/7)",
+   "answer": "1018",
+   "rule": "(1/3)πr²h = 22/7 × 9² × 12 ÷ 3 = 1018.29",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 35,
+   "question": "Find the curved surface area of a cone of radius 9 cm and slant height 15 cm. (π = 22/7)",
+   "answer": "424",
+   "rule": "πrl = 22/7 × 9 × 15 = 424.29",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 36,
+   "question": "Find the surface area of a sphere of radius 7 cm. (π = 22/7)",
+   "answer": "616",
+   "rule": "4πr² = 4 × 22/7 × 7² = 616",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 37,
+   "question": "Find the volume of a sphere of radius 7 cm. (π = 22/7)",
+   "answer": "1437.33",
+   "rule": "(4/3)πr³ = 4 × 22/7 × 7³ ÷ 3 = 1437.33",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 38,
+   "question": "Find the surface area of a sphere of radius 14 cm. (π = 22/7)",
+   "answer": "2464",
+   "rule": "4πr² = 4 × 22/7 × 14² = 2464",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 39,
+   "question": "Find the volume of a sphere of radius 14 cm. (π = 22/7)",
+   "answer": "11498.67",
+   "rule": "(4/3)πr³ = 4 × 22/7 × 14³ ÷ 3 = 11498.67",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 40,
+   "question": "Find the surface area of a sphere of radius 21 cm. (π = 22/7)",
+   "answer": "5544",
+   "rule": "4πr² = 4 × 22/7 × 21² = 5544",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 41,
+   "question": "Find the volume of a sphere of radius 21 cm. (π = 22/7)",
+   "answer": "38808.0",
+   "rule": "(4/3)πr³ = 4 × 22/7 × 21³ ÷ 3 = 38808",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 42,
+   "question": "Find the surface area of a sphere of radius 42 cm. (π = 22/7)",
+   "answer": "22176",
+   "rule": "4πr² = 4 × 22/7 × 42² = 22176",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 43,
+   "question": "Find the volume of a sphere of radius 42 cm. (π = 22/7)",
+   "answer": "310464.0",
+   "rule": "(4/3)πr³ = 4 × 22/7 × 42³ ÷ 3 = 310464",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 44,
+   "question": "Find the total surface area of a hemisphere of radius 7 cm. (π = 22/7)",
+   "answer": "462",
+   "rule": "3πr² = 3 × 22/7 × 7² = 462",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 45,
+   "question": "Find the volume of a hemisphere of radius 7 cm. (π = 22/7)",
+   "answer": "718.67",
+   "rule": "(2/3)πr³ = 2 × 22/7 × 7³ ÷ 3 = 718.67",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 46,
+   "question": "Find the total surface area of a hemisphere of radius 14 cm. (π = 22/7)",
+   "answer": "1848",
+   "rule": "3πr² = 3 × 22/7 × 14² = 1848",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 47,
+   "question": "Find the volume of a hemisphere of radius 14 cm. (π = 22/7)",
+   "answer": "5749.33",
+   "rule": "(2/3)πr³ = 2 × 22/7 × 14³ ÷ 3 = 5749.33",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 48,
+   "question": "Find the total surface area of a hemisphere of radius 21 cm. (π = 22/7)",
+   "answer": "4158",
+   "rule": "3πr² = 3 × 22/7 × 21² = 4158",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 49,
+   "question": "Find the volume of a hemisphere of radius 21 cm. (π = 22/7)",
+   "answer": "19404.0",
+   "rule": "(2/3)πr³ = 2 × 22/7 × 21³ ÷ 3 = 19404",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 50,
+   "question": "Find the volume of a triangular prism whose triangular base has base 8 cm and height 6 cm, and whose length is 10 cm.",
+   "answer": "240",
+   "rule": "(1/2 × base × height) × length = (1/2 × 8 × 6) × 10 = 240",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 51,
+   "question": "Find the volume of a triangular prism whose triangular base has base 12 cm and height 9 cm, and whose length is 15 cm.",
+   "answer": "810",
+   "rule": "(1/2 × base × height) × length = (1/2 × 12 × 9) × 15 = 810",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 52,
+   "question": "Find the volume of a triangular prism whose triangular base has base 10 cm and height 8 cm, and whose length is 20 cm.",
+   "answer": "800",
+   "rule": "(1/2 × base × height) × length = (1/2 × 10 × 8) × 20 = 800",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 53,
+   "question": "Find the volume of a triangular prism whose triangular base has base 16 cm and height 12 cm, and whose length is 25 cm.",
+   "answer": "2400",
+   "rule": "(1/2 × base × height) × length = (1/2 × 16 × 12) × 25 = 2400",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 54,
+   "question": "Find the volume of a square pyramid with base side 6 cm and height 10 cm.",
+   "answer": "120",
+   "rule": "(1/3) × base² × height = (1/3) × 6² × 10 = 120",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 55,
+   "question": "Find the volume of a square pyramid with base side 8 cm and height 12 cm.",
+   "answer": "256",
+   "rule": "(1/3) × base² × height = (1/3) × 8² × 12 = 256",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 56,
+   "question": "Find the volume of a square pyramid with base side 10 cm and height 15 cm.",
+   "answer": "500",
+   "rule": "(1/3) × base² × height = (1/3) × 10² × 15 = 500",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 57,
+   "question": "Find the volume of a square pyramid with base side 12 cm and height 20 cm.",
+   "answer": "960",
+   "rule": "(1/3) × base² × height = (1/3) × 12² × 20 = 960",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 58,
+   "question": "If the radius of a sphere is multiplied by 2, by what factor does its volume become?",
+   "answer": "8",
+   "rule": "the volume grows with the cube of the radius, so 2³ = 8",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 59,
+   "question": "If the radius of a sphere is multiplied by 3, by what factor does its volume become?",
+   "answer": "27",
+   "rule": "the volume grows with the cube of the radius, so 3³ = 27",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 60,
+   "question": "If the radius of a sphere is multiplied by 4, by what factor does its volume become?",
+   "answer": "64",
+   "rule": "the volume grows with the cube of the radius, so 4³ = 64",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 61,
+   "question": "A sphere of radius 21 cm is melted and recast into small spheres of radius 7 cm. How many small spheres are obtained?",
+   "answer": "27",
+   "rule": "(R/r)³ = (21/7)³ = 27",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 62,
+   "question": "A sphere of radius 14 cm is melted and recast into small spheres of radius 7 cm. How many small spheres are obtained?",
+   "answer": "8",
+   "rule": "(R/r)³ = (14/7)³ = 8",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 63,
+   "question": "A sphere of radius 42 cm is melted and recast into small spheres of radius 14 cm. How many small spheres are obtained?",
+   "answer": "27",
+   "rule": "(R/r)³ = (42/14)³ = 27",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 64,
+   "question": "Find the length of the diagonal of a cube of side 5 cm.",
+   "answer": "5√3 cm",
+   "rule": "side × √3 = 5√3 = 5√3",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 65,
+   "question": "Find the length of the diagonal of a cube of side 7 cm.",
+   "answer": "7√3 cm",
+   "rule": "side × √3 = 7√3 = 7√3",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 66,
+   "question": "Find the length of the diagonal of a cube of side 9 cm.",
+   "answer": "9√3 cm",
+   "rule": "side × √3 = 9√3 = 9√3",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 67,
+   "question": "Find the length of the diagonal of a cube of side 11 cm.",
+   "answer": "11√3 cm",
+   "rule": "side × √3 = 11√3 = 11√3",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 68,
+   "question": "Find the length of the diagonal of a cuboid of dimensions 3 cm × 4 cm × 12 cm.",
+   "answer": "13 cm",
+   "rule": "√(l² + b² + h²) = √(9 + 16 + 144) = 13",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 69,
+   "question": "Find the length of the diagonal of a cuboid of dimensions 6 cm × 8 cm × 24 cm.",
+   "answer": "26 cm",
+   "rule": "√(l² + b² + h²) = √(36 + 64 + 576) = 26",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 70,
+   "question": "Find the length of the diagonal of a cuboid of dimensions 5 cm × 12 cm × 84 cm.",
+   "answer": "85 cm",
+   "rule": "√(l² + b² + h²) = √(25 + 144 + 7056) = 85",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 71,
+   "question": "Find the volume of a cube of side 5 cm.",
+   "answer": "125",
+   "rule": "side³ = 5³ = 125",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 72,
+   "question": "Find the total surface area of a cube of side 5 cm.",
+   "answer": "150",
+   "rule": "6 × side² = 6 × 5² = 150",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 73,
+   "question": "Find the volume of a cube of side 8 cm.",
+   "answer": "512",
+   "rule": "side³ = 8³ = 512",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 74,
+   "question": "Find the total surface area of a cube of side 8 cm.",
+   "answer": "384",
+   "rule": "6 × side² = 6 × 8² = 384",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 75,
+   "question": "Find the volume of a cube of side 10 cm.",
+   "answer": "1000",
+   "rule": "side³ = 10³ = 1000",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 76,
+   "question": "Find the total surface area of a cube of side 10 cm.",
+   "answer": "600",
+   "rule": "6 × side² = 6 × 10² = 600",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 77,
+   "question": "Find the volume of a cube of side 14 cm.",
+   "answer": "2744",
+   "rule": "side³ = 14³ = 2744",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 78,
+   "question": "Find the total surface area of a cube of side 14 cm.",
+   "answer": "1176",
+   "rule": "6 × side² = 6 × 14² = 1176",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 79,
+   "question": "Find the volume of a cuboid of dimensions 10 cm × 8 cm × 6 cm.",
+   "answer": "480",
+   "rule": "l × b × h = 10 × 8 × 6 = 480",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 80,
+   "question": "Find the volume of a cuboid of dimensions 14 cm × 10 cm × 8 cm.",
+   "answer": "1120",
+   "rule": "l × b × h = 14 × 10 × 8 = 1120",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 81,
+   "question": "Find the volume of a cuboid of dimensions 25 cm × 15 cm × 12 cm.",
+   "answer": "4500",
+   "rule": "l × b × h = 25 × 15 × 12 = 4500",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 82,
+   "question": "Find the volume of a cylinder of radius 7 cm and height 20 cm. (π = 22/7)",
+   "answer": "3080",
+   "rule": "πr²h = 22/7 × 7² × 20 = 3080",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 83,
+   "question": "Find the volume of a cylinder of radius 14 cm and height 10 cm. (π = 22/7)",
+   "answer": "6160",
+   "rule": "πr²h = 22/7 × 14² × 10 = 6160",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 84,
+   "question": "Find the volume of a cylinder of radius 21 cm and height 30 cm. (π = 22/7)",
+   "answer": "41580",
+   "rule": "πr²h = 22/7 × 21² × 30 = 41580",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 85,
+   "question": "Find the volume of a cone of radius 21 cm and height 20 cm. (π = 22/7)",
+   "answer": "9240",
+   "rule": "(1/3)πr²h = 22/7 × 21² × 20 ÷ 3 = 9240",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 86,
+   "question": "Find the surface area of a sphere of radius 28 cm. (π = 22/7)",
+   "answer": "9856",
+   "rule": "4πr² = 4 × 22/7 × 28² = 9856",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 87,
+   "question": "Find the volume of a triangular prism whose triangular base has base 6 cm and height 8 cm, and whose length is 12 cm.",
+   "answer": "288",
+   "rule": "(1/2 × base × height) × length = (1/2 × 6 × 8) × 12 = 288",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 88,
+   "question": "Find the volume of a triangular prism whose triangular base has base 9 cm and height 12 cm, and whose length is 20 cm.",
+   "answer": "1080",
+   "rule": "(1/2 × base × height) × length = (1/2 × 9 × 12) × 20 = 1080",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 89,
+   "question": "Find the volume of a square pyramid with base side 5 cm and height 12 cm.",
+   "answer": "100",
+   "rule": "(1/3) × base² × height = (1/3) × 5² × 12 = 100",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 90,
+   "question": "Find the volume of a square pyramid with base side 9 cm and height 14 cm.",
+   "answer": "378",
+   "rule": "(1/3) × base² × height = (1/3) × 9² × 14 = 378",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 91,
+   "question": "A sphere of radius 28 cm is melted and recast into small spheres of radius 7 cm. How many small spheres are obtained?",
+   "answer": "64",
+   "rule": "(R/r)³ = (28/7)³ = 64",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 92,
+   "question": "A sphere of radius 21 cm is melted and recast into small spheres of radius 3 cm. How many small spheres are obtained?",
+   "answer": "343",
+   "rule": "(R/r)³ = (21/3)³ = 343",
+   "source": {
+    "title": "recomputed from the row itself",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "corrections": [],
+ "findings": [
+  {
+   "q": "explanations",
+   "note": "92/93 rows failed: the explanation restated the answer or ran one short line, and 35 Assamese cells were the English text. All 93 rebuilt from the row, each wrong option named as the other quantity it actually is."
+  },
+  {
+   "q": "options",
+   "rows": [
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70
+   ],
+   "note": "the Assamese option cells were the English text (\"5√3 cm\"), so 28 option cells across the file gained the Assamese unit ছেমি / বৰ্গ ছেমি / ঘন ছেমি."
+  },
+  {
+   "q": "rounding",
+   "rows": [
+    34,
+    35
+   ],
+   "note": "the exact values are 1018.29 and 424.29; the key is the nearest whole number and no option offers the decimal, so the key stands."
+  }
+ ],
+ "summary": {
+  "scanned": 93,
+  "confirmed_by_page": 0,
+  "confirmed_by_rule": 93,
+  "unverified_owner": 0,
+  "corrected_rows": 0,
+  "option_order_changed": 0,
+  "wrong_keys": 0,
+  "removed": 0,
+  "option_cells_translated": 28
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 93,
+  "generic_clauses_left": 0
+ },
+ "limitation": "Every key is proved by arithmetic from the row; no outside page is quoted."
+}
