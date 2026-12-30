@@ -1,0 +1,1175 @@
+{
+ "batch": 1360,
+ "file": "data/exams/dhs-dme-technical/logical-reasoning/analytical-critical-reasoning/puzzles/question-001.json",
+ "date": "2026-12-30",
+ "count": 88,
+ "mode": "Every row is a six-floor puzzle. All 720 arrangements of A-F on floors 1-6 were generated and filtered by the row's own clues (immediately above/below, two floors above/below, somewhere above/below, bottom, top). Each row left exactly one arrangement, the question was read off it, and that answer was compared with the stored key. 88 rows, 0 wrong keys, 0 ambiguous rows.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). B lives immediately below A. C lives immediately above E. C lives immediately below B. A lives immediately below F. D lives somewhere below B. Who lives on floor 4?",
+   "answer": "B",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = D E C B A F; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "D E C B A F"
+  },
+  {
+   "q": 1,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). B lives two floors above E. C lives immediately above A. A lives two floors above B. B lives immediately below F. Who lives immediately above F?",
+   "answer": "A",
+   "rule": "the 4 clues admit exactly one arrangement, floors 1-6 = E D B F A C; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "E D B F A C"
+  },
+  {
+   "q": 2,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). F lives immediately above E. E lives immediately above A. C lives somewhere below F. E lives two floors above D. C lives immediately below B. Who lives immediately above C?",
+   "answer": "B",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = C B D A E F; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "C B D A E F"
+  },
+  {
+   "q": 3,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). D lives somewhere below F. C lives two floors above B. D lives immediately above A. B lives somewhere below A. Who lives immediately above C?",
+   "answer": "A",
+   "rule": "the 4 clues admit exactly one arrangement, floors 1-6 = B E C A D F; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "B E C A D F"
+  },
+  {
+   "q": 4,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). C lives two floors above F. D lives two floors above C. A lives immediately above F. E lives two floors above B. How many floors are there between F and A?",
+   "answer": "0",
+   "rule": "the 4 clues admit exactly one arrangement, floors 1-6 = F A C B D E; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "F A C B D E"
+  },
+  {
+   "q": 5,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). D lives two floors above C. F lives somewhere below B. A lives two floors above F. E lives somewhere below D. F lives immediately below C. Who lives immediately above C?",
+   "answer": "A",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = E F C A D B; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "E F C A D B"
+  },
+  {
+   "q": 6,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). D lives somewhere below B. A lives somewhere below D. B lives somewhere below F. F lives immediately below E. F lives somewhere below C. How many floors are there between A and C?",
+   "answer": "4",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = A D B F E C; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "A D B F E C"
+  },
+  {
+   "q": 7,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). B lives somewhere below A. F lives immediately below A. C lives two floors above F. F lives two floors above B. B lives immediately above E. Who lives on floor 4?",
+   "answer": "F",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = E B D F A C; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "E B D F A C"
+  },
+  {
+   "q": 8,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). B lives immediately above F. E lives somewhere below F. A lives immediately above B. D lives on the top floor. A lives somewhere below C. How many floors are there between B and A?",
+   "answer": "0",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = E F B A C D; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "E F B A C D"
+  },
+  {
+   "q": 9,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). E lives two floors above F. B lives immediately above C. C lives somewhere below E. F lives somewhere below E. A lives two floors above C. How many floors are there between F and E?",
+   "answer": "1",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = C B A F D E; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "C B A F D E"
+  },
+  {
+   "q": 10,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). A lives on the bottom floor. B lives two floors above D. A lives somewhere below B. B lives somewhere below C. F lives immediately below D. How many floors are there between D and B?",
+   "answer": "1",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = A F D E B C; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "A F D E B C"
+  },
+  {
+   "q": 11,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). B lives immediately above D. E lives somewhere below F. E lives immediately above A. F lives immediately below C. F lives somewhere below B. Who lives immediately above D?",
+   "answer": "B",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = A E F C D B; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "A E F C D B"
+  },
+  {
+   "q": 12,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). B lives somewhere below D. D lives two floors above E. C lives immediately above A. F lives somewhere below E. D lives somewhere below C. Who lives immediately above D?",
+   "answer": "A",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = F E B D A C; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "F E B D A C"
+  },
+  {
+   "q": 13,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). A lives immediately below E. F lives immediately above E. E lives somewhere below D. B lives immediately below A. C lives immediately above D. Who lives on floor 3?",
+   "answer": "E",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = B A E F D C; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "B A E F D C"
+  },
+  {
+   "q": 14,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). D lives two floors above A. A lives somewhere below D. F lives two floors above C. E lives immediately above B. D lives immediately below B. Who lives immediately above A?",
+   "answer": "F",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = C A F D B E; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "C A F D B E"
+  },
+  {
+   "q": 15,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). D lives two floors above C. D lives somewhere below E. A lives immediately below C. B lives on the top floor. Who lives on floor 4?",
+   "answer": "D",
+   "rule": "the 4 clues admit exactly one arrangement, floors 1-6 = A C F D E B; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "A C F D E B"
+  },
+  {
+   "q": 16,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). B lives somewhere below E. B lives somewhere below D. E lives two floors above D. C lives immediately above A. F lives somewhere below A. How many floors are there between E and A?",
+   "answer": "0",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = B D F E A C; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "B D F E A C"
+  },
+  {
+   "q": 17,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). B lives two floors above C. B lives immediately above D. E lives immediately below F. D lives somewhere below A. A lives immediately above F. How many floors are there between E and F?",
+   "answer": "0",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = C D B E F A; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "C D B E F A"
+  },
+  {
+   "q": 18,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). D lives immediately above A. B lives two floors above D. E lives somewhere below D. C lives immediately above D. D lives somewhere below F. Who lives on floor 3?",
+   "answer": "D",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = E A D C B F; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "E A D C B F"
+  },
+  {
+   "q": 19,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). E lives immediately below F. C lives immediately below E. E lives two floors above D. B lives somewhere below C. F lives somewhere below A. Who lives on floor 4?",
+   "answer": "E",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = B D C E F A; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "B D C E F A"
+  },
+  {
+   "q": 20,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). E lives immediately below A. E lives somewhere below F. E lives somewhere below D. E lives two floors above C. D lives somewhere below F. Who lives immediately above E?",
+   "answer": "A",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = C B E A D F; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "C B E A D F"
+  },
+  {
+   "q": 21,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). D lives two floors above A. C lives somewhere below D. E lives two floors above B. E lives somewhere below C. How many floors are there between E and A?",
+   "answer": "0",
+   "rule": "the 4 clues admit exactly one arrangement, floors 1-6 = B F E A C D; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "B F E A C D"
+  },
+  {
+   "q": 22,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). E lives immediately above A. B lives somewhere below C. F lives somewhere below B. C lives somewhere below D. D lives two floors above E. Who lives on floor 4?",
+   "answer": "E",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = F B A E C D; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "F B A E C D"
+  },
+  {
+   "q": 23,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). A lives somewhere below D. F lives somewhere below B. C lives two floors above E. F lives two floors above A. C lives on the top floor. Who lives on floor 3?",
+   "answer": "F",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = A D F E B C; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "A D F E B C"
+  },
+  {
+   "q": 24,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). C lives immediately above F. D lives immediately below E. B lives somewhere below D. B lives somewhere below E. F lives two floors above A. Who lives on floor 3?",
+   "answer": "F",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = A B F C D E; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "A B F C D E"
+  },
+  {
+   "q": 25,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). C lives somewhere below B. F lives two floors above B. F lives on the top floor. A lives somewhere below C. C lives immediately above E. Who lives on floor 4?",
+   "answer": "B",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = A E C B D F; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "A E C B D F"
+  },
+  {
+   "q": 26,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). F lives two floors above D. B lives immediately below D. B lives somewhere below C. F lives immediately below C. C lives somewhere below A. Who lives on floor 3?",
+   "answer": "E",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = B D E F C A; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "B D E F C A"
+  },
+  {
+   "q": 27,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). D lives immediately below A. E lives somewhere below B. B lives two floors above A. D lives two floors above C. E lives somewhere below D. How many floors are there between A and F?",
+   "answer": "0",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = C E D A F B; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "C E D A F B"
+  },
+  {
+   "q": 28,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). B lives somewhere below D. E lives somewhere below F. C lives somewhere below B. F lives two floors above D. B lives immediately below E. Who lives on floor 4?",
+   "answer": "D",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = C B E D A F; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "C B E D A F"
+  },
+  {
+   "q": 29,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). A lives two floors above D. C lives immediately above D. A lives immediately below B. C lives two floors above F. E lives somewhere below D. Who lives on floor 4?",
+   "answer": "C",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = E F D C A B; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "E F D C A B"
+  },
+  {
+   "q": 30,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). A lives immediately below F. B lives two floors above E. B lives immediately below C. A lives on the bottom floor. Who lives on floor 3?",
+   "answer": "E",
+   "rule": "the 4 clues admit exactly one arrangement, floors 1-6 = A F E D B C; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "A F E D B C"
+  },
+  {
+   "q": 31,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). D lives two floors above B. F lives immediately below C. F lives immediately above E. F lives somewhere below C. C lives immediately below B. Who lives on floor 3?",
+   "answer": "C",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = E F C B A D; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "E F C B A D"
+  },
+  {
+   "q": 32,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). A lives two floors above F. E lives immediately above B. F lives somewhere below D. B lives immediately above A. E lives on the top floor. How many floors are there between C and F?",
+   "answer": "0",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = C F D A B E; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "C F D A B E"
+  },
+  {
+   "q": 33,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). A lives immediately above D. C lives immediately below D. D lives somewhere below A. E lives two floors above F. F lives two floors above D. How many floors are there between B and E?",
+   "answer": "0",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = C D A F B E; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "C D A F B E"
+  },
+  {
+   "q": 34,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). A lives two floors above E. D lives two floors above F. D lives immediately below C. F lives somewhere below D. B lives somewhere below A. Who lives on floor 4?",
+   "answer": "A",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = B E F A D C; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "B E F A D C"
+  },
+  {
+   "q": 35,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). D lives two floors above A. F lives immediately below C. E lives on the top floor. A lives somewhere below E. E lives immediately above C. How many floors are there between A and E?",
+   "answer": "4",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = A B D F C E; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "A B D F C E"
+  },
+  {
+   "q": 36,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). B lives immediately above E. A lives on the bottom floor. D lives immediately above F. D lives somewhere below C. F lives immediately above B. Who lives on floor 3?",
+   "answer": "B",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = A E B F D C; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "A E B F D C"
+  },
+  {
+   "q": 37,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). B lives on the top floor. B lives two floors above A. F lives on the bottom floor. A lives immediately below C. E lives somewhere below D. Who lives on floor 3?",
+   "answer": "D",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = F E D A C B; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "F E D A C B"
+  },
+  {
+   "q": 38,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). D lives two floors above F. C lives immediately above A. E lives on the bottom floor. C lives somewhere below F. How many floors are there between F and D?",
+   "answer": "1",
+   "rule": "the 4 clues admit exactly one arrangement, floors 1-6 = E A C F B D; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "E A C F B D"
+  },
+  {
+   "q": 39,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). C lives two floors above D. A lives on the bottom floor. E lives two floors above B. F lives immediately below D. Who lives immediately above B?",
+   "answer": "C",
+   "rule": "the 4 clues admit exactly one arrangement, floors 1-6 = A F D B C E; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "A F D B C E"
+  },
+  {
+   "q": 40,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). A lives somewhere below D. C lives on the bottom floor. B lives immediately below F. E lives immediately above D. F lives immediately below A. Who lives on floor 4?",
+   "answer": "A",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = C B F A D E; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "C B F A D E"
+  },
+  {
+   "q": 41,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). D lives somewhere below F. A lives two floors above B. F lives somewhere below A. A lives somewhere below E. E lives two floors above C. How many floors are there between D and E?",
+   "answer": "4",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = D F B C A E; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "D F B C A E"
+  },
+  {
+   "q": 42,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). C lives two floors above B. B lives immediately above A. B lives somewhere below C. D lives immediately above F. E lives somewhere below D. Who lives immediately above F?",
+   "answer": "D",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = A B E C F D; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "A B E C F D"
+  },
+  {
+   "q": 43,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). A lives immediately above B. F lives on the top floor. D lives on the bottom floor. A lives two floors above C. A lives somewhere below E. Who lives on floor 3?",
+   "answer": "B",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = D C B A E F; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "D C B A E F"
+  },
+  {
+   "q": 44,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). D lives somewhere below A. A lives somewhere below B. F lives two floors above A. C lives immediately above D. F lives immediately above E. Who lives immediately above A?",
+   "answer": "E",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = D C A E F B; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "D C A E F B"
+  },
+  {
+   "q": 45,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). C lives somewhere below E. D lives somewhere below F. A lives immediately below F. B lives two floors above F. C lives two floors above A. How many floors are there between B and E?",
+   "answer": "0",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = D A F C B E; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "D A F C B E"
+  },
+  {
+   "q": 46,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). A lives somewhere below D. A lives immediately above B. F lives somewhere below E. D lives somewhere below C. E lives somewhere below B. Who lives immediately above A?",
+   "answer": "D",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = F E B A D C; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "F E B A D C"
+  },
+  {
+   "q": 47,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). B lives on the bottom floor. D lives somewhere below F. C lives immediately above D. A lives somewhere below D. F lives immediately above E. Who lives on floor 3?",
+   "answer": "D",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = B A D C E F; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "B A D C E F"
+  },
+  {
+   "q": 48,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). A lives two floors above C. D lives immediately below A. C lives on the bottom floor. A lives immediately below F. E lives two floors above A. Who lives on floor 4?",
+   "answer": "F",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = C D A F E B; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "C D A F E B"
+  },
+  {
+   "q": 49,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). B lives on the top floor. A lives immediately above D. D lives immediately above C. E lives immediately below C. F lives immediately above A. Who lives on floor 3?",
+   "answer": "D",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = E C D A F B; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "E C D A F B"
+  },
+  {
+   "q": 50,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). E lives immediately above C. E lives two floors above A. E lives somewhere below F. D lives immediately below F. F lives two floors above B. Who lives immediately above C?",
+   "answer": "E",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = A C E B D F; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "A C E B D F"
+  },
+  {
+   "q": 51,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). E lives two floors above A. F lives immediately above C. C lives immediately above D. F lives two floors above D. F lives somewhere below A. Who lives on floor 3?",
+   "answer": "F",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = D C F A B E; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "D C F A B E"
+  },
+  {
+   "q": 52,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). C lives immediately above E. D lives on the bottom floor. F lives two floors above E. A lives somewhere below B. E lives two floors above D. Who lives immediately above A?",
+   "answer": "E",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = D A E C F B; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "D A E C F B"
+  },
+  {
+   "q": 53,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). C lives two floors above B. B lives on the bottom floor. E lives immediately below C. D lives immediately below F. A lives immediately below D. Who lives on floor 3?",
+   "answer": "C",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = B E C A D F; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "B E C A D F"
+  },
+  {
+   "q": 54,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). B lives immediately below F. D lives immediately below B. C lives somewhere below F. C lives immediately above A. E lives on the bottom floor. How many floors are there between D and F?",
+   "answer": "1",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = E A C D B F; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "E A C D B F"
+  },
+  {
+   "q": 55,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). B lives immediately above E. D lives two floors above E. C lives on the bottom floor. B lives two floors above F. E lives two floors above C. Who lives on floor 4?",
+   "answer": "B",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = C F E B D A; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "C F E B D A"
+  },
+  {
+   "q": 56,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). B lives immediately below C. A lives two floors above D. A lives somewhere below F. B lives immediately above A. Who lives immediately above D?",
+   "answer": "E",
+   "rule": "the 4 clues admit exactly one arrangement, floors 1-6 = D E A B C F; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "D E A B C F"
+  },
+  {
+   "q": 57,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). D lives two floors above C. C lives somewhere below D. B lives two floors above A. E lives immediately below D. F lives somewhere below E. How many floors are there between C and D?",
+   "answer": "1",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = A F B C E D; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "A F B C E D"
+  },
+  {
+   "q": 58,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). C lives two floors above F. A lives immediately below B. D lives immediately below F. B lives on the top floor. Who lives on floor 4?",
+   "answer": "C",
+   "rule": "the 4 clues admit exactly one arrangement, floors 1-6 = D F E C A B; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "D F E C A B"
+  },
+  {
+   "q": 59,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). B lives two floors above F. C lives immediately above D. E lives on the bottom floor. C lives two floors above E. Who lives on floor 3?",
+   "answer": "C",
+   "rule": "the 4 clues admit exactly one arrangement, floors 1-6 = E D C F A B; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "E D C F A B"
+  },
+  {
+   "q": 60,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). E lives two floors above C. F lives two floors above B. F lives immediately above C. E lives immediately below D. A lives immediately above D. Who lives on floor 4?",
+   "answer": "E",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = B C F E D A; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "B C F E D A"
+  },
+  {
+   "q": 61,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). A lives on the top floor. A lives immediately above C. E lives immediately below F. E lives on the bottom floor. A lives two floors above D. Who lives on floor 3?",
+   "answer": "B",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = E F B D C A; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "E F B D C A"
+  },
+  {
+   "q": 62,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). B lives two floors above E. C lives somewhere below F. A lives immediately below E. B lives immediately above D. F lives somewhere below A. Who lives on floor 3?",
+   "answer": "A",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = C F A E D B; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "C F A E D B"
+  },
+  {
+   "q": 63,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). A lives on the top floor. F lives immediately above E. E lives two floors above B. F lives somewhere below D. Who lives on floor 4?",
+   "answer": "F",
+   "rule": "the 4 clues admit exactly one arrangement, floors 1-6 = B C E F D A; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "B C E F D A"
+  },
+  {
+   "q": 64,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). C lives two floors above F. B lives two floors above A. C lives somewhere below A. D lives somewhere below A. Who lives on floor 4?",
+   "answer": "A",
+   "rule": "the 4 clues admit exactly one arrangement, floors 1-6 = F D C A E B; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "F D C A E B"
+  },
+  {
+   "q": 65,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). E lives two floors above B. B lives somewhere below C. A lives immediately above F. D lives two floors above C. F lives two floors above E. Who lives immediately above F?",
+   "answer": "A",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = B C E D F A; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "B C E D F A"
+  },
+  {
+   "q": 66,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). B lives immediately above A. E lives immediately below D. C lives on the top floor. E lives somewhere below F. A lives two floors above D. Who lives immediately above D?",
+   "answer": "F",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = E D F A B C; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "E D F A B C"
+  },
+  {
+   "q": 67,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). E lives immediately above F. B lives immediately below A. C lives immediately below F. B lives somewhere below C. D lives two floors above F. Who lives on floor 4?",
+   "answer": "F",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = B A C F E D; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "B A C F E D"
+  },
+  {
+   "q": 68,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). A lives somewhere below E. F lives immediately above B. B lives immediately above E. A lives immediately above C. D lives somewhere below A. Who lives immediately above D?",
+   "answer": "C",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = D C A E B F; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "D C A E B F"
+  },
+  {
+   "q": 69,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). C lives immediately above E. B lives two floors above A. A lives somewhere below C. D lives somewhere below B. A lives immediately above D. Who lives on floor 4?",
+   "answer": "B",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = D A F B E C; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "D A F B E C"
+  },
+  {
+   "q": 70,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). B lives on the bottom floor. D lives immediately above E. F lives two floors above E. C lives somewhere below D. A lives two floors above D. Who lives on floor 4?",
+   "answer": "D",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = B C E D F A; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "B C E D F A"
+  },
+  {
+   "q": 71,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). B lives somewhere below E. A lives immediately above C. B lives two floors above A. F lives somewhere below A. Who lives on floor 3?",
+   "answer": "A",
+   "rule": "the 4 clues admit exactly one arrangement, floors 1-6 = F C A D B E; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "F C A D B E"
+  },
+  {
+   "q": 72,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). F lives somewhere below C. D lives immediately above F. C lives two floors above D. A lives on the top floor. E lives somewhere below F. Who lives immediately above D?",
+   "answer": "B",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = E F D B C A; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "E F D B C A"
+  },
+  {
+   "q": 73,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). F lives immediately above B. D lives immediately below B. B lives immediately above D. B lives somewhere below E. E lives two floors above A. Who lives on floor 3?",
+   "answer": "F",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = D B F A C E; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "D B F A C E"
+  },
+  {
+   "q": 74,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). B lives somewhere below A. D lives immediately below E. A lives two floors above C. F lives immediately below C. F lives on the bottom floor. Who lives on floor 4?",
+   "answer": "A",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = F C B A D E; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "F C B A D E"
+  },
+  {
+   "q": 75,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). B lives somewhere below F. E lives immediately below A. A lives immediately below F. B lives two floors above C. Who lives immediately above C?",
+   "answer": "D",
+   "rule": "the 4 clues admit exactly one arrangement, floors 1-6 = C D B E A F; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "C D B E A F"
+  },
+  {
+   "q": 76,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). A lives two floors above F. F lives immediately below B. C lives on the bottom floor. E lives immediately above D. A lives somewhere below E. How many floors are there between C and D?",
+   "answer": "3",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = C F B A D E; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "C F B A D E"
+  },
+  {
+   "q": 77,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). F lives two floors above D. E lives somewhere below B. E lives somewhere below C. B lives two floors above C. F lives immediately below A. How many floors are there between C and D?",
+   "answer": "0",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = E C D B F A; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "E C D B F A"
+  },
+  {
+   "q": 78,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). B lives on the bottom floor. F lives two floors above C. A lives immediately above F. D lives somewhere below A. E lives two floors above F. Who lives on floor 4?",
+   "answer": "F",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = B C D F A E; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "B C D F A E"
+  },
+  {
+   "q": 79,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). F lives somewhere below B. F lives two floors above E. B lives two floors above D. A lives on the bottom floor. E lives immediately above A. How many floors are there between A and B?",
+   "answer": "3",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = A E D F B C; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "A E D F B C"
+  },
+  {
+   "q": 80,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). A lives immediately below B. F lives somewhere below D. C lives immediately above F. B lives two floors above E. D lives somewhere below E. How many floors are there between E and B?",
+   "answer": "1",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = F C D E A B; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "F C D E A B"
+  },
+  {
+   "q": 81,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). F lives two floors above E. A lives immediately below B. D lives immediately above F. E lives somewhere below A. Who lives on floor 3?",
+   "answer": "F",
+   "rule": "the 4 clues admit exactly one arrangement, floors 1-6 = E C F D A B; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "E C F D A B"
+  },
+  {
+   "q": 82,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). D lives somewhere below E. B lives somewhere below F. C lives immediately below D. E lives immediately below A. F lives somewhere below C. Who lives on floor 3?",
+   "answer": "C",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = B F C D E A; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "B F C D E A"
+  },
+  {
+   "q": 83,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). C lives two floors above E. D lives somewhere below F. F lives immediately above C. E lives somewhere below A. B lives two floors above D. Who lives on floor 3?",
+   "answer": "B",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = D E B C F A; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "D E B C F A"
+  },
+  {
+   "q": 84,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). E lives immediately above B. F lives immediately above A. B lives two floors above C. A lives on the bottom floor. Who lives on floor 3?",
+   "answer": "C",
+   "rule": "the 4 clues admit exactly one arrangement, floors 1-6 = A F C D B E; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "A F C D B E"
+  },
+  {
+   "q": 85,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). A lives two floors above B. F lives two floors above E. D lives somewhere below B. C lives immediately above A. Who lives on floor 4?",
+   "answer": "F",
+   "rule": "the 4 clues admit exactly one arrangement, floors 1-6 = D E B F A C; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "D E B F A C"
+  },
+  {
+   "q": 86,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). D lives two floors above C. B lives somewhere below A. C lives somewhere below A. E lives immediately below C. B lives immediately above D. Who lives on floor 4?",
+   "answer": "D",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = E C F D B A; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "E C F D B A"
+  },
+  {
+   "q": 87,
+   "question": "Six persons A, B, C, D, E and F live on six different floors of a building, numbered 1 (bottom) to 6 (top). A lives somewhere below E. C lives two floors above B. D lives on the bottom floor. F lives somewhere below B. A lives two floors above F. Who lives immediately above F?",
+   "answer": "B",
+   "rule": "the 5 clues admit exactly one arrangement, floors 1-6 = D F B A C E; the question is read off it",
+   "source": {
+    "title": "brute force over all 720 arrangements of six people on six floors",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule",
+   "arrangement": "D F B A C E"
+  }
+ ],
+ "corrections": [],
+ "findings": [
+  {
+   "q": "explanations",
+   "note": "all 88 explanations were one-line restatements of the key, 73 of them the same sentence in both languages. Rebuilt from the solved arrangement: the full floor line, where the asked person sits, and where each wrong option actually sits."
+  }
+ ],
+ "summary": {
+  "scanned": 88,
+  "confirmed_by_page": 0,
+  "confirmed_by_rule": 88,
+  "unverified_owner": 0,
+  "corrected_rows": 0,
+  "option_order_changed": 0,
+  "wrong_keys": 0,
+  "removed": 0
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 88,
+  "generic_clauses_left": 0
+ },
+ "limitation": "The solver checks that the clues force one arrangement; it cannot judge whether the clues are realistic. Every row did resolve to a single arrangement, so no row is ambiguous."
+}

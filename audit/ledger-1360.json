@@ -1,0 +1,48 @@
+{
+ "batch": 1360,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/analytical-critical-reasoning/puzzles/question-001.json"
+ ],
+ "rows": 88,
+ "rows_below_35_before": 88,
+ "rows_below_35_after": 0,
+ "method": "Every row is a six-floor puzzle. All 720 arrangements of A-F on floors 1-6 were generated and filtered by the row's own clues (immediately above/below, two floors above/below, somewhere above/below, bottom, top). Each row left exactly one arrangement; the question was read off it and compared with the key. 88 rows, 0 wrong keys, 0 ambiguous.",
+ "key_check": "88 rows solved, 0 mismatch, 1 arrangement per row.",
+ "fixes": {
+  "stems": 0,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 0,
+  "detail": "Keys stood. All 88 explanations were one-line restatements of the key and 73 of them were the same sentence in both languages; each was rebuilt from the solved arrangement — the full floor line, where the asked person sits and where every wrong option actually sits."
+ },
+ "findings": [],
+ "verified": {
+  "rows": 88,
+  "page_confirmed": 0,
+  "row_only": 88,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 88 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A21 B22 C23 D22, longest run 2",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 88 rows, 0 reused cells",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 90,
+  "en_median": 90,
+  "as_min": 75,
+  "as_median": 75
+ },
+ "clause_audit": {
+  "distinct_wrong_choice_clauses": 88,
+  "generic_clauses_left": 0
+ }
+}
