@@ -1,38 +1,46 @@
 #!/usr/bin/env python3
-"""Write the hand written explanations for the Indian history bank."""
+"""Write the rebuilt explanations for the world geography bank (batch 1378)."""
 import importlib.util as u
 import json
 
-FILES = ('audit/hist1-1373.py', 'audit/hist2-1373.py', 'audit/hist3-1373.py',
-         'audit/hist4-1373.py', 'audit/hist5-1373.py', 'audit/hist6-1373.py', 'audit/hist7-1373.py', 'audit/hist8-1373.py',
-         'audit/hist9-1373.py', 'audit/hist10-1373.py', 'audit/hist11-1373.py',
-         'audit/hist12-1373.py', 'audit/hist13-1373.py', 'audit/hist14-1373.py',
-         'audit/hist15-1373.py', 'audit/hist16-1373.py',
-         'audit/hist17-1373.py', 'audit/hist18-1373.py', 'audit/hist19-1373.py', 'audit/hist20-1373.py')
-P = 'data/exams/dhs-dme-technical/general-knowledge/india-gk/indian-history/question-001.json'
+FILES = ('audit/hist1-1378.py',)
+P = 'data/exams/dhs-dme-technical/general-knowledge/world-gk/world-history/question-001.json'
 
 
 def load(path):
-    s = u.spec_from_file_location('m' + path[-8:-3].replace('-', '_'), path)
+    s = u.spec_from_file_location('m' + path[8:-3].replace('-', '_'), path)
     m = u.module_from_spec(s)
     s.loader.exec_module(m)
-    return m.R
+    return m
 
 
-E = {}
+E, T, S, N, X = {}, {}, {}, {}, {}
 for f in FILES:
-    E.update(load(f))
+    m = load(f)
+    E.update(getattr(m, 'R', {}))
+    T.update(getattr(m, 'T', {}))
+    S.update(getattr(m, 'S', {}))
+    N.update(getattr(m, 'N', {}))
+    X.update(getattr(m, 'X', {}))
 
 if __name__ == '__main__':
     qs = json.load(open(P, encoding='utf8'))
     D = str.maketrans('০১২৩৪৫৬৭৮৯', '0123456789')
     for i, q in enumerate(qs):
+        if i in S:
+            en, as_, opts, correct = S[i]
+            q['q'] = {'en': en, 'as': as_.translate(D)}
+            q['options'] = [{'en': a, 'as': b.translate(D)} for a, b in opts]
+            q['correct'] = correct
+        if i in N:
+            q['q'] = {'en': N[i][0], 'as': N[i][1].translate(D)}
         if i in E:
             en, as_ = E[i]
+            if i in X:
+                en = en + ' ' + X[i]
+            if i in T:
+                as_ = as_ + ' ' + T[i]
             q['explanation'] = {'en': en, 'as': as_.translate(D)}
     import render
     render.save(P, qs)
-    print('written', len(E), 'of', len(qs))
-    short = [i for i, q in enumerate(qs) if len(q['explanation']['en'].split()) < 35
-             or len(q['explanation']['as'].split()) < 35]
-    print('thin rows', len(short), short[:8])
+    print('written', len(E), 'of', len(qs), 'repairs', len(S))
