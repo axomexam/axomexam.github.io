@@ -1,0 +1,43 @@
+{
+ "batch": 1340,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/rrb-ntpc/reasoning/analytical-logical-reasoning/statement-assumptions/question-001.json"
+ ],
+ "rows": 80,
+ "rows_below_35_before": 80,
+ "rows_below_35_after": 0,
+ "method": "Each row is explained by asking what must be true for the notice to make sense at all, and the wrong choices are named as the claims that go beyond the text or against its plain sense.",
+ "key_check": "All eighty keys hold, the forty NOT-implicit rows included: the keyed claim there is the one the text cannot rest on (a road with no traffic, a factory with no workers, a district with no residents, an airline with no aircraft).",
+ "fixes": {
+  "stems": 0,
+  "keys": 0,
+  "option_order": 0,
+  "option_text": 0,
+  "detail": "No stem, key or option needed a repair. The file asks forty statements twice on purpose, once with two assumptions to be judged and once with a single implicit or not-implicit claim, so the repeated statement is the design."
+ },
+ "verified": {
+  "rows": 80,
+  "page_confirmed": 0,
+  "row_only": 80,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "gates": {
+  "audit_file": "PASS 80 clean 0 failing",
+  "advice": "0 codes",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS spread A20 B20 C20 D20, longest run 2",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS 80 rows",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 93,
+  "en_median": 122,
+  "as_min": 73,
+  "as_median": 96
+ }
+}
