@@ -1,0 +1,49 @@
+{
+ "batch": 1404,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/verbal-reasoning/alphabet-test-word-formation/question-001.json"
+ ],
+ "rows": 101,
+ "why": "first audit of this file. All 101 keys were right once each row was recomputed, but row 0 had two correct answers, ten stems carried malformed ordinals, and every explanation named the rule without using the row's own letters, values or counts or rejecting the other options.",
+ "rows_rewritten": 101,
+ "options_rewritten": 1,
+ "keys_changed": 0,
+ "stems_rewritten": 10,
+ "method": "each stem was parsed and solved with the alphabet held in order: letter values and sums, Nth to the right or left, the midpoint of two letters, letters between two letters, the reversed alphabet, the Nth from the right end, a word sorted alphabetically, letters between a word's first and last letter, a word's middle letter, a first-last swap, and letter counting for the one word-formation row. All 101 keys matched; the single mismatch found was a row with two correct answers, not a wrong key.",
+ "stem_repairs": {
+  "note": "ordinals 2th, 3th and 21th are not English; also NATION replaced by ACTION in row 0",
+  "rows": [
+   4,
+   6,
+   11,
+   17,
+   19,
+   23,
+   49,
+   50,
+   59,
+   98
+  ]
+ },
+ "option_repairs": {
+  "note": "row 0 option A changed from NATION to ACTION so only one option is impossible",
+  "rows": [
+   0
+  ]
+ },
+ "key_changes": {
+  "note": "none",
+  "rows": []
+ },
+ "gates": {
+  "audit_file": "clean 101 / failing 0, advice clean",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=24 B=26 C=25 D=26, PASS",
+  "no_removal": "PASS 101 to 101",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS, 0 reused cells",
+  "note": "audit/alpha.py solves the rows; audit/gen_alpha.py writes the text"
+ }
+}
