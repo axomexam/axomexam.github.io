@@ -32,8 +32,11 @@ triangle).
 
 1. **404 of 412 options had an empty Assamese label.** Filled with the standard names: ত্ৰিভুজ,
    বৰ্গ, আয়ত, ৰম্বাছ, ট্ৰেপিজিয়াম, পঞ্চভুজ, ষড়ভুজ, সামান্তৰিক.
-2. **5 option drawings contradicted their label** — a "square" drawn as a 78 by 62 rectangle
-   (rows 43, 44, 48) and a "trapezium" drawn as a rectangle (rows 25, 26).
+2. **26 option drawings contradicted their label** — a "square" drawn as a 78 by 62 rectangle
+   (rows 43, 44, 48), a "trapezium" drawn as a rectangle (rows 25, 26), and 21 "rhombus" options
+   drawn as a square, which is not a rhombus that fails the right-angle test. Every one was redrawn
+   from the file's own standard polygon for that shape, so option drawing and label now agree on
+   all 410 shape options.
 3. **71 options relabelled** (`audit/fix-embedded.py`): where a second offered shape closed in the
    drawing, that option was changed to a shape the drawing does not hold and redrawn.
 4. **4 keys re-pointed** (rows 25, 26, 44, 48) to a shape the drawing does hold, taking the most
