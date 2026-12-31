@@ -1,0 +1,48 @@
+{
+ "batch": 1381,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/numerical-aptitude/data-combinatorics/data-interpretation/question-001.json"
+ ],
+ "rows": 94,
+ "why": "first audit of this file: every explanation was 4 to 23 words, a bare arithmetic line with no base statement, no note on the wrong options and no Check line. Five rows also carried broken options (two pairs of equal values, a negative difference, three options saying the same thing, one row left in English).",
+ "rows_rewritten": 94,
+ "stems_rewritten": 1,
+ "options_rewritten": 5,
+ "keys_changed": 0,
+ "method": "all 94 keys recomputed from the figures in the stem before any text was written; each explanation now names the base (original value, five-year total, 360 degrees), does the arithmetic with the actual numbers and says what each wrong option represents.",
+ "option_repairs": {
+  "note": "4 and 47 had two options with the same value; 46 had a negative difference; 85 had three options that all said the total was equal; 81 had its four options left untranslated.",
+  "rows": [
+   4,
+   46,
+   47,
+   81,
+   85
+  ]
+ },
+ "gates": {
+  "audit_file": "PASS 94 clean, 0 failing, 0 advisory",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A24 B24 C23 D23",
+  "no_removal": "PASS 94->94 rows, 376->376 options",
+  "verified_coverage": "PASS 94/94",
+  "digits945": "PASS",
+  "scan_quality": "PASS 94 rows, 0 reused cells",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 35,
+  "en_median": 51,
+  "as_min": 35,
+  "as_median": 43
+ },
+ "verified": {
+  "rows": 94,
+  "page_confirmed": 0,
+  "row_only": 94,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "limitation": "percentage answers are rounded to two decimals where the division does not terminate."
+}
