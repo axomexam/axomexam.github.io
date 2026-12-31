@@ -1,0 +1,35 @@
+{
+ "batch": 1400,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/numerical-aptitude/arithmetic/simple-interest/question-001.json"
+ ],
+ "rows": 100,
+ "why": "first audit of this file. All 100 keys held when solved from their own numbers, but two rows repeated other rows word for word, one option offered the answer plus one, every option carried a trailing .0, row 97 explained a compound interest formula over a simple interest answer, and 70 explanations ran 3 to 13 words.",
+ "rows_rewritten": 100,
+ "options_rewritten": 97,
+ "keys_changed": 0,
+ "stems_rewritten": 2,
+ "method": "SI = PRT/100; sum from 100 x I/(r x t); rate from 100 x I/(P x t); time from 100 x I/(P x r); amount as P + SI; the part of a two-part loan from the total interest; principal from an amount by dividing by (1 + rt/100).",
+ "stem_repairs": {
+  "note": "rows that repeated another row word for word, given new figures",
+  "rows": [
+   35,
+   45
+  ]
+ },
+ "option_repairs": {
+  "note": "trailing .0 stripped; 6001 replaced beside the key 6000",
+  "rows": "97 rows"
+ },
+ "gates": {
+  "audit_file": "clean 100 / failing 0, advice clean",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=25 B=26 C=25 D=24, PASS",
+  "no_removal": "PASS 100 to 100 and 400 to 400",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS, 0 reused cells",
+  "note": "the year rule fired on the option rupee-1,200 because the comma split it into 200; the option was rewritten without the comma"
+ }
+}
