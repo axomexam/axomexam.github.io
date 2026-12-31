@@ -1,0 +1,37 @@
+{
+ "batch": 1437,
+ "date": "2026-12-31",
+ "files": [
+  "data/exams/rrb-ntpc/general-awareness/geography/world-geography/question-001.json"
+ ],
+ "rows": 320,
+ "rows_below_35_before": 320,
+ "rows_below_35_after": 0,
+ "method": "The world geography record in eight stages: the solar system and the Earth in space, oceans and continents, rivers, lakes and relief, currents, tides and climate belts, countries and their capitals, currencies, and the physical geography and map terms.",
+ "key_check": "No row was confirmed against an outside page in this pass; every row is recorded unconfirmed in the verified sheet with a note and no quote.",
+ "fixes": {
+  "detail": "see report-batch-1437.md",
+  "stems": [],
+  "keys": [],
+  "options_rebuilt": []
+ },
+ "verified": {
+  "rows": 320,
+  "page_confirmed": 0,
+  "row_only": 0,
+  "unverified_owner": 320,
+  "unverified_rows": "all rows, listed as unconfirmed in the verified sheet"
+ },
+ "gates": {
+  "audit_file": "PASS 320 clean 0 failing",
+  "advice": "PASS 320 clean 0 failing",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS",
+  "coverage": "PASS 1373 files audited, 7 pending"
+ },
+ "notes": "All 320 rows failed only on explanation quality; no stem, key or option set needed a repair, which makes this the first file in the sweep with zero structural defects."
+}
