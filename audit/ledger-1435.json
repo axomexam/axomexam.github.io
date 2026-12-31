@@ -1,0 +1,42 @@
+{
+ "batch": 1435,
+ "date": "2026-12-31",
+ "files": [
+  "data/exams/rrb-ntpc/general-awareness/current-affairs/awards-books-indexes/question-001.json"
+ ],
+ "rows": 171,
+ "rows_below_35_before": 170,
+ "rows_below_35_after": 0,
+ "method": "The awards and books record: the Indian honours system, the gallantry and sporting awards, the film and literary prizes, the Assamese writers and their novels, and the publishers of the international and Indian indices.",
+ "key_check": "No row was confirmed against an outside page in this pass; every row is recorded unconfirmed in the verified sheet with a note and no quote.",
+ "fixes": {
+  "detail": "see report-batch-1435.md",
+  "stems": [
+   54,
+   154
+  ],
+  "keys": [],
+  "options_rebuilt": [
+   54
+  ]
+ },
+ "verified": {
+  "rows": 171,
+  "page_confirmed": 0,
+  "row_only": 0,
+  "unverified_owner": 171,
+  "unverified_rows": "all rows, listed as unconfirmed in the verified sheet"
+ },
+ "gates": {
+  "audit_file": "PASS 171 clean 0 failing",
+  "advice": "PASS 171 clean 0 failing",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS",
+  "coverage": "PASS 1371 files audited, 9 pending"
+ },
+ "notes": "Two rows needed more than text. Row 54 asked which state government gives the Saraswati Samman and keyed Haryana, which the award body does not support, so the stem now asks which foundation confers it and the options name foundations. Row 154 printed its own answer, Global Firepower, in the stem."
+}
