@@ -1,0 +1,42 @@
+{
+ "batch": 1395,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/numerical-aptitude/arithmetic/ratio-proportion/question-001.json"
+ ],
+ "rows": 99,
+ "why": "first audit of this file. Every row was solved from its own numbers first, and 95 of 99 keys were right. Row 1 keyed 840 where 4200 in the ratio 3 : 4 : 7 makes C exceed A by 4 x 300 = 1200. Rows 8 and 40 offered an unreduced twin of the answer (729:972 is 3:4, 12:56 is 3:14), so two options held the same value and the row had two right answers. Rows 52, 53 and 54 had no positive solution at all: with equal savings the expenditure ratios force y = 2x and then x = -6000, and the options offered negative incomes. Every explanation was 8 to 42 words and restated the answer.",
+ "rows_rewritten": 99,
+ "options_rewritten": 14,
+ "keys_changed": 4,
+ "stems_rewritten": 3,
+ "method": "ratio chains with the shared term made equal, HCF for simplest form, one part = total over the sum of terms, mean proportional as the square root of the product, third and fourth proportionals, compound and duplicate ratios, the add-to-both equation, income minus expenditure for both people, and coin counts weighted by face value.",
+ "key_repairs": {
+  "note": "one arithmetic error and three rows rebuilt with the option sets",
+  "rows": [
+   1,
+   8,
+   40,
+   52,
+   53,
+   54
+  ]
+ },
+ "stem_repairs": {
+  "note": "three income rows whose old expenditure ratio gave a negative income",
+  "rows": [
+   52,
+   53,
+   54
+  ]
+ },
+ "gates": {
+  "audit_file": "clean 99 / failing 0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=27 B=26 C=23 D=23, PASS",
+  "no_removal": "PASS 99 to 99 and 396 to 396",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS, 0 reused cells"
+ }
+}
