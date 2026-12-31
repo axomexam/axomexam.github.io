@@ -25,38 +25,38 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Factorising, x² - 7x + 12 = (x - 3)(x - 4) = 0, so x = 3 or x = 4. The sum 7 and product 12 both check.",
-      "as": "উৎপাদক বিশ্লেষণ কৰিলে x² - 7x + 12 = (x - 3)(x - 4) = 0, সেয়ে x = 3 বা x = 4। যোগফল 7 আৰু গুণফল 12 দুয়োটাই মিলে।"
+      "en": "The product is 12 and the sum is 7, and 3 and 4 satisfy both, so the roots are 3 and 4. -3 and -4 have sum -7, 2 and 6 have product 12 but sum 8, and 1 and 12 have sum 13. Check: x² - 7x + 12 = 0 has the roots 3 and 4.",
+      "as": "গুণফল 12 আৰু যোগফল 7, আৰু 3 আৰু 4 দুয়োটা সিদ্ধ কৰে, গতিকে মূল 3 আৰু 4। -3 আৰু -4 ৰ যোগফল -7, 2 আৰু 6 ৰ গুণফল 12 কিন্তু যোগফল 8, আৰু 1 আৰু 12 ৰ যোগফল 13। পৰীক্ষা: x² - 7x + 12 = 0 ৰ মূল 3 আৰু 4।"
     }
   },
   {
     "id": "numerical-040",
     "q": {
       "en": "The solution of 2x + 3y = 12 and 3x + 2y = 13 is",
-      "as": "2x + 3y = 12 আৰু 3x + 2y = 13 ৰ সমাধান কি"
+      "as": "2x + 3y = 12 আৰু 3x + 2y = 13 ৰ সমাধান"
     },
     "options": [
       {
-        "en": "x = 3, y = 2",
-        "as": "x = 3, y = 2"
+        "en": "x = 3 আৰু y = 2",
+        "as": "x = 3 আৰু y = 2"
       },
       {
-        "en": "x = 2, y = 3",
-        "as": "x = 2, y = 3"
+        "en": "x = 2 আৰু y = 3",
+        "as": "x = 2 আৰু y = 3"
       },
       {
-        "en": "x = 4, y = 1",
-        "as": "x = 4, y = 1"
+        "en": "x = 4 আৰু y = 1",
+        "as": "x = 4 আৰু y = 1"
       },
       {
-        "en": "x = 1, y = 4",
-        "as": "x = 1, y = 4"
+        "en": "x = 1 আৰু y = 4",
+        "as": "x = 1 আৰু y = 4"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Adding both equations gives 5x + 5y = 25, so x + y = 5. Subtracting gives y - x = 1. Solving, x = 3 and y = 2. Check: 6 + 6 = 12 and 9 + 4 = 13.",
-      "as": "দুয়ো সমীকৰণ যোগ কৰিলে 5x + 5y = 25, সেয়ে x + y = 5। বিয়োগ কৰিলে y - x = 1। সমাধান কৰিলে x = 3 আৰু y = 2। পৰীক্ষা: 6 + 6 = 12 আৰু 9 + 4 = 13।"
+      "en": "Adding the two equations gives 5x + 5y = 25, so x + y = 5; with 2x + 3y = 12 this yields y = 2 and x = 3. x = 2, y = 3 fails the first equation (4 + 9 = 13), x = 4, y = 1 gives 11, and x = 1, y = 4 gives 14. Check: x = 3 and y = 2 satisfy both equations.",
+      "as": "দুয়ো সমীকৰণ যোগ কৰিলে 5x + 5y = 25, গতিকে x + y = 5; 2x + 3y = 12 ৰ সৈতে ইয়াৰ পৰা y = 2 আৰু x = 3 ওলায়। x = 2, y = 3 এ প্ৰথম সমীকৰণত 4 + 9 = 13 দিয়ে, x = 4, y = 1 এ 11, আৰু x = 1, y = 4 এ 14 দিয়ে। পৰীক্ষা: x = 3 আৰু y = 2 দুয়ো সমীকৰণ সিদ্ধ কৰে।"
     }
   },
   {
@@ -64,7 +64,7 @@
     "leaf": "quadratic-linear-equations",
     "q": {
       "en": "If α and β are the roots of x² - 7x + 12 = 0, find α + β.",
-      "as": "যদি x² - 7x + 12 = 0 ৰ মূল α আৰু β, তেন্তে α + β নিৰ্ণয় কৰা।"
+      "as": "যদি α আৰু β x² - 7x + 12 = 0 ৰ মূল, তেন্তে α + β নিৰ্ণয় কৰা।"
     },
     "options": [
       {
@@ -80,14 +80,14 @@
         "as": "-12"
       },
       {
-        "en": "7 1",
-        "as": "7 1"
+        "en": "-7",
+        "as": "-7"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "For ax²+bx+c=0, α+β = -b/a = -(-7)/1 = 7.",
-      "as": "α+β = -b/a = 7।"
+      "en": "For ax² + bx + c = 0 the sum of the roots is -b/a, here -(-7)/1 = 7. 12 is the product of the roots, -12 is the negative product, and -7 has the wrong sign. Check: the roots of x² - 7x + 12 = 0 add up to 7.",
+      "as": "ax² + bx + c = 0 ৰ বাবে মূলৰ যোগফল -b/a, ইয়াত -(-7)/1 = 7। 12 হ'ল মূলৰ গুণফল, -12 ঋণাত্মক গুণফল, আৰু -7 ৰ চিহ্ন ভুল। পৰীক্ষা: x² - 7x + 12 = 0 ৰ মূলৰ যোগফল 7।"
     }
   },
   {
@@ -117,8 +117,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For ax²+bx+c=0, α+β = -b/a = -(-9)/2 = 9/2.",
-      "as": "α+β = -b/a = 9/2।"
+      "en": "Here a = 2 and b = -9, so the sum of the roots is -b/a = 9/2. 9 forgets to divide by a, 2 is a itself, and -2 has the wrong sign. Check: the roots of 2x² - 9x + 4 = 0 add up to 9/2.",
+      "as": "ইয়াত a = 2 আৰু b = -9, গতিকে মূলৰ যোগফল -b/a = 9/2। 9 এ a ৰে হৰণ পাহৰে, 2 হ'ল a নিজেই, আৰু -2 ৰ চিহ্ন ভুল। পৰীক্ষা: 2x² - 9x + 4 = 0 ৰ মূলৰ যোগফল 9/2।"
     }
   },
   {
@@ -148,8 +148,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For ax²+bx+c=0, α+β = -b/a = -(5)/3 = -5/3.",
-      "as": "α+β = -b/a = -5/3।"
+      "en": "With a = 3 and b = 5 the sum of the roots is -5/3. -5 forgets to divide by 3, 2/3 uses the wrong sign, and -2/3 is the product divided by a. Check: the roots of 3x² + 5x - 2 = 0 add up to -5/3.",
+      "as": "a = 3 আৰু b = 5 লৈ মূলৰ যোগফল -5/3। -5 এ 3 ৰে হৰণ পাহৰে, 2/3 এ ভুল চিহ্ন লয়, আৰু -2/3 হ'ল গুণফল ভাগ a। পৰীক্ষা: 3x² + 5x - 2 = 0 ৰ মূলৰ যোগফল -5/3।"
     }
   },
   {
@@ -157,7 +157,7 @@
     "leaf": "quadratic-linear-equations",
     "q": {
       "en": "If α and β are the roots of x² + 3x - 10 = 0, find α + β.",
-      "as": "যদি x² + 3x - 10 = 0 ৰ মূল α আৰু β, তেন্তে α + β নিৰ্ণয় কৰা।"
+      "as": "যদি α আৰু β x² + 3x - 10 = 0 ৰ মূল, তেন্তে α + β নিৰ্ণয় কৰা।"
     },
     "options": [
       {
@@ -173,14 +173,14 @@
         "as": "-3"
       },
       {
-        "en": "-3 1",
-        "as": "-3 1"
+        "en": "3",
+        "as": "3"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "For ax²+bx+c=0, α+β = -b/a = -(3)/1 = -3.",
-      "as": "α+β = -b/a = -3।"
+      "en": "The sum of the roots is -b/a = -3/1 = -3. -10 is the product of the roots, 10 is its negative, and 3 has the wrong sign. Check: the roots of x² + 3x - 10 = 0 add up to -3.",
+      "as": "মূলৰ যোগফল -b/a = -3/1 = -3। -10 হ'ল মূলৰ গুণফল, 10 তাৰ ঋণাত্মক, আৰু 3 ৰ চিহ্ন ভুল। পৰীক্ষা: x² + 3x - 10 = 0 ৰ মূলৰ যোগফল -3। মূল দুটা -5 আৰু 2, যাৰ যোগফল -3, আৰু সূত্ৰ -b/a এ সেইটোৱেই দিয়ে।"
     }
   },
   {
@@ -210,8 +210,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For ax²+bx+c=0, α+β = -b/a = -(7)/2 = -7/2.",
-      "as": "α+β = -b/a = -7/2।"
+      "en": "With a = 2 and b = 7 the sum of the roots is -7/2. -7 forgets to divide by 2, 3/2 is the product divided by a, and -3/2 uses the wrong sign. Check: the roots of 2x² + 7x + 3 = 0 add up to -7/2.",
+      "as": "a = 2 আৰু b = 7 লৈ মূলৰ যোগফল -7/2। -7 এ 2 ৰে হৰণ পাহৰে, 3/2 হ'ল গুণফল ভাগ a, আৰু -3/2 এ ভুল চিহ্ন লয়। পৰীক্ষা: 2x² + 7x + 3 = 0 ৰ মূলৰ যোগফল -7/2।"
     }
   },
   {
@@ -241,8 +241,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For ax²+bx+c=0, α+β = -b/a = -(-11)/5 = 11/5.",
-      "as": "α+β = -b/a = 11/5।"
+      "en": "With a = 5 and b = -11 the sum of the roots is 11/5. 11 forgets to divide by 5, 2/5 is the product divided by a, and -2/5 uses the wrong sign. Check: the roots of 5x² - 11x + 2 = 0 add up to 11/5.",
+      "as": "a = 5 আৰু b = -11 লৈ মূলৰ যোগফল 11/5। 11 এ 5 ৰে হৰণ পাহৰে, 2/5 হ'ল গুণফল ভাগ a, আৰু -2/5 এ ভুল চিহ্ন লয়। পৰীক্ষা: 5x² - 11x + 2 = 0 ৰ মূলৰ যোগফল 11/5।"
     }
   },
   {
@@ -272,8 +272,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Sum = 8, product = 15; the equation is x² - (sum)x + product = 0, i.e. x² - 8x + 15 = 0.",
-      "as": "যোগফল = 8, গুণফল = 15; সমীকৰণ x² - 8x + 15 = 0।"
+      "en": "The sum of the roots is 8 and their product 15, so the equation is x² - 8x + 15 = 0. The second option has the wrong sign on the constant, the third swaps sum and product, and the fourth has the wrong sign on x. Check: x² - 8x + 15 = 0 has the roots 3 and 5.",
+      "as": "মূলৰ যোগফল 8 আৰু গুণফল 15, গতিকে সমীকৰণ x² - 8x + 15 = 0। দ্বিতীয় বিকল্পত ধ্ৰুৱকৰ চিহ্ন ভুল, তৃতীয়টোৱে যোগফল আৰু গুণফল সলনি কৰে, আৰু চতুৰ্থটোত x ৰ চিহ্ন ভুল। পৰীক্ষা: x² - 8x + 15 = 0 ৰ মূল 3 আৰু 5।"
     }
   },
   {
@@ -281,30 +281,30 @@
     "leaf": "quadratic-linear-equations",
     "q": {
       "en": "Form the quadratic equation whose roots are -2 and 7.",
-      "as": "যাৰ মূল -2 আৰু 7, তেনে দ্বিঘাত সমীকৰণ গঠন কৰা।"
+      "as": "যি দ্বিঘাত সমীকৰণৰ মূল -2 আৰু 7, সেয়া গঠন কৰা।"
     },
     "options": [
       {
-        "en": "x² + 5x + -14 = 0",
-        "as": "x² + 5x + -14 = 0"
+        "en": "x² - 5x - 14 = 0",
+        "as": "x² - 5x - 14 = 0"
       },
       {
-        "en": "x² - 5x + -14 = 0",
-        "as": "x² - 5x + -14 = 0"
+        "en": "x² + 5x - 14 = 0",
+        "as": "x² + 5x - 14 = 0"
       },
       {
-        "en": "x² - 5x - -14 = 0",
-        "as": "x² - 5x - -14 = 0"
+        "en": "x² - 5x + 14 = 0",
+        "as": "x² - 5x + 14 = 0"
       },
       {
-        "en": "x² + -14x + 5 = 0",
-        "as": "x² + -14x + 5 = 0"
+        "en": "x² - 14x + 5 = 0",
+        "as": "x² - 14x + 5 = 0"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Sum = 5, product = -14; the equation is x² - (sum)x + product = 0, i.e. x² - 5x + -14 = 0.",
-      "as": "যোগফল = 5, গুণফল = -14; সমীকৰণ x² - 5x + -14 = 0।"
+      "en": "The sum of -2 and 7 is 5 and the product is -14, so the equation is x² - 5x - 14 = 0. The second option has the wrong sign on x, the third has the wrong sign on the constant, and the fourth swaps the two numbers. Check: x² - 5x - 14 = 0 has the roots -2 and 7.",
+      "as": "-2 আৰু 7 ৰ যোগফল 5 আৰু গুণফল -14, গতিকে সমীকৰণ x² - 5x - 14 = 0। দ্বিতীয় বিকল্পত x ৰ চিহ্ন ভুল, তৃতীয়টোত ধ্ৰুৱকৰ চিহ্ন ভুল, আৰু চতুৰ্থটোৱে সংখ্যা দুটা সলনি কৰে। পৰীক্ষা: x² - 5x - 14 = 0 ৰ মূল -2 আৰু 7।"
     }
   },
   {
@@ -312,30 +312,30 @@
     "leaf": "quadratic-linear-equations",
     "q": {
       "en": "Form the quadratic equation whose roots are 4 and -6.",
-      "as": "যাৰ মূল 4 আৰু -6, তেনে দ্বিঘাত সমীকৰণ গঠন কৰা।"
+      "as": "যি দ্বিঘাত সমীকৰণৰ মূল 4 আৰু -6, সেয়া গঠন কৰা।"
     },
     "options": [
       {
-        "en": "x² + -2x + -24 = 0",
-        "as": "x² + -2x + -24 = 0"
+        "en": "x² + 2x - 24 = 0",
+        "as": "x² + 2x - 24 = 0"
       },
       {
-        "en": "x² - -2x - -24 = 0",
-        "as": "x² - -2x - -24 = 0"
+        "en": "x² - 2x - 24 = 0",
+        "as": "x² - 2x - 24 = 0"
       },
       {
-        "en": "x² + 2x + -24 = 0",
-        "as": "x² + 2x + -24 = 0"
+        "en": "x² + 2x + 24 = 0",
+        "as": "x² + 2x + 24 = 0"
       },
       {
-        "en": "x² + -24x + -2 = 0",
-        "as": "x² + -24x + -2 = 0"
+        "en": "x² - 24x - 2 = 0",
+        "as": "x² - 24x - 2 = 0"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Sum = -2, product = -24; the equation is x² - (sum)x + product = 0, i.e. x² - -2x + -24 = 0.",
-      "as": "যোগফল = -2, গুণফল = -24; সমীকৰণ x² - -2x + -24 = 0।"
+      "en": "The sum of 4 and -6 is -2 and the product is -24, so the equation is x² + 2x - 24 = 0. The second option has the wrong sign on x, the third on the constant, and the fourth swaps the numbers. Check: x² + 2x - 24 = 0 has the roots 4 and -6.",
+      "as": "4 আৰু -6 ৰ যোগফল -2 আৰু গুণফল -24, গতিকে সমীকৰণ x² + 2x - 24 = 0। দ্বিতীয় বিকল্পত x ৰ চিহ্ন ভুল, তৃতীয়টোত ধ্ৰুৱকৰ, আৰু চতুৰ্থটোৱে সংখ্যা সলনি কৰে। পৰীক্ষা: x² + 2x - 24 = 0 ৰ মূল 4 আৰু -6।"
     }
   },
   {
@@ -343,30 +343,30 @@
     "leaf": "quadratic-linear-equations",
     "q": {
       "en": "Form the quadratic equation whose roots are 1 and -8.",
-      "as": "যাৰ মূল 1 আৰু -8, তেনে দ্বিঘাত সমীকৰণ গঠন কৰা।"
+      "as": "যি দ্বিঘাত সমীকৰণৰ মূল 1 আৰু -8, সেয়া গঠন কৰা।"
     },
     "options": [
       {
-        "en": "x² + -7x + -8 = 0",
-        "as": "x² + -7x + -8 = 0"
+        "en": "x² + 7x - 8 = 0",
+        "as": "x² + 7x - 8 = 0"
       },
       {
-        "en": "x² - -7x - -8 = 0",
-        "as": "x² - -7x - -8 = 0"
+        "en": "x² - 7x - 8 = 0",
+        "as": "x² - 7x - 8 = 0"
       },
       {
-        "en": "x² + -8x + -7 = 0",
-        "as": "x² + -8x + -7 = 0"
+        "en": "x² + 8x - 7 = 0",
+        "as": "x² + 8x - 7 = 0"
       },
       {
-        "en": "x² + 7x + -8 = 0",
-        "as": "x² + 7x + -8 = 0"
+        "en": "x² + 7x + 8 = 0",
+        "as": "x² + 7x + 8 = 0"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Sum = -7, product = -8; the equation is x² - (sum)x + product = 0, i.e. x² - -7x + -8 = 0.",
-      "as": "যোগফল = -7, গুণফল = -8; সমীকৰণ x² - -7x + -8 = 0।"
+      "en": "The sum of 1 and -8 is -7 and the product is -8, so the equation is x² + 7x - 8 = 0. The second option has the wrong sign on x, the third swaps the numbers, and the fourth has the wrong sign on the constant. Check: x² + 7x - 8 = 0 has the roots 1 and -8.",
+      "as": "1 আৰু -8 ৰ যোগফল -7 আৰু গুণফল -8, গতিকে সমীকৰণ x² + 7x - 8 = 0। দ্বিতীয় বিকল্পত x ৰ চিহ্ন ভুল, তৃতীয়টোৱে সংখ্যা সলনি কৰে, আৰু চতুৰ্থটোত ধ্ৰুৱকৰ চিহ্ন ভুল। পৰীক্ষা: x² + 7x - 8 = 0 ৰ মূল 1 আৰু -8।"
     }
   },
   {
@@ -396,8 +396,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Sum = 10, product = 25; the equation is x² - (sum)x + product = 0, i.e. x² - 10x + 25 = 0.",
-      "as": "যোগফল = 10, গুণফল = 25; সমীকৰণ x² - 10x + 25 = 0।"
+      "en": "Both roots are 5, so the sum is 10 and the product 25, giving x² - 10x + 25 = 0. The second option has the wrong sign on x, the third on the constant, and the fourth swaps the numbers. Check: x² - 10x + 25 = 0 has the repeated root 5.",
+      "as": "দুয়ো মূল 5, গতিকে যোগফল 10 আৰু গুণফল 25, যাৰ পৰা x² - 10x + 25 = 0। দ্বিতীয় বিকল্পত x ৰ চিহ্ন ভুল, তৃতীয়টোত ধ্ৰুৱকৰ, আৰু চতুৰ্থটোৱে সংখ্যা সলনি কৰে। পৰীক্ষা: x² - 10x + 25 = 0 ৰ মূল 5 পুনৰাবৃত্তি হয়।"
     }
   },
   {
@@ -427,8 +427,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "D = b² - 4ac = -5² - 4×1×6 = 1. Since D > 0, the equation has two distinct real roots.",
-      "as": "D = 1; সেয়ে সমীকৰণৰ two distinct real roots।"
+      "en": "The discriminant is b² - 4ac = 25 - 24 = 1, which is positive, so the roots are real and unequal. 25 is b² alone, -1 has the wrong sign, and 3 is a wrong value. Check: the discriminant of x² - 5x + 6 = 0 is 1.",
+      "as": "প্ৰকাশক b² - 4ac = 25 - 24 = 1, যি ধনাত্মক, গতিকে মূল বাস্তৱ আৰু অসমান। 25 কেৱল b², -1 ৰ চিহ্ন ভুল, আৰু 3 ভুল মান। পৰীক্ষা: x² - 5x + 6 = 0 ৰ প্ৰকাশক 1।"
     }
   },
   {
@@ -458,8 +458,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "D = b² - 4ac = 3² - 4×2×1 = 1. Since D > 0, the equation has two distinct real roots.",
-      "as": "D = 1; সেয়ে সমীকৰণৰ two distinct real roots।"
+      "en": "Here a = 2, b = 3 and c = 1, so b² - 4ac = 9 - 8 = 1, positive and unequal roots. 9 is b² alone, -1 has the wrong sign, and 3 is b itself. Check: the discriminant of 2x² + 3x + 1 = 0 is 1.",
+      "as": "ইয়াত a = 2, b = 3 আৰু c = 1, গতিকে b² - 4ac = 9 - 8 = 1, ধনাত্মক আৰু মূল অসমান। 9 কেৱল b², -1 ৰ চিহ্ন ভুল, আৰু 3 হ'ল b নিজেই। পৰীক্ষা: 2x² + 3x + 1 = 0 ৰ প্ৰকাশক 1।"
     }
   },
   {
@@ -489,8 +489,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "D = b² - 4ac = 2² - 4×1×5 = -16. Since D < 0, the equation has no real roots.",
-      "as": "D = -16; সেয়ে সমীকৰণৰ no real roots।"
+      "en": "Here b² - 4ac = 4 - 20 = -16, which is negative, so the roots are not real. 4 is b² alone, 16 has the wrong sign, and -14 is a wrong value. Check: the discriminant of x² + 2x + 5 = 0 is -16.",
+      "as": "ইয়াত b² - 4ac = 4 - 20 = -16, যি ঋণাত্মক, গতিকে মূল বাস্তৱ নহয়। 4 কেৱল b², 16 ৰ চিহ্ন ভুল, আৰু -14 ভুল মান। পৰীক্ষা: x² + 2x + 5 = 0 ৰ প্ৰকাশক -16।"
     }
   },
   {
@@ -520,8 +520,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "D = b² - 4ac = -4² - 4×3×2 = -8. Since D < 0, the equation has no real roots.",
-      "as": "D = -8; সেয়ে সমীকৰণৰ no real roots।"
+      "en": "With a = 3, b = -4 and c = 2, b² - 4ac = 16 - 24 = -8, so the roots are not real. 16 is b² alone, 8 has the wrong sign, and -6 is a wrong value. Check: the discriminant of 3x² - 4x + 2 = 0 is -8.",
+      "as": "a = 3, b = -4 আৰু c = 2 লৈ b² - 4ac = 16 - 24 = -8, গতিকে মূল বাস্তৱ নহয়। 16 কেৱল b², 8 ৰ চিহ্ন ভুল, আৰু -6 ভুল মান। পৰীক্ষা: 3x² - 4x + 2 = 0 ৰ প্ৰকাশক -8।"
     }
   },
   {
@@ -551,8 +551,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "D = b² - 4ac = -4² - 4×1×4 = 0. Since D = 0, the equation has two equal real roots.",
-      "as": "D = 0; সেয়ে সমীকৰণৰ two equal real roots।"
+      "en": "Here b² - 4ac = 16 - 16 = 0, so the two roots are real and equal. 16 is b² alone, 2 and 1 are wrong values. Check: the discriminant of x² - 4x + 4 = 0 is 0.",
+      "as": "ইয়াত b² - 4ac = 16 - 16 = 0, গতিকে দুয়ো মূল বাস্তৱ আৰু সমান। 16 কেৱল b², আৰু 2 তথা 1 ভুল মান। পৰীক্ষা: x² - 4x + 4 = 0 ৰ প্ৰকাশক 0।"
     }
   },
   {
@@ -582,8 +582,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Factorising gives (x - 3)(x - 4) = 0 (after adjusting the leading coefficient), so x = 3 or x = 4.",
-      "as": "উৎপাদক বিশ্লেষণ কৰিলে x = 3 বা 4 পোৱা যায়।"
+      "en": "The product 12 and the sum 7 are met by 3 and 4, so the roots are 3 and 4. 3 and 5 have sum 8, 2 and 4 have product 8, and -3 and -4 have sum -7. Check: x² - 7x + 12 = 0 gives x = 3 or x = 4.",
+      "as": "গুণফল 12 আৰু যোগফল 7 ক 3 আৰু 4 এ পূৰণ কৰে, গতিকে মূল 3 আৰু 4। 3 আৰু 5 ৰ যোগফল 8, 2 আৰু 4 ৰ গুণফল 8, আৰু -3 আৰু -4 ৰ যোগফল -7। পৰীক্ষা: x² - 7x + 12 = 0 ৰ পৰা x = 3 বা x = 4।"
     }
   },
   {
@@ -613,8 +613,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Factorising gives (x - -2)(x - -3) = 0 (after adjusting the leading coefficient), so x = -3 or x = -2.",
-      "as": "উৎপাদক বিশ্লেষণ কৰিলে x = -3 বা -2 পোৱা যায়।"
+      "en": "The sum is -5 and the product 6, so the roots are -3 and -2. -2 and -2 have product 4, -3 and -3 have sum -6, and 2 and 3 have the wrong sign. Check: x² + 5x + 6 = 0 gives x = -3 or x = -2.",
+      "as": "যোগফল -5 আৰু গুণফল 6, গতিকে মূল -3 আৰু -2। -2 আৰু -2 ৰ গুণফল 4, -3 আৰু -3 ৰ যোগফল -6, আৰু 2 তথা 3 ৰ চিহ্ন ভুল। পৰীক্ষা: x² + 5x + 6 = 0 ৰ পৰা x = -3 বা x = -2।"
     }
   },
   {
@@ -644,8 +644,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Factorising gives (x - 5)(x - -2) = 0 (after adjusting the leading coefficient), so x = -2 or x = 5.",
-      "as": "উৎপাদক বিশ্লেষণ কৰিলে x = -2 বা 5 পোৱা যায়।"
+      "en": "The equation factors as (x - 5)(x + 2) = 0, so x = 5 or x = -2. 5 and -1 have product -5, 4 and -2 have product -8, and -5 and 2 have the wrong signs. Check: x² - 3x - 10 = 0 gives x = -2 or x = 5.",
+      "as": "সমীকৰণটো (x - 5)(x + 2) = 0 ৰূপে উৎপাদক বিভাজন হয়, গতিকে x = 5 বা x = -2। 5 আৰু -1 ৰ গুণফল -5, 4 আৰু -2 ৰ গুণফল -8, আৰু -5 তথা 2 ৰ চিহ্ন ভুল। পৰীক্ষা: x² - 3x - 10 = 0 ৰ পৰা x = -2 বা x = 5।"
     }
   },
   {
@@ -653,16 +653,16 @@
     "leaf": "quadratic-linear-equations",
     "q": {
       "en": "Solve the equation 2x² - 7x + 3 = 0.",
-      "as": "2x² - 7x + 3 = 0 সমাধান কৰা।"
+      "as": "2x² - 7x + 3 = 0 সমীকৰণটো সমাধান কৰা।"
     },
     "options": [
       {
-        "en": "3, 2",
-        "as": "3, 2"
+        "en": "1/2, 3",
+        "as": "1/2, 3"
       },
       {
-        "en": "1, 3",
-        "as": "1, 3"
+        "en": "3, 2",
+        "as": "3, 2"
       },
       {
         "en": "2, 1",
@@ -673,103 +673,103 @@
         "as": "-3, -1"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Factorising gives (x - 3)(x - 1) = 0 (after adjusting the leading coefficient), so x = 1 or x = 3.",
-      "as": "উৎপাদক বিশ্লেষণ কৰিলে x = 1 বা 3 পোৱা যায়।"
+      "en": "The equation factors as (2x - 1)(x - 3) = 0, so x = 1/2 or x = 3. 3 and 2 give 2x² - 7x + 6 with the wrong constant, 2 and 1 give the wrong sum, and -3 and -1 have the wrong sign. Check: 2x² - 7x + 3 = 0 gives x = 1/2 or x = 3.",
+      "as": "সমীকৰণটো (2x - 1)(x - 3) = 0 ৰূপে বিভাজিত হয়, গতিকে x = 1/2 বা x = 3। 3 আৰু 2 এ 2x² - 7x + 6 দিয়ে, ধ্ৰুৱক ভুল; 2 আৰু 1 ৰ যোগফল ভুল; আৰু -3 তথা -1 ৰ চিহ্ন ভুল। পৰীক্ষা: 2x² - 7x + 3 = 0 ৰ পৰা x = 1/2 বা x = 3।"
     }
   },
   {
     "id": "num-quadratic-linear-equations-021",
     "leaf": "quadratic-linear-equations",
     "q": {
-      "en": "Solve the system: 2x + 3y = 12 and 3x + -2y = 5.",
-      "as": "সমীকৰণ পদ্ধতি সমাধান কৰা: 2x + 3y = 12 আৰু 3x + -2y = 5।"
+      "en": "Solve the system: 2x + 3y = 12 and 3x - 2y = 5.",
+      "as": "সমীকৰণৰ জোৰটো সমাধান কৰা: 2x + 3y = 12 আৰু 3x - 2y = 5।"
     },
     "options": [
       {
-        "en": "x = 2, y = 3",
-        "as": "x = 2, y = 3"
+        "en": "x = 2 আৰু y = 3",
+        "as": "x = 2 আৰু y = 3"
       },
       {
-        "en": "x = 4, y = 1",
-        "as": "x = 4, y = 1"
+        "en": "x = 4 আৰু y = 1",
+        "as": "x = 4 আৰু y = 1"
       },
       {
-        "en": "x = 3, y = 2",
-        "as": "x = 3, y = 2"
+        "en": "x = 3 আৰু y = 2",
+        "as": "x = 3 আৰু y = 2"
       },
       {
-        "en": "x = 3, y = 2 1",
-        "as": "x = 3, y = 2 1"
+        "en": "x = 1 আৰু y = 4",
+        "as": "x = 1 আৰু y = 4"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Eliminating y gives x = 3; substituting back gives y = 2.",
-      "as": "y আঁতৰালে x = 3; পুনৰ বহুৱালে y = 2।"
+      "en": "Eliminating y: multiply the first by 2 and the second by 3 to get 4x + 6y = 24 and 9x - 6y = 15, so 13x = 39 and x = 3, then y = 2. x = 2, y = 3 gives 13 in the first equation, x = 4, y = 1 gives 11, and x = 1, y = 4 gives 14. Check: x = 3 and y = 2 satisfy both equations.",
+      "as": "y বাদ দি: প্ৰথমটোক 2 ৰে আৰু দ্বিতীয়টোক 3 ৰে গুণ কৰিলে 4x + 6y = 24 আৰু 9x - 6y = 15, গতিকে 13x = 39 আৰু x = 3, তাৰ পিছত y = 2। x = 2, y = 3 এ প্ৰথম সমীকৰণত 13 দিয়ে, x = 4, y = 1 এ 11, আৰু x = 1, y = 4 এ 14। পৰীক্ষা: x = 3 আৰু y = 2 দুয়ো সমীকৰণ সিদ্ধ কৰে।"
     }
   },
   {
     "id": "num-quadratic-linear-equations-022",
     "leaf": "quadratic-linear-equations",
     "q": {
-      "en": "Solve the system: 3x + 2y = 16 and 2x + -3y = -5.",
-      "as": "সমীকৰণ পদ্ধতি সমাধান কৰা: 3x + 2y = 16 আৰু 2x + -3y = -5।"
+      "en": "Solve the system: 3x + 2y = 16 and 2x - 3y = -11.",
+      "as": "সমীকৰণৰ জোৰটো সমাধান কৰা: 3x + 2y = 16 আৰু 2x - 3y = -11।"
     },
     "options": [
       {
-        "en": "x = 5, y = 2",
-        "as": "x = 5, y = 2"
+        "en": "x = 5 আৰু y = 2",
+        "as": "x = 5 আৰু y = 2"
       },
       {
-        "en": "x = 3, y = 4",
-        "as": "x = 3, y = 4"
+        "en": "x = 3 আৰু y = 4",
+        "as": "x = 3 আৰু y = 4"
       },
       {
-        "en": "x = 1, y = 6",
-        "as": "x = 1, y = 6"
+        "en": "x = 1 আৰু y = 6",
+        "as": "x = 1 আৰু y = 6"
       },
       {
-        "en": "x = 2, y = 5",
-        "as": "x = 2, y = 5"
+        "en": "x = 2 আৰু y = 5",
+        "as": "x = 2 আৰু y = 5"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Eliminating y gives x = 2; substituting back gives y = 5.",
-      "as": "y আঁতৰালে x = 2; পুনৰ বহুৱালে y = 5।"
+      "en": "Multiply the first equation by 3 and the second by 2 to get 9x + 6y = 48 and 4x - 6y = -22, so 13x = 26 and x = 2, then y = 5. x = 5, y = 2 gives 19 in the first equation, x = 3, y = 4 gives 17, and x = 1, y = 6 gives 15. Check: x = 2 and y = 5 satisfy both equations.",
+      "as": "প্ৰথম সমীকৰণ 3 ৰে আৰু দ্বিতীয়টো 2 ৰে গুণ কৰিলে 9x + 6y = 48 আৰু 4x - 6y = -22, গতিকে 13x = 26 আৰু x = 2, তাৰ পিছত y = 5। x = 5, y = 2 এ প্ৰথমত 19 দিয়ে, x = 3, y = 4 এ 17, আৰু x = 1, y = 6 এ 15। পৰীক্ষা: x = 2 আৰু y = 5 দুয়ো সমীকৰণ সিদ্ধ কৰে।"
     }
   },
   {
     "id": "num-quadratic-linear-equations-023",
     "leaf": "quadratic-linear-equations",
     "q": {
-      "en": "Solve the system: 5x + 4y = 22 and 3x + -2y = 4.",
-      "as": "সমীকৰণ পদ্ধতি সমাধান কৰা: 5x + 4y = 22 আৰু 3x + -2y = 4।"
+      "en": "Solve the system: 5x + 4y = 22 and 3x - 2y = 0.",
+      "as": "সমীকৰণৰ জোৰটো সমাধান কৰা: 5x + 4y = 22 আৰু 3x - 2y = 0।"
     },
     "options": [
       {
-        "en": "x = 2, y = 3",
-        "as": "x = 2, y = 3"
+        "en": "x = 2 আৰু y = 3",
+        "as": "x = 2 আৰু y = 3"
       },
       {
-        "en": "x = 3, y = 2",
-        "as": "x = 3, y = 2"
+        "en": "x = 3 আৰু y = 2",
+        "as": "x = 3 আৰু y = 2"
       },
       {
-        "en": "x = 1, y = 4",
-        "as": "x = 1, y = 4"
+        "en": "x = 1 আৰু y = 4",
+        "as": "x = 1 আৰু y = 4"
       },
       {
-        "en": "x = 2, y = 3 1",
-        "as": "x = 2, y = 3 1"
+        "en": "x = 4 আৰু y = 1",
+        "as": "x = 4 আৰু y = 1"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Eliminating y gives x = 2; substituting back gives y = 3.",
-      "as": "y আঁতৰালে x = 2; পুনৰ বহুৱালে y = 3।"
+      "en": "From the second equation x = 2y/3, and substituting gives 10y/3 + 4y = 22, so 22y/3 = 22 and y = 3, then x = 2. x = 3, y = 2 breaks the first equation, x = 1, y = 4 breaks both, and x = 4, y = 1 breaks the second. Check: x = 2 and y = 3 satisfy both equations.",
+      "as": "দ্বিতীয় সমীকৰণৰ পৰা x = 2y/3, আৰু বহলাই দিলে 10y/3 + 4y = 22, গতিকে 22y/3 = 22 আৰু y = 3, তাৰ পিছত x = 2। x = 3, y = 2 এ প্ৰথম সমীকৰণ ভাঙে, x = 1, y = 4 এ দুয়োটা, আৰু x = 4, y = 1 এ দ্বিতীয়টো। পৰীক্ষা: x = 2 আৰু y = 3 দুয়ো সমীকৰণ সিদ্ধ কৰে।"
     }
   },
   {
@@ -799,8 +799,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Solving x+y=25 and x-y=5 gives x=15 and y=10.",
-      "as": "x+y=25 আৰু x-y=5 সমাধান কৰিলে x=15, y=10।"
+      "en": "Adding the sum and the difference gives 2x = 30, so x = 15 and y = 10. 16 and 9 have difference 7, 25 and 5 have difference 20, and 14 and 11 have difference 3. Check: 15 and 10 add to 25 and differ by 5.",
+      "as": "যোগফল আৰু পাৰ্থক্য যোগ কৰিলে 2x = 30, গতিকে x = 15 আৰু y = 10। 16 আৰু 9 ৰ পাৰ্থক্য 7, 25 আৰু 5 ৰ পাৰ্থক্য 20, আৰু 14 আৰু 11 ৰ পাৰ্থক্য 3। পৰীক্ষা: 15 আৰু 10 ৰ যোগফল 25 আৰু পাৰ্থক্য 5।"
     }
   },
   {
@@ -830,8 +830,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Solving x+y=30 and x-y=6 gives x=18 and y=12.",
-      "as": "x+y=30 আৰু x-y=6 সমাধান কৰিলে x=18, y=12।"
+      "en": "The larger number is (30 + 6)/2 = 18 and the smaller (30 - 6)/2 = 12. 19 and 11 differ by 8, 30 and 6 differ by 24, and 17 and 13 differ by 4. Check: 18 and 12 add to 30 and differ by 6.",
+      "as": "ডাঙৰ সংখ্যা (30 + 6)/2 = 18 আৰু সৰু (30 - 6)/2 = 12। 19 আৰু 11 ৰ পাৰ্থক্য 8, 30 আৰু 6 ৰ পাৰ্থক্য 24, আৰু 17 আৰু 13 ৰ পাৰ্থক্য 4। পৰীক্ষা: 18 আৰু 12 ৰ যোগফল 30 আৰু পাৰ্থক্য 6।"
     }
   },
   {
@@ -861,8 +861,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Solving x+y=40 and x-y=8 gives x=24 and y=16.",
-      "as": "x+y=40 আৰু x-y=8 সমাধান কৰিলে x=24, y=16।"
+      "en": "The numbers are (40 + 8)/2 = 24 and (40 - 8)/2 = 16. 25 and 15 differ by 10, 40 and 8 differ by 32, and 23 and 17 differ by 6. Check: 24 and 16 add to 40 and differ by 8.",
+      "as": "সংখ্যা দুটা (40 + 8)/2 = 24 আৰু (40 - 8)/2 = 16। 25 আৰু 15 ৰ পাৰ্থক্য 10, 40 আৰু 8 ৰ পাৰ্থক্য 32, আৰু 23 আৰু 17 ৰ পাৰ্থক্য 6। পৰীক্ষা: 24 আৰু 16 ৰ যোগফল 40 আৰু পাৰ্থক্য 8।"
     }
   },
   {
@@ -892,8 +892,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Solving x+y=35 and x-y=7 gives x=21 and y=14.",
-      "as": "x+y=35 আৰু x-y=7 সমাধান কৰিলে x=21, y=14।"
+      "en": "The numbers are (35 + 7)/2 = 21 and (35 - 7)/2 = 14. 22 and 13 differ by 9, 35 and 7 differ by 28, and 20 and 15 differ by 5. Check: 21 and 14 add to 35 and differ by 7.",
+      "as": "সংখ্যা দুটা (35 + 7)/2 = 21 আৰু (35 - 7)/2 = 14। 22 আৰু 13 ৰ পাৰ্থক্য 9, 35 আৰু 7 ৰ পাৰ্থক্য 28, আৰু 20 আৰু 15 ৰ পাৰ্থক্য 5। পৰীক্ষা: 21 আৰু 14 ৰ যোগফল 35 আৰু পাৰ্থক্য 7।"
     }
   },
   {
@@ -923,8 +923,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For equal roots, D = 0: k² - 4×1×9 = 0, so k² = 36 and k = 6.",
-      "as": "সমান মূলৰ বাবে k² = 36, সেয়ে k = 6।"
+      "en": "Equal roots need b² - 4ac = 0, so k² = 36 and the positive value is 6. 3 is half of it, 12 doubles it, and 9 is the constant term. Check: x² + 6x + 9 = 0 has equal roots.",
+      "as": "সমান মূলৰ বাবে b² - 4ac = 0 লাগে, গতিকে k² = 36 আৰু ধনাত্মক মান 6। 3 তাৰ আধা, 12 তাৰ দুগুণ, আৰু 9 ধ্ৰুৱক পদ। পৰীক্ষা: x² + 6x + 9 = 0 ৰ মূল সমান।"
     }
   },
   {
@@ -954,8 +954,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For equal roots, D = 0: k² - 4×1×16 = 0, so k² = 64 and k = 8.",
-      "as": "সমান মূলৰ বাবে k² = 64, সেয়ে k = 8।"
+      "en": "Equal roots need k² = 4 x 1 x 16 = 64, so the positive value is 8. 4 is half of it, 16 is the constant, and 17 is one more than the constant. Check: x² + 8x + 16 = 0 has equal roots.",
+      "as": "সমান মূলৰ বাবে k² = 4 x 1 x 16 = 64 লাগে, গতিকে ধনাত্মক মান 8। 4 তাৰ আধা, 16 ধ্ৰুৱক, আৰু 17 ধ্ৰুৱকতকৈ এটা বেছি। পৰীক্ষা: x² + 8x + 16 = 0 ৰ মূল সমান।"
     }
   },
   {
@@ -985,8 +985,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For equal roots, D = 0: k² - 4×4×9 = 0, so k² = 144 and k = 12.",
-      "as": "সমান মূলৰ বাবে k² = 144, সেয়ে k = 12।"
+      "en": "Here k² = 4 x 4 x 9 = 144, so k = 12. 6 is half of it, 24 doubles it, and 9 is the constant term. Check: 4x² + 12x + 9 = 0 has equal roots.",
+      "as": "ইয়াত k² = 4 x 4 x 9 = 144, গতিকে k = 12। 6 তাৰ আধা, 24 তাৰ দুগুণ, আৰু 9 ধ্ৰুৱক পদ। পৰীক্ষা: 4x² + 12x + 9 = 0 ৰ মূল সমান।"
     }
   },
   {
@@ -1016,8 +1016,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For equal roots, D = 0: k² - 4×9×16 = 0, so k² = 576 and k = 24.",
-      "as": "সমান মূলৰ বাবে k² = 576, সেয়ে k = 24।"
+      "en": "Here k² = 4 x 9 x 16 = 576, so k = 24. 12 is half of it, 48 doubles it, and 16 is the constant term. Check: 9x² + 24x + 16 = 0 has equal roots.",
+      "as": "ইয়াত k² = 4 x 9 x 16 = 576, গতিকে k = 24। 12 তাৰ আধা, 48 তাৰ দুগুণ, আৰু 16 ধ্ৰুৱক পদ। পৰীক্ষা: 9x² + 24x + 16 = 0 ৰ মূল সমান।"
     }
   },
   {
