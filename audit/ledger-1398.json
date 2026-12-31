@@ -1,0 +1,48 @@
+{
+ "batch": 1398,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/numerical-aptitude/arithmetic/partnership/question-001.json"
+ ],
+ "rows": 100,
+ "why": "first audit of this file. All 100 keys held when solved from their own numbers, but the rows carried three defects the key check cannot see: the profit in 35 rows had been multiplied by 1000 at each step (a 60,000,000 profit on a 35,000 capital), 7 rows offered the answer plus one as an option (24001 beside 24000), and three rows printed their own answer as one of the capitals in the stem.",
+ "rows_rewritten": 100,
+ "options_rewritten": 40,
+ "keys_changed": 0,
+ "stems_rewritten": 37,
+ "method": "profit split in the ratio of capital; capital x months when the periods differ; the working partner's salary taken off the profit before the split; the unknown months or capital recovered by solving the share ratio; ratios reduced by their greatest common divisor.",
+ "scale_repair": {
+  "note": "profit divided by 1000 in the rows that had run to eight and nine figures",
+  "rows": "39-69 and 96-99"
+ },
+ "option_repairs": {
+  "note": "the answer-plus-one options replaced with the other partner's share, the whole profit, or half the answer",
+  "rows": [
+   8,
+   49,
+   51,
+   52,
+   53,
+   54,
+   58
+  ]
+ },
+ "stem_repairs": {
+  "note": "figures retuned so the answer is no longer printed in the stem",
+  "rows": [
+   20,
+   22,
+   39
+  ]
+ },
+ "gates": {
+  "audit_file": "clean 100 / failing 0, advice clean",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=26 B=25 C=25 D=24, PASS",
+  "no_removal": "PASS 100 to 100 and 400 to 400",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS, 0 reused cells",
+  "note": "crosscheck rule A fired on rows 20, 22 and 39, where the answer happened to equal a capital already in the stem; the figures were retuned rather than the rule widened"
+ }
+}
