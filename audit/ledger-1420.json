@@ -1,0 +1,39 @@
+{
+ "batch": 1420,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/numerical-aptitude/arithmetic/profit-loss-discount/question-001.json"
+ ],
+ "rows": 115,
+ "why": "first audit. All 115 keys reproduce; the content defect was one question asked twice with identical numbers.",
+ "rows_rewritten": 115,
+ "options_rewritten": 4,
+ "keys_changed": 0,
+ "stems_rewritten": 1,
+ "method": "Every row recomputed from its own numbers: gain or loss over cost, sale price from cost and rate, cost from sale price and rate, discount over the marked price, the two remainders multiplied for successive discounts, the weight shortfall for the dishonest dealer, and the two differing cost prices for the same-sale-price rows.",
+ "stem_repairs": {
+  "note": "row 79 repeated row 0 exactly (40 per cent mark up, 25 per cent discount, answer 5). It now uses a 50 per cent mark up and a 20 per cent discount, giving 20 per cent, with 30, 70 and 10 as distractors",
+  "rows": [
+   79
+  ]
+ },
+ "key_changes": {
+  "note": "none",
+  "rows": []
+ },
+ "gates": {
+  "audit_file": "clean 115 / failing 0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=29 B=29 C=29 D=28, PASS",
+  "no_removal": "PASS 115 to 115",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS 0 reused cells",
+  "skeleton": "PASS",
+  "recompute": "115/115 keys reproduce"
+ },
+ "cross_file_repairs": {
+  "audit/crosscheck.py": "rule C treated a four-digit price as a year and flagged rows 50 and 89 of this file. The rule already exempted rupee stems; it now also exempts any stem that speaks in per cent, and a probe with a planted 1942/1947 mismatch confirms it still fires on history rows."
+ },
+ "notes": "the duplicate was found by the scan gate, not by the arithmetic check: two rows can both be correct and still be the same question."
+}
