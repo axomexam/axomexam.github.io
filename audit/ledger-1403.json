@@ -1,0 +1,40 @@
+{
+ "batch": 1403,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/non-verbal-reasoning/figure-series/question-001.json"
+ ],
+ "rows": 101,
+ "why": "first audit of this file. The keys held, but the explanations only named the rule and never applied it to the row's own figures or used it to reject the other options, so a reader could not tell why the key was right and the rest wrong. One stem printed its own answer, and two rows tested the identical series.",
+ "rows_rewritten": 101,
+ "options_rewritten": 0,
+ "keys_changed": 1,
+ "stems_rewritten": 1,
+ "method": "every figure was decoded from its svg: the turn in the rotate() transform, the side count and point set of the polygon, the fill, and the corner of the marker dot. The three printed figures fix one of five rules (constant turn, dot walking the corners, alternating fill, one more side per step, two figures alternating); the rule gives the fourth figure; the key must be the single option carrying it. 96 rows were solved this way with no mismatch, and the five rows without a figure were checked on the geometry their stem states.",
+ "stem_repairs": {
+  "note": "row 100 printed the answer word in the stem",
+  "rows": [
+   100
+  ]
+ },
+ "option_repairs": {
+  "note": "none",
+  "rows": []
+ },
+ "key_changes": {
+  "note": "row 77 repeated row 47, so its series now starts one step earlier and its key moved with it",
+  "rows": [
+   77
+  ]
+ },
+ "gates": {
+  "audit_file": "clean 101 / failing 0, advice clean",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=23 B=27 C=25 D=26, PASS",
+  "no_removal": "PASS 101 to 101 and 404 to 404",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS, 0 reused cells",
+  "note": "audit/fig_series.py is the decoder and solver; audit/gen_fig.py writes the explanations from the decoded rule"
+ }
+}
