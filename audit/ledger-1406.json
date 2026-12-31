@@ -1,0 +1,37 @@
+{
+ "batch": 1406,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/numerical-aptitude/arithmetic/boats-streams/question-001.json"
+ ],
+ "rows": 101,
+ "why": "first audit. All 101 keys were right once each row was recomputed, but 64 rows printed whole numbers as 3.0 and 15.0, and every explanation named a formula without ever using the row's numbers or rejecting the other options.",
+ "rows_rewritten": 101,
+ "options_rewritten": 298,
+ "keys_changed": 0,
+ "stems_rewritten": 0,
+ "method": "each row recomputed from its stem: downstream = boat + stream, upstream = boat - stream, boat and stream speeds as half the sum and half the difference, time as distance over speed, the round-trip rows asking for the boat speed solved as quadratics, the total-time rows solved for the distance, and the ratio rows read as ratios of times, which run as the inverse of the speeds. All 101 keys matched.",
+ "stem_repairs": {
+  "note": "none",
+  "rows": []
+ },
+ "option_repairs": {
+  "note": "trailing .0 stripped from whole-number options in English and Assamese",
+  "rows": "64 rows, 298 strings"
+ },
+ "key_changes": {
+  "note": "none",
+  "rows": []
+ },
+ "gates": {
+  "audit_file": "clean 101 / failing 0, advice clean",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=26 B=25 C=25 D=25, PASS",
+  "no_removal": "PASS 101 to 101",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS, 0 reused cells",
+  "note": "audit/boats.py recomputes the rows; audit/gen_boats.py writes the text and puts each wrong speed back into the trip"
+ },
+ "note": "the ratio rows ask for the ratio of times, so the answer is upstream speed to downstream speed; the explanations state that direction in words so the row cannot be read as a ratio of speeds."
+}

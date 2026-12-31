@@ -1,0 +1,2462 @@
+{
+ "batch": 1406,
+ "file": "data/exams/dhs-dme-technical/numerical-aptitude/arithmetic/boats-streams/question-001.json",
+ "date": "2026-12-30",
+ "count": 101,
+ "mode": "Every row recomputed from its stem: downstream = boat + stream, upstream = boat - stream, boat and stream speeds are half the sum and half the difference of the two given speeds, times are distance over speed, the round-trip rows that ask for the boat speed were solved as quadratics, the rows that give a total time were solved for the distance, and the ratio rows were taken as ratios of times, which run as the inverse of the speeds.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "A boat goes 24 km downstream and returns in 5 hours. If the speed of the stream is 2 km/h, the speed of the boat in still water is",
+   "answer": "10 km/h",
+   "rule": "recomputed from the stem: 10.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 1,
+   "question": "The speed of a boat downstream is 15 km/h and upstream 9 km/h. The speed of the stream is",
+   "answer": "3 km/h",
+   "rule": "recomputed from the stem: 3.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 2,
+   "question": "The speed of a boat in still water is 12 km/h and the speed of the stream is 3 km/h. Find the downstream speed.",
+   "answer": "15",
+   "rule": "recomputed from the stem: 15.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 3,
+   "question": "The speed of a boat in still water is 12 km/h and the speed of the stream is 3 km/h. Find the upstream speed.",
+   "answer": "9",
+   "rule": "recomputed from the stem: 9.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 4,
+   "question": "The speed of a boat in still water is 15 km/h and the speed of the stream is 5 km/h. Find the downstream speed.",
+   "answer": "20",
+   "rule": "recomputed from the stem: 20.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 5,
+   "question": "The speed of a boat in still water is 15 km/h and the speed of the stream is 5 km/h. Find the upstream speed.",
+   "answer": "10",
+   "rule": "recomputed from the stem: 10.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 6,
+   "question": "The speed of a boat in still water is 18 km/h and the speed of the stream is 4 km/h. Find the downstream speed.",
+   "answer": "22",
+   "rule": "recomputed from the stem: 22.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 7,
+   "question": "The speed of a boat in still water is 18 km/h and the speed of the stream is 4 km/h. Find the upstream speed.",
+   "answer": "14",
+   "rule": "recomputed from the stem: 14.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 8,
+   "question": "The speed of a boat in still water is 20 km/h and the speed of the stream is 6 km/h. Find the downstream speed.",
+   "answer": "26",
+   "rule": "recomputed from the stem: 26.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 9,
+   "question": "The speed of a boat in still water is 20 km/h and the speed of the stream is 6 km/h. Find the upstream speed.",
+   "answer": "14",
+   "rule": "recomputed from the stem: 14.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 10,
+   "question": "The speed of a boat in still water is 25 km/h and the speed of the stream is 5 km/h. Find the downstream speed.",
+   "answer": "30",
+   "rule": "recomputed from the stem: 30.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 11,
+   "question": "The speed of a boat in still water is 25 km/h and the speed of the stream is 5 km/h. Find the upstream speed.",
+   "answer": "20",
+   "rule": "recomputed from the stem: 20.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 12,
+   "question": "The speed of a boat in still water is 16 km/h and the speed of the stream is 2 km/h. Find the downstream speed.",
+   "answer": "18",
+   "rule": "recomputed from the stem: 18.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 13,
+   "question": "The speed of a boat in still water is 16 km/h and the speed of the stream is 2 km/h. Find the upstream speed.",
+   "answer": "14",
+   "rule": "recomputed from the stem: 14.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 14,
+   "question": "The downstream speed of a boat is 18 km/h and its upstream speed is 12 km/h. Find the speed of the boat in still water.",
+   "answer": "15",
+   "rule": "recomputed from the stem: 15.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 15,
+   "question": "The downstream speed of a boat is 20 km/h and its upstream speed is 14 km/h. Find the speed of the boat in still water.",
+   "answer": "17",
+   "rule": "recomputed from the stem: 17.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 16,
+   "question": "The downstream speed of a boat is 24 km/h and its upstream speed is 16 km/h. Find the speed of the boat in still water.",
+   "answer": "20",
+   "rule": "recomputed from the stem: 20.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 17,
+   "question": "The downstream speed of a boat is 30 km/h and its upstream speed is 20 km/h. Find the speed of the boat in still water.",
+   "answer": "25",
+   "rule": "recomputed from the stem: 25.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 18,
+   "question": "The downstream speed of a boat is 16 km/h and its upstream speed is 10 km/h. Find the speed of the boat in still water.",
+   "answer": "13",
+   "rule": "recomputed from the stem: 13.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 19,
+   "question": "The downstream speed of a boat is 25 km/h and its upstream speed is 15 km/h. Find the speed of the boat in still water.",
+   "answer": "20",
+   "rule": "recomputed from the stem: 20.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 20,
+   "question": "The downstream speed of a boat is 18 km/h and its upstream speed is 12 km/h. Find the speed of the stream.",
+   "answer": "3",
+   "rule": "recomputed from the stem: 3.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 21,
+   "question": "The downstream speed of a boat is 20 km/h and its upstream speed is 14 km/h. Find the speed of the stream.",
+   "answer": "3",
+   "rule": "recomputed from the stem: 3.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 22,
+   "question": "The downstream speed of a boat is 24 km/h and its upstream speed is 16 km/h. Find the speed of the stream.",
+   "answer": "4",
+   "rule": "recomputed from the stem: 4.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 23,
+   "question": "The downstream speed of a boat is 30 km/h and its upstream speed is 20 km/h. Find the speed of the stream.",
+   "answer": "5",
+   "rule": "recomputed from the stem: 5.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 24,
+   "question": "The downstream speed of a boat is 16 km/h and its upstream speed is 10 km/h. Find the speed of the stream.",
+   "answer": "3",
+   "rule": "recomputed from the stem: 3.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 25,
+   "question": "The downstream speed of a boat is 25 km/h and its upstream speed is 15 km/h. Find the speed of the stream.",
+   "answer": "5",
+   "rule": "recomputed from the stem: 5.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 26,
+   "question": "A boat whose speed in still water is 12 km/h goes 36 km downstream in a stream of speed 3 km/h. Find the time taken.",
+   "answer": "2.4",
+   "rule": "recomputed from the stem: 2.4 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 27,
+   "question": "A boat whose speed in still water is 15 km/h goes 60 km downstream in a stream of speed 5 km/h. Find the time taken.",
+   "answer": "3",
+   "rule": "recomputed from the stem: 3.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 28,
+   "question": "A boat whose speed in still water is 18 km/h goes 80 km downstream in a stream of speed 2 km/h. Find the time taken.",
+   "answer": "4",
+   "rule": "recomputed from the stem: 4.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 29,
+   "question": "A boat whose speed in still water is 20 km/h goes 100 km downstream in a stream of speed 5 km/h. Find the time taken.",
+   "answer": "4",
+   "rule": "recomputed from the stem: 4.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 30,
+   "question": "A boat whose speed in still water is 12 km/h goes 30 km upstream in a stream of speed 3 km/h. Find the time taken.",
+   "answer": "3.33",
+   "rule": "recomputed from the stem: 3.3333333333333335 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 31,
+   "question": "A boat whose speed in still water is 15 km/h goes 50 km upstream in a stream of speed 5 km/h. Find the time taken.",
+   "answer": "5",
+   "rule": "recomputed from the stem: 5.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 32,
+   "question": "A boat whose speed in still water is 18 km/h goes 60 km upstream in a stream of speed 2 km/h. Find the time taken.",
+   "answer": "3.75",
+   "rule": "recomputed from the stem: 3.75 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 33,
+   "question": "A boat whose speed in still water is 20 km/h goes 80 km upstream in a stream of speed 5 km/h. Find the time taken.",
+   "answer": "5.33",
+   "rule": "recomputed from the stem: 5.333333333333333 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 34,
+   "question": "A boat travels 24 km downstream and returns the same distance upstream. If its speed in still water is 10 km/h and the stream speed is 2 km/h, find the total time.",
+   "answer": "5",
+   "rule": "recomputed from the stem: 5.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 35,
+   "question": "A boat travels 36 km downstream and returns the same distance upstream. If its speed in still water is 12 km/h and the stream speed is 3 km/h, find the total time.",
+   "answer": "6.4",
+   "rule": "recomputed from the stem: 6.4 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 36,
+   "question": "A boat travels 48 km downstream and returns the same distance upstream. If its speed in still water is 15 km/h and the stream speed is 5 km/h, find the total time.",
+   "answer": "7.2",
+   "rule": "recomputed from the stem: 7.199999999999999 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 37,
+   "question": "A boat travels 60 km downstream and returns the same distance upstream. If its speed in still water is 20 km/h and the stream speed is 4 km/h, find the total time.",
+   "answer": "6.25",
+   "rule": "recomputed from the stem: 6.25 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 38,
+   "question": "A boat takes 10 hours to go a certain distance downstream and return. If its speed in still water is 10 km/h and the stream speed is 2 km/h, find the one-way distance.",
+   "answer": "48",
+   "rule": "recomputed from the stem: 48.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 39,
+   "question": "A boat takes 12 hours to go a certain distance downstream and return. If its speed in still water is 12 km/h and the stream speed is 3 km/h, find the one-way distance.",
+   "answer": "67.5",
+   "rule": "recomputed from the stem: 67.5 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 40,
+   "question": "A boat takes 15 hours to go a certain distance downstream and return. If its speed in still water is 15 km/h and the stream speed is 5 km/h, find the one-way distance.",
+   "answer": "100",
+   "rule": "recomputed from the stem: 100.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 41,
+   "question": "A boat takes 8 hours to go a certain distance downstream and return. If its speed in still water is 20 km/h and the stream speed is 4 km/h, find the one-way distance.",
+   "answer": "76.8",
+   "rule": "recomputed from the stem: 76.8 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 42,
+   "question": "A boat covers 36 km downstream in 3 hours and the same distance upstream in 6 hours. Find the speed of the boat in still water.",
+   "answer": "9",
+   "rule": "recomputed from the stem: 9.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 43,
+   "question": "A boat covers 60 km downstream in 4 hours and the same distance upstream in 6 hours. Find the speed of the boat in still water.",
+   "answer": "12.5",
+   "rule": "recomputed from the stem: 12.5 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 44,
+   "question": "A boat covers 48 km downstream in 3 hours and the same distance upstream in 4 hours. Find the speed of the boat in still water.",
+   "answer": "14",
+   "rule": "recomputed from the stem: 14.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 45,
+   "question": "A boat covers 80 km downstream in 4 hours and the same distance upstream in 8 hours. Find the speed of the boat in still water.",
+   "answer": "15",
+   "rule": "recomputed from the stem: 15.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 46,
+   "question": "The speed of a boat in still water is 12 km/h and the stream speed is 4 km/h. Find the ratio of the time taken to go downstream to that taken to go upstream for the same distance.",
+   "answer": "8:16",
+   "rule": "recomputed from the stem: 8.0 : 16.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 47,
+   "question": "The speed of a boat in still water is 15 km/h and the stream speed is 5 km/h. Find the ratio of the time taken to go downstream to that taken to go upstream for the same distance.",
+   "answer": "10:20",
+   "rule": "recomputed from the stem: 10.0 : 20.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 48,
+   "question": "The speed of a boat in still water is 20 km/h and the stream speed is 5 km/h. Find the ratio of the time taken to go downstream to that taken to go upstream for the same distance.",
+   "answer": "15:25",
+   "rule": "recomputed from the stem: 15.0 : 25.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 49,
+   "question": "The speed of a boat in still water is 18 km/h and the stream speed is 6 km/h. Find the ratio of the time taken to go downstream to that taken to go upstream for the same distance.",
+   "answer": "12:24",
+   "rule": "recomputed from the stem: 12.0 : 24.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 50,
+   "question": "The speed of a boat in still water is 25 km/h and the stream speed is 5 km/h. Find the ratio of the time taken to go downstream to that taken to go upstream for the same distance.",
+   "answer": "20:30",
+   "rule": "recomputed from the stem: 20.0 : 30.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 51,
+   "question": "A boat covers 36 km downstream in 3 hours and the same distance upstream in 6 hours. Find the speed of the stream.",
+   "answer": "3",
+   "rule": "recomputed from the stem: 3.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 52,
+   "question": "A boat covers 60 km downstream in 4 hours and the same distance upstream in 6 hours. Find the speed of the stream.",
+   "answer": "2.5",
+   "rule": "recomputed from the stem: 2.5 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 53,
+   "question": "A boat covers 48 km downstream in 3 hours and the same distance upstream in 4 hours. Find the speed of the stream.",
+   "answer": "2",
+   "rule": "recomputed from the stem: 2.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 54,
+   "question": "A boat covers 80 km downstream in 4 hours and the same distance upstream in 8 hours. Find the speed of the stream.",
+   "answer": "5",
+   "rule": "recomputed from the stem: 5.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 55,
+   "question": "The speed of a boat in still water is 14 km/h and the speed of the stream is 4 km/h. Find the downstream speed.",
+   "answer": "18",
+   "rule": "recomputed from the stem: 18.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 56,
+   "question": "The speed of a boat in still water is 14 km/h and the speed of the stream is 4 km/h. Find the upstream speed.",
+   "answer": "10",
+   "rule": "recomputed from the stem: 10.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 57,
+   "question": "The speed of a boat in still water is 16 km/h and the speed of the stream is 6 km/h. Find the downstream speed.",
+   "answer": "22",
+   "rule": "recomputed from the stem: 22.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 58,
+   "question": "The speed of a boat in still water is 16 km/h and the speed of the stream is 6 km/h. Find the upstream speed.",
+   "answer": "10",
+   "rule": "recomputed from the stem: 10.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 59,
+   "question": "The speed of a boat in still water is 22 km/h and the speed of the stream is 2 km/h. Find the downstream speed.",
+   "answer": "24",
+   "rule": "recomputed from the stem: 24.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 60,
+   "question": "The speed of a boat in still water is 22 km/h and the speed of the stream is 2 km/h. Find the upstream speed.",
+   "answer": "20",
+   "rule": "recomputed from the stem: 20.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 61,
+   "question": "The speed of a boat in still water is 28 km/h and the speed of the stream is 7 km/h. Find the downstream speed.",
+   "answer": "35",
+   "rule": "recomputed from the stem: 35.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 62,
+   "question": "The speed of a boat in still water is 28 km/h and the speed of the stream is 7 km/h. Find the upstream speed.",
+   "answer": "21",
+   "rule": "recomputed from the stem: 21.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 63,
+   "question": "The speed of a boat in still water is 30 km/h and the speed of the stream is 5 km/h. Find the downstream speed.",
+   "answer": "35",
+   "rule": "recomputed from the stem: 35.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 64,
+   "question": "The speed of a boat in still water is 30 km/h and the speed of the stream is 5 km/h. Find the upstream speed.",
+   "answer": "25",
+   "rule": "recomputed from the stem: 25.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 65,
+   "question": "The downstream speed of a boat is 22 km/h and its upstream speed is 14 km/h. Find the speed of the boat in still water.",
+   "answer": "18",
+   "rule": "recomputed from the stem: 18.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 66,
+   "question": "The downstream speed of a boat is 26 km/h and its upstream speed is 18 km/h. Find the speed of the boat in still water.",
+   "answer": "22",
+   "rule": "recomputed from the stem: 22.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 67,
+   "question": "The downstream speed of a boat is 32 km/h and its upstream speed is 22 km/h. Find the speed of the boat in still water.",
+   "answer": "27",
+   "rule": "recomputed from the stem: 27.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 68,
+   "question": "The downstream speed of a boat is 28 km/h and its upstream speed is 12 km/h. Find the speed of the boat in still water.",
+   "answer": "20",
+   "rule": "recomputed from the stem: 20.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 69,
+   "question": "The downstream speed of a boat is 35 km/h and its upstream speed is 25 km/h. Find the speed of the boat in still water.",
+   "answer": "30",
+   "rule": "recomputed from the stem: 30.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 70,
+   "question": "The downstream speed of a boat is 22 km/h and its upstream speed is 14 km/h. Find the speed of the stream.",
+   "answer": "4",
+   "rule": "recomputed from the stem: 4.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 71,
+   "question": "The downstream speed of a boat is 26 km/h and its upstream speed is 18 km/h. Find the speed of the stream.",
+   "answer": "4",
+   "rule": "recomputed from the stem: 4.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 72,
+   "question": "The downstream speed of a boat is 32 km/h and its upstream speed is 22 km/h. Find the speed of the stream.",
+   "answer": "5",
+   "rule": "recomputed from the stem: 5.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 73,
+   "question": "The downstream speed of a boat is 28 km/h and its upstream speed is 12 km/h. Find the speed of the stream.",
+   "answer": "8",
+   "rule": "recomputed from the stem: 8.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 74,
+   "question": "The downstream speed of a boat is 35 km/h and its upstream speed is 25 km/h. Find the speed of the stream.",
+   "answer": "5",
+   "rule": "recomputed from the stem: 5.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 75,
+   "question": "A boat whose speed in still water is 14 km/h goes 42 km downstream in a stream of speed 4 km/h. Find the time taken.",
+   "answer": "2.33",
+   "rule": "recomputed from the stem: 2.3333333333333335 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 76,
+   "question": "A boat whose speed in still water is 16 km/h goes 72 km downstream in a stream of speed 4 km/h. Find the time taken.",
+   "answer": "3.6",
+   "rule": "recomputed from the stem: 3.6 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 77,
+   "question": "A boat whose speed in still water is 22 km/h goes 90 km downstream in a stream of speed 2 km/h. Find the time taken.",
+   "answer": "3.75",
+   "rule": "recomputed from the stem: 3.75 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 78,
+   "question": "A boat whose speed in still water is 28 km/h goes 96 km downstream in a stream of speed 4 km/h. Find the time taken.",
+   "answer": "3",
+   "rule": "recomputed from the stem: 3.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 79,
+   "question": "A boat whose speed in still water is 14 km/h goes 36 km upstream in a stream of speed 4 km/h. Find the time taken.",
+   "answer": "3.6",
+   "rule": "recomputed from the stem: 3.6 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 80,
+   "question": "A boat whose speed in still water is 16 km/h goes 60 km upstream in a stream of speed 4 km/h. Find the time taken.",
+   "answer": "5",
+   "rule": "recomputed from the stem: 5.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 81,
+   "question": "A boat whose speed in still water is 22 km/h goes 80 km upstream in a stream of speed 2 km/h. Find the time taken.",
+   "answer": "4",
+   "rule": "recomputed from the stem: 4.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 82,
+   "question": "A boat whose speed in still water is 28 km/h goes 90 km upstream in a stream of speed 4 km/h. Find the time taken.",
+   "answer": "3.75",
+   "rule": "recomputed from the stem: 3.75 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 83,
+   "question": "A boat travels 30 km downstream and returns the same distance upstream. If its speed in still water is 12 km/h and the stream speed is 2 km/h, find the total time.",
+   "answer": "5.14",
+   "rule": "recomputed from the stem: 5.142857142857142 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 84,
+   "question": "A boat travels 45 km downstream and returns the same distance upstream. If its speed in still water is 15 km/h and the stream speed is 3 km/h, find the total time.",
+   "answer": "6.25",
+   "rule": "recomputed from the stem: 6.25 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 85,
+   "question": "A boat travels 56 km downstream and returns the same distance upstream. If its speed in still water is 18 km/h and the stream speed is 4 km/h, find the total time.",
+   "answer": "6.55",
+   "rule": "recomputed from the stem: 6.545454545454545 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 86,
+   "question": "A boat travels 70 km downstream and returns the same distance upstream. If its speed in still water is 20 km/h and the stream speed is 5 km/h, find the total time.",
+   "answer": "7.47",
+   "rule": "recomputed from the stem: 7.466666666666667 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 87,
+   "question": "A boat takes 9 hours to go a certain distance downstream and return. If its speed in still water is 10 km/h and the stream speed is 2 km/h, find the one-way distance.",
+   "answer": "43.2",
+   "rule": "recomputed from the stem: 43.2 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 88,
+   "question": "A boat takes 14 hours to go a certain distance downstream and return. If its speed in still water is 12 km/h and the stream speed is 3 km/h, find the one-way distance.",
+   "answer": "78.75",
+   "rule": "recomputed from the stem: 78.75 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 89,
+   "question": "A boat takes 12 hours to go a certain distance downstream and return. If its speed in still water is 15 km/h and the stream speed is 5 km/h, find the one-way distance.",
+   "answer": "80",
+   "rule": "recomputed from the stem: 80.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 90,
+   "question": "A boat takes 10 hours to go a certain distance downstream and return. If its speed in still water is 20 km/h and the stream speed is 4 km/h, find the one-way distance.",
+   "answer": "96",
+   "rule": "recomputed from the stem: 96.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 91,
+   "question": "A boat covers 40 km downstream in 4 hours and the same distance upstream in 8 hours. Find the speed of the boat in still water.",
+   "answer": "7.5",
+   "rule": "recomputed from the stem: 7.5 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 92,
+   "question": "A boat covers 40 km downstream in 4 hours and the same distance upstream in 8 hours. Find the speed of the stream.",
+   "answer": "2.5",
+   "rule": "recomputed from the stem: 2.5 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 93,
+   "question": "A boat covers 72 km downstream in 4 hours and the same distance upstream in 6 hours. Find the speed of the boat in still water.",
+   "answer": "15",
+   "rule": "recomputed from the stem: 15.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 94,
+   "question": "A boat covers 72 km downstream in 4 hours and the same distance upstream in 6 hours. Find the speed of the stream.",
+   "answer": "3",
+   "rule": "recomputed from the stem: 3.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 95,
+   "question": "A boat covers 56 km downstream in 4 hours and the same distance upstream in 7 hours. Find the speed of the boat in still water.",
+   "answer": "11",
+   "rule": "recomputed from the stem: 11.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 96,
+   "question": "A boat covers 56 km downstream in 4 hours and the same distance upstream in 7 hours. Find the speed of the stream.",
+   "answer": "3",
+   "rule": "recomputed from the stem: 3.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 97,
+   "question": "The speed of a boat in still water is 14 km/h and the stream speed is 6 km/h. Find the ratio of the time taken to go downstream to that taken to go upstream for the same distance.",
+   "answer": "8:20",
+   "rule": "recomputed from the stem: 8.0 : 20.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 98,
+   "question": "The speed of a boat in still water is 18 km/h and the stream speed is 9 km/h. Find the ratio of the time taken to go downstream to that taken to go upstream for the same distance.",
+   "answer": "9:27",
+   "rule": "recomputed from the stem: 9.0 : 27.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 99,
+   "question": "The speed of a boat in still water is 24 km/h and the stream speed is 8 km/h. Find the ratio of the time taken to go downstream to that taken to go upstream for the same distance.",
+   "answer": "16:32",
+   "rule": "recomputed from the stem: 16.0 : 32.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 100,
+   "question": "The speed of a boat in still water is 30 km/h and the stream speed is 10 km/h. Find the ratio of the time taken to go downstream to that taken to go upstream for the same distance.",
+   "answer": "20:40",
+   "rule": "recomputed from the stem: 20.0 : 40.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  }
+ ],
+ "questions": [
+  {
+   "q": 0,
+   "question": "A boat goes 24 km downstream and returns in 5 hours. If the speed of the stream is 2 km/h, the speed of the boat in still water is",
+   "answer": "10 km/h",
+   "rule": "recomputed from the stem: 10.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 1,
+   "question": "The speed of a boat downstream is 15 km/h and upstream 9 km/h. The speed of the stream is",
+   "answer": "3 km/h",
+   "rule": "recomputed from the stem: 3.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 2,
+   "question": "The speed of a boat in still water is 12 km/h and the speed of the stream is 3 km/h. Find the downstream speed.",
+   "answer": "15",
+   "rule": "recomputed from the stem: 15.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 3,
+   "question": "The speed of a boat in still water is 12 km/h and the speed of the stream is 3 km/h. Find the upstream speed.",
+   "answer": "9",
+   "rule": "recomputed from the stem: 9.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 4,
+   "question": "The speed of a boat in still water is 15 km/h and the speed of the stream is 5 km/h. Find the downstream speed.",
+   "answer": "20",
+   "rule": "recomputed from the stem: 20.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 5,
+   "question": "The speed of a boat in still water is 15 km/h and the speed of the stream is 5 km/h. Find the upstream speed.",
+   "answer": "10",
+   "rule": "recomputed from the stem: 10.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 6,
+   "question": "The speed of a boat in still water is 18 km/h and the speed of the stream is 4 km/h. Find the downstream speed.",
+   "answer": "22",
+   "rule": "recomputed from the stem: 22.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 7,
+   "question": "The speed of a boat in still water is 18 km/h and the speed of the stream is 4 km/h. Find the upstream speed.",
+   "answer": "14",
+   "rule": "recomputed from the stem: 14.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 8,
+   "question": "The speed of a boat in still water is 20 km/h and the speed of the stream is 6 km/h. Find the downstream speed.",
+   "answer": "26",
+   "rule": "recomputed from the stem: 26.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 9,
+   "question": "The speed of a boat in still water is 20 km/h and the speed of the stream is 6 km/h. Find the upstream speed.",
+   "answer": "14",
+   "rule": "recomputed from the stem: 14.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 10,
+   "question": "The speed of a boat in still water is 25 km/h and the speed of the stream is 5 km/h. Find the downstream speed.",
+   "answer": "30",
+   "rule": "recomputed from the stem: 30.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 11,
+   "question": "The speed of a boat in still water is 25 km/h and the speed of the stream is 5 km/h. Find the upstream speed.",
+   "answer": "20",
+   "rule": "recomputed from the stem: 20.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 12,
+   "question": "The speed of a boat in still water is 16 km/h and the speed of the stream is 2 km/h. Find the downstream speed.",
+   "answer": "18",
+   "rule": "recomputed from the stem: 18.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 13,
+   "question": "The speed of a boat in still water is 16 km/h and the speed of the stream is 2 km/h. Find the upstream speed.",
+   "answer": "14",
+   "rule": "recomputed from the stem: 14.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 14,
+   "question": "The downstream speed of a boat is 18 km/h and its upstream speed is 12 km/h. Find the speed of the boat in still water.",
+   "answer": "15",
+   "rule": "recomputed from the stem: 15.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 15,
+   "question": "The downstream speed of a boat is 20 km/h and its upstream speed is 14 km/h. Find the speed of the boat in still water.",
+   "answer": "17",
+   "rule": "recomputed from the stem: 17.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 16,
+   "question": "The downstream speed of a boat is 24 km/h and its upstream speed is 16 km/h. Find the speed of the boat in still water.",
+   "answer": "20",
+   "rule": "recomputed from the stem: 20.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 17,
+   "question": "The downstream speed of a boat is 30 km/h and its upstream speed is 20 km/h. Find the speed of the boat in still water.",
+   "answer": "25",
+   "rule": "recomputed from the stem: 25.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 18,
+   "question": "The downstream speed of a boat is 16 km/h and its upstream speed is 10 km/h. Find the speed of the boat in still water.",
+   "answer": "13",
+   "rule": "recomputed from the stem: 13.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 19,
+   "question": "The downstream speed of a boat is 25 km/h and its upstream speed is 15 km/h. Find the speed of the boat in still water.",
+   "answer": "20",
+   "rule": "recomputed from the stem: 20.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 20,
+   "question": "The downstream speed of a boat is 18 km/h and its upstream speed is 12 km/h. Find the speed of the stream.",
+   "answer": "3",
+   "rule": "recomputed from the stem: 3.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 21,
+   "question": "The downstream speed of a boat is 20 km/h and its upstream speed is 14 km/h. Find the speed of the stream.",
+   "answer": "3",
+   "rule": "recomputed from the stem: 3.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 22,
+   "question": "The downstream speed of a boat is 24 km/h and its upstream speed is 16 km/h. Find the speed of the stream.",
+   "answer": "4",
+   "rule": "recomputed from the stem: 4.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 23,
+   "question": "The downstream speed of a boat is 30 km/h and its upstream speed is 20 km/h. Find the speed of the stream.",
+   "answer": "5",
+   "rule": "recomputed from the stem: 5.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 24,
+   "question": "The downstream speed of a boat is 16 km/h and its upstream speed is 10 km/h. Find the speed of the stream.",
+   "answer": "3",
+   "rule": "recomputed from the stem: 3.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 25,
+   "question": "The downstream speed of a boat is 25 km/h and its upstream speed is 15 km/h. Find the speed of the stream.",
+   "answer": "5",
+   "rule": "recomputed from the stem: 5.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 26,
+   "question": "A boat whose speed in still water is 12 km/h goes 36 km downstream in a stream of speed 3 km/h. Find the time taken.",
+   "answer": "2.4",
+   "rule": "recomputed from the stem: 2.4 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 27,
+   "question": "A boat whose speed in still water is 15 km/h goes 60 km downstream in a stream of speed 5 km/h. Find the time taken.",
+   "answer": "3",
+   "rule": "recomputed from the stem: 3.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 28,
+   "question": "A boat whose speed in still water is 18 km/h goes 80 km downstream in a stream of speed 2 km/h. Find the time taken.",
+   "answer": "4",
+   "rule": "recomputed from the stem: 4.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 29,
+   "question": "A boat whose speed in still water is 20 km/h goes 100 km downstream in a stream of speed 5 km/h. Find the time taken.",
+   "answer": "4",
+   "rule": "recomputed from the stem: 4.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 30,
+   "question": "A boat whose speed in still water is 12 km/h goes 30 km upstream in a stream of speed 3 km/h. Find the time taken.",
+   "answer": "3.33",
+   "rule": "recomputed from the stem: 3.3333333333333335 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 31,
+   "question": "A boat whose speed in still water is 15 km/h goes 50 km upstream in a stream of speed 5 km/h. Find the time taken.",
+   "answer": "5",
+   "rule": "recomputed from the stem: 5.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 32,
+   "question": "A boat whose speed in still water is 18 km/h goes 60 km upstream in a stream of speed 2 km/h. Find the time taken.",
+   "answer": "3.75",
+   "rule": "recomputed from the stem: 3.75 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 33,
+   "question": "A boat whose speed in still water is 20 km/h goes 80 km upstream in a stream of speed 5 km/h. Find the time taken.",
+   "answer": "5.33",
+   "rule": "recomputed from the stem: 5.333333333333333 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 34,
+   "question": "A boat travels 24 km downstream and returns the same distance upstream. If its speed in still water is 10 km/h and the stream speed is 2 km/h, find the total time.",
+   "answer": "5",
+   "rule": "recomputed from the stem: 5.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 35,
+   "question": "A boat travels 36 km downstream and returns the same distance upstream. If its speed in still water is 12 km/h and the stream speed is 3 km/h, find the total time.",
+   "answer": "6.4",
+   "rule": "recomputed from the stem: 6.4 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 36,
+   "question": "A boat travels 48 km downstream and returns the same distance upstream. If its speed in still water is 15 km/h and the stream speed is 5 km/h, find the total time.",
+   "answer": "7.2",
+   "rule": "recomputed from the stem: 7.199999999999999 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 37,
+   "question": "A boat travels 60 km downstream and returns the same distance upstream. If its speed in still water is 20 km/h and the stream speed is 4 km/h, find the total time.",
+   "answer": "6.25",
+   "rule": "recomputed from the stem: 6.25 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 38,
+   "question": "A boat takes 10 hours to go a certain distance downstream and return. If its speed in still water is 10 km/h and the stream speed is 2 km/h, find the one-way distance.",
+   "answer": "48",
+   "rule": "recomputed from the stem: 48.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 39,
+   "question": "A boat takes 12 hours to go a certain distance downstream and return. If its speed in still water is 12 km/h and the stream speed is 3 km/h, find the one-way distance.",
+   "answer": "67.5",
+   "rule": "recomputed from the stem: 67.5 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 40,
+   "question": "A boat takes 15 hours to go a certain distance downstream and return. If its speed in still water is 15 km/h and the stream speed is 5 km/h, find the one-way distance.",
+   "answer": "100",
+   "rule": "recomputed from the stem: 100.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 41,
+   "question": "A boat takes 8 hours to go a certain distance downstream and return. If its speed in still water is 20 km/h and the stream speed is 4 km/h, find the one-way distance.",
+   "answer": "76.8",
+   "rule": "recomputed from the stem: 76.8 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 42,
+   "question": "A boat covers 36 km downstream in 3 hours and the same distance upstream in 6 hours. Find the speed of the boat in still water.",
+   "answer": "9",
+   "rule": "recomputed from the stem: 9.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 43,
+   "question": "A boat covers 60 km downstream in 4 hours and the same distance upstream in 6 hours. Find the speed of the boat in still water.",
+   "answer": "12.5",
+   "rule": "recomputed from the stem: 12.5 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 44,
+   "question": "A boat covers 48 km downstream in 3 hours and the same distance upstream in 4 hours. Find the speed of the boat in still water.",
+   "answer": "14",
+   "rule": "recomputed from the stem: 14.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 45,
+   "question": "A boat covers 80 km downstream in 4 hours and the same distance upstream in 8 hours. Find the speed of the boat in still water.",
+   "answer": "15",
+   "rule": "recomputed from the stem: 15.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 46,
+   "question": "The speed of a boat in still water is 12 km/h and the stream speed is 4 km/h. Find the ratio of the time taken to go downstream to that taken to go upstream for the same distance.",
+   "answer": "8:16",
+   "rule": "recomputed from the stem: 8.0 : 16.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 47,
+   "question": "The speed of a boat in still water is 15 km/h and the stream speed is 5 km/h. Find the ratio of the time taken to go downstream to that taken to go upstream for the same distance.",
+   "answer": "10:20",
+   "rule": "recomputed from the stem: 10.0 : 20.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 48,
+   "question": "The speed of a boat in still water is 20 km/h and the stream speed is 5 km/h. Find the ratio of the time taken to go downstream to that taken to go upstream for the same distance.",
+   "answer": "15:25",
+   "rule": "recomputed from the stem: 15.0 : 25.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 49,
+   "question": "The speed of a boat in still water is 18 km/h and the stream speed is 6 km/h. Find the ratio of the time taken to go downstream to that taken to go upstream for the same distance.",
+   "answer": "12:24",
+   "rule": "recomputed from the stem: 12.0 : 24.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 50,
+   "question": "The speed of a boat in still water is 25 km/h and the stream speed is 5 km/h. Find the ratio of the time taken to go downstream to that taken to go upstream for the same distance.",
+   "answer": "20:30",
+   "rule": "recomputed from the stem: 20.0 : 30.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 51,
+   "question": "A boat covers 36 km downstream in 3 hours and the same distance upstream in 6 hours. Find the speed of the stream.",
+   "answer": "3",
+   "rule": "recomputed from the stem: 3.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 52,
+   "question": "A boat covers 60 km downstream in 4 hours and the same distance upstream in 6 hours. Find the speed of the stream.",
+   "answer": "2.5",
+   "rule": "recomputed from the stem: 2.5 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 53,
+   "question": "A boat covers 48 km downstream in 3 hours and the same distance upstream in 4 hours. Find the speed of the stream.",
+   "answer": "2",
+   "rule": "recomputed from the stem: 2.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 54,
+   "question": "A boat covers 80 km downstream in 4 hours and the same distance upstream in 8 hours. Find the speed of the stream.",
+   "answer": "5",
+   "rule": "recomputed from the stem: 5.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 55,
+   "question": "The speed of a boat in still water is 14 km/h and the speed of the stream is 4 km/h. Find the downstream speed.",
+   "answer": "18",
+   "rule": "recomputed from the stem: 18.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 56,
+   "question": "The speed of a boat in still water is 14 km/h and the speed of the stream is 4 km/h. Find the upstream speed.",
+   "answer": "10",
+   "rule": "recomputed from the stem: 10.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 57,
+   "question": "The speed of a boat in still water is 16 km/h and the speed of the stream is 6 km/h. Find the downstream speed.",
+   "answer": "22",
+   "rule": "recomputed from the stem: 22.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 58,
+   "question": "The speed of a boat in still water is 16 km/h and the speed of the stream is 6 km/h. Find the upstream speed.",
+   "answer": "10",
+   "rule": "recomputed from the stem: 10.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 59,
+   "question": "The speed of a boat in still water is 22 km/h and the speed of the stream is 2 km/h. Find the downstream speed.",
+   "answer": "24",
+   "rule": "recomputed from the stem: 24.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 60,
+   "question": "The speed of a boat in still water is 22 km/h and the speed of the stream is 2 km/h. Find the upstream speed.",
+   "answer": "20",
+   "rule": "recomputed from the stem: 20.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 61,
+   "question": "The speed of a boat in still water is 28 km/h and the speed of the stream is 7 km/h. Find the downstream speed.",
+   "answer": "35",
+   "rule": "recomputed from the stem: 35.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 62,
+   "question": "The speed of a boat in still water is 28 km/h and the speed of the stream is 7 km/h. Find the upstream speed.",
+   "answer": "21",
+   "rule": "recomputed from the stem: 21.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 63,
+   "question": "The speed of a boat in still water is 30 km/h and the speed of the stream is 5 km/h. Find the downstream speed.",
+   "answer": "35",
+   "rule": "recomputed from the stem: 35.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 64,
+   "question": "The speed of a boat in still water is 30 km/h and the speed of the stream is 5 km/h. Find the upstream speed.",
+   "answer": "25",
+   "rule": "recomputed from the stem: 25.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 65,
+   "question": "The downstream speed of a boat is 22 km/h and its upstream speed is 14 km/h. Find the speed of the boat in still water.",
+   "answer": "18",
+   "rule": "recomputed from the stem: 18.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 66,
+   "question": "The downstream speed of a boat is 26 km/h and its upstream speed is 18 km/h. Find the speed of the boat in still water.",
+   "answer": "22",
+   "rule": "recomputed from the stem: 22.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 67,
+   "question": "The downstream speed of a boat is 32 km/h and its upstream speed is 22 km/h. Find the speed of the boat in still water.",
+   "answer": "27",
+   "rule": "recomputed from the stem: 27.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 68,
+   "question": "The downstream speed of a boat is 28 km/h and its upstream speed is 12 km/h. Find the speed of the boat in still water.",
+   "answer": "20",
+   "rule": "recomputed from the stem: 20.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 69,
+   "question": "The downstream speed of a boat is 35 km/h and its upstream speed is 25 km/h. Find the speed of the boat in still water.",
+   "answer": "30",
+   "rule": "recomputed from the stem: 30.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 70,
+   "question": "The downstream speed of a boat is 22 km/h and its upstream speed is 14 km/h. Find the speed of the stream.",
+   "answer": "4",
+   "rule": "recomputed from the stem: 4.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 71,
+   "question": "The downstream speed of a boat is 26 km/h and its upstream speed is 18 km/h. Find the speed of the stream.",
+   "answer": "4",
+   "rule": "recomputed from the stem: 4.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 72,
+   "question": "The downstream speed of a boat is 32 km/h and its upstream speed is 22 km/h. Find the speed of the stream.",
+   "answer": "5",
+   "rule": "recomputed from the stem: 5.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 73,
+   "question": "The downstream speed of a boat is 28 km/h and its upstream speed is 12 km/h. Find the speed of the stream.",
+   "answer": "8",
+   "rule": "recomputed from the stem: 8.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 74,
+   "question": "The downstream speed of a boat is 35 km/h and its upstream speed is 25 km/h. Find the speed of the stream.",
+   "answer": "5",
+   "rule": "recomputed from the stem: 5.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 75,
+   "question": "A boat whose speed in still water is 14 km/h goes 42 km downstream in a stream of speed 4 km/h. Find the time taken.",
+   "answer": "2.33",
+   "rule": "recomputed from the stem: 2.3333333333333335 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 76,
+   "question": "A boat whose speed in still water is 16 km/h goes 72 km downstream in a stream of speed 4 km/h. Find the time taken.",
+   "answer": "3.6",
+   "rule": "recomputed from the stem: 3.6 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 77,
+   "question": "A boat whose speed in still water is 22 km/h goes 90 km downstream in a stream of speed 2 km/h. Find the time taken.",
+   "answer": "3.75",
+   "rule": "recomputed from the stem: 3.75 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 78,
+   "question": "A boat whose speed in still water is 28 km/h goes 96 km downstream in a stream of speed 4 km/h. Find the time taken.",
+   "answer": "3",
+   "rule": "recomputed from the stem: 3.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 79,
+   "question": "A boat whose speed in still water is 14 km/h goes 36 km upstream in a stream of speed 4 km/h. Find the time taken.",
+   "answer": "3.6",
+   "rule": "recomputed from the stem: 3.6 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 80,
+   "question": "A boat whose speed in still water is 16 km/h goes 60 km upstream in a stream of speed 4 km/h. Find the time taken.",
+   "answer": "5",
+   "rule": "recomputed from the stem: 5.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 81,
+   "question": "A boat whose speed in still water is 22 km/h goes 80 km upstream in a stream of speed 2 km/h. Find the time taken.",
+   "answer": "4",
+   "rule": "recomputed from the stem: 4.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 82,
+   "question": "A boat whose speed in still water is 28 km/h goes 90 km upstream in a stream of speed 4 km/h. Find the time taken.",
+   "answer": "3.75",
+   "rule": "recomputed from the stem: 3.75 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 83,
+   "question": "A boat travels 30 km downstream and returns the same distance upstream. If its speed in still water is 12 km/h and the stream speed is 2 km/h, find the total time.",
+   "answer": "5.14",
+   "rule": "recomputed from the stem: 5.142857142857142 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 84,
+   "question": "A boat travels 45 km downstream and returns the same distance upstream. If its speed in still water is 15 km/h and the stream speed is 3 km/h, find the total time.",
+   "answer": "6.25",
+   "rule": "recomputed from the stem: 6.25 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 85,
+   "question": "A boat travels 56 km downstream and returns the same distance upstream. If its speed in still water is 18 km/h and the stream speed is 4 km/h, find the total time.",
+   "answer": "6.55",
+   "rule": "recomputed from the stem: 6.545454545454545 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 86,
+   "question": "A boat travels 70 km downstream and returns the same distance upstream. If its speed in still water is 20 km/h and the stream speed is 5 km/h, find the total time.",
+   "answer": "7.47",
+   "rule": "recomputed from the stem: 7.466666666666667 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 87,
+   "question": "A boat takes 9 hours to go a certain distance downstream and return. If its speed in still water is 10 km/h and the stream speed is 2 km/h, find the one-way distance.",
+   "answer": "43.2",
+   "rule": "recomputed from the stem: 43.2 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 88,
+   "question": "A boat takes 14 hours to go a certain distance downstream and return. If its speed in still water is 12 km/h and the stream speed is 3 km/h, find the one-way distance.",
+   "answer": "78.75",
+   "rule": "recomputed from the stem: 78.75 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 89,
+   "question": "A boat takes 12 hours to go a certain distance downstream and return. If its speed in still water is 15 km/h and the stream speed is 5 km/h, find the one-way distance.",
+   "answer": "80",
+   "rule": "recomputed from the stem: 80.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 90,
+   "question": "A boat takes 10 hours to go a certain distance downstream and return. If its speed in still water is 20 km/h and the stream speed is 4 km/h, find the one-way distance.",
+   "answer": "96",
+   "rule": "recomputed from the stem: 96.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 91,
+   "question": "A boat covers 40 km downstream in 4 hours and the same distance upstream in 8 hours. Find the speed of the boat in still water.",
+   "answer": "7.5",
+   "rule": "recomputed from the stem: 7.5 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 92,
+   "question": "A boat covers 40 km downstream in 4 hours and the same distance upstream in 8 hours. Find the speed of the stream.",
+   "answer": "2.5",
+   "rule": "recomputed from the stem: 2.5 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 93,
+   "question": "A boat covers 72 km downstream in 4 hours and the same distance upstream in 6 hours. Find the speed of the boat in still water.",
+   "answer": "15",
+   "rule": "recomputed from the stem: 15.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 94,
+   "question": "A boat covers 72 km downstream in 4 hours and the same distance upstream in 6 hours. Find the speed of the stream.",
+   "answer": "3",
+   "rule": "recomputed from the stem: 3.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 95,
+   "question": "A boat covers 56 km downstream in 4 hours and the same distance upstream in 7 hours. Find the speed of the boat in still water.",
+   "answer": "11",
+   "rule": "recomputed from the stem: 11.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 96,
+   "question": "A boat covers 56 km downstream in 4 hours and the same distance upstream in 7 hours. Find the speed of the stream.",
+   "answer": "3",
+   "rule": "recomputed from the stem: 3.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 97,
+   "question": "The speed of a boat in still water is 14 km/h and the stream speed is 6 km/h. Find the ratio of the time taken to go downstream to that taken to go upstream for the same distance.",
+   "answer": "8:20",
+   "rule": "recomputed from the stem: 8.0 : 20.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 98,
+   "question": "The speed of a boat in still water is 18 km/h and the stream speed is 9 km/h. Find the ratio of the time taken to go downstream to that taken to go upstream for the same distance.",
+   "answer": "9:27",
+   "rule": "recomputed from the stem: 9.0 : 27.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 99,
+   "question": "The speed of a boat in still water is 24 km/h and the stream speed is 8 km/h. Find the ratio of the time taken to go downstream to that taken to go upstream for the same distance.",
+   "answer": "16:32",
+   "rule": "recomputed from the stem: 16.0 : 32.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 100,
+   "question": "The speed of a boat in still water is 30 km/h and the stream speed is 10 km/h. Find the ratio of the time taken to go downstream to that taken to go upstream for the same distance.",
+   "answer": "20:40",
+   "rule": "recomputed from the stem: 20.0 : 40.0 (downstream is boat + stream, upstream is boat - stream, and the boat and stream speeds are half the sum and half the difference of the two)",
+   "source": {
+    "title": "the boats and streams relations applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  }
+ ],
+ "corrections": [
+  {
+   "q": "all rows with whole-number options",
+   "was": "options printed 3.0, 15.0, 48.0",
+   "now": "3, 15, 48",
+   "why": "the trailing .0 was noise in 64 rows"
+  }
+ ],
+ "findings": [
+  {
+   "q": "explanations of 7 to 18 words",
+   "rows": "all 101",
+   "note": "the rule was named but the row's numbers were never used and the wrong options were never rejected"
+  },
+  {
+   "q": "trailing .0 in whole-number options",
+   "rows": 64,
+   "note": "298 option strings across English and Assamese"
+  }
+ ],
+ "summary": {
+  "keys_changed": 0,
+  "options_changed": 298,
+  "stems_repaired": 0,
+  "rows_rewritten": 101
+ },
+ "limitation": "the ratio rows ask for the ratio of times, not of speeds; a reader who takes the wording as speeds would pick the inverted option, so the explanation states the direction in words."
+}
