@@ -1,0 +1,51 @@
+{
+ "batch": 1389,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/numerical-aptitude/arithmetic/pipes-cisterns/question-001.json"
+ ],
+ "rows": 97,
+ "why": "first audit of this file. Every row is a rate problem, so each key was recomputed from the stem before any text was written. 89 keys were right. Four stems were impossible: a pipe that needed 10 hours alone was said to fill the tank in 6 hours with an outlet open, which no outlet can do; the two times had been swapped in rows 46 to 49. Four alternate-hour rows keyed the next whole hour because the exact time was not offered: 14 hours 20 minutes, 9 hours 30 minutes, 16 hours 40 minutes and 10 hours 15 minutes. Five rows repeated another row's numbers exactly (54, 55, 56, 57, 69 against 6, 3, 5, 4, 29). All 97 explanations were 8 to 33 words of English and 4 to 28 of Assamese, a formula line with no note on the wrong options and no Check line.",
+ "rows_rewritten": 97,
+ "options_rewritten": 36,
+ "keys_changed": 8,
+ "stems_rewritten": 9,
+ "method": "tank per hour throughout: joint rate = sum of the filling rates minus the emptying rates, time = 1 divided by the joint rate; for the alternate-hour rows one two-hour cycle is 1/a + 1/b, complete cycles first, then the leftover part inside the next hour; for the closed-pipe row the first minutes use the joint rate and the rest B alone; for the capacity rows litres = rate x time.",
+ "key_repairs": {
+  "note": "the exact time was not among the options, so the option set was rebuilt to carry it",
+  "rows": [
+   43,
+   44,
+   81,
+   83
+  ]
+ },
+ "stem_repairs": {
+  "note": "the pipe time and the with-outlet time were swapped, which made the outlet a filler",
+  "rows": [
+   46,
+   47,
+   48,
+   49
+  ],
+  "duplicate_numbers": {
+   "note": "these rows repeated another row's numbers exactly and were given new numbers",
+   "rows": [
+    54,
+    55,
+    56,
+    57,
+    69
+   ]
+  }
+ },
+ "gates": {
+  "audit_file": "clean 97 / failing 0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=24 B=22 C=28 D=23, PASS",
+  "no_removal": "PASS 97 to 97 and 388 to 388",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS, 0 reused cells"
+ }
+}
