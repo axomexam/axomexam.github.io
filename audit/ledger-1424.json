@@ -1,0 +1,55 @@
+{
+ "batch": 1424,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/rrb-ntpc/general-awareness/static-gk-computers/miscellaneous-static-gk/question-001.json"
+ ],
+ "rows": 251,
+ "why": "first audit. Eighteen rows were structurally broken before any prose could be written: stems that did not match their own options, keys that were the subject of the question rather than the answer, a wrong date, a self-answering stem, two duplicates, a fact the RBI had retired, four tautologies and one unreadable stem.",
+ "rows_rewritten": 251,
+ "options_rewritten": 40,
+ "keys_changed": 2,
+ "stems_rewritten": 18,
+ "method": "Every row checked on the fact it asks for. Where the stem and its options disagreed, the stem was turned round to match the options and the key was kept unless it was simply wrong; where a row asked for a title or a nickname, the options were left as the four candidates and the stem was rewritten to ask which one carries it.",
+ "stem_repairs": {
+  "note": "row 16 removed the false claim that hockey is officially recognised; row 33 asked for a title and keyed the man; rows 77-84 asked for a nickname and keyed the city; row 116 gave 5 September for World Teachers Day; row 132 repeated Yoga Day; row 183 printed its answer; row 189 repeated the Vyasa question; row 204 called a withdrawn note current; rows 237-240 asked for a vitamin with diseases as options; row 243 was unreadable",
+  "rows": [
+   16,
+   33,
+   77,
+   78,
+   79,
+   83,
+   84,
+   116,
+   132,
+   183,
+   189,
+   204,
+   237,
+   238,
+   239,
+   240,
+   243
+  ]
+ },
+ "key_changes": {
+  "note": "row 116 moved from 5 September to 5 October; row 132 moved from 21 June to 21 March when it became the forests question",
+  "rows": [
+   116,
+   132
+  ]
+ },
+ "gates": {
+  "audit_file": "clean 251 / failing 0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=68 B=63 C=60 D=60, PASS",
+  "no_removal": "PASS 251 to 251",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS 0 reused cells",
+  "skeleton": "PASS"
+ },
+ "cross_file_repairs": {},
+ "notes": "row 16 keeps the traditional answer, hockey, and the explanation states that India has no officially declared national sport, which is why the stem no longer says officially recognised."
+}
