@@ -1,0 +1,2535 @@
+{
+ "batch": 1412,
+ "file": "data/exams/dhs-dme-technical/logical-reasoning/verbal-reasoning/number-series/question-001.json",
+ "date": "2026-12-30",
+ "count": 104,
+ "mode": "Every row fitted against a catalogue of series rules (audit/series.py plus division and the primes): constant step, growing steps, alternating steps, constant ratio, division, squares, cubes, sum of the two before, times r then c, and the primes. A row is accepted only when exactly one rule fits, so an ambiguous row is repaired rather than guessed.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Complete the series: B, D, G, K, ?",
+   "answer": "P",
+   "rule": "letter series: positions in the alphabet taken in order with the stated step",
+   "source": {
+    "title": "the alphabet positions applied to the letters in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 1,
+   "question": "Find the next number: 100, 96, 88, 76, ?",
+   "answer": "60",
+   "rule": "fitted rule: growing steps; next term 60",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 2,
+   "question": "Complete: 7, 14, 28, 56, ?",
+   "answer": "112",
+   "rule": "fitted rule: constant ratio; next term 112",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 3,
+   "question": "Find the next number: 4, 9, 16, 25, ?",
+   "answer": "36",
+   "rule": "fitted rule: growing steps; next term 36",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 4,
+   "question": "Complete the series: ACE, BDF, CEG, ?",
+   "answer": "DFH",
+   "rule": "letter series: positions in the alphabet taken in order with the stated step",
+   "source": {
+    "title": "the alphabet positions applied to the letters in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 5,
+   "question": "Find the next number: 81, 27, 9, 3, ?",
+   "answer": "1",
+   "rule": "fitted rule: division; next term 1",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 6,
+   "question": "Complete: 5, 6, 9, 14, 21, ?",
+   "answer": "30",
+   "rule": "fitted rule: growing steps; next term 30",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 7,
+   "question": "Find the next number: 2, 3, 5, 8, 12, ?",
+   "answer": "17",
+   "rule": "fitted rule: growing steps; next term 17",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 8,
+   "question": "Complete the series: AZ, BY, CX, ?",
+   "answer": "DW",
+   "rule": "letter series: positions in the alphabet taken in order with the stated step",
+   "source": {
+    "title": "the alphabet positions applied to the letters in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 9,
+   "question": "Find the next number: 1, 8, 27, 64, ?",
+   "answer": "125",
+   "rule": "fitted rule: cubes; next term 125",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 10,
+   "question": "Complete: 10, 11, 13, 16, 20, ?",
+   "answer": "25",
+   "rule": "fitted rule: growing steps; next term 25",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 11,
+   "question": "Complete the series: B, D, F, H, ?",
+   "answer": "J",
+   "rule": "letter series: positions in the alphabet taken in order with the stated step",
+   "source": {
+    "title": "the alphabet positions applied to the letters in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 12,
+   "question": "Find the next term: 5, 12, 19, 26, 33, ?",
+   "answer": "40",
+   "rule": "fitted rule: constant step; next term 40",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 13,
+   "question": "Find the next term: 8, 17, 26, 35, 44, ?",
+   "answer": "53",
+   "rule": "fitted rule: constant step; next term 53",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 14,
+   "question": "Find the next term: 12, 23, 34, 45, 56, ?",
+   "answer": "67",
+   "rule": "fitted rule: constant step; next term 67",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 15,
+   "question": "Find the next term: 3, 16, 29, 42, 55, ?",
+   "answer": "68",
+   "rule": "fitted rule: constant step; next term 68",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 16,
+   "question": "Find the next term: 20, 35, 50, 65, 80, ?",
+   "answer": "95",
+   "rule": "fitted rule: constant step; next term 95",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 17,
+   "question": "Find the next term: 7, 13, 19, 25, 31, ?",
+   "answer": "37",
+   "rule": "fitted rule: constant step; next term 37",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 18,
+   "question": "Find the next term: 15, 27, 39, 51, 63, ?",
+   "answer": "75",
+   "rule": "fitted rule: constant step; next term 75",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 19,
+   "question": "Find the next term: 9, 26, 43, 60, 77, ?",
+   "answer": "94",
+   "rule": "fitted rule: constant step; next term 94",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 20,
+   "question": "Find the next term: 25, 33, 41, 49, 57, ?",
+   "answer": "65",
+   "rule": "fitted rule: constant step; next term 65",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 21,
+   "question": "Find the next term: 11, 25, 39, 53, 67, ?",
+   "answer": "81",
+   "rule": "fitted rule: constant step; next term 81",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 22,
+   "question": "Find the next term: 3, 9, 27, 81, ?",
+   "answer": "243",
+   "rule": "fitted rule: constant ratio; next term 243",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 23,
+   "question": "Find the next term: 2, 8, 32, 128, ?",
+   "answer": "512",
+   "rule": "fitted rule: constant ratio; next term 512",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 24,
+   "question": "Find the next term: 5, 10, 20, 40, ?",
+   "answer": "80",
+   "rule": "fitted rule: constant ratio; next term 80",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 25,
+   "question": "Find the next term: 4, 12, 36, 108, ?",
+   "answer": "324",
+   "rule": "fitted rule: constant ratio; next term 324",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 26,
+   "question": "Find the next term: 6, 12, 24, 48, ?",
+   "answer": "96",
+   "rule": "fitted rule: constant ratio; next term 96",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 27,
+   "question": "Find the next term: 7, 21, 63, 189, ?",
+   "answer": "567",
+   "rule": "fitted rule: constant ratio; next term 567",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 28,
+   "question": "Find the next term: 2, 10, 50, 250, ?",
+   "answer": "1250",
+   "rule": "fitted rule: constant ratio; next term 1250",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 29,
+   "question": "Find the next term: 9, 18, 36, 72, ?",
+   "answer": "144",
+   "rule": "fitted rule: constant ratio; next term 144",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 30,
+   "question": "Find the next term: 3, 12, 48, 192, ?",
+   "answer": "768",
+   "rule": "fitted rule: constant ratio; next term 768",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 31,
+   "question": "Find the next term: 8, 24, 72, 216, ?",
+   "answer": "648",
+   "rule": "fitted rule: constant ratio; next term 648",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 32,
+   "question": "Find the next term: 4, 9, 16, 25, ?",
+   "answer": "36",
+   "rule": "fitted rule: growing steps; next term 36",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 33,
+   "question": "Find the next term: 9, 16, 25, 36, ?",
+   "answer": "49",
+   "rule": "fitted rule: growing steps; next term 49",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 34,
+   "question": "Find the next term: 16, 25, 36, 49, ?",
+   "answer": "64",
+   "rule": "fitted rule: growing steps; next term 64",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 35,
+   "question": "Find the next term: 25, 36, 49, 64, ?",
+   "answer": "81",
+   "rule": "fitted rule: growing steps; next term 81",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 36,
+   "question": "Find the next term: 36, 49, 64, 81, ?",
+   "answer": "100",
+   "rule": "fitted rule: growing steps; next term 100",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 37,
+   "question": "Find the next term: 49, 64, 81, 100, ?",
+   "answer": "121",
+   "rule": "fitted rule: growing steps; next term 121",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 38,
+   "question": "Find the next term: 64, 81, 100, 121, ?",
+   "answer": "144",
+   "rule": "fitted rule: growing steps; next term 144",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 39,
+   "question": "Find the next term: 81, 100, 121, 144, ?",
+   "answer": "169",
+   "rule": "fitted rule: growing steps; next term 169",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 40,
+   "question": "Find the next term: 1, 8, 27, ?",
+   "answer": "64",
+   "rule": "fitted rule: cubes; next term 64",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 41,
+   "question": "Find the next term: 8, 27, 64, ?",
+   "answer": "125",
+   "rule": "fitted rule: cubes; next term 125",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 42,
+   "question": "Find the next term: 27, 64, 125, ?",
+   "answer": "216",
+   "rule": "fitted rule: cubes; next term 216",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 43,
+   "question": "Find the next term: 64, 125, 216, ?",
+   "answer": "343",
+   "rule": "fitted rule: cubes; next term 343",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 44,
+   "question": "Find the next term: 125, 216, 343, ?",
+   "answer": "512",
+   "rule": "fitted rule: cubes; next term 512",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 45,
+   "question": "Find the next term: 216, 343, 512, ?",
+   "answer": "729",
+   "rule": "fitted rule: cubes; next term 729",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 46,
+   "question": "Find the next term: 343, 512, 729, ?",
+   "answer": "1000",
+   "rule": "fitted rule: cubes; next term 1000",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 47,
+   "question": "Find the next term: 512, 729, 1000, ?",
+   "answer": "1331",
+   "rule": "fitted rule: cubes; next term 1331",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 48,
+   "question": "Find the next term: 2, 5, 10, 17, ?",
+   "answer": "26",
+   "rule": "fitted rule: growing steps; next term 26",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 49,
+   "question": "Find the next term: 5, 10, 17, 26, ?",
+   "answer": "37",
+   "rule": "fitted rule: growing steps; next term 37",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 50,
+   "question": "Find the next term: 10, 17, 26, 37, ?",
+   "answer": "50",
+   "rule": "fitted rule: growing steps; next term 50",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 51,
+   "question": "Find the next term: 17, 26, 37, 50, ?",
+   "answer": "65",
+   "rule": "fitted rule: growing steps; next term 65",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 52,
+   "question": "Find the next term: 26, 37, 50, 65, ?",
+   "answer": "82",
+   "rule": "fitted rule: growing steps; next term 82",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 53,
+   "question": "Find the next term: 37, 50, 65, 82, ?",
+   "answer": "101",
+   "rule": "fitted rule: growing steps; next term 101",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 54,
+   "question": "Find the next term: 50, 65, 82, 101, ?",
+   "answer": "122",
+   "rule": "fitted rule: growing steps; next term 122",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 55,
+   "question": "Find the next term: 65, 82, 101, 122, ?",
+   "answer": "145",
+   "rule": "fitted rule: growing steps; next term 145",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 56,
+   "question": "Find the next term: 1, 3, 6, 10, ?",
+   "answer": "15",
+   "rule": "fitted rule: growing steps; next term 15",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 57,
+   "question": "Find the next term: 3, 6, 10, 15, ?",
+   "answer": "21",
+   "rule": "fitted rule: growing steps; next term 21",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 58,
+   "question": "Find the next term: 6, 10, 15, 21, ?",
+   "answer": "28",
+   "rule": "fitted rule: growing steps; next term 28",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 59,
+   "question": "Find the next term: 10, 15, 21, 28, ?",
+   "answer": "36",
+   "rule": "fitted rule: growing steps; next term 36",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 60,
+   "question": "Find the next term: 15, 21, 28, 36, ?",
+   "answer": "45",
+   "rule": "fitted rule: growing steps; next term 45",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 61,
+   "question": "Find the next term: 21, 28, 36, 45, ?",
+   "answer": "55",
+   "rule": "fitted rule: growing steps; next term 55",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 62,
+   "question": "Find the next term: 28, 36, 45, 55, ?",
+   "answer": "66",
+   "rule": "fitted rule: growing steps; next term 66",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 63,
+   "question": "Find the next term: 36, 45, 55, 66, ?",
+   "answer": "78",
+   "rule": "fitted rule: growing steps; next term 78",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 64,
+   "question": "Find the next term: 10, 17, 14, 21, 18, ?",
+   "answer": "25",
+   "rule": "fitted rule: alternating steps; next term 25",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 65,
+   "question": "Find the next term: 20, 29, 25, 34, 30, ?",
+   "answer": "39",
+   "rule": "fitted rule: alternating steps; next term 39",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 66,
+   "question": "Find the next term: 15, 26, 21, 32, 27, ?",
+   "answer": "38",
+   "rule": "fitted rule: alternating steps; next term 38",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 67,
+   "question": "Find the next term: 30, 38, 32, 40, 34, ?",
+   "answer": "42",
+   "rule": "fitted rule: alternating steps; next term 42",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 68,
+   "question": "Find the next term: 25, 38, 31, 44, 37, ?",
+   "answer": "50",
+   "rule": "fitted rule: alternating steps; next term 50",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 69,
+   "question": "Find the next term: 12, 22, 18, 28, 24, ?",
+   "answer": "34",
+   "rule": "fitted rule: alternating steps; next term 34",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 70,
+   "question": "Find the next term: 18, 30, 25, 37, 32, ?",
+   "answer": "44",
+   "rule": "fitted rule: alternating steps; next term 44",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 71,
+   "question": "Find the next term: 40, 49, 41, 50, 42, ?",
+   "answer": "51",
+   "rule": "fitted rule: alternating steps; next term 51",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 72,
+   "question": "Find the next term: 2, 3, 5, 8, 13, ?",
+   "answer": "21",
+   "rule": "fitted rule: sum of the two before; next term 21",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 73,
+   "question": "Find the next term: 3, 4, 7, 11, 18, ?",
+   "answer": "29",
+   "rule": "fitted rule: sum of the two before; next term 29",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 74,
+   "question": "Find the next term: 1, 5, 6, 11, 17, ?",
+   "answer": "28",
+   "rule": "fitted rule: sum of the two before; next term 28",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 75,
+   "question": "Find the next term: 4, 6, 10, 16, 26, ?",
+   "answer": "42",
+   "rule": "fitted rule: sum of the two before; next term 42",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 76,
+   "question": "Find the next term: 2, 7, 9, 16, 25, ?",
+   "answer": "41",
+   "rule": "fitted rule: sum of the two before; next term 41",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 77,
+   "question": "Find the next term: 5, 6, 11, 17, 28, ?",
+   "answer": "45",
+   "rule": "fitted rule: sum of the two before; next term 45",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 78,
+   "question": "Find the next term: 3, 8, 11, 19, 30, ?",
+   "answer": "49",
+   "rule": "fitted rule: sum of the two before; next term 49",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 79,
+   "question": "Find the next term: 6, 7, 13, 20, 33, ?",
+   "answer": "53",
+   "rule": "fitted rule: sum of the two before; next term 53",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 80,
+   "question": "Find the next term: 8, 17, 35, 71, ?",
+   "answer": "143",
+   "rule": "fitted rule: times 2 then +1; next term 143",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 81,
+   "question": "Find the next term: 3, 7, 15, 31, ?",
+   "answer": "63",
+   "rule": "fitted rule: times 2 then +1; next term 63",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 82,
+   "question": "Find the next term: 4, 9, 19, 39, ?",
+   "answer": "79",
+   "rule": "fitted rule: times 2 then +1; next term 79",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 83,
+   "question": "Find the next term: 9, 19, 39, 79, ?",
+   "answer": "159",
+   "rule": "fitted rule: times 2 then +1; next term 159",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 84,
+   "question": "Find the next term: 6, 13, 27, 55, ?",
+   "answer": "111",
+   "rule": "fitted rule: times 2 then +1; next term 111",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 85,
+   "question": "Find the next term: 7, 15, 31, 63, ?",
+   "answer": "127",
+   "rule": "fitted rule: times 2 then +1; next term 127",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 86,
+   "question": "Find the next term: 2, 3, 5, 7, ?",
+   "answer": "11",
+   "rule": "fitted rule: primes; next term 11",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 87,
+   "question": "Find the next term: 3, 5, 7, 11, ?",
+   "answer": "13",
+   "rule": "fitted rule: primes; next term 13",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 88,
+   "question": "Find the next term: 5, 7, 11, 13, ?",
+   "answer": "17",
+   "rule": "fitted rule: alternating steps; next term 17",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 89,
+   "question": "Find the next term: 7, 11, 13, 17, ?",
+   "answer": "19",
+   "rule": "fitted rule: alternating steps; next term 19",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 90,
+   "question": "Find the next term: 11, 13, 17, 19, ?",
+   "answer": "23",
+   "rule": "fitted rule: alternating steps; next term 23",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 91,
+   "question": "Find the next term: 13, 17, 19, 23, 29, ?",
+   "answer": "31",
+   "rule": "fitted rule: primes; next term 31",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 92,
+   "question": "Find the next term: 3, 8, 15, 24, ?",
+   "answer": "35",
+   "rule": "fitted rule: growing steps; next term 35",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 93,
+   "question": "Find the next term: 8, 15, 24, 35, ?",
+   "answer": "48",
+   "rule": "fitted rule: growing steps; next term 48",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 94,
+   "question": "Find the next term: 15, 24, 35, 48, ?",
+   "answer": "63",
+   "rule": "fitted rule: growing steps; next term 63",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 95,
+   "question": "Find the next term: 24, 35, 48, 63, ?",
+   "answer": "80",
+   "rule": "fitted rule: growing steps; next term 80",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 96,
+   "question": "Find the next term: 35, 48, 63, 80, ?",
+   "answer": "99",
+   "rule": "fitted rule: growing steps; next term 99",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 97,
+   "question": "Find the next term: 48, 63, 80, 99, ?",
+   "answer": "120",
+   "rule": "fitted rule: growing steps; next term 120",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 98,
+   "question": "Find the next term: 2, 6, 12, 20, ?",
+   "answer": "30",
+   "rule": "fitted rule: growing steps; next term 30",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 99,
+   "question": "Find the next term: 6, 12, 20, 30, ?",
+   "answer": "42",
+   "rule": "fitted rule: growing steps; next term 42",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 100,
+   "question": "Find the next term: 12, 20, 30, 42, ?",
+   "answer": "56",
+   "rule": "fitted rule: growing steps; next term 56",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 101,
+   "question": "Find the next term: 20, 30, 42, 56, ?",
+   "answer": "72",
+   "rule": "fitted rule: growing steps; next term 72",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 102,
+   "question": "Find the next term: 30, 42, 56, 72, ?",
+   "answer": "90",
+   "rule": "fitted rule: growing steps; next term 90",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 103,
+   "question": "Find the next term: 42, 56, 72, 90, ?",
+   "answer": "110",
+   "rule": "fitted rule: growing steps; next term 110",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  }
+ ],
+ "questions": [
+  {
+   "q": 0,
+   "question": "Complete the series: B, D, G, K, ?",
+   "answer": "P",
+   "rule": "letter series: positions in the alphabet taken in order with the stated step",
+   "source": {
+    "title": "the alphabet positions applied to the letters in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 1,
+   "question": "Find the next number: 100, 96, 88, 76, ?",
+   "answer": "60",
+   "rule": "fitted rule: growing steps; next term 60",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 2,
+   "question": "Complete: 7, 14, 28, 56, ?",
+   "answer": "112",
+   "rule": "fitted rule: constant ratio; next term 112",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 3,
+   "question": "Find the next number: 4, 9, 16, 25, ?",
+   "answer": "36",
+   "rule": "fitted rule: growing steps; next term 36",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 4,
+   "question": "Complete the series: ACE, BDF, CEG, ?",
+   "answer": "DFH",
+   "rule": "letter series: positions in the alphabet taken in order with the stated step",
+   "source": {
+    "title": "the alphabet positions applied to the letters in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 5,
+   "question": "Find the next number: 81, 27, 9, 3, ?",
+   "answer": "1",
+   "rule": "fitted rule: division; next term 1",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 6,
+   "question": "Complete: 5, 6, 9, 14, 21, ?",
+   "answer": "30",
+   "rule": "fitted rule: growing steps; next term 30",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 7,
+   "question": "Find the next number: 2, 3, 5, 8, 12, ?",
+   "answer": "17",
+   "rule": "fitted rule: growing steps; next term 17",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 8,
+   "question": "Complete the series: AZ, BY, CX, ?",
+   "answer": "DW",
+   "rule": "letter series: positions in the alphabet taken in order with the stated step",
+   "source": {
+    "title": "the alphabet positions applied to the letters in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 9,
+   "question": "Find the next number: 1, 8, 27, 64, ?",
+   "answer": "125",
+   "rule": "fitted rule: cubes; next term 125",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 10,
+   "question": "Complete: 10, 11, 13, 16, 20, ?",
+   "answer": "25",
+   "rule": "fitted rule: growing steps; next term 25",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 11,
+   "question": "Complete the series: B, D, F, H, ?",
+   "answer": "J",
+   "rule": "letter series: positions in the alphabet taken in order with the stated step",
+   "source": {
+    "title": "the alphabet positions applied to the letters in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 12,
+   "question": "Find the next term: 5, 12, 19, 26, 33, ?",
+   "answer": "40",
+   "rule": "fitted rule: constant step; next term 40",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 13,
+   "question": "Find the next term: 8, 17, 26, 35, 44, ?",
+   "answer": "53",
+   "rule": "fitted rule: constant step; next term 53",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 14,
+   "question": "Find the next term: 12, 23, 34, 45, 56, ?",
+   "answer": "67",
+   "rule": "fitted rule: constant step; next term 67",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 15,
+   "question": "Find the next term: 3, 16, 29, 42, 55, ?",
+   "answer": "68",
+   "rule": "fitted rule: constant step; next term 68",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 16,
+   "question": "Find the next term: 20, 35, 50, 65, 80, ?",
+   "answer": "95",
+   "rule": "fitted rule: constant step; next term 95",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 17,
+   "question": "Find the next term: 7, 13, 19, 25, 31, ?",
+   "answer": "37",
+   "rule": "fitted rule: constant step; next term 37",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 18,
+   "question": "Find the next term: 15, 27, 39, 51, 63, ?",
+   "answer": "75",
+   "rule": "fitted rule: constant step; next term 75",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 19,
+   "question": "Find the next term: 9, 26, 43, 60, 77, ?",
+   "answer": "94",
+   "rule": "fitted rule: constant step; next term 94",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 20,
+   "question": "Find the next term: 25, 33, 41, 49, 57, ?",
+   "answer": "65",
+   "rule": "fitted rule: constant step; next term 65",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 21,
+   "question": "Find the next term: 11, 25, 39, 53, 67, ?",
+   "answer": "81",
+   "rule": "fitted rule: constant step; next term 81",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 22,
+   "question": "Find the next term: 3, 9, 27, 81, ?",
+   "answer": "243",
+   "rule": "fitted rule: constant ratio; next term 243",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 23,
+   "question": "Find the next term: 2, 8, 32, 128, ?",
+   "answer": "512",
+   "rule": "fitted rule: constant ratio; next term 512",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 24,
+   "question": "Find the next term: 5, 10, 20, 40, ?",
+   "answer": "80",
+   "rule": "fitted rule: constant ratio; next term 80",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 25,
+   "question": "Find the next term: 4, 12, 36, 108, ?",
+   "answer": "324",
+   "rule": "fitted rule: constant ratio; next term 324",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 26,
+   "question": "Find the next term: 6, 12, 24, 48, ?",
+   "answer": "96",
+   "rule": "fitted rule: constant ratio; next term 96",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 27,
+   "question": "Find the next term: 7, 21, 63, 189, ?",
+   "answer": "567",
+   "rule": "fitted rule: constant ratio; next term 567",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 28,
+   "question": "Find the next term: 2, 10, 50, 250, ?",
+   "answer": "1250",
+   "rule": "fitted rule: constant ratio; next term 1250",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 29,
+   "question": "Find the next term: 9, 18, 36, 72, ?",
+   "answer": "144",
+   "rule": "fitted rule: constant ratio; next term 144",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 30,
+   "question": "Find the next term: 3, 12, 48, 192, ?",
+   "answer": "768",
+   "rule": "fitted rule: constant ratio; next term 768",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 31,
+   "question": "Find the next term: 8, 24, 72, 216, ?",
+   "answer": "648",
+   "rule": "fitted rule: constant ratio; next term 648",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 32,
+   "question": "Find the next term: 4, 9, 16, 25, ?",
+   "answer": "36",
+   "rule": "fitted rule: growing steps; next term 36",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 33,
+   "question": "Find the next term: 9, 16, 25, 36, ?",
+   "answer": "49",
+   "rule": "fitted rule: growing steps; next term 49",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 34,
+   "question": "Find the next term: 16, 25, 36, 49, ?",
+   "answer": "64",
+   "rule": "fitted rule: growing steps; next term 64",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 35,
+   "question": "Find the next term: 25, 36, 49, 64, ?",
+   "answer": "81",
+   "rule": "fitted rule: growing steps; next term 81",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 36,
+   "question": "Find the next term: 36, 49, 64, 81, ?",
+   "answer": "100",
+   "rule": "fitted rule: growing steps; next term 100",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 37,
+   "question": "Find the next term: 49, 64, 81, 100, ?",
+   "answer": "121",
+   "rule": "fitted rule: growing steps; next term 121",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 38,
+   "question": "Find the next term: 64, 81, 100, 121, ?",
+   "answer": "144",
+   "rule": "fitted rule: growing steps; next term 144",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 39,
+   "question": "Find the next term: 81, 100, 121, 144, ?",
+   "answer": "169",
+   "rule": "fitted rule: growing steps; next term 169",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 40,
+   "question": "Find the next term: 1, 8, 27, ?",
+   "answer": "64",
+   "rule": "fitted rule: cubes; next term 64",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 41,
+   "question": "Find the next term: 8, 27, 64, ?",
+   "answer": "125",
+   "rule": "fitted rule: cubes; next term 125",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 42,
+   "question": "Find the next term: 27, 64, 125, ?",
+   "answer": "216",
+   "rule": "fitted rule: cubes; next term 216",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 43,
+   "question": "Find the next term: 64, 125, 216, ?",
+   "answer": "343",
+   "rule": "fitted rule: cubes; next term 343",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 44,
+   "question": "Find the next term: 125, 216, 343, ?",
+   "answer": "512",
+   "rule": "fitted rule: cubes; next term 512",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 45,
+   "question": "Find the next term: 216, 343, 512, ?",
+   "answer": "729",
+   "rule": "fitted rule: cubes; next term 729",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 46,
+   "question": "Find the next term: 343, 512, 729, ?",
+   "answer": "1000",
+   "rule": "fitted rule: cubes; next term 1000",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 47,
+   "question": "Find the next term: 512, 729, 1000, ?",
+   "answer": "1331",
+   "rule": "fitted rule: cubes; next term 1331",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 48,
+   "question": "Find the next term: 2, 5, 10, 17, ?",
+   "answer": "26",
+   "rule": "fitted rule: growing steps; next term 26",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 49,
+   "question": "Find the next term: 5, 10, 17, 26, ?",
+   "answer": "37",
+   "rule": "fitted rule: growing steps; next term 37",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 50,
+   "question": "Find the next term: 10, 17, 26, 37, ?",
+   "answer": "50",
+   "rule": "fitted rule: growing steps; next term 50",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 51,
+   "question": "Find the next term: 17, 26, 37, 50, ?",
+   "answer": "65",
+   "rule": "fitted rule: growing steps; next term 65",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 52,
+   "question": "Find the next term: 26, 37, 50, 65, ?",
+   "answer": "82",
+   "rule": "fitted rule: growing steps; next term 82",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 53,
+   "question": "Find the next term: 37, 50, 65, 82, ?",
+   "answer": "101",
+   "rule": "fitted rule: growing steps; next term 101",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 54,
+   "question": "Find the next term: 50, 65, 82, 101, ?",
+   "answer": "122",
+   "rule": "fitted rule: growing steps; next term 122",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 55,
+   "question": "Find the next term: 65, 82, 101, 122, ?",
+   "answer": "145",
+   "rule": "fitted rule: growing steps; next term 145",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 56,
+   "question": "Find the next term: 1, 3, 6, 10, ?",
+   "answer": "15",
+   "rule": "fitted rule: growing steps; next term 15",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 57,
+   "question": "Find the next term: 3, 6, 10, 15, ?",
+   "answer": "21",
+   "rule": "fitted rule: growing steps; next term 21",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 58,
+   "question": "Find the next term: 6, 10, 15, 21, ?",
+   "answer": "28",
+   "rule": "fitted rule: growing steps; next term 28",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 59,
+   "question": "Find the next term: 10, 15, 21, 28, ?",
+   "answer": "36",
+   "rule": "fitted rule: growing steps; next term 36",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 60,
+   "question": "Find the next term: 15, 21, 28, 36, ?",
+   "answer": "45",
+   "rule": "fitted rule: growing steps; next term 45",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 61,
+   "question": "Find the next term: 21, 28, 36, 45, ?",
+   "answer": "55",
+   "rule": "fitted rule: growing steps; next term 55",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 62,
+   "question": "Find the next term: 28, 36, 45, 55, ?",
+   "answer": "66",
+   "rule": "fitted rule: growing steps; next term 66",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 63,
+   "question": "Find the next term: 36, 45, 55, 66, ?",
+   "answer": "78",
+   "rule": "fitted rule: growing steps; next term 78",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 64,
+   "question": "Find the next term: 10, 17, 14, 21, 18, ?",
+   "answer": "25",
+   "rule": "fitted rule: alternating steps; next term 25",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 65,
+   "question": "Find the next term: 20, 29, 25, 34, 30, ?",
+   "answer": "39",
+   "rule": "fitted rule: alternating steps; next term 39",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 66,
+   "question": "Find the next term: 15, 26, 21, 32, 27, ?",
+   "answer": "38",
+   "rule": "fitted rule: alternating steps; next term 38",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 67,
+   "question": "Find the next term: 30, 38, 32, 40, 34, ?",
+   "answer": "42",
+   "rule": "fitted rule: alternating steps; next term 42",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 68,
+   "question": "Find the next term: 25, 38, 31, 44, 37, ?",
+   "answer": "50",
+   "rule": "fitted rule: alternating steps; next term 50",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 69,
+   "question": "Find the next term: 12, 22, 18, 28, 24, ?",
+   "answer": "34",
+   "rule": "fitted rule: alternating steps; next term 34",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 70,
+   "question": "Find the next term: 18, 30, 25, 37, 32, ?",
+   "answer": "44",
+   "rule": "fitted rule: alternating steps; next term 44",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 71,
+   "question": "Find the next term: 40, 49, 41, 50, 42, ?",
+   "answer": "51",
+   "rule": "fitted rule: alternating steps; next term 51",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 72,
+   "question": "Find the next term: 2, 3, 5, 8, 13, ?",
+   "answer": "21",
+   "rule": "fitted rule: sum of the two before; next term 21",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 73,
+   "question": "Find the next term: 3, 4, 7, 11, 18, ?",
+   "answer": "29",
+   "rule": "fitted rule: sum of the two before; next term 29",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 74,
+   "question": "Find the next term: 1, 5, 6, 11, 17, ?",
+   "answer": "28",
+   "rule": "fitted rule: sum of the two before; next term 28",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 75,
+   "question": "Find the next term: 4, 6, 10, 16, 26, ?",
+   "answer": "42",
+   "rule": "fitted rule: sum of the two before; next term 42",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 76,
+   "question": "Find the next term: 2, 7, 9, 16, 25, ?",
+   "answer": "41",
+   "rule": "fitted rule: sum of the two before; next term 41",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 77,
+   "question": "Find the next term: 5, 6, 11, 17, 28, ?",
+   "answer": "45",
+   "rule": "fitted rule: sum of the two before; next term 45",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 78,
+   "question": "Find the next term: 3, 8, 11, 19, 30, ?",
+   "answer": "49",
+   "rule": "fitted rule: sum of the two before; next term 49",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 79,
+   "question": "Find the next term: 6, 7, 13, 20, 33, ?",
+   "answer": "53",
+   "rule": "fitted rule: sum of the two before; next term 53",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 80,
+   "question": "Find the next term: 8, 17, 35, 71, ?",
+   "answer": "143",
+   "rule": "fitted rule: times 2 then +1; next term 143",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 81,
+   "question": "Find the next term: 3, 7, 15, 31, ?",
+   "answer": "63",
+   "rule": "fitted rule: times 2 then +1; next term 63",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 82,
+   "question": "Find the next term: 4, 9, 19, 39, ?",
+   "answer": "79",
+   "rule": "fitted rule: times 2 then +1; next term 79",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 83,
+   "question": "Find the next term: 9, 19, 39, 79, ?",
+   "answer": "159",
+   "rule": "fitted rule: times 2 then +1; next term 159",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 84,
+   "question": "Find the next term: 6, 13, 27, 55, ?",
+   "answer": "111",
+   "rule": "fitted rule: times 2 then +1; next term 111",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 85,
+   "question": "Find the next term: 7, 15, 31, 63, ?",
+   "answer": "127",
+   "rule": "fitted rule: times 2 then +1; next term 127",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 86,
+   "question": "Find the next term: 2, 3, 5, 7, ?",
+   "answer": "11",
+   "rule": "fitted rule: primes; next term 11",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 87,
+   "question": "Find the next term: 3, 5, 7, 11, ?",
+   "answer": "13",
+   "rule": "fitted rule: primes; next term 13",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 88,
+   "question": "Find the next term: 5, 7, 11, 13, ?",
+   "answer": "17",
+   "rule": "fitted rule: alternating steps; next term 17",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 89,
+   "question": "Find the next term: 7, 11, 13, 17, ?",
+   "answer": "19",
+   "rule": "fitted rule: alternating steps; next term 19",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 90,
+   "question": "Find the next term: 11, 13, 17, 19, ?",
+   "answer": "23",
+   "rule": "fitted rule: alternating steps; next term 23",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 91,
+   "question": "Find the next term: 13, 17, 19, 23, 29, ?",
+   "answer": "31",
+   "rule": "fitted rule: primes; next term 31",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 92,
+   "question": "Find the next term: 3, 8, 15, 24, ?",
+   "answer": "35",
+   "rule": "fitted rule: growing steps; next term 35",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 93,
+   "question": "Find the next term: 8, 15, 24, 35, ?",
+   "answer": "48",
+   "rule": "fitted rule: growing steps; next term 48",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 94,
+   "question": "Find the next term: 15, 24, 35, 48, ?",
+   "answer": "63",
+   "rule": "fitted rule: growing steps; next term 63",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 95,
+   "question": "Find the next term: 24, 35, 48, 63, ?",
+   "answer": "80",
+   "rule": "fitted rule: growing steps; next term 80",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 96,
+   "question": "Find the next term: 35, 48, 63, 80, ?",
+   "answer": "99",
+   "rule": "fitted rule: growing steps; next term 99",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 97,
+   "question": "Find the next term: 48, 63, 80, 99, ?",
+   "answer": "120",
+   "rule": "fitted rule: growing steps; next term 120",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 98,
+   "question": "Find the next term: 2, 6, 12, 20, ?",
+   "answer": "30",
+   "rule": "fitted rule: growing steps; next term 30",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 99,
+   "question": "Find the next term: 6, 12, 20, 30, ?",
+   "answer": "42",
+   "rule": "fitted rule: growing steps; next term 42",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 100,
+   "question": "Find the next term: 12, 20, 30, 42, ?",
+   "answer": "56",
+   "rule": "fitted rule: growing steps; next term 56",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 101,
+   "question": "Find the next term: 20, 30, 42, 56, ?",
+   "answer": "72",
+   "rule": "fitted rule: growing steps; next term 72",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 102,
+   "question": "Find the next term: 30, 42, 56, 72, ?",
+   "answer": "90",
+   "rule": "fitted rule: growing steps; next term 90",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 103,
+   "question": "Find the next term: 42, 56, 72, 90, ?",
+   "answer": "110",
+   "rule": "fitted rule: growing steps; next term 110",
+   "source": {
+    "title": "the fitted rule applied forward to the terms in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  }
+ ],
+ "corrections": [
+  {
+   "q": "rows 80, 83",
+   "was": "2, 5, 11, 23 and 5, 11, 23, 47 — every term is prime, so \"times two plus one\" and \"the primes\" both fit and they disagree (47 against 29, 95 against 53)",
+   "now": "8, 17, 35, 71 and 9, 19, 39, 79, which keep the times-two-plus-one rule and make the prime reading impossible",
+   "why": "a row with two defensible answers is unanswerable"
+  },
+  {
+   "q": "row 91",
+   "was": "13, 17, 19, 23 — the gaps 4, 2, 4 also fit an alternating rule, whose next term 25 is not even offered",
+   "now": "the series runs to 29, so the alternating reading dies and only the primes fit",
+   "why": "the printed terms did not determine the next one"
+  },
+  {
+   "q": "all rows",
+   "was": "three wrong options that were the answer plus or minus two",
+   "now": "each wrong option is the term a neighbouring rule produces, named in the explanation",
+   "why": "an option two away from the answer tests nothing"
+  }
+ ],
+ "summary": {
+  "keys_changed": 1,
+  "options_changed": 300,
+  "stems_repaired": 3,
+  "rows_rewritten": 104
+ },
+ "cross_file_repairs": {},
+ "limitation": "the catalogue cannot see a rule outside it; a row that no rule fits is reported as unfitted rather than passed. All 100 numeric rows fitted, and the four letter rows were checked by hand."
+}

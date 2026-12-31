@@ -1,0 +1,41 @@
+{
+ "batch": 1412,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/verbal-reasoning/number-series/question-001.json"
+ ],
+ "rows": 104,
+ "why": "first audit. Every row was fitted against a catalogue of series rules; three rows turned out to have two defensible answers, and every wrong option was the answer plus or minus two.",
+ "rows_rewritten": 104,
+ "options_rewritten": 300,
+ "keys_changed": 1,
+ "stems_rewritten": 3,
+ "method": "audit/series.py fits constant step, growing steps, alternating steps, constant ratio, squares, cubes, sum of the two before and times-r-then-c; audit/gen_nser.py adds division by a constant and the primes, and accepts a row only when exactly one rule fits. Wrong options are the terms neighbouring rules produce (the step added twice, the gap repeated instead of grown, the ratio applied twice, the doubling kept and the plus one dropped) and each is named in both languages.",
+ "stem_repairs": {
+  "note": "rows 80 and 83 were all-prime so times-two-plus-one and the primes both fitted and disagreed; row 91 had gaps 4, 2, 4 which also fitted an alternating rule whose answer was not offered",
+  "rows": [
+   80,
+   83,
+   91
+  ]
+ },
+ "key_changes": {
+  "note": "row 91 only, because the stem was extended to 29 and the answer moved from 29 to 31",
+  "rows": [
+   91
+  ]
+ },
+ "gates": {
+  "audit_file": "clean 104 / failing 0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=25 B=30 C=26 D=23, PASS",
+  "no_removal": "PASS 104 to 104",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS 0 reused cells",
+  "numtrace": "PASS 88 sums, 0 wrong",
+  "skeleton": "PASS",
+  "hand_check": "10 random rows recomputed by hand, all correct"
+ },
+ "cross_file_repairs": {}
+}
