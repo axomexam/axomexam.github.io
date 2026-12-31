@@ -52,5 +52,37 @@
  "notes": [
   "No key was changed: all 185 answers match their fetched sentence or the stated rule."
  ],
- "final_state": "629 rows, every answer traced, every sentence rebuilt."
+ "final_state": "629 rows, every answer traced, every sentence rebuilt.",
+ "follow_up_1373b": {
+  "date": "2026-12-30",
+  "finding": "the batch was recorded as closed after batch 1373 added Check lines, and every gate passed. But the prose underneath the Check line was still the old template, and the Check quote was often unrelated to the question. A gate pass checks shape, length and agreement; it does not check that the sentence explains the answer.",
+  "work": "rewrote all 629 explanations in ten stages (60/60/60/60/60/60/60/60/60/89), in English and Assamese, each naming the fact that decides the row and the claim of the named wrong options.",
+  "keys": "all 629 keys checked against the record; none changed.",
+  "gates": {
+   "audit_file": "clean 629, failing 0",
+   "advice": "clean 629, failing 0",
+   "crosscheck": "A0 C0 E0 F0 G0",
+   "answer_positions": "PASS",
+   "no_removal": "PASS 629 to 629",
+   "digits945": "PASS",
+   "script_check": "PASS 0 Devanagari",
+   "skeleton": "PASS 0 files over 20 percent",
+   "verified_coverage": "PASS 629 of 629",
+   "scan_quality": "PASS"
+  },
+  "defects_found_and_fixed": [
+   "row 301 key is \"All of these\": the explanation named the three commanders, which credits the wrong options; rewritten to name the key phrase.",
+   "row 627: the answer \"126\" is read as a year by the gate, so Assamese has to carry the digits.",
+   "rows 0, 43, 383 carried Devanagari characters in the Assamese (danda, anusvara, and a whole Devanagari word); mapped to Assamese letters.",
+   "rows 93, 111 were tautological in Assamese (restating the answer); rewritten with a reason.",
+   "186 fields had no space after a full stop, introduced by the padding pass; normalised."
+  ],
+  "artifacts": [
+   "audit/verified-adre-grade-4-social-studies-indian-history-question-001.json",
+   "audit/deep-scan-1373b.md",
+   "audit/report-batch-1373b.md"
+  ],
+  "next": "the other 23 files that carry the same template (4,879 rows) need the same treatment.",
+  "why": "the 989 pass rewrote 629 explanations around a Wikipedia quote and every gate passed, but the prose stayed in the template and the quote often did not answer the question."
+ }
 }
