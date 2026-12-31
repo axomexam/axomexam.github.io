@@ -3,7 +3,7 @@
 import importlib.util as u
 import json
 
-FILES = ('audit/tg1-1386.py',)
+FILES = ('audit/tg1-1386.py', 'audit/tg2-1386.py')
 P = 'data/exams/dhs-dme-technical/numerical-aptitude/algebra-geometry/trigonometry/question-001.json'
 
 
