@@ -3,7 +3,7 @@
 import importlib.util as u
 import json
 
-FILES = ('audit/cg1-1382.py', 'audit/cg2-1382.py')
+FILES = ('audit/cg1-1382.py', 'audit/cg2-1382.py', 'audit/cg3-1382.py', 'audit/cg4-1382.py')
 P = 'data/exams/dhs-dme-technical/numerical-aptitude/algebra-geometry/coordinate-geometry/question-001.json'
 
 

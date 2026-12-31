@@ -54,12 +54,12 @@ R[36] = (
  "ৰেখাৰ লম্ব ৰেখাৰ ঢাল -1/5।")
 
 R[37] = (
- "The slope from the first point to the second is (4 - 2)/(2 - 1) = 2 and from the second to the third it is also "
- "(6 - 4)/(3 - 2) = 2, so the three points lie on one straight line y = 2x. No would need two different slopes, and the "
- "other options deny that a single line exists. "
+ "Yes: the slope from the first point to the second is (4 - 2)/(2 - 1) = 2 and from the second to the third it is also "
+ "(6 - 4)/(3 - 2) = 2, so the three points lie on one straight line y = 2x. A negative answer would need two different "
+ "slopes, and the other choices deny that a single line exists. "
  "Check: (1, 2), (2, 4) and (3, 6) are collinear.",
- "প্ৰথমৰ পৰা দ্বিতীয় বিন্দুলৈ ঢাল (4 - 2)/(2 - 1) = 2 আৰু দ্বিতীয়ৰ পৰা তৃতীয়লৈও (6 - 4)/(3 - 2) = 2, গতিকে "
- "তিনিও বিন্দু এডাল সৰল ৰেখা y = 2x ত পৰে। 'নহয়' ৰ বাবে দুটা বেলেগ ঢাল লাগিলেহেঁতেন, আৰু বাকী বিকল্পই এডাল ৰেখা "
+ "হয়: প্ৰথমৰ পৰা দ্বিতীয় বিন্দুলৈ ঢাল (4 - 2)/(2 - 1) = 2 আৰু দ্বিতীয়ৰ পৰা তৃতীয়লৈও (6 - 4)/(3 - 2) = 2, গতিকে "
+ "তিনিও বিন্দু এডাল সৰল ৰেখা y = 2x ত পৰে। ঋণাত্মক উত্তৰৰ বাবে দুটা বেলেগ ঢাল লাগিলেহেঁতেন, আৰু বাকী বিকল্পই এডাল ৰেখা "
  "নাই বুলি কয়। পৰীক্ষা: (1, 2), (2, 4) আৰু (3, 6) সমৰেখ।")
 
 R[38] = (
@@ -71,11 +71,11 @@ R[38] = (
  "(4, 5) সমৰেখ নহয়।")
 
 R[39] = (
- "Each step gives the same slope: (2 - 0)/(2 - 0) = 1 and (5 - 2)/(5 - 2) = 1, so all three points sit on y = x. No "
- "would need a change of slope, and the other options say the line cannot be decided. "
+ "Yes: each step gives the same slope: (2 - 0)/(2 - 0) = 1 and (5 - 2)/(5 - 2) = 1, so all three points sit on y = x. A "
+ "negative answer would need a change of slope, and the other choices say the line cannot be decided. "
  "Check: (0, 0), (2, 2) and (5, 5) are collinear.",
- "প্ৰতি পদক্ষেপতে একেই ঢাল: (2 - 0)/(2 - 0) = 1 আৰু (5 - 2)/(5 - 2) = 1, গতিকে তিনিও বিন্দু y = x ত পৰে। 'নহয়' ৰ "
- "বাবে ঢাল সলনি হ'ব লাগিলেহেঁতেন, আৰু বাকী বিকল্পই ৰেখা নিৰ্ণয় কৰিব নোৱাৰি বুলি কয়। পৰীক্ষা: (0, 0), (2, 2) আৰু "
+ "হয়: প্ৰতি পদক্ষেপতে একেই ঢাল: (2 - 0)/(2 - 0) = 1 আৰু (5 - 2)/(5 - 2) = 1, গতিকে তিনিও বিন্দু y = x ত পৰে। ঋণাত্মক "
+ "উত্তৰৰ বাবে ঢাল সলনি হ'ব লাগিলেহেঁতেন, আৰু বাকী বিকল্পই ৰেখা নিৰ্ণয় কৰিব নোৱাৰি বুলি কয়। পৰীক্ষা: (0, 0), (2, 2) আৰু "
  "(5, 5) সমৰেখ।")
 
 R[40] = (
