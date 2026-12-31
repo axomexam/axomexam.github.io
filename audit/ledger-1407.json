@@ -1,0 +1,38 @@
+{
+ "batch": 1407,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/numerical-aptitude/arithmetic/compound-interest/question-001.json"
+ ],
+ "rows": 102,
+ "why": "first audit. All 102 keys were right once each row was recomputed, but rows 0 and 31 asked the identical sum, most options printed whole numbers as 12100.0, and every explanation was a single worked line of 8 to 16 words that never rejected the other options.",
+ "rows_rewritten": 102,
+ "options_rewritten": 550,
+ "keys_changed": 0,
+ "stems_rewritten": 1,
+ "method": "every row recomputed from its stem: amount P(1 + r/100)^n, interest as amount minus principal, principal as amount over the growth factor, rate as the nth root of the ratio minus one, half-yearly and quarterly compounding over 2n and 4n periods, two different yearly rates multiplied, the effective annual rate, depreciation, and the compound-minus-simple gap on two-year and three-year rows.",
+ "stem_repairs": {
+  "note": "row 31 retargeted so it is no longer the same sum as row 0",
+  "rows": [
+   31
+  ]
+ },
+ "option_repairs": {
+  "note": "546 trailing .0 stripped; row 31 options rewritten for its new numbers",
+  "rows": "most rows"
+ },
+ "key_changes": {
+  "note": "none",
+  "rows": []
+ },
+ "gates": {
+  "audit_file": "clean 102 / failing 0, advice clean",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=26 B=25 C=26 D=25, PASS",
+  "no_removal": "PASS 102 to 102",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS, 0 reused cells after the row-31 repair",
+  "note": "audit/ci.py recomputes the rows; audit/gen_ci.py writes the text and names each wrong option by the quantity it equals"
+ }
+}
