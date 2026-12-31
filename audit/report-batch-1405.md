@@ -170,11 +170,11 @@
 | 30 | `correct` |  | 1 |
 | 30 | `options_en` |  | 66 / 60 / 54 / 120 |
 | 30 | `options_as` |  | 66 / 60 / 54 / 120 |
-| 31 | `question_en` |  | Find the area of a circle of radius 7 cm. (Take π = 22/7) |
-| 31 | `question_as` |  | 7 ছেমি ব্যাসাৰ্ধৰ বৃত্তৰ কালি নিৰ্ণয় কৰা। (π = 22/7 লোৱা) |
+| 31 | `question_en` |  | Find the area of a circle of radius 49 cm. (Take π = 22/7) |
+| 31 | `question_as` |  | 49 ছে.মি. ব্যাসাৰ্ধৰ বৃত্তৰ কালি নিৰ্ণয় কৰা। (π = 22/7 লোৱা) |
 | 31 | `correct` |  | 0 |
-| 31 | `options_en` |  | 154 / 44 / 77 / 22 |
-| 31 | `options_as` |  | 154 / 44 / 77 / 22 |
+| 31 | `options_en` |  | 7546 / 308 / 3773 / 154 |
+| 31 | `options_as` |  | 7546 বৰ্গ ছে.মি. / 308 বৰ্গ ছে.মি. / 3773 বৰ্গ ছে.মি. / 154 বৰ্গ ছে.মি. |
 | 32 | `question_en` |  | Find the circumference of a circle of radius 7 cm. (Take π = 22/7) |
 | 32 | `question_as` |  | 7 ছেমি ব্যাসাৰ্ধৰ বৃত্তৰ পৰিধি নিৰ্ণয় কৰা। (π = 22/7 লোৱা) |
 | 32 | `correct` |  | 3 |
@@ -531,102 +531,102 @@ wrong fact as a wrong answer.
 |---|---|---|---|
 | 0 | The area of a circle of radius 7 cm is (take π = 22… |  | The quantity asked for is the area πr², so 22/7 × 7² = 154 cm², which is option A. The other options are other quantities of the … |
 | 1 | The perimeter of a rectangle is 46 m and its length… |  | The quantity asked for is the area, after finding breadth 8 from the perimeter, so breadth = 46/2 − 15 = 8, area = 15 × 8 = 120 m… |
-| 2 | Find the area of a rectangle of length 18 cm and br… |  | The quantity asked for is the area l × b, so 18 × 12 = 216 cm, which is option B. The other options are other quantities of the s… |
+| 2 | Find the area of a rectangle of length 18 cm and br… |  | The quantity asked for is the area l × b, so 18 × 12 = 216 cm², which is option B. The other options are other quantities of the … |
 | 3 | Find the perimeter of a rectangle of length 18 cm a… |  | The quantity asked for is the perimeter 2(l + b), so 2 × (18 + 12) = 60 cm, which is option C. The other options are other quanti… |
-| 4 | Find the area of a rectangle of length 25 cm and br… |  | The quantity asked for is the area l × b, so 25 × 16 = 400 cm, which is option D. The other options are other quantities of the s… |
+| 4 | Find the area of a rectangle of length 25 cm and br… |  | The quantity asked for is the area l × b, so 25 × 16 = 400 cm², which is option D. The other options are other quantities of the … |
 | 5 | Find the perimeter of a rectangle of length 25 cm a… |  | The quantity asked for is the perimeter 2(l + b), so 2 × (25 + 16) = 82 cm, which is option C. The other options are other quanti… |
-| 6 | Find the area of a rectangle of length 32 cm and br… |  | The quantity asked for is the area l × b, so 32 × 24 = 768 cm, which is option B. The other options are other quantities of the s… |
+| 6 | Find the area of a rectangle of length 32 cm and br… |  | The quantity asked for is the area l × b, so 32 × 24 = 768 cm², which is option B. The other options are other quantities of the … |
 | 7 | Find the perimeter of a rectangle of length 32 cm a… |  | The quantity asked for is the perimeter 2(l + b), so 2 × (32 + 24) = 112 cm, which is option A. The other options are other quant… |
-| 8 | Find the area of a rectangle of length 45 cm and br… |  | The quantity asked for is the area l × b, so 45 × 28 = 1260 cm, which is option D. The other options are other quantities of the … |
+| 8 | Find the area of a rectangle of length 45 cm and br… |  | The quantity asked for is the area l × b, so 45 × 28 = 1260 cm², which is option D. The other options are other quantities of the… |
 | 9 | Find the perimeter of a rectangle of length 45 cm a… |  | The quantity asked for is the perimeter 2(l + b), so 2 × (45 + 28) = 146 cm, which is option B. The other options are other quant… |
-| 10 | Find the area of a rectangle of length 36 cm and br… |  | The quantity asked for is the area l × b, so 36 × 15 = 540 cm, which is option C. The other options are other quantities of the s… |
+| 10 | Find the area of a rectangle of length 36 cm and br… |  | The quantity asked for is the area l × b, so 36 × 15 = 540 cm², which is option C. The other options are other quantities of the … |
 | 11 | Find the perimeter of a rectangle of length 36 cm a… |  | The quantity asked for is the perimeter 2(l + b), so 2 × (36 + 15) = 102 cm, which is option D. The other options are other quant… |
-| 12 | Find the area of a square of side 12 cm. |  | The quantity asked for is the area a², so 12 × 12 = 144 cm, which is option A. The other options are other quantities of the same… |
+| 12 | Find the area of a square of side 12 cm. |  | The quantity asked for is the area a², so 12 × 12 = 144 cm², which is option A. The other options are other quantities of the sam… |
 | 13 | Find the perimeter of a square of side 12 cm. |  | The quantity asked for is the perimeter 4a, so 4 × 12 = 48 cm, which is option A. The other options are other quantities of the s… |
-| 14 | Find the area of a square of side 15 cm. |  | The quantity asked for is the area a², so 15 × 15 = 225 cm, which is option B. The other options are other quantities of the same… |
+| 14 | Find the area of a square of side 15 cm. |  | The quantity asked for is the area a², so 15 × 15 = 225 cm², which is option B. The other options are other quantities of the sam… |
 | 15 | Find the perimeter of a square of side 15 cm. |  | The quantity asked for is the perimeter 4a, so 4 × 15 = 60 cm, which is option C. The other options are other quantities of the s… |
-| 16 | Find the area of a square of side 18 cm. |  | The quantity asked for is the area a², so 18 × 18 = 324 cm, which is option D. The other options are other quantities of the same… |
+| 16 | Find the area of a square of side 18 cm. |  | The quantity asked for is the area a², so 18 × 18 = 324 cm², which is option D. The other options are other quantities of the sam… |
 | 17 | Find the perimeter of a square of side 18 cm. |  | The quantity asked for is the perimeter 4a, so 4 × 18 = 72 cm, which is option C. The other options are other quantities of the s… |
-| 18 | Find the area of a square of side 21 cm. |  | The quantity asked for is the area a², so 21 × 21 = 441 cm, which is option B. The other options are other quantities of the same… |
+| 18 | Find the area of a square of side 21 cm. |  | The quantity asked for is the area a², so 21 × 21 = 441 cm², which is option B. The other options are other quantities of the sam… |
 | 19 | Find the perimeter of a square of side 21 cm. |  | The quantity asked for is the perimeter 4a, so 4 × 21 = 84 cm, which is option A. The other options are other quantities of the s… |
-| 20 | Find the area of a square of side 25 cm. |  | The quantity asked for is the area a², so 25 × 25 = 625 cm, which is option D. The other options are other quantities of the same… |
+| 20 | Find the area of a square of side 25 cm. |  | The quantity asked for is the area a², so 25 × 25 = 625 cm², which is option D. The other options are other quantities of the sam… |
 | 21 | Find the perimeter of a square of side 25 cm. |  | The quantity asked for is the perimeter 4a, so 4 × 25 = 100 cm, which is option B. The other options are other quantities of the … |
-| 22 | Find the area of a triangle with base 16 cm and hei… |  | The quantity asked for is the area ½ × base × height, so ½ × 16 × 9 = 72 cm, which is option C. The other options are other quant… |
-| 23 | Find the area of a triangle with base 24 cm and hei… |  | The quantity asked for is the area ½ × base × height, so ½ × 24 × 15 = 180 cm, which is option D. The other options are other qua… |
-| 24 | Find the area of a triangle with base 30 cm and hei… |  | The quantity asked for is the area ½ × base × height, so ½ × 30 × 18 = 270 cm, which is option A. The other options are other qua… |
-| 25 | Find the area of a triangle with base 14 cm and hei… |  | The quantity asked for is the area ½ × base × height, so ½ × 14 × 21 = 147 cm, which is option A. The other options are other qua… |
-| 26 | Find the area of a triangle with base 36 cm and hei… |  | The quantity asked for is the area ½ × base × height, so ½ × 36 × 25 = 450 cm, which is option B. The other options are other qua… |
-| 27 | Find the area of a triangle with sides 13 cm, 14 cm… |  | The quantity asked for is Heron's formula on the three sides, so s = (13 + 14 + 15)/2 = 21, area = √(s(s−a)(s−b)(s−c)) = 84 cm, w… |
-| 28 | Find the area of a triangle with sides 5 cm, 12 cm … |  | The quantity asked for is Heron's formula on the three sides, so s = (5 + 12 + 13)/2 = 15, area = √(s(s−a)(s−b)(s−c)) = 30 cm, wh… |
-| 29 | Find the area of a triangle with sides 9 cm, 10 cm … |  | The quantity asked for is Heron's formula on the three sides, so s = (9 + 10 + 17)/2 = 18, area = √(s(s−a)(s−b)(s−c)) = 36 cm, wh… |
-| 30 | Find the area of a triangle with sides 6 cm, 25 cm … |  | The quantity asked for is Heron's formula on the three sides, so s = (6 + 25 + 29)/2 = 30, area = √(s(s−a)(s−b)(s−c)) = 60 cm, wh… |
-| 31 | Find the area of a circle of radius 7 cm. (Take π =… |  | The quantity asked for is the area πr², so 22/7 × 7² = 154 cm, which is option A. The other options are other quantities of the s… |
+| 22 | Find the area of a triangle with base 16 cm and hei… |  | The quantity asked for is the area ½ × base × height, so ½ × 16 × 9 = 72 cm², which is option C. The other options are other quan… |
+| 23 | Find the area of a triangle with base 24 cm and hei… |  | The quantity asked for is the area ½ × base × height, so ½ × 24 × 15 = 180 cm², which is option D. The other options are other qu… |
+| 24 | Find the area of a triangle with base 30 cm and hei… |  | The quantity asked for is the area ½ × base × height, so ½ × 30 × 18 = 270 cm², which is option A. The other options are other qu… |
+| 25 | Find the area of a triangle with base 14 cm and hei… |  | The quantity asked for is the area ½ × base × height, so ½ × 14 × 21 = 147 cm², which is option A. The other options are other qu… |
+| 26 | Find the area of a triangle with base 36 cm and hei… |  | The quantity asked for is the area ½ × base × height, so ½ × 36 × 25 = 450 cm², which is option B. The other options are other qu… |
+| 27 | Find the area of a triangle with sides 13 cm, 14 cm… |  | The quantity asked for is Heron's formula on the three sides, so s = (13 + 14 + 15)/2 = 21, area = √(s(s−a)(s−b)(s−c)) = 84 cm², … |
+| 28 | Find the area of a triangle with sides 5 cm, 12 cm … |  | The quantity asked for is Heron's formula on the three sides, so s = (5 + 12 + 13)/2 = 15, area = √(s(s−a)(s−b)(s−c)) = 30 cm², w… |
+| 29 | Find the area of a triangle with sides 9 cm, 10 cm … |  | The quantity asked for is Heron's formula on the three sides, so s = (9 + 10 + 17)/2 = 18, area = √(s(s−a)(s−b)(s−c)) = 36 cm², w… |
+| 30 | Find the area of a triangle with sides 6 cm, 25 cm … |  | The quantity asked for is Heron's formula on the three sides, so s = (6 + 25 + 29)/2 = 30, area = √(s(s−a)(s−b)(s−c)) = 60 cm², w… |
+| 31 | Find the area of a circle of radius 49 cm. (Take π … |  | The quantity asked for is the area πr², so 22/7 × 49² = 7546 cm², which is option A. The other options are other quantities of th… |
 | 32 | Find the circumference of a circle of radius 7 cm. … |  | The quantity asked for is the circumference 2πr, so 2 × 22/7 × 7 = 44 cm, which is option D. The other options are other quantiti… |
-| 33 | Find the area of a circle of radius 14 cm. (Take π … |  | The quantity asked for is the area πr², so 22/7 × 14² = 616 cm, which is option B. The other options are other quantities of the … |
+| 33 | Find the area of a circle of radius 14 cm. (Take π … |  | The quantity asked for is the area πr², so 22/7 × 14² = 616 cm², which is option B. The other options are other quantities of the… |
 | 34 | Find the circumference of a circle of radius 14 cm.… |  | The quantity asked for is the circumference 2πr, so 2 × 22/7 × 14 = 88 cm, which is option C. The other options are other quantit… |
-| 35 | Find the area of a circle of radius 21 cm. (Take π … |  | The quantity asked for is the area πr², so 22/7 × 21² = 1386 cm, which is option D. The other options are other quantities of the… |
+| 35 | Find the area of a circle of radius 21 cm. (Take π … |  | The quantity asked for is the area πr², so 22/7 × 21² = 1386 cm², which is option D. The other options are other quantities of th… |
 | 36 | Find the circumference of a circle of radius 21 cm.… |  | The quantity asked for is the circumference 2πr, so 2 × 22/7 × 21 = 132 cm, which is option A. The other options are other quanti… |
-| 37 | Find the area of a circle of radius 28 cm. (Take π … |  | The quantity asked for is the area πr², so 22/7 × 28² = 2464 cm, which is option A. The other options are other quantities of the… |
+| 37 | Find the area of a circle of radius 28 cm. (Take π … |  | The quantity asked for is the area πr², so 22/7 × 28² = 2464 cm², which is option A. The other options are other quantities of th… |
 | 38 | Find the circumference of a circle of radius 28 cm.… |  | The quantity asked for is the circumference 2πr, so 2 × 22/7 × 28 = 176 cm, which is option B. The other options are other quanti… |
-| 39 | Find the area of a semicircle of radius 7 cm. (Take… |  | The quantity asked for is half the circle area ½πr², so ½ × 22/7 × 7² = 77 cm, which is option C. The other options are other qua… |
-| 40 | Find the area of a semicircle of radius 14 cm. (Tak… |  | The quantity asked for is half the circle area ½πr², so ½ × 22/7 × 14² = 308 cm, which is option D. The other options are other q… |
-| 41 | Find the area of a semicircle of radius 21 cm. (Tak… |  | The quantity asked for is half the circle area ½πr², so ½ × 22/7 × 21² = 693 cm, which is option C. The other options are other q… |
-| 42 | Find the area of a trapezium with parallel sides 12… |  | The quantity asked for is the area ½(a + b)h, so ½ × (12 + 18) × 10 = 150 cm, which is option B. The other options are other quan… |
-| 43 | Find the area of a trapezium with parallel sides 15… |  | The quantity asked for is the area ½(a + b)h, so ½ × (15 + 25) × 12 = 240 cm, which is option A. The other options are other quan… |
-| 44 | Find the area of a trapezium with parallel sides 20… |  | The quantity asked for is the area ½(a + b)h, so ½ × (20 + 32) × 15 = 390 cm, which is option D. The other options are other quan… |
-| 45 | Find the area of a trapezium with parallel sides 8 … |  | The quantity asked for is the area ½(a + b)h, so ½ × (8 + 14) × 9 = 99 cm, which is option B. The other options are other quantit… |
-| 46 | Find the area of a parallelogram with base 18 cm an… |  | The quantity asked for is the area base × height, so 18 × 12 = 216 cm, which is option C. The other options are other quantities … |
-| 47 | Find the area of a parallelogram with base 25 cm an… |  | The quantity asked for is the area base × height, so 25 × 16 = 400 cm, which is option D. The other options are other quantities … |
-| 48 | Find the area of a parallelogram with base 32 cm an… |  | The quantity asked for is the area base × height, so 32 × 20 = 640 cm, which is option A. The other options are other quantities … |
-| 49 | Find the area of a parallelogram with base 14 cm an… |  | The quantity asked for is the area base × height, so 14 × 9 = 126 cm, which is option A. The other options are other quantities o… |
-| 50 | Find the area of a rhombus whose diagonals are 16 c… |  | The quantity asked for is the area ½ × d₁ × d₂, so ½ × 16 × 12 = 96 cm, which is option B. The other options are other quantities… |
-| 51 | Find the area of a rhombus whose diagonals are 24 c… |  | The quantity asked for is the area ½ × d₁ × d₂, so ½ × 24 × 10 = 120 cm, which is option C. The other options are other quantitie… |
-| 52 | Find the area of a rhombus whose diagonals are 30 c… |  | The quantity asked for is the area ½ × d₁ × d₂, so ½ × 30 × 18 = 270 cm, which is option D. The other options are other quantitie… |
-| 53 | Find the area of a rhombus whose diagonals are 14 c… |  | The quantity asked for is the area ½ × d₁ × d₂, so ½ × 14 × 48 = 336 cm, which is option C. The other options are other quantitie… |
-| 54 | Find the area of a sector of angle 90° in a circle … |  | The quantity asked for is the sector area θ/360 × πr², so 90/360 × 22/7 × 14² = 154 cm, which is option B. The other options are … |
+| 39 | Find the area of a semicircle of radius 7 cm. (Take… |  | The quantity asked for is half the circle area ½πr², so ½ × 22/7 × 7² = 77 cm², which is option C. The other options are other qu… |
+| 40 | Find the area of a semicircle of radius 14 cm. (Tak… |  | The quantity asked for is half the circle area ½πr², so ½ × 22/7 × 14² = 308 cm², which is option D. The other options are other … |
+| 41 | Find the area of a semicircle of radius 21 cm. (Tak… |  | The quantity asked for is half the circle area ½πr², so ½ × 22/7 × 21² = 693 cm², which is option C. The other options are other … |
+| 42 | Find the area of a trapezium with parallel sides 12… |  | The quantity asked for is the area ½(a + b)h, so ½ × (12 + 18) × 10 = 150 cm², which is option B. The other options are other qua… |
+| 43 | Find the area of a trapezium with parallel sides 15… |  | The quantity asked for is the area ½(a + b)h, so ½ × (15 + 25) × 12 = 240 cm², which is option A. The other options are other qua… |
+| 44 | Find the area of a trapezium with parallel sides 20… |  | The quantity asked for is the area ½(a + b)h, so ½ × (20 + 32) × 15 = 390 cm², which is option D. The other options are other qua… |
+| 45 | Find the area of a trapezium with parallel sides 8 … |  | The quantity asked for is the area ½(a + b)h, so ½ × (8 + 14) × 9 = 99 cm², which is option B. The other options are other quanti… |
+| 46 | Find the area of a parallelogram with base 18 cm an… |  | The quantity asked for is the area base × height, so 18 × 12 = 216 cm², which is option C. The other options are other quantities… |
+| 47 | Find the area of a parallelogram with base 25 cm an… |  | The quantity asked for is the area base × height, so 25 × 16 = 400 cm², which is option D. The other options are other quantities… |
+| 48 | Find the area of a parallelogram with base 32 cm an… |  | The quantity asked for is the area base × height, so 32 × 20 = 640 cm², which is option A. The other options are other quantities… |
+| 49 | Find the area of a parallelogram with base 14 cm an… |  | The quantity asked for is the area base × height, so 14 × 9 = 126 cm², which is option A. The other options are other quantities … |
+| 50 | Find the area of a rhombus whose diagonals are 16 c… |  | The quantity asked for is the area ½ × d₁ × d₂, so ½ × 16 × 12 = 96 cm², which is option B. The other options are other quantitie… |
+| 51 | Find the area of a rhombus whose diagonals are 24 c… |  | The quantity asked for is the area ½ × d₁ × d₂, so ½ × 24 × 10 = 120 cm², which is option C. The other options are other quantiti… |
+| 52 | Find the area of a rhombus whose diagonals are 30 c… |  | The quantity asked for is the area ½ × d₁ × d₂, so ½ × 30 × 18 = 270 cm², which is option D. The other options are other quantiti… |
+| 53 | Find the area of a rhombus whose diagonals are 14 c… |  | The quantity asked for is the area ½ × d₁ × d₂, so ½ × 14 × 48 = 336 cm², which is option C. The other options are other quantiti… |
+| 54 | Find the area of a sector of angle 90° in a circle … |  | The quantity asked for is the sector area θ/360 × πr², so 90/360 × 22/7 × 14² = 154 cm², which is option B. The other options are… |
 | 55 | Find the length of the arc of a sector of angle 90°… |  | The quantity asked for is the arc length θ/360 × 2πr, so 90/360 × 2 × 22/7 × 14 = 22 cm, which is option A. The other options are… |
-| 56 | Find the area of a sector of angle 60° in a circle … |  | The quantity asked for is the sector area θ/360 × πr², so 60/360 × 22/7 × 21² = 231 cm, which is option D. The other options are … |
+| 56 | Find the area of a sector of angle 60° in a circle … |  | The quantity asked for is the sector area θ/360 × πr², so 60/360 × 22/7 × 21² = 231 cm², which is option D. The other options are… |
 | 57 | Find the length of the arc of a sector of angle 60°… |  | The quantity asked for is the arc length θ/360 × 2πr, so 60/360 × 2 × 22/7 × 21 = 22 cm, which is option B. The other options are… |
-| 58 | Find the area of a sector of angle 120° in a circle… |  | The quantity asked for is the sector area θ/360 × πr², so 120/360 × 22/7 × 21² = 462 cm, which is option C. The other options are… |
+| 58 | Find the area of a sector of angle 120° in a circle… |  | The quantity asked for is the sector area θ/360 × πr², so 120/360 × 22/7 × 21² = 462 cm², which is option C. The other options ar… |
 | 59 | Find the length of the arc of a sector of angle 120… |  | The quantity asked for is the arc length θ/360 × 2πr, so 120/360 × 2 × 22/7 × 21 = 44 cm, which is option D. The other options ar… |
-| 60 | Find the area of a sector of angle 90° in a circle … |  | The quantity asked for is the sector area θ/360 × πr², so 90/360 × 22/7 × 28² = 616 cm, which is option A. The other options are … |
+| 60 | Find the area of a sector of angle 90° in a circle … |  | The quantity asked for is the sector area θ/360 × πr², so 90/360 × 22/7 × 28² = 616 cm², which is option A. The other options are… |
 | 61 | Find the length of the arc of a sector of angle 90°… |  | The quantity asked for is the arc length θ/360 × 2πr, so 90/360 × 2 × 22/7 × 28 = 44 cm, which is option A. The other options are… |
-| 62 | Find the area of a ring between two concentric circ… |  | The quantity asked for is the ring area π(R² − r²), so 22/7 × (14² − 7²) = 462 cm, which is option B. The other options are other… |
-| 63 | Find the area of a ring between two concentric circ… |  | The quantity asked for is the ring area π(R² − r²), so 22/7 × (21² − 14²) = 770 cm, which is option C. The other options are othe… |
-| 64 | Find the area of a ring between two concentric circ… |  | The quantity asked for is the ring area π(R² − r²), so 22/7 × (28² − 21²) = 1078 cm, which is option D. The other options are oth… |
+| 62 | Find the area of a ring between two concentric circ… |  | The quantity asked for is the ring area π(R² − r²), so 22/7 × (14² − 7²) = 462 cm², which is option B. The other options are othe… |
+| 63 | Find the area of a ring between two concentric circ… |  | The quantity asked for is the ring area π(R² − r²), so 22/7 × (21² − 14²) = 770 cm², which is option C. The other options are oth… |
+| 64 | Find the area of a ring between two concentric circ… |  | The quantity asked for is the ring area π(R² − r²), so 22/7 × (28² − 21²) = 1078 cm², which is option D. The other options are ot… |
 | 65 | Find the area of an equilateral triangle of side 4 … |  | The area of an equilateral triangle is √3/4 times the square of its side, so √3/4 × 16 = 16√3/4 cm², which is option C. The other… |
 | 66 | Find the area of an equilateral triangle of side 6 … |  | The area of an equilateral triangle is √3/4 times the square of its side, so √3/4 × 36 = 36√3/4 cm², which is option B. The other… |
 | 67 | Find the area of an equilateral triangle of side 8 … |  | The area of an equilateral triangle is √3/4 times the square of its side, so √3/4 × 64 = 64√3/4 cm², which is option A. The other… |
 | 68 | Find the area of an equilateral triangle of side 10… |  | The area of an equilateral triangle is √3/4 times the square of its side, so √3/4 × 100 = 100√3/4 cm², which is option D. The oth… |
 | 69 | Find the area of an equilateral triangle of side 12… |  | The area of an equilateral triangle is √3/4 times the square of its side, so √3/4 × 144 = 144√3/4 cm², which is option B. The oth… |
-| 70 | A rectangle of length 14 cm and breadth 10 cm has a… |  | The quantity asked for is the rectangle plus the semicircle, so l × b + ½ × 22/7 × r² = 217 cm, which is option C. The other opti… |
-| 71 | A rectangle of length 20 cm and breadth 14 cm has a… |  | The quantity asked for is the rectangle plus the semicircle, so l × b + ½ × 22/7 × r² = 357 cm, which is option D. The other opti… |
-| 72 | A rectangle of length 28 cm and breadth 20 cm has a… |  | The quantity asked for is the rectangle plus the semicircle, so l × b + ½ × 22/7 × r² = 868 cm, which is option A. The other opti… |
-| 73 | Find the area of a rectangle of length 22 cm and br… |  | The quantity asked for is the area l × b, so 22 × 14 = 308 cm, which is option A. The other options are other quantities of the s… |
-| 74 | Find the area of a rectangle of length 30 cm and br… |  | The quantity asked for is the area l × b, so 30 × 18 = 540 cm, which is option B. The other options are other quantities of the s… |
-| 75 | Find the area of a rectangle of length 40 cm and br… |  | The quantity asked for is the area l × b, so 40 × 25 = 1000 cm, which is option C. The other options are other quantities of the … |
-| 76 | Find the area of a rectangle of length 48 cm and br… |  | The quantity asked for is the area l × b, so 48 × 36 = 1728 cm, which is option D. The other options are other quantities of the … |
-| 77 | Find the area of a square of side 14 cm. |  | The quantity asked for is the area a², so 14 × 14 = 196 cm, which is option C. The other options are other quantities of the same… |
-| 78 | Find the area of a square of side 16 cm. |  | The quantity asked for is the area a², so 16 × 16 = 256 cm, which is option B. The other options are other quantities of the same… |
-| 79 | Find the area of a square of side 20 cm. |  | The quantity asked for is the area a², so 20 × 20 = 400 cm, which is option A. The other options are other quantities of the same… |
-| 80 | Find the area of a square of side 24 cm. |  | The quantity asked for is the area a², so 24 × 24 = 576 cm, which is option D. The other options are other quantities of the same… |
-| 81 | Find the area of a triangle with base 18 cm and hei… |  | The quantity asked for is the area ½ × base × height, so ½ × 18 × 12 = 108 cm, which is option B. The other options are other qua… |
-| 82 | Find the area of a triangle with base 20 cm and hei… |  | The quantity asked for is the area ½ × base × height, so ½ × 20 × 14 = 140 cm, which is option C. The other options are other qua… |
-| 83 | Find the area of a triangle with base 28 cm and hei… |  | The quantity asked for is the area ½ × base × height, so ½ × 28 × 16 = 224 cm, which is option D. The other options are other qua… |
-| 84 | Find the area of a circle of radius 35 cm. (Take π … |  | The quantity asked for is the area πr², so 22/7 × 35² = 3850 cm, which is option A. The other options are other quantities of the… |
-| 85 | Find the area of a trapezium with parallel sides 10… |  | The quantity asked for is the area ½(a + b)h, so ½ × (10 + 16) × 8 = 104 cm, which is option A. The other options are other quant… |
-| 86 | Find the area of a trapezium with parallel sides 14… |  | The quantity asked for is the area ½(a + b)h, so ½ × (14 + 22) × 10 = 180 cm, which is option B. The other options are other quan… |
-| 87 | Find the area of a trapezium with parallel sides 18… |  | The quantity asked for is the area ½(a + b)h, so ½ × (18 + 30) × 12 = 288 cm, which is option C. The other options are other quan… |
-| 88 | Find the area of a parallelogram with base 20 cm an… |  | The quantity asked for is the area base × height, so 20 × 15 = 300 cm, which is option D. The other options are other quantities … |
-| 89 | Find the area of a parallelogram with base 24 cm an… |  | The quantity asked for is the area base × height, so 24 × 18 = 432 cm, which is option C. The other options are other quantities … |
-| 90 | Find the area of a parallelogram with base 30 cm an… |  | The quantity asked for is the area base × height, so 30 × 22 = 660 cm, which is option B. The other options are other quantities … |
-| 91 | Find the area of a rhombus whose diagonals are 20 c… |  | The quantity asked for is the area ½ × d₁ × d₂, so ½ × 20 × 15 = 150 cm, which is option A. The other options are other quantitie… |
-| 92 | Find the area of a rhombus whose diagonals are 28 c… |  | The quantity asked for is the area ½ × d₁ × d₂, so ½ × 28 × 16 = 224 cm, which is option D. The other options are other quantitie… |
-| 93 | Find the area of a rhombus whose diagonals are 36 c… |  | The quantity asked for is the area ½ × d₁ × d₂, so ½ × 36 × 22 = 396 cm, which is option B. The other options are other quantitie… |
-| 94 | Find the area of a sector of angle 45° in a circle … |  | The quantity asked for is the sector area θ/360 × πr², so 45/360 × 22/7 × 28² = 308 cm, which is option C. The other options are … |
-| 95 | Find the area of a sector of angle 72° in a circle … |  | The quantity asked for is the sector area θ/360 × πr², so 72/360 × 22/7 × 35² = 770 cm, which is option D. The other options are … |
-| 96 | Find the area of a ring between two concentric circ… |  | The quantity asked for is the ring area π(R² − r²), so 22/7 × (21² − 7²) = 1232 cm, which is option A. The other options are othe… |
-| 97 | Find the area of a ring between two concentric circ… |  | The quantity asked for is the ring area π(R² − r²), so 22/7 × (28² − 14²) = 1848 cm, which is option A. The other options are oth… |
+| 70 | A rectangle of length 14 cm and breadth 10 cm has a… |  | The quantity asked for is the rectangle plus the semicircle, so l × b + ½ × 22/7 × r² = 217 cm², which is option C. The other opt… |
+| 71 | A rectangle of length 20 cm and breadth 14 cm has a… |  | The quantity asked for is the rectangle plus the semicircle, so l × b + ½ × 22/7 × r² = 357 cm², which is option D. The other opt… |
+| 72 | A rectangle of length 28 cm and breadth 20 cm has a… |  | The quantity asked for is the rectangle plus the semicircle, so l × b + ½ × 22/7 × r² = 868 cm², which is option A. The other opt… |
+| 73 | Find the area of a rectangle of length 22 cm and br… |  | The quantity asked for is the area l × b, so 22 × 14 = 308 cm², which is option A. The other options are other quantities of the … |
+| 74 | Find the area of a rectangle of length 30 cm and br… |  | The quantity asked for is the area l × b, so 30 × 18 = 540 cm², which is option B. The other options are other quantities of the … |
+| 75 | Find the area of a rectangle of length 40 cm and br… |  | The quantity asked for is the area l × b, so 40 × 25 = 1000 cm², which is option C. The other options are other quantities of the… |
+| 76 | Find the area of a rectangle of length 48 cm and br… |  | The quantity asked for is the area l × b, so 48 × 36 = 1728 cm², which is option D. The other options are other quantities of the… |
+| 77 | Find the area of a square of side 14 cm. |  | The quantity asked for is the area a², so 14 × 14 = 196 cm², which is option C. The other options are other quantities of the sam… |
+| 78 | Find the area of a square of side 16 cm. |  | The quantity asked for is the area a², so 16 × 16 = 256 cm², which is option B. The other options are other quantities of the sam… |
+| 79 | Find the area of a square of side 20 cm. |  | The quantity asked for is the area a², so 20 × 20 = 400 cm², which is option A. The other options are other quantities of the sam… |
+| 80 | Find the area of a square of side 24 cm. |  | The quantity asked for is the area a², so 24 × 24 = 576 cm², which is option D. The other options are other quantities of the sam… |
+| 81 | Find the area of a triangle with base 18 cm and hei… |  | The quantity asked for is the area ½ × base × height, so ½ × 18 × 12 = 108 cm², which is option B. The other options are other qu… |
+| 82 | Find the area of a triangle with base 20 cm and hei… |  | The quantity asked for is the area ½ × base × height, so ½ × 20 × 14 = 140 cm², which is option C. The other options are other qu… |
+| 83 | Find the area of a triangle with base 28 cm and hei… |  | The quantity asked for is the area ½ × base × height, so ½ × 28 × 16 = 224 cm², which is option D. The other options are other qu… |
+| 84 | Find the area of a circle of radius 35 cm. (Take π … |  | The quantity asked for is the area πr², so 22/7 × 35² = 3850 cm², which is option A. The other options are other quantities of th… |
+| 85 | Find the area of a trapezium with parallel sides 10… |  | The quantity asked for is the area ½(a + b)h, so ½ × (10 + 16) × 8 = 104 cm², which is option A. The other options are other quan… |
+| 86 | Find the area of a trapezium with parallel sides 14… |  | The quantity asked for is the area ½(a + b)h, so ½ × (14 + 22) × 10 = 180 cm², which is option B. The other options are other qua… |
+| 87 | Find the area of a trapezium with parallel sides 18… |  | The quantity asked for is the area ½(a + b)h, so ½ × (18 + 30) × 12 = 288 cm², which is option C. The other options are other qua… |
+| 88 | Find the area of a parallelogram with base 20 cm an… |  | The quantity asked for is the area base × height, so 20 × 15 = 300 cm², which is option D. The other options are other quantities… |
+| 89 | Find the area of a parallelogram with base 24 cm an… |  | The quantity asked for is the area base × height, so 24 × 18 = 432 cm², which is option C. The other options are other quantities… |
+| 90 | Find the area of a parallelogram with base 30 cm an… |  | The quantity asked for is the area base × height, so 30 × 22 = 660 cm², which is option B. The other options are other quantities… |
+| 91 | Find the area of a rhombus whose diagonals are 20 c… |  | The quantity asked for is the area ½ × d₁ × d₂, so ½ × 20 × 15 = 150 cm², which is option A. The other options are other quantiti… |
+| 92 | Find the area of a rhombus whose diagonals are 28 c… |  | The quantity asked for is the area ½ × d₁ × d₂, so ½ × 28 × 16 = 224 cm², which is option D. The other options are other quantiti… |
+| 93 | Find the area of a rhombus whose diagonals are 36 c… |  | The quantity asked for is the area ½ × d₁ × d₂, so ½ × 36 × 22 = 396 cm², which is option B. The other options are other quantiti… |
+| 94 | Find the area of a sector of angle 45° in a circle … |  | The quantity asked for is the sector area θ/360 × πr², so 45/360 × 22/7 × 28² = 308 cm², which is option C. The other options are… |
+| 95 | Find the area of a sector of angle 72° in a circle … |  | The quantity asked for is the sector area θ/360 × πr², so 72/360 × 22/7 × 35² = 770 cm², which is option D. The other options are… |
+| 96 | Find the area of a ring between two concentric circ… |  | The quantity asked for is the ring area π(R² − r²), so 22/7 × (21² − 7²) = 1232 cm², which is option A. The other options are oth… |
+| 97 | Find the area of a ring between two concentric circ… |  | The quantity asked for is the ring area π(R² − r²), so 22/7 × (28² − 14²) = 1848 cm², which is option A. The other options are ot… |
 | 98 | Find the area of an equilateral triangle of side 14… |  | The area of an equilateral triangle is √3/4 times the square of its side, so √3/4 × 196 = 196√3/4 cm², which is option B. The oth… |
 | 99 | Find the area of an equilateral triangle of side 16… |  | The area of an equilateral triangle is √3/4 times the square of its side, so √3/4 × 256 = 256√3/4 cm², which is option C. The oth… |
 | 100 | Find the area of an equilateral triangle of side 18… |  | The area of an equilateral triangle is √3/4 times the square of its side, so √3/4 × 324 = 324√3/4 cm², which is option D. The oth… |

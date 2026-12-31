@@ -211,8 +211,10 @@ def main():
         value, en_name, as_name, en_formula, as_formula = cands[0]
         opts = [o['en'] for o in q['options']]
         key = opts[q['correct']]
-        m_unit = re.search(r'(cm²|m²|cm|m)$', key.strip())
-        unit = m_unit.group(1) if m_unit else 'cm'
+        # the unit follows the quantity asked for, not the way the options happen to be written
+        base = 'm' if re.search(r'\bm\b', stem) and not re.search(r'\bcm\b', stem) else 'cm'
+        squared = ('area' in stem.lower() or 'attached' in stem.lower())
+        unit = base + ('²' if squared else '')
         if '√3' in key:
             a2 = value * 4 / math.sqrt(3)
             head_en = ('The area of an equilateral triangle is √3/4 times the square of its side, so √3/4 × %s = '

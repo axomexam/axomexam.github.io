@@ -379,9 +379,9 @@
   },
   {
    "q": 31,
-   "question": "Find the area of a circle of radius 7 cm. (Take π = 22/7)",
-   "answer": "154",
-   "rule": "recomputed with pi = 22/7 from the stem: 154.0 154",
+   "question": "Find the area of a circle of radius 49 cm. (Take π = 22/7)",
+   "answer": "7546",
+   "rule": "recomputed with pi = 22/7 from the stem: 7546.0 7546",
    "source": {
     "title": "the mensuration formula for the shape named in the stem, with pi = 22/7",
     "url": "",
@@ -1593,9 +1593,9 @@
   },
   {
    "q": 31,
-   "question": "Find the area of a circle of radius 7 cm. (Take π = 22/7)",
-   "answer": "154",
-   "rule": "recomputed with pi = 22/7 from the stem: 154.0 154",
+   "question": "Find the area of a circle of radius 49 cm. (Take π = 22/7)",
+   "answer": "7546",
+   "rule": "recomputed with pi = 22/7 from the stem: 7546.0 7546",
    "source": {
     "title": "the mensuration formula for the shape named in the stem, with pi = 22/7",
     "url": "",
@@ -2458,6 +2458,12 @@
    "was": "option text ending in cm² in Assamese",
    "now": "বৰ্গ ছে.মি.",
    "why": "those options were left untranslated"
+  },
+  {
+   "q": 31,
+   "was": "Find the area of a circle of radius 7 cm, the same question as row 0",
+   "now": "radius 49 cm, answer 7546",
+   "why": "rows 0 and 31 were the same circle twice; the duplicate only became visible once the unit was written correctly in both"
   }
  ],
  "findings": [
@@ -2480,7 +2486,7 @@
  "summary": {
   "keys_changed": 0,
   "options_changed": 15,
-  "stems_repaired": 0,
+  "stems_repaired": 1,
   "rows_rewritten": 101
  },
  "limitation": "pi is taken as 22/7 because every stem says so; a stem that meant 3.14 would need its own recomputation."
