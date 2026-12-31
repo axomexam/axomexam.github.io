@@ -1,0 +1,57 @@
+{
+ "batch": 1425,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/rrb-ntpc/general-awareness/static-gk-computers/space-defence/question-001.json"
+ ],
+ "rows": 251,
+ "why": "first audit. Fifteen rows were broken before prose could start: stems that keyed their own subject, two ship-type rows whose options were not project names, a wrong service motto, a garbled stem, a misnamed mission, a stale 'proposed' mission, two duplicates and a truncated stem.",
+ "rows_rewritten": 251,
+ "options_rewritten": 12,
+ "keys_changed": 2,
+ "stems_rewritten": 15,
+ "method": "Each row checked on the one fact it asks for: the mission, the year, the seat, the rank, the exercise partner or the award. Where the stem and options disagreed the stem was turned round to match the options; where a key was simply wrong it was moved and the explanation says why.",
+ "stem_repairs": {
+  "note": "rows 77-84 and 145 keyed the city or planet named in the stem; rows 79 and 207 offered ship types as project names; row 82 was unreadable; row 86 called Divyastra a hypersonic test; row 179 called a flown mission proposed and repeated row 177; rows 197 and 240 repeated rows 84 and 59; row 221 was truncated",
+  "rows": [
+   77,
+   78,
+   79,
+   83,
+   84,
+   145,
+   82,
+   86,
+   179,
+   197,
+   207,
+   221,
+   240,
+   229,
+   230,
+   231,
+   232,
+   233,
+   234
+  ]
+ },
+ "key_changes": {
+  "note": "row 219 moved Service Before Self from the air force to the army; row 240 moved from INS Arihant to the leased INS Chakra when it was rebuilt",
+  "rows": [
+   219,
+   240
+  ]
+ },
+ "gates": {
+  "audit_file": "clean 251 / failing 0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=66 B=64 C=61 D=60, PASS",
+  "no_removal": "PASS 251 to 251",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS 0 reused cells",
+  "skeleton": "PASS"
+ },
+ "cross_file_repairs": {},
+ "notes": "row 97 counts the ISS partners as five space agencies, the number that signed the intergovernmental agreement; the explanation names them."
+}
