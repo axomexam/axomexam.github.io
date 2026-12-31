@@ -53,5 +53,15 @@
   "No key was changed: all 185 answers match their fetched sentence or the stated rule."
  ],
  "final_state": "200 rows, every answer traced, every sentence rebuilt.",
- "erratum_2026_12_31": "Q83, Q84, Q114 and Q115 had repeated distractors. Each now tests a distinct detail from Kamrup district history. The four option indices and row IDs are unchanged."
+ "erratum_2026_12_31": "Q83, Q84, Q114 and Q115 had repeated distractors. Each now tests a distinct detail from Kamrup district history. The four option indices and row IDs are unchanged.",
+ "follow_up": {
+  "date": "2026-12-30",
+  "why": "all 200 rows were template filler, and 74 of them were duplicate questions in instruction wrappers.",
+  "did": "rewrote all 200 explanations from Ahom history; no key or stem changed.",
+  "gates": "clean 200, crosscheck A0 C0 E0 F0 G0, positions PASS, no_removal PASS 200 to 200, digits PASS, script_check PASS, skeleton PASS, verified 200/200",
+  "open_question": "rows 126-199 repeat 13 facts six times each; removal needs the owner",
+  "artifacts": [
+   "audit/verified-assam-police-combo-ahom-kingdom-question-001.json"
+  ]
+ }
 }
