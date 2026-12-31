@@ -1,0 +1,45 @@
+{
+ "batch": 1415,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/numerical-aptitude/arithmetic/mixture-alligation/question-001.json"
+ ],
+ "rows": 109,
+ "why": "first audit. All 109 keys reproduce from the stem numbers, but ten milkman stems named the ratio in the wrong order, which made the stated answer wrong on its own wording.",
+ "rows_rewritten": 109,
+ "options_rewritten": 0,
+ "keys_changed": 0,
+ "stems_rewritten": 10,
+ "method": "Every row recomputed with exact fractions: alligation cross for the mixture ratios, weighted cost over weighted weight for the averages, part over whole for the milk splits, V(1-k/V)^n for the replacement rows, half a litre from each vessel for the two-vessel rows, and the unchanged acid or milk for the dilution and water-added rows.",
+ "stem_repairs": {
+  "note": "'mixes water and milk in the ratio 4 : 1' contradicted its own answer: the arithmetic and the explanation use milk : water. The stem now reads 'mixes milk and water in the ratio 4 : 1', so the 25 per cent profit on free water follows from the wording. With water : milk the profit would be 400 per cent, which is also on offer as a distractor",
+  "rows": [
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   105,
+   106,
+   107,
+   108
+  ]
+ },
+ "key_changes": {
+  "note": "none",
+  "rows": []
+ },
+ "gates": {
+  "audit_file": "clean 109 / failing 0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=28 B=27 C=27 D=27, PASS",
+  "no_removal": "PASS 109 to 109",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS 0 reused cells",
+  "skeleton": "PASS",
+  "recompute": "109/109 keys reproduce from the stem numbers"
+ },
+ "cross_file_repairs": {}
+}
