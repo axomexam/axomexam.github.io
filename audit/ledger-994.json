@@ -52,5 +52,30 @@
  "notes": [
   "No key was changed: all 185 answers match their fetched sentence or the stated rule."
  ],
- "final_state": "150 rows, every answer traced, every sentence rebuilt."
+ "final_state": "150 rows, every answer traced, every sentence rebuilt.",
+ "follow_up_994b": {
+  "date": "2026-12-30",
+  "why": "150 of 150 explanations were the \"the row asks ... the row describes a process\" template; gates passed on length alone.",
+  "work": "all 150 rewritten in three stages of 50.",
+  "keys": "150 keys re-checked; none changed.",
+  "gates": {
+   "audit_file": "clean 150, failing 0",
+   "advice": "clean 150, failing 0",
+   "crosscheck": "A0 C0 E0 F0 G0",
+   "answer_positions": "PASS",
+   "no_removal": "PASS 150 to 150",
+   "script_check": "PASS",
+   "verified_coverage": "PASS 150 of 150",
+   "scan_quality": "PASS"
+  },
+  "open_question": "row 115 keys Rajanikanta Bordoloi for \"first Assamese historical novel\" while rows 44, 60 and 147 call Bhanumati (Padmanath Gohain Baruah) the first novel. Key kept; the explanation separates the first novel from the first full-length historical novel. Owner to decide if one name should serve both.",
+  "defects_found_and_fixed": [
+   "no key errors found in this file; the seven Kanda rows were separated by their own episodes."
+  ],
+  "artifacts": [
+   "audit/verified-assam-police-combo-assam-history-geography-polity-economy-assam-art-culture-literature-awardees-question-001.json",
+   "audit/deep-scan-994b.md",
+   "audit/report-batch-994b.md"
+  ]
+ }
 }
