@@ -75,5 +75,33 @@
  "clause_audit": {
   "distinct_wrong_choice_clauses": 181,
   "generic_clauses_left": 0
+ },
+ "follow_up_1374b": {
+  "date": "2026-12-30",
+  "why": "the 1374 pass rewrote every explanation around a fixed sentence pattern - \"the other three options ... are different answers offered for the same question, and none of them carries this record\" - which restates the stem and never says what decides the row. All gates passed because the pattern satisfies length and agreement.",
+  "work": "all 315 explanations rewritten in five stages (60/60/60/60/75), English and Assamese.",
+  "keys": "315 keys re-checked against the warrant of each award; one corrected: row 224 Sena Medal 1950 to 1960.",
+  "gates": {
+   "audit_file": "clean 315, failing 0",
+   "advice": "clean 315, failing 0",
+   "crosscheck": "A0 C0 E0 F0 G0",
+   "answer_positions": "PASS",
+   "no_removal": "PASS 315 to 315",
+   "script_check": "PASS",
+   "verified_coverage": "PASS 315 of 315",
+   "scan_quality": "PASS",
+   "coverage": "PASS"
+  },
+  "open_question": "row 123 asks who confers the Indira Gandhi Prize. The prize is administered by the Indira Gandhi Memorial Trust and no option says so; the key says Government of India. Needs an owner decision: change the option, or retire the row.",
+  "defects_found_and_fixed": [
+   "row 224 key 1950 changed to 1960 (Sena Medal).",
+   "row 139 picked up a Devanagari word in the Assamese pass and row 232 a stray non-Assamese character; both caught by script_check and fixed."
+  ],
+  "artifacts": [
+   "audit/verified-awards-honours-question-001.json",
+   "audit/deep-scan-1374b.md",
+   "audit/report-batch-1374b.md"
+  ],
+  "next": "the remaining template files, 23 of them, still carry one of the two patterns."
  }
 }
