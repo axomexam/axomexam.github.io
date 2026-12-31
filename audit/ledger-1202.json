@@ -42,5 +42,17 @@
  "final_state": "34 rows, both languages complete, keys unchanged.",
  "repairs": {
   "sources": "audit/verified-dhs-dme-technical-technical-science-biology-animal-zoology-question-001.json"
+ },
+ "follow_up": {
+  "date": "2026-12-30",
+  "why": "row 26 failed the gate (crosscheck G, explanation credited a wrong option) although the ledger recorded the file as closed; the other 33 rows passed on the floor but carried short, formulaic explanations.",
+  "did": "rewrote all 34 explanations in English and Assamese, fixed row 26 so the explanation names the internally fertilising options and keeps the frog as the key, changed no key and no stem.",
+  "gates": "clean 34 / failing 0, crosscheck A0 C0 E0 F0 G0, positions PASS, no_removal PASS 34 to 34, digits945 PASS, script_check PASS, verified 34/34, scan_quality PASS, skeleton PASS",
+  "artifacts": [
+   "audit/verified-dhs-dme-technical-animal-zoology-question-001-1202b.json",
+   "audit/deep-scan-1202b.md",
+   "audit/report-batch-1202b.md"
+  ],
+  "note": "a repair of a ledgered file keeps the original ledger; a second ledger for one file fails audit/coverage.py --check."
  }
 }
