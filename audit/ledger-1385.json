@@ -1,0 +1,63 @@
+{
+ "batch": 1385,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/analytical-critical-reasoning/venn-diagrams/question-001.json"
+ ],
+ "rows": 96,
+ "why": "first audit of this file. Every explanation was 3 to 12 words, a bare formula line with no note on the wrong options and no Check line. Three three-set data sets had a union larger than their stated class, so the key for 'none of the three' was a negative count, and nine rows offered negative numbers of people as distractors.",
+ "rows_rewritten": 96,
+ "stems_rewritten": 12,
+ "options_rewritten": 12,
+ "keys_changed": 3,
+ "method": "all 96 keys recomputed before any text was written. Two sets use |A union B| = A + B - both, only-A = A - both and exactly one = union - both. Three sets use the inclusion-exclusion union and the cell counts only-A = A - ab - ca + t and exactly two = ab + bc + ca - 3t. Rows 26, 34 and 38 could not be made true by changing the key (the outside count was negative), so the class size in those three data sets was raised to 110, 100 and 120.",
+ "key_repairs": {
+  "note": "three rows whose answer was a negative count",
+  "rows": [
+   26,
+   34,
+   38
+  ]
+ },
+ "option_repairs": {
+  "note": "negative options in 2, 6, 10, 14, 18, 54, 62, 66, 70 and the three repaired keys",
+  "rows": [
+   2,
+   6,
+   10,
+   14,
+   18,
+   26,
+   34,
+   38,
+   54,
+   62,
+   66,
+   70
+  ]
+ },
+ "gates": {
+  "audit_file": "PASS 96 clean, 0 failing, 0 advisory",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A26 B24 C24 D22",
+  "no_removal": "PASS 96->96 rows, 384->384 options",
+  "verified_coverage": "PASS 96/96",
+  "digits945": "PASS",
+  "scan_quality": "PASS 96 rows, 0 reused cells",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 35,
+  "en_median": 47,
+  "as_min": 36,
+  "as_median": 43
+ },
+ "verified": {
+  "rows": 96,
+  "page_confirmed": 0,
+  "row_only": 96,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "limitation": "the pair counts are read as inclusive (they include the people in all three circles), which is the standard reading for this section."
+}

@@ -1,0 +1,2486 @@
+{
+ "batch": 1385,
+ "file": "data/exams/dhs-dme-technical/logical-reasoning/analytical-critical-reasoning/venn-diagrams/question-001.json",
+ "date": "2026-12-30",
+ "count": 96,
+ "mode": "Full rebuild of the explanations. Every key was recomputed from the counts in the stem before any text was written, and three data sets whose stated class size contradicted their own counts were corrected at the stem.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "In a group of 60 students, 35 like Cricket, 30 like Football and 12 like both. How many like at least one of the two?",
+   "answer": "53",
+   "rule": "At least one is the union of the two sets, and the 12 who like both have been counted in both totals, so 35 + 30 - 12 = 53",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 1,
+   "question": "In a group of 60 students, 35 like Cricket, 30 like Football and 12 like both. How many like only Cricket?",
+   "answer": "23",
+   "rule": "Only Cricket means the 35 cricket lovers minus the 12 who also like football: 35 - 12 = 23. 35 is the whole cricket circle, 25 is 30 - 5, and 24 is a rounding slip",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 2,
+   "question": "In a group of 60 students, 35 like Cricket, 30 like Football and 12 like both. 60 জন ছাত্ৰৰ এটা দলত 35 জনে ক্ৰিকেট, 30 জনে ফুটবল আৰু 12 জনে দুয়োটা ভাল পায়। How many like neither?",
+   "answer": "7",
+   "rule": "The union is 35 + 30 - 12 = 53, so the students outside both circles number 60 - 53 = 7. 9 and 5 are wrong subtractions, and 3 would need a larger overlap",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 3,
+   "question": "In a group of 60 students, 35 like Cricket, 30 like Football and 12 like both. How many like exactly one subject?",
+   "answer": "41",
+   "rule": "Exactly one means the union minus the overlap: 53 - 12 = 41, which is also (35 - 12) + (30 - 12). 53 counts the 12 twice, 43 and 65 are wrong totals",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 4,
+   "question": "In a group of 80 students, 45 like Tea, 40 like Coffee and 15 like both. How many like at least one of the two?",
+   "answer": "70",
+   "rule": "The union is 45 + 40 - 15 = 70. 72 and 68 are near misses, and 85 adds the totals without the overlap. Check: 70 students like at least one drink",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 5,
+   "question": "In a group of 80 students, 45 like Tea, 40 like Coffee and 15 like both. How many like only Tea?",
+   "answer": "30",
+   "rule": "Only Tea is the tea circle minus the overlap: 45 - 15 = 30. 45 is the whole tea circle, and 32 and 31 are wrong subtractions. Check: 30 students like only Tea",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 6,
+   "question": "In a group of 80 students, 45 like Tea, 40 like Coffee and 15 like both. 80 জন ছাত্ৰৰ এটা দলত 45 জনে চাহ, 40 জনে কফি আৰু 15 জনে দুয়োটা ভাল পায়। How many like neither?",
+   "answer": "10",
+   "rule": "The union is 70, so the people outside both are 80 - 70 = 10. 12 and 8 are wrong subtractions, and 6 would need a bigger overlap. Check: 10 students like neither drink",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 7,
+   "question": "In a group of 80 students, 45 like Tea, 40 like Coffee and 15 like both. How many like exactly one subject?",
+   "answer": "55",
+   "rule": "Exactly one is the union minus the overlap: 70 - 15 = 55, the same as (45 - 15) + (40 - 15). 70 counts the 15 twice, 57 and 85 are wrong",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 8,
+   "question": "In a group of 50 students, 32 like Maths, 28 like Science and 10 like both. How many like at least one of the two?",
+   "answer": "50",
+   "rule": "The union is 32 + 28 - 10 = 50, which is the whole class. 52 and 48 are near misses, and 60 adds the totals without the overlap. Check: all 50 students like at least one subject",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 9,
+   "question": "In a group of 50 students, 32 like Maths, 28 like Science and 10 like both. How many like only Maths?",
+   "answer": "22",
+   "rule": "Only Maths is 32 - 10 = 22. 32 is the whole maths circle, and 24 and 23 are wrong subtractions. Check: 22 students like only Maths. The 10 students who like both subjects sit inside the Maths circle, so they must come out of the 32",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 10,
+   "question": "In a group of 50 students, 32 like Maths, 28 like Science and 10 like both. 50 জন ছাত্ৰৰ এটা দলত 32 জনে গণিত, 28 জনে বিজ্ঞান আৰু 10 জনে দুয়োটা ভাল পায়। How many like neither?",
+   "answer": "0",
+   "rule": "The union is 50 and the class is 50, so nobody is outside both circles: 50 - 50 = 0. 1, 2 and 4 would need a smaller union. Check: every student likes at least one of the two subjects",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 11,
+   "question": "In a group of 50 students, 32 like Maths, 28 like Science and 10 like both. How many like exactly one subject?",
+   "answer": "40",
+   "rule": "Exactly one is 50 - 10 = 40, the same as (32 - 10) + (28 - 10). 50 counts the 10 twice, and 42 and 60 are wrong. Check: 40 students like exactly one of the two subjects",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 12,
+   "question": "In a group of 70 students, 38 like Hindi, 34 like English and 14 like both. How many like at least one of the two?",
+   "answer": "58",
+   "rule": "The union is 38 + 34 - 14 = 58. 60 and 56 are near misses, and 72 adds the totals without removing the overlap. Check: 58 students like at least one language",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 13,
+   "question": "In a group of 70 students, 38 like Hindi, 34 like English and 14 like both. How many like only Hindi?",
+   "answer": "24",
+   "rule": "Only Hindi is 38 - 14 = 24. 38 is the whole Hindi circle, and 26 and 25 are wrong subtractions. Check: 24 students like only Hindi. The 14 students who like both languages sit inside the Hindi circle, so they must come out of the 38",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 14,
+   "question": "In a group of 70 students, 38 like Hindi, 34 like English and 14 like both. 70 জন ছাত্ৰৰ এটা দলত 38 জনে হিন্দী, 34 জনে ইংৰাজী আৰু 14 জনে দুয়োটা ভাল পায়। How many like neither?",
+   "answer": "12",
+   "rule": "The union is 58, so the students outside both are 70 - 58 = 12. 14 and 10 are wrong subtractions, and 6 would need a larger overlap. Check: 12 students like neither language",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 15,
+   "question": "In a group of 70 students, 38 like Hindi, 34 like English and 14 like both. How many like exactly one subject?",
+   "answer": "44",
+   "rule": "Exactly one is 58 - 14 = 44, the same as (38 - 14) + (34 - 14). 58 counts the 14 twice, and 46 and 72 are wrong. Check: 44 students like exactly one language",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 16,
+   "question": "In a group of 45 students, 26 like Singing, 24 like Dancing and 8 like both. How many like at least one of the two?",
+   "answer": "42",
+   "rule": "The union is 26 + 24 - 8 = 42. 44 and 40 are near misses, and 50 adds the totals without the overlap. Check: 42 students like at least one of singing and dancing",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 17,
+   "question": "In a group of 45 students, 26 like Singing, 24 like Dancing and 8 like both. How many like only Singing?",
+   "answer": "18",
+   "rule": "Only Singing is 26 - 8 = 18. 26 is the whole singing circle, and 20 and 19 are wrong subtractions. Check: 18 students like only Singing. The 8 students who like both singing and dancing sit inside the singing circle, so they must come out",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 18,
+   "question": "In a group of 45 students, 26 like Singing, 24 like Dancing and 8 like both. 45 জন ছাত্ৰৰ এটা দলত 26 জনে গান, 24 জনে নাচ আৰু 8 জনে দুয়োটা ভাল পায়। How many like neither?",
+   "answer": "3",
+   "rule": "The union is 42, so those outside both are 45 - 42 = 3. 5 and 1 are wrong subtractions, and 7 would need a larger overlap. Check: 3 students like neither singing nor dancing",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 19,
+   "question": "In a group of 45 students, 26 like Singing, 24 like Dancing and 8 like both. How many like exactly one subject?",
+   "answer": "34",
+   "rule": "Exactly one is 42 - 8 = 34, the same as (26 - 8) + (24 - 8). 42 counts the 8 twice, and 36 and 50 are wrong. Check: 34 students like exactly one of singing and dancing",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 20,
+   "question": "In a group of 55 students, 30 like Chess, 25 like Carrom and 9 like both. How many like at least one of the two?",
+   "answer": "46",
+   "rule": "The union is 30 + 25 - 9 = 46. 48 and 44 are near misses, and 55 adds the totals without the overlap. Check: 46 students like at least one of chess and carrom",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 21,
+   "question": "In a group of 55 students, 30 like Chess, 25 like Carrom and 9 like both. How many like only Chess?",
+   "answer": "21",
+   "rule": "Only Chess is 30 - 9 = 21. 30 is the whole chess circle, and 23 and 22 are wrong subtractions. Check: 21 students like only Chess. The 9 students who like both games sit inside the chess circle, so they must come out of the 30",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 22,
+   "question": "In a group of 55 students, 30 like Chess, 25 like Carrom and 9 like both. How many like neither?",
+   "answer": "9",
+   "rule": "The union is 46, so those outside both are 55 - 46 = 9. 11 and 7 are wrong subtractions, and 0 would mean everyone plays one of the two",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 23,
+   "question": "In a group of 55 students, 30 like Chess, 25 like Carrom and 9 like both. How many like exactly one subject?",
+   "answer": "37",
+   "rule": "Exactly one is 46 - 9 = 37, the same as (30 - 9) + (25 - 9). 46 counts the 9 twice, and 39 and 55 are wrong. Check: 37 students like exactly one of chess and carrom",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 24,
+   "question": "In a class of 110 students, 50 study Physics, 45 study Chemistry, 40 study Maths, 15 study Physics and Chemistry, 12 study Chemistry and Maths, 10 study Maths and Physics, and 5 study all three. 110 জন ছাত্ৰৰ এটা শ্ৰেণীত 50 জনে পদাৰ্থবিজ্ঞান, 45 জনে ৰসায়নবিজ্ঞান, 40 জনে গণিত, 15 জনে পদাৰ্থ আৰু ৰসায়ন, 12 জনে ৰসায়ন আৰু গণিত, 10 জনে গণিত আৰু পদাৰ্থ, আৰু 5 জনে তিনিওটা পঢ়ে। How many study at least one?",
+   "answer": "103",
+   "rule": "Inclusion and exclusion gives 50 + 45 + 40 - 15 - 12 - 10 + 5 = 103. 106 and 100 come from adding or dropping one correction, and 135 is the plain sum of the three subjects",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 25,
+   "question": "In a class of 110 students, 50 study Physics, 45 study Chemistry, 40 study Maths, 15 study Physics and Chemistry, 12 study Chemistry and Maths, 10 study Maths and Physics, and 5 study all three. 110 জন ছাত্ৰৰ এটা শ্ৰেণীত 50 জনে পদাৰ্থবিজ্ঞান, 45 জনে ৰসায়নবিজ্ঞান, 40 জনে গণিত, 15 জনে পদাৰ্থ আৰু ৰসায়ন, 12 জনে ৰসায়ন আৰু গণিত, 10 জনে গণিত আৰু পদাৰ্থ, আৰু 5 জনে তিনিওটা পঢ়ে। How many study only Physics?",
+   "answer": "30",
+   "rule": "Only Physics is the physics circle minus both overlaps plus the triple count once: 50 - 15 - 10 + 5 = 30. 32 and 28 add or drop the triple, and 50 is the whole physics circle",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 26,
+   "question": "In a class of 110 students, 50 study Physics, 45 study Chemistry, 40 study Maths, 15 study Physics and Chemistry, 12 study Chemistry and Maths, 10 study Maths and Physics, and 5 study all three. 110 জন ছাত্ৰৰ এটা শ্ৰেণীত 50 জনে পদাৰ্থবিজ্ঞান, 45 জনে ৰসায়নবিজ্ঞান, 40 জনে গণিত, 15 জনে পদাৰ্থ আৰু ৰসায়ন, 12 জনে ৰসায়ন আৰু গণিত, 10 জনে গণিত আৰু পদাৰ্থ, আৰু 5 জনে তিনিওটা পঢ়ে। How many study none of the three?",
+   "answer": "7",
+   "rule": "The union is 103, so the students studying none of the three number 110 - 103 = 7. 5 and 3 are wrong subtractions, and 103 is the union itself",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 27,
+   "question": "In a class of 110 students, 50 study Physics, 45 study Chemistry, 40 study Maths, 15 study Physics and Chemistry, 12 study Chemistry and Maths, 10 study Maths and Physics, and 5 study all three. 110 জন ছাত্ৰৰ এটা শ্ৰেণীত 50 জনে পদাৰ্থবিজ্ঞান, 45 জনে ৰসায়নবিজ্ঞান, 40 জনে গণিত, 15 জনে পদাৰ্থ আৰু ৰসায়ন, 12 জনে ৰসায়ন আৰু গণিত, 10 জনে গণিত আৰু পদাৰ্থ, আৰু 5 জনে তিনিওটা পঢ়ে। How many study exactly two subjects?",
+   "answer": "22",
+   "rule": "Exactly two is (15 - 5) + (12 - 5) + (10 - 5) = 10 + 7 + 5 = 22, that is the pairwise total 37 minus three times the triple 15",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 28,
+   "question": "In a class of 120 students, 60 study Tea, 50 study Coffee, 45 study Milk, 20 study Tea and Coffee, 15 study Coffee and Milk, 12 study Milk and Tea, and 6 study all three. How many study at least one?",
+   "answer": "114",
+   "rule": "Inclusion and exclusion gives 60 + 50 + 45 - 20 - 15 - 12 + 6 = 114. 117 and 111 come from a wrong correction, and 155 is the plain sum of the three drinks",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 29,
+   "question": "In a class of 120 students, 60 study Tea, 50 study Coffee, 45 study Milk, 20 study Tea and Coffee, 15 study Coffee and Milk, 12 study Milk and Tea, and 6 study all three. How many study only Tea?",
+   "answer": "34",
+   "rule": "Only Tea is 60 - 20 - 12 + 6 = 34. 36 and 32 add or drop the triple, and 60 is the whole tea circle. Check: 34 students study only Tea",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 30,
+   "question": "In a class of 120 students, 60 study Tea, 50 study Coffee, 45 study Milk, 20 study Tea and Coffee, 15 study Coffee and Milk, 12 study Milk and Tea, and 6 study all three. How many study none of the three?",
+   "answer": "6",
+   "rule": "The union is 114, so the students outside all three number 120 - 114 = 6. 8 and 4 are wrong subtractions, and 114 is the union. Check: 6 students study none of the three drinks",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 31,
+   "question": "In a class of 120 students, 60 study Tea, 50 study Coffee, 45 study Milk, 20 study Tea and Coffee, 15 study Coffee and Milk, 12 study Milk and Tea, and 6 study all three. How many study exactly two subjects?",
+   "answer": "29",
+   "rule": "Exactly two is (20 - 6) + (15 - 6) + (12 - 6) = 14 + 9 + 6 = 29, the pairwise total 47 minus three times the triple 18",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 32,
+   "question": "In a class of 100 students, 45 study Cricket, 40 study Football, 35 study Hockey, 12 study Cricket and Football, 10 study Football and Hockey, 8 study Hockey and Cricket, and 4 study all three. 100 জন ছাত্ৰৰ এটা শ্ৰেণীত 45 জনে ক্ৰিকেট, 40 জনে ফুটবল, 35 জনে হকী, 12 জনে ক্ৰিকেট আৰু ফুটবল, 10 জনে ফুটবল আৰু হকী, 8 জনে হকী আৰু ক্ৰিকেট, আৰু 4 জনে তিনিওটা খেলে। How many play at least one?",
+   "answer": "94",
+   "rule": "Inclusion and exclusion gives 45 + 40 + 35 - 12 - 10 - 8 + 4 = 94. 97 and 91 come from a wrong correction, and 120 is the plain sum of the three games",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 33,
+   "question": "In a class of 100 students, 45 study Cricket, 40 study Football, 35 study Hockey, 12 study Cricket and Football, 10 study Football and Hockey, 8 study Hockey and Cricket, and 4 study all three. 100 জন ছাত্ৰৰ এটা শ্ৰেণীত 45 জনে ক্ৰিকেট, 40 জনে ফুটবল, 35 জনে হকী, 12 জনে ক্ৰিকেট আৰু ফুটবল, 10 জনে ফুটবল আৰু হকী, 8 জনে হকী আৰু ক্ৰিকেট, আৰু 4 জনে তিনিওটা খেলে। How many play only Cricket?",
+   "answer": "29",
+   "rule": "Only Cricket is 45 - 12 - 8 + 4 = 29: the cricket total loses both of its overlaps and takes the triple back once. 31 and 27 add or drop the triple, and 45 is the whole cricket circle",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 34,
+   "question": "In a class of 100 students, 45 study Cricket, 40 study Football, 35 study Hockey, 12 study Cricket and Football, 10 study Football and Hockey, 8 study Hockey and Cricket, and 4 study all three. 100 জন ছাত্ৰৰ এটা শ্ৰেণীত 45 জনে ক্ৰিকেট, 40 জনে ফুটবল, 35 জনে হকী, 12 জনে ক্ৰিকেট আৰু ফুটবল, 10 জনে ফুটবল আৰু হকী, 8 জনে হকী আৰু ক্ৰিকেট, আৰু 4 জনে তিনিওটা খেলে। How many play none of the three?",
+   "answer": "6",
+   "rule": "The union is 94, so the students playing none of the three number 100 - 94 = 6. 4 and 2 are wrong subtractions, and 94 is the union itself",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 35,
+   "question": "In a class of 100 students, 45 study Cricket, 40 study Football, 35 study Hockey, 12 study Cricket and Football, 10 study Football and Hockey, 8 study Hockey and Cricket, and 4 study all three. 100 জন ছাত্ৰৰ এটা শ্ৰেণীত 45 জনে ক্ৰিকেট, 40 জনে ফুটবল, 35 জনে হকী, 12 জনে ক্ৰিকেট আৰু ফুটবল, 10 জনে ফুটবল আৰু হকী, 8 জনে হকী আৰু ক্ৰিকেট, আৰু 4 জনে তিনিওটা খেলে। How many play exactly two games?",
+   "answer": "18",
+   "rule": "Exactly two is (12 - 4) + (10 - 4) + (8 - 4) = 8 + 6 + 4 = 18, the pairwise total 30 minus three times the triple 12",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 36,
+   "question": "In a class of 120 students, 55 study English, 50 study Hindi, 48 study Assamese, 18 study English and Hindi, 16 study Hindi and Assamese, 14 study Assamese and English, and 7 study all three. 120 জন ছাত্ৰৰ এটা শ্ৰেণীত 55 জনে ইংৰাজী, 50 জনে হিন্দী, 48 জনে অসমীয়া, 18 জনে ইংৰাজী আৰু হিন্দী, 16 জনে হিন্দী আৰু অসমীয়া, 14 জনে অসমীয়া আৰু ইংৰাজী, আৰু 7 জনে তিনিওটা পঢ়ে। How many study at least one?",
+   "answer": "112",
+   "rule": "Inclusion and exclusion gives 55 + 50 + 48 - 18 - 16 - 14 + 7 = 112. 115 and 109 come from a wrong correction, and 153 is the plain sum of the three languages",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 37,
+   "question": "In a class of 120 students, 55 study English, 50 study Hindi, 48 study Assamese, 18 study English and Hindi, 16 study Hindi and Assamese, 14 study Assamese and English, and 7 study all three. 120 জন ছাত্ৰৰ এটা শ্ৰেণীত 55 জনে ইংৰাজী, 50 জনে হিন্দী, 48 জনে অসমীয়া, 18 জনে ইংৰাজী আৰু হিন্দী, 16 জনে হিন্দী আৰু অসমীয়া, 14 জনে অসমীয়া আৰু ইংৰাজী, আৰু 7 জনে তিনিওটা পঢ়ে। How many study only English?",
+   "answer": "30",
+   "rule": "Only English is 55 - 18 - 14 + 7 = 30. 32 and 28 add or drop the triple, and 55 is the whole English circle. Check: 30 students study only English",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 38,
+   "question": "In a class of 120 students, 55 study English, 50 study Hindi, 48 study Assamese, 18 study English and Hindi, 16 study Hindi and Assamese, 14 study Assamese and English, and 7 study all three. 120 জন ছাত্ৰৰ এটা শ্ৰেণীত 55 জনে ইংৰাজী, 50 জনে হিন্দী, 48 জনে অসমীয়া, 18 জনে ইংৰাজী আৰু হিন্দী, 16 জনে হিন্দী আৰু অসমীয়া, 14 জনে অসমীয়া আৰু ইংৰাজী, আৰু 7 জনে তিনিওটা পঢ়ে। How many study none of the three?",
+   "answer": "8",
+   "rule": "The union is 112, so the students studying none of the three number 120 - 112 = 8. 6 and 4 are wrong subtractions, and 112 is the union. Check: 8 students study none of the three languages",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 39,
+   "question": "In a class of 120 students, 55 study English, 50 study Hindi, 48 study Assamese, 18 study English and Hindi, 16 study Hindi and Assamese, 14 study Assamese and English, and 7 study all three. 120 জন ছাত্ৰৰ এটা শ্ৰেণীত 55 জনে ইংৰাজী, 50 জনে হিন্দী, 48 জনে অসমীয়া, 18 জনে ইংৰাজী আৰু হিন্দী, 16 জনে হিন্দী আৰু অসমীয়া, 14 জনে অসমীয়া আৰু ইংৰাজী, আৰু 7 জনে তিনিওটা পঢ়ে। How many study exactly two languages?",
+   "answer": "27",
+   "rule": "Exactly two is (18 - 7) + (16 - 7) + (14 - 7) = 11 + 9 + 7 = 27, the pairwise total 48 minus three times the triple 21",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 40,
+   "question": "In a group of 75 people, 42 like Apple, 36 like Mango and 18 like both. How many like at least one?",
+   "answer": "60",
+   "rule": "The union is 42 + 36 - 18 = 60. 62 and 58 are near misses, and 78 adds the totals without the overlap. Check: 60 people like at least one of the two fruits",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 41,
+   "question": "In a group of 75 people, 42 like Apple, 36 like Mango and 18 like both. How many like only Mango?",
+   "answer": "18",
+   "rule": "Only Mango is 36 - 18 = 18. 36 is the whole mango circle, and 20 and 54 are wrong subtractions. Check: 18 people like only Mango. The 18 who like both fruits are already inside the mango total, so one subtraction clears them",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 42,
+   "question": "In a group of 75 people, 42 like Apple, 36 like Mango and 18 like both. How many like neither?",
+   "answer": "15",
+   "rule": "The union is 60, so those outside both are 75 - 60 = 15. 17 and 13 are wrong subtractions, and 3 would need a larger overlap. Check: 15 people like neither fruit",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 43,
+   "question": "In a group of 75 people, 42 like Apple, 36 like Mango and 18 like both. How many like exactly one?",
+   "answer": "42",
+   "rule": "Exactly one is 60 - 18 = 42, the same as (42 - 18) + (36 - 18). 60 counts the 18 twice, and 44 and 78 are wrong. Check: 42 people like exactly one of the two fruits",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 44,
+   "question": "In a group of 65 people, 34 like Cycling, 30 like Swimming and 11 like both. How many like at least one?",
+   "answer": "53",
+   "rule": "The union is 34 + 30 - 11 = 53. 55 and 51 are near misses, and 64 adds the totals without the overlap. Check: 53 people like at least one of the two activities",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 45,
+   "question": "In a group of 65 people, 34 like Cycling, 30 like Swimming and 11 like both. How many like only Swimming?",
+   "answer": "19",
+   "rule": "Only Swimming is 30 - 11 = 19. 30 is the whole swimming circle, 21 and 41 are wrong subtractions. Check: 19 people like only Swimming. The 11 who like both activities are already inside the swimming total, so one subtraction clears them",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 46,
+   "question": "In a group of 65 people, 34 like Cycling, 30 like Swimming and 11 like both. How many like neither?",
+   "answer": "12",
+   "rule": "The union is 53, so those outside both are 65 - 53 = 12. 14 and 10 are wrong subtractions, and 1 would need a much larger overlap. Check: 12 people like neither activity",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 47,
+   "question": "In a group of 65 people, 34 like Cycling, 30 like Swimming and 11 like both. How many like exactly one?",
+   "answer": "42",
+   "rule": "Exactly one is 53 - 11 = 42, the same as (34 - 11) + (30 - 11). 53 counts the 11 twice, and 44 and 64 are wrong. Check: 42 people like exactly one of the two activities",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 48,
+   "question": "In a group of 58 people, 31 like History, 27 like Geography and 13 like both. How many like at least one?",
+   "answer": "45",
+   "rule": "The union is 31 + 27 - 13 = 45. 47 and 43 are near misses, and 58 adds the totals without the overlap. Check: 45 people like at least one of the two subjects",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 49,
+   "question": "In a group of 58 people, 31 like History, 27 like Geography and 13 like both. How many like only Geography?",
+   "answer": "14",
+   "rule": "Only Geography is 27 - 13 = 14. 27 is the whole geography circle, 16 and 40 are wrong subtractions. Check: 14 people like only Geography. The 13 who like both subjects are already inside the geography total, so one subtraction clears them",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 50,
+   "question": "In a group of 58 people, 31 like History, 27 like Geography and 13 like both. How many like neither?",
+   "answer": "13",
+   "rule": "The union is 45, so those outside both are 58 - 45 = 13. 15 and 11 are wrong subtractions, and 0 would mean everyone likes one of the two",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 51,
+   "question": "In a group of 58 people, 31 like History, 27 like Geography and 13 like both. How many like exactly one?",
+   "answer": "32",
+   "rule": "Exactly one is 45 - 13 = 32, the same as (31 - 13) + (27 - 13). 45 counts the 13 twice, and 34 and 58 are wrong. Check: 32 people like exactly one of the two subjects",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 52,
+   "question": "In a group of 52 people, 29 like Painting, 25 like Music and 7 like both. How many like at least one?",
+   "answer": "47",
+   "rule": "The union is 29 + 25 - 7 = 47. 49 and 45 are near misses, and 54 adds the totals without the overlap. Check: 47 people like at least one of the two arts",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 53,
+   "question": "In a group of 52 people, 29 like Painting, 25 like Music and 7 like both. How many like only Music?",
+   "answer": "18",
+   "rule": "Only Music is 25 - 7 = 18. 25 is the whole music circle, 20 and 32 are wrong subtractions. Check: 18 people like only Music. The 7 who like both arts are already inside the music total, so one subtraction clears them",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 54,
+   "question": "In a group of 52 people, 29 like Painting, 25 like Music and 7 like both. How many like neither?",
+   "answer": "5",
+   "rule": "The union is 47, so those outside both are 52 - 47 = 5. 7 and 3 are wrong subtractions, and 1 would need a larger overlap. Check: 5 people like neither art",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 55,
+   "question": "In a group of 52 people, 29 like Painting, 25 like Music and 7 like both. How many like exactly one?",
+   "answer": "40",
+   "rule": "Exactly one is 47 - 7 = 40, the same as (29 - 7) + (25 - 7). 47 counts the 7 twice, and 42 and 54 are wrong. Check: 40 people like exactly one of the two arts",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 56,
+   "question": "In a group of 88 people, 47 like Coffee, 39 like Juice and 16 like both. How many like at least one?",
+   "answer": "70",
+   "rule": "The union is 47 + 39 - 16 = 70. 72 and 68 are near misses, and 86 adds the totals without the overlap. Check: 70 people like at least one of the two drinks",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 57,
+   "question": "In a group of 88 people, 47 like Coffee, 39 like Juice and 16 like both. How many like only Juice?",
+   "answer": "23",
+   "rule": "Only Juice is 39 - 16 = 23. 39 is the whole juice circle, 25 and 55 are wrong subtractions. Check: 23 people like only Juice. The 16 who like both drinks are already inside the juice total, so one subtraction clears them",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 58,
+   "question": "In a group of 88 people, 47 like Coffee, 39 like Juice and 16 like both. How many like neither?",
+   "answer": "18",
+   "rule": "The union is 70, so those outside both are 88 - 70 = 18. 20 and 16 are wrong subtractions, and 2 would need a much larger overlap. Check: 18 people like neither drink",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 59,
+   "question": "In a group of 88 people, 47 like Coffee, 39 like Juice and 16 like both. How many like exactly one?",
+   "answer": "54",
+   "rule": "Exactly one is 70 - 16 = 54, the same as (47 - 16) + (39 - 16). 70 counts the 16 twice, and 56 and 86 are wrong. Check: 54 people like exactly one of the two drinks",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 60,
+   "question": "In a group of 48 people, 27 like Badminton, 22 like Tennis and 6 like both. How many like at least one?",
+   "answer": "43",
+   "rule": "The union is 27 + 22 - 6 = 43. 45 and 41 are near misses, and 49 adds the totals without the overlap. Check: 43 people like at least one of the two games",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 61,
+   "question": "In a group of 48 people, 27 like Badminton, 22 like Tennis and 6 like both. How many like only Tennis?",
+   "answer": "16",
+   "rule": "Only Tennis is 22 - 6 = 16. 22 is the whole tennis circle, 18 and 28 are wrong subtractions. Check: 16 people like only Tennis. The 6 who like both games are already inside the tennis total, so one subtraction clears them",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 62,
+   "question": "In a group of 48 people, 27 like Badminton, 22 like Tennis and 6 like both. How many like neither?",
+   "answer": "5",
+   "rule": "The union is 43, so those outside both are 48 - 43 = 5. 7 and 3 are wrong subtractions, and 1 would need a larger overlap. Check: 5 people like neither game",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 63,
+   "question": "In a group of 48 people, 27 like Badminton, 22 like Tennis and 6 like both. How many like exactly one?",
+   "answer": "37",
+   "rule": "Exactly one is 43 - 6 = 37, the same as (27 - 6) + (22 - 6). 43 counts the 6 twice, and 39 and 49 are wrong. Check: 37 people like exactly one of the two games",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 64,
+   "question": "In a group of 72 people, 40 like Biology, 33 like Physics and 17 like both. How many like at least one?",
+   "answer": "56",
+   "rule": "The union is 40 + 33 - 17 = 56. 58 and 54 are near misses, and 73 adds the totals without the overlap. Check: 56 people like at least one of the two subjects",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 65,
+   "question": "In a group of 72 people, 40 like Biology, 33 like Physics and 17 like both. How many like only Physics?",
+   "answer": "16",
+   "rule": "Only Physics is 33 - 17 = 16. 33 is the whole physics circle, and 18 and 50 are wrong subtractions. Check: 16 people like only Physics. The 17 who like both subjects sit inside the physics total, so they come out of the 33",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 66,
+   "question": "In a group of 72 people, 40 like Biology, 33 like Physics and 17 like both. How many like neither?",
+   "answer": "16",
+   "rule": "The union is 56, so those outside both are 72 - 56 = 16. 18 and 14 are wrong subtractions, and 12 would need a larger overlap. Check: 16 people like neither subject",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 67,
+   "question": "In a group of 72 people, 40 like Biology, 33 like Physics and 17 like both. How many like exactly one?",
+   "answer": "39",
+   "rule": "Exactly one is 56 - 17 = 39, the same as (40 - 17) + (33 - 17). 56 counts the 17 twice, and 41 and 73 are wrong. Check: 39 people like exactly one of the two subjects",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 68,
+   "question": "In a group of 62 people, 36 like Walking, 28 like Jogging and 12 like both. How many like at least one?",
+   "answer": "52",
+   "rule": "The union is 36 + 28 - 12 = 52. 54 and 50 are near misses, and 64 adds the totals without the overlap. Check: 52 people like at least one of the two activities",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 69,
+   "question": "In a group of 62 people, 36 like Walking, 28 like Jogging and 12 like both. How many like only Jogging?",
+   "answer": "16",
+   "rule": "Only Jogging is 28 - 12 = 16. 28 is the whole jogging circle, and 18 and 40 are wrong subtractions. Check: 16 people like only Jogging. The 12 who like both activities sit inside the jogging total, so they come out of the 28",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 70,
+   "question": "In a group of 62 people, 36 like Walking, 28 like Jogging and 12 like both. How many like neither?",
+   "answer": "10",
+   "rule": "The union is 52, so those outside both are 62 - 52 = 10. 12 and 8 are wrong subtractions, and 6 would need a larger overlap. Check: 10 people like neither activity",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 71,
+   "question": "In a group of 62 people, 36 like Walking, 28 like Jogging and 12 like both. How many like exactly one?",
+   "answer": "40",
+   "rule": "Exactly one is 52 - 12 = 40, the same as (36 - 12) + (28 - 12). 52 counts the 12 twice, and 42 and 64 are wrong. Check: 40 people like exactly one of the two activities",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 72,
+   "question": "In a survey of 130 people, 65 use Apple, 58 use Banana, 52 use Mango, 22 use Apple and Banana, 18 use Banana and Mango, 16 use Mango and Apple, and 8 use all three. How many use at least one?",
+   "answer": "127",
+   "rule": "Inclusion and exclusion gives 65 + 58 + 52 - 22 - 18 - 16 + 8 = 127. 130 and 124 come from a wrong correction, and 175 is the plain sum of the three fruits",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 73,
+   "question": "In a survey of 130 people, 65 use Apple, 58 use Banana, 52 use Mango, 22 use Apple and Banana, 18 use Banana and Mango, 16 use Mango and Apple, and 8 use all three. How many use none?",
+   "answer": "3",
+   "rule": "The union is 127, so those using none of the three number 130 - 127 = 3. 5 and 1 are wrong subtractions, and 127 is the union. Check: 3 people use none of the three fruits",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 74,
+   "question": "In a survey of 130 people, 65 use Apple, 58 use Banana, 52 use Mango, 22 use Apple and Banana, 18 use Banana and Mango, 16 use Mango and Apple, and 8 use all three. How many use only Apple?",
+   "answer": "35",
+   "rule": "Only Apple is 65 - 22 - 16 + 8 = 35. 37 and 33 add or drop the triple, and 65 is the whole apple circle. Check: 35 people use only Apple",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 75,
+   "question": "In a survey of 130 people, 65 use Apple, 58 use Banana, 52 use Mango, 22 use Apple and Banana, 18 use Banana and Mango, 16 use Mango and Apple, and 8 use all three. How many use exactly two?",
+   "answer": "32",
+   "rule": "Exactly two is (22 - 8) + (18 - 8) + (16 - 8) = 14 + 10 + 8 = 32, the pairwise total 56 minus three times the triple 24",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 76,
+   "question": "In a survey of 95 people, 48 use Reading, 42 use Writing, 38 use Speaking, 16 use Reading and Writing, 14 use Writing and Speaking, 12 use Speaking and Reading, and 6 use all three. How many use at least one?",
+   "answer": "92",
+   "rule": "Inclusion and exclusion gives 48 + 42 + 38 - 16 - 14 - 12 + 6 = 92. 95 and 89 come from a wrong correction, and 128 is the plain sum of the three skills",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 77,
+   "question": "In a survey of 95 people, 48 use Reading, 42 use Writing, 38 use Speaking, 16 use Reading and Writing, 14 use Writing and Speaking, 12 use Speaking and Reading, and 6 use all three. How many use none?",
+   "answer": "3",
+   "rule": "The union is 92, so those using none number 95 - 92 = 3. 5 and 1 are wrong subtractions, and 92 is the union. Check: 3 people use none of the three skills",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 78,
+   "question": "In a survey of 95 people, 48 use Reading, 42 use Writing, 38 use Speaking, 16 use Reading and Writing, 14 use Writing and Speaking, 12 use Speaking and Reading, and 6 use all three. How many use only Reading?",
+   "answer": "26",
+   "rule": "Only Reading is 48 - 16 - 12 + 6 = 26. 28 and 24 add or drop the triple, and 48 is the whole reading circle. Check: 26 people use only Reading",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 79,
+   "question": "In a survey of 95 people, 48 use Reading, 42 use Writing, 38 use Speaking, 16 use Reading and Writing, 14 use Writing and Speaking, 12 use Speaking and Reading, and 6 use all three. How many use exactly two?",
+   "answer": "24",
+   "rule": "Exactly two is (16 - 6) + (14 - 6) + (12 - 6) = 10 + 8 + 6 = 24, the pairwise total 42 minus three times the triple 18",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 80,
+   "question": "In a survey of 85 people, 40 use Cats, 38 use Dogs, 32 use Birds, 12 use Cats and Dogs, 10 use Dogs and Birds, 9 use Birds and Cats, and 4 use all three. How many use at least one?",
+   "answer": "83",
+   "rule": "Inclusion and exclusion gives 40 + 38 + 32 - 12 - 10 - 9 + 4 = 83. 86 and 80 come from a wrong correction, and 110 is the plain sum of the three pets",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 81,
+   "question": "In a survey of 85 people, 40 use Cats, 38 use Dogs, 32 use Birds, 12 use Cats and Dogs, 10 use Dogs and Birds, 9 use Birds and Cats, and 4 use all three. How many use none?",
+   "answer": "2",
+   "rule": "The union is 83, so those keeping none number 85 - 83 = 2. 4 and 0 are wrong subtractions, and 83 is the union. Check: 2 people keep none of the three pets",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 82,
+   "question": "In a survey of 85 people, 40 use Cats, 38 use Dogs, 32 use Birds, 12 use Cats and Dogs, 10 use Dogs and Birds, 9 use Birds and Cats, and 4 use all three. How many use only Cats?",
+   "answer": "23",
+   "rule": "Only Cats is 40 - 12 - 9 + 4 = 23. 25 and 21 add or drop the triple, and 40 is the whole cats circle. Check: 23 people keep only Cats",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 83,
+   "question": "In a survey of 85 people, 40 use Cats, 38 use Dogs, 32 use Birds, 12 use Cats and Dogs, 10 use Dogs and Birds, 9 use Birds and Cats, and 4 use all three. How many use exactly two?",
+   "answer": "19",
+   "rule": "Exactly two is (12 - 4) + (10 - 4) + (9 - 4) = 8 + 6 + 5 = 19, the pairwise total 31 minus three times the triple 12",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 84,
+   "question": "In a survey of 140 people, 70 use Rice, 62 use Dal, 58 use Curry, 24 use Rice and Dal, 20 use Dal and Curry, 18 use Curry and Rice, and 9 use all three. How many use at least one?",
+   "answer": "137",
+   "rule": "Inclusion and exclusion gives 70 + 62 + 58 - 24 - 20 - 18 + 9 = 137. 140 and 134 come from a wrong correction, and 190 is the plain sum of the three items",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 85,
+   "question": "In a survey of 140 people, 70 use Rice, 62 use Dal, 58 use Curry, 24 use Rice and Dal, 20 use Dal and Curry, 18 use Curry and Rice, and 9 use all three. How many use none?",
+   "answer": "3",
+   "rule": "The union is 137, so those using none number 140 - 137 = 3. 5 and 1 are wrong subtractions, and 137 is the union. Check: 3 people use none of the three items",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 86,
+   "question": "In a survey of 140 people, 70 use Rice, 62 use Dal, 58 use Curry, 24 use Rice and Dal, 20 use Dal and Curry, 18 use Curry and Rice, and 9 use all three. How many use only Rice?",
+   "answer": "37",
+   "rule": "Only Rice is 70 - 24 - 18 + 9 = 37. 39 and 35 add or drop the triple, and 70 is the whole rice circle. Check: 37 people use only Rice",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 87,
+   "question": "In a survey of 140 people, 70 use Rice, 62 use Dal, 58 use Curry, 24 use Rice and Dal, 20 use Dal and Curry, 18 use Curry and Rice, and 9 use all three. How many use exactly two?",
+   "answer": "35",
+   "rule": "Exactly two is (24 - 9) + (20 - 9) + (18 - 9) = 15 + 11 + 9 = 35, the pairwise total 62 minus three times the triple 27",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 88,
+   "question": "In a survey of 105 people, 52 use Red, 46 use Blue, 41 use Green, 17 use Red and Blue, 14 use Blue and Green, 13 use Green and Red, and 6 use all three. How many use at least one?",
+   "answer": "101",
+   "rule": "Inclusion and exclusion gives 52 + 46 + 41 - 17 - 14 - 13 + 6 = 101. 104 and 98 come from a wrong correction, and 139 is the plain sum of the three colours",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 89,
+   "question": "In a survey of 105 people, 52 use Red, 46 use Blue, 41 use Green, 17 use Red and Blue, 14 use Blue and Green, 13 use Green and Red, and 6 use all three. How many use none?",
+   "answer": "4",
+   "rule": "The union is 101, so those using none number 105 - 101 = 4. 6 and 2 are wrong subtractions, and 101 is the union. Check: 4 people use none of the three colours",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 90,
+   "question": "In a survey of 105 people, 52 use Red, 46 use Blue, 41 use Green, 17 use Red and Blue, 14 use Blue and Green, 13 use Green and Red, and 6 use all three. How many use only Red?",
+   "answer": "28",
+   "rule": "Only Red is 52 - 17 - 13 + 6 = 28. 30 and 26 add or drop the triple, and 52 is the whole red circle. Check: 28 people use only Red",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 91,
+   "question": "In a survey of 105 people, 52 use Red, 46 use Blue, 41 use Green, 17 use Red and Blue, 14 use Blue and Green, 13 use Green and Red, and 6 use all three. How many use exactly two?",
+   "answer": "26",
+   "rule": "Exactly two is (17 - 6) + (14 - 6) + (13 - 6) = 11 + 8 + 7 = 26, the pairwise total 44 minus three times the triple 18",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 92,
+   "question": "In a survey of 150 people, 72 use Train, 65 use Bus, 55 use Flight, 26 use Train and Bus, 22 use Bus and Flight, 19 use Flight and Train, and 10 use all three. How many use at least one?",
+   "answer": "135",
+   "rule": "Inclusion and exclusion gives 72 + 65 + 55 - 26 - 22 - 19 + 10 = 135. 138 and 132 come from a wrong correction, and 192 is the plain sum of the three modes",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 93,
+   "question": "In a survey of 150 people, 72 use Train, 65 use Bus, 55 use Flight, 26 use Train and Bus, 22 use Bus and Flight, 19 use Flight and Train, and 10 use all three. How many use none?",
+   "answer": "15",
+   "rule": "The union is 135, so those using none number 150 - 135 = 15. 17 and 13 are wrong subtractions, and 135 is the union. Check: 15 people use none of the three modes of transport",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 94,
+   "question": "In a survey of 150 people, 72 use Train, 65 use Bus, 55 use Flight, 26 use Train and Bus, 22 use Bus and Flight, 19 use Flight and Train, and 10 use all three. How many use only Train?",
+   "answer": "37",
+   "rule": "Only Train is 72 - 26 - 19 + 10 = 37. 39 and 35 add or drop the triple, and 72 is the whole train circle. Check: 37 people use only Train",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 95,
+   "question": "In a survey of 150 people, 72 use Train, 65 use Bus, 55 use Flight, 26 use Train and Bus, 22 use Bus and Flight, 19 use Flight and Train, and 10 use all three. How many use exactly two?",
+   "answer": "37",
+   "rule": "Exactly two is (26 - 10) + (22 - 10) + (19 - 10) = 16 + 12 + 9 = 37, the pairwise total 67 minus three times the triple 30",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  }
+ ],
+ "questions": [
+  {
+   "q": 0,
+   "question": "In a group of 60 students, 35 like Cricket, 30 like Football and 12 like both. How many like at least one of the two?",
+   "answer": "53",
+   "rule": "At least one is the union of the two sets, and the 12 who like both have been counted in both totals, so 35 + 30 - 12 = 53",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 1,
+   "question": "In a group of 60 students, 35 like Cricket, 30 like Football and 12 like both. How many like only Cricket?",
+   "answer": "23",
+   "rule": "Only Cricket means the 35 cricket lovers minus the 12 who also like football: 35 - 12 = 23. 35 is the whole cricket circle, 25 is 30 - 5, and 24 is a rounding slip",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 2,
+   "question": "In a group of 60 students, 35 like Cricket, 30 like Football and 12 like both. 60 জন ছাত্ৰৰ এটা দলত 35 জনে ক্ৰিকেট, 30 জনে ফুটবল আৰু 12 জনে দুয়োটা ভাল পায়। How many like neither?",
+   "answer": "7",
+   "rule": "The union is 35 + 30 - 12 = 53, so the students outside both circles number 60 - 53 = 7. 9 and 5 are wrong subtractions, and 3 would need a larger overlap",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 3,
+   "question": "In a group of 60 students, 35 like Cricket, 30 like Football and 12 like both. How many like exactly one subject?",
+   "answer": "41",
+   "rule": "Exactly one means the union minus the overlap: 53 - 12 = 41, which is also (35 - 12) + (30 - 12). 53 counts the 12 twice, 43 and 65 are wrong totals",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 4,
+   "question": "In a group of 80 students, 45 like Tea, 40 like Coffee and 15 like both. How many like at least one of the two?",
+   "answer": "70",
+   "rule": "The union is 45 + 40 - 15 = 70. 72 and 68 are near misses, and 85 adds the totals without the overlap. Check: 70 students like at least one drink",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 5,
+   "question": "In a group of 80 students, 45 like Tea, 40 like Coffee and 15 like both. How many like only Tea?",
+   "answer": "30",
+   "rule": "Only Tea is the tea circle minus the overlap: 45 - 15 = 30. 45 is the whole tea circle, and 32 and 31 are wrong subtractions. Check: 30 students like only Tea",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 6,
+   "question": "In a group of 80 students, 45 like Tea, 40 like Coffee and 15 like both. 80 জন ছাত্ৰৰ এটা দলত 45 জনে চাহ, 40 জনে কফি আৰু 15 জনে দুয়োটা ভাল পায়। How many like neither?",
+   "answer": "10",
+   "rule": "The union is 70, so the people outside both are 80 - 70 = 10. 12 and 8 are wrong subtractions, and 6 would need a bigger overlap. Check: 10 students like neither drink",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 7,
+   "question": "In a group of 80 students, 45 like Tea, 40 like Coffee and 15 like both. How many like exactly one subject?",
+   "answer": "55",
+   "rule": "Exactly one is the union minus the overlap: 70 - 15 = 55, the same as (45 - 15) + (40 - 15). 70 counts the 15 twice, 57 and 85 are wrong",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 8,
+   "question": "In a group of 50 students, 32 like Maths, 28 like Science and 10 like both. How many like at least one of the two?",
+   "answer": "50",
+   "rule": "The union is 32 + 28 - 10 = 50, which is the whole class. 52 and 48 are near misses, and 60 adds the totals without the overlap. Check: all 50 students like at least one subject",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 9,
+   "question": "In a group of 50 students, 32 like Maths, 28 like Science and 10 like both. How many like only Maths?",
+   "answer": "22",
+   "rule": "Only Maths is 32 - 10 = 22. 32 is the whole maths circle, and 24 and 23 are wrong subtractions. Check: 22 students like only Maths. The 10 students who like both subjects sit inside the Maths circle, so they must come out of the 32",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 10,
+   "question": "In a group of 50 students, 32 like Maths, 28 like Science and 10 like both. 50 জন ছাত্ৰৰ এটা দলত 32 জনে গণিত, 28 জনে বিজ্ঞান আৰু 10 জনে দুয়োটা ভাল পায়। How many like neither?",
+   "answer": "0",
+   "rule": "The union is 50 and the class is 50, so nobody is outside both circles: 50 - 50 = 0. 1, 2 and 4 would need a smaller union. Check: every student likes at least one of the two subjects",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 11,
+   "question": "In a group of 50 students, 32 like Maths, 28 like Science and 10 like both. How many like exactly one subject?",
+   "answer": "40",
+   "rule": "Exactly one is 50 - 10 = 40, the same as (32 - 10) + (28 - 10). 50 counts the 10 twice, and 42 and 60 are wrong. Check: 40 students like exactly one of the two subjects",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 12,
+   "question": "In a group of 70 students, 38 like Hindi, 34 like English and 14 like both. How many like at least one of the two?",
+   "answer": "58",
+   "rule": "The union is 38 + 34 - 14 = 58. 60 and 56 are near misses, and 72 adds the totals without removing the overlap. Check: 58 students like at least one language",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 13,
+   "question": "In a group of 70 students, 38 like Hindi, 34 like English and 14 like both. How many like only Hindi?",
+   "answer": "24",
+   "rule": "Only Hindi is 38 - 14 = 24. 38 is the whole Hindi circle, and 26 and 25 are wrong subtractions. Check: 24 students like only Hindi. The 14 students who like both languages sit inside the Hindi circle, so they must come out of the 38",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 14,
+   "question": "In a group of 70 students, 38 like Hindi, 34 like English and 14 like both. 70 জন ছাত্ৰৰ এটা দলত 38 জনে হিন্দী, 34 জনে ইংৰাজী আৰু 14 জনে দুয়োটা ভাল পায়। How many like neither?",
+   "answer": "12",
+   "rule": "The union is 58, so the students outside both are 70 - 58 = 12. 14 and 10 are wrong subtractions, and 6 would need a larger overlap. Check: 12 students like neither language",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 15,
+   "question": "In a group of 70 students, 38 like Hindi, 34 like English and 14 like both. How many like exactly one subject?",
+   "answer": "44",
+   "rule": "Exactly one is 58 - 14 = 44, the same as (38 - 14) + (34 - 14). 58 counts the 14 twice, and 46 and 72 are wrong. Check: 44 students like exactly one language",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 16,
+   "question": "In a group of 45 students, 26 like Singing, 24 like Dancing and 8 like both. How many like at least one of the two?",
+   "answer": "42",
+   "rule": "The union is 26 + 24 - 8 = 42. 44 and 40 are near misses, and 50 adds the totals without the overlap. Check: 42 students like at least one of singing and dancing",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 17,
+   "question": "In a group of 45 students, 26 like Singing, 24 like Dancing and 8 like both. How many like only Singing?",
+   "answer": "18",
+   "rule": "Only Singing is 26 - 8 = 18. 26 is the whole singing circle, and 20 and 19 are wrong subtractions. Check: 18 students like only Singing. The 8 students who like both singing and dancing sit inside the singing circle, so they must come out",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 18,
+   "question": "In a group of 45 students, 26 like Singing, 24 like Dancing and 8 like both. 45 জন ছাত্ৰৰ এটা দলত 26 জনে গান, 24 জনে নাচ আৰু 8 জনে দুয়োটা ভাল পায়। How many like neither?",
+   "answer": "3",
+   "rule": "The union is 42, so those outside both are 45 - 42 = 3. 5 and 1 are wrong subtractions, and 7 would need a larger overlap. Check: 3 students like neither singing nor dancing",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 19,
+   "question": "In a group of 45 students, 26 like Singing, 24 like Dancing and 8 like both. How many like exactly one subject?",
+   "answer": "34",
+   "rule": "Exactly one is 42 - 8 = 34, the same as (26 - 8) + (24 - 8). 42 counts the 8 twice, and 36 and 50 are wrong. Check: 34 students like exactly one of singing and dancing",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 20,
+   "question": "In a group of 55 students, 30 like Chess, 25 like Carrom and 9 like both. How many like at least one of the two?",
+   "answer": "46",
+   "rule": "The union is 30 + 25 - 9 = 46. 48 and 44 are near misses, and 55 adds the totals without the overlap. Check: 46 students like at least one of chess and carrom",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 21,
+   "question": "In a group of 55 students, 30 like Chess, 25 like Carrom and 9 like both. How many like only Chess?",
+   "answer": "21",
+   "rule": "Only Chess is 30 - 9 = 21. 30 is the whole chess circle, and 23 and 22 are wrong subtractions. Check: 21 students like only Chess. The 9 students who like both games sit inside the chess circle, so they must come out of the 30",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 22,
+   "question": "In a group of 55 students, 30 like Chess, 25 like Carrom and 9 like both. How many like neither?",
+   "answer": "9",
+   "rule": "The union is 46, so those outside both are 55 - 46 = 9. 11 and 7 are wrong subtractions, and 0 would mean everyone plays one of the two",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 23,
+   "question": "In a group of 55 students, 30 like Chess, 25 like Carrom and 9 like both. How many like exactly one subject?",
+   "answer": "37",
+   "rule": "Exactly one is 46 - 9 = 37, the same as (30 - 9) + (25 - 9). 46 counts the 9 twice, and 39 and 55 are wrong. Check: 37 students like exactly one of chess and carrom",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 24,
+   "question": "In a class of 110 students, 50 study Physics, 45 study Chemistry, 40 study Maths, 15 study Physics and Chemistry, 12 study Chemistry and Maths, 10 study Maths and Physics, and 5 study all three. 110 জন ছাত্ৰৰ এটা শ্ৰেণীত 50 জনে পদাৰ্থবিজ্ঞান, 45 জনে ৰসায়নবিজ্ঞান, 40 জনে গণিত, 15 জনে পদাৰ্থ আৰু ৰসায়ন, 12 জনে ৰসায়ন আৰু গণিত, 10 জনে গণিত আৰু পদাৰ্থ, আৰু 5 জনে তিনিওটা পঢ়ে। How many study at least one?",
+   "answer": "103",
+   "rule": "Inclusion and exclusion gives 50 + 45 + 40 - 15 - 12 - 10 + 5 = 103. 106 and 100 come from adding or dropping one correction, and 135 is the plain sum of the three subjects",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 25,
+   "question": "In a class of 110 students, 50 study Physics, 45 study Chemistry, 40 study Maths, 15 study Physics and Chemistry, 12 study Chemistry and Maths, 10 study Maths and Physics, and 5 study all three. 110 জন ছাত্ৰৰ এটা শ্ৰেণীত 50 জনে পদাৰ্থবিজ্ঞান, 45 জনে ৰসায়নবিজ্ঞান, 40 জনে গণিত, 15 জনে পদাৰ্থ আৰু ৰসায়ন, 12 জনে ৰসায়ন আৰু গণিত, 10 জনে গণিত আৰু পদাৰ্থ, আৰু 5 জনে তিনিওটা পঢ়ে। How many study only Physics?",
+   "answer": "30",
+   "rule": "Only Physics is the physics circle minus both overlaps plus the triple count once: 50 - 15 - 10 + 5 = 30. 32 and 28 add or drop the triple, and 50 is the whole physics circle",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 26,
+   "question": "In a class of 110 students, 50 study Physics, 45 study Chemistry, 40 study Maths, 15 study Physics and Chemistry, 12 study Chemistry and Maths, 10 study Maths and Physics, and 5 study all three. 110 জন ছাত্ৰৰ এটা শ্ৰেণীত 50 জনে পদাৰ্থবিজ্ঞান, 45 জনে ৰসায়নবিজ্ঞান, 40 জনে গণিত, 15 জনে পদাৰ্থ আৰু ৰসায়ন, 12 জনে ৰসায়ন আৰু গণিত, 10 জনে গণিত আৰু পদাৰ্থ, আৰু 5 জনে তিনিওটা পঢ়ে। How many study none of the three?",
+   "answer": "7",
+   "rule": "The union is 103, so the students studying none of the three number 110 - 103 = 7. 5 and 3 are wrong subtractions, and 103 is the union itself",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 27,
+   "question": "In a class of 110 students, 50 study Physics, 45 study Chemistry, 40 study Maths, 15 study Physics and Chemistry, 12 study Chemistry and Maths, 10 study Maths and Physics, and 5 study all three. 110 জন ছাত্ৰৰ এটা শ্ৰেণীত 50 জনে পদাৰ্থবিজ্ঞান, 45 জনে ৰসায়নবিজ্ঞান, 40 জনে গণিত, 15 জনে পদাৰ্থ আৰু ৰসায়ন, 12 জনে ৰসায়ন আৰু গণিত, 10 জনে গণিত আৰু পদাৰ্থ, আৰু 5 জনে তিনিওটা পঢ়ে। How many study exactly two subjects?",
+   "answer": "22",
+   "rule": "Exactly two is (15 - 5) + (12 - 5) + (10 - 5) = 10 + 7 + 5 = 22, that is the pairwise total 37 minus three times the triple 15",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 28,
+   "question": "In a class of 120 students, 60 study Tea, 50 study Coffee, 45 study Milk, 20 study Tea and Coffee, 15 study Coffee and Milk, 12 study Milk and Tea, and 6 study all three. How many study at least one?",
+   "answer": "114",
+   "rule": "Inclusion and exclusion gives 60 + 50 + 45 - 20 - 15 - 12 + 6 = 114. 117 and 111 come from a wrong correction, and 155 is the plain sum of the three drinks",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 29,
+   "question": "In a class of 120 students, 60 study Tea, 50 study Coffee, 45 study Milk, 20 study Tea and Coffee, 15 study Coffee and Milk, 12 study Milk and Tea, and 6 study all three. How many study only Tea?",
+   "answer": "34",
+   "rule": "Only Tea is 60 - 20 - 12 + 6 = 34. 36 and 32 add or drop the triple, and 60 is the whole tea circle. Check: 34 students study only Tea",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 30,
+   "question": "In a class of 120 students, 60 study Tea, 50 study Coffee, 45 study Milk, 20 study Tea and Coffee, 15 study Coffee and Milk, 12 study Milk and Tea, and 6 study all three. How many study none of the three?",
+   "answer": "6",
+   "rule": "The union is 114, so the students outside all three number 120 - 114 = 6. 8 and 4 are wrong subtractions, and 114 is the union. Check: 6 students study none of the three drinks",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 31,
+   "question": "In a class of 120 students, 60 study Tea, 50 study Coffee, 45 study Milk, 20 study Tea and Coffee, 15 study Coffee and Milk, 12 study Milk and Tea, and 6 study all three. How many study exactly two subjects?",
+   "answer": "29",
+   "rule": "Exactly two is (20 - 6) + (15 - 6) + (12 - 6) = 14 + 9 + 6 = 29, the pairwise total 47 minus three times the triple 18",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 32,
+   "question": "In a class of 100 students, 45 study Cricket, 40 study Football, 35 study Hockey, 12 study Cricket and Football, 10 study Football and Hockey, 8 study Hockey and Cricket, and 4 study all three. 100 জন ছাত্ৰৰ এটা শ্ৰেণীত 45 জনে ক্ৰিকেট, 40 জনে ফুটবল, 35 জনে হকী, 12 জনে ক্ৰিকেট আৰু ফুটবল, 10 জনে ফুটবল আৰু হকী, 8 জনে হকী আৰু ক্ৰিকেট, আৰু 4 জনে তিনিওটা খেলে। How many play at least one?",
+   "answer": "94",
+   "rule": "Inclusion and exclusion gives 45 + 40 + 35 - 12 - 10 - 8 + 4 = 94. 97 and 91 come from a wrong correction, and 120 is the plain sum of the three games",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 33,
+   "question": "In a class of 100 students, 45 study Cricket, 40 study Football, 35 study Hockey, 12 study Cricket and Football, 10 study Football and Hockey, 8 study Hockey and Cricket, and 4 study all three. 100 জন ছাত্ৰৰ এটা শ্ৰেণীত 45 জনে ক্ৰিকেট, 40 জনে ফুটবল, 35 জনে হকী, 12 জনে ক্ৰিকেট আৰু ফুটবল, 10 জনে ফুটবল আৰু হকী, 8 জনে হকী আৰু ক্ৰিকেট, আৰু 4 জনে তিনিওটা খেলে। How many play only Cricket?",
+   "answer": "29",
+   "rule": "Only Cricket is 45 - 12 - 8 + 4 = 29: the cricket total loses both of its overlaps and takes the triple back once. 31 and 27 add or drop the triple, and 45 is the whole cricket circle",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 34,
+   "question": "In a class of 100 students, 45 study Cricket, 40 study Football, 35 study Hockey, 12 study Cricket and Football, 10 study Football and Hockey, 8 study Hockey and Cricket, and 4 study all three. 100 জন ছাত্ৰৰ এটা শ্ৰেণীত 45 জনে ক্ৰিকেট, 40 জনে ফুটবল, 35 জনে হকী, 12 জনে ক্ৰিকেট আৰু ফুটবল, 10 জনে ফুটবল আৰু হকী, 8 জনে হকী আৰু ক্ৰিকেট, আৰু 4 জনে তিনিওটা খেলে। How many play none of the three?",
+   "answer": "6",
+   "rule": "The union is 94, so the students playing none of the three number 100 - 94 = 6. 4 and 2 are wrong subtractions, and 94 is the union itself",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 35,
+   "question": "In a class of 100 students, 45 study Cricket, 40 study Football, 35 study Hockey, 12 study Cricket and Football, 10 study Football and Hockey, 8 study Hockey and Cricket, and 4 study all three. 100 জন ছাত্ৰৰ এটা শ্ৰেণীত 45 জনে ক্ৰিকেট, 40 জনে ফুটবল, 35 জনে হকী, 12 জনে ক্ৰিকেট আৰু ফুটবল, 10 জনে ফুটবল আৰু হকী, 8 জনে হকী আৰু ক্ৰিকেট, আৰু 4 জনে তিনিওটা খেলে। How many play exactly two games?",
+   "answer": "18",
+   "rule": "Exactly two is (12 - 4) + (10 - 4) + (8 - 4) = 8 + 6 + 4 = 18, the pairwise total 30 minus three times the triple 12",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 36,
+   "question": "In a class of 120 students, 55 study English, 50 study Hindi, 48 study Assamese, 18 study English and Hindi, 16 study Hindi and Assamese, 14 study Assamese and English, and 7 study all three. 120 জন ছাত্ৰৰ এটা শ্ৰেণীত 55 জনে ইংৰাজী, 50 জনে হিন্দী, 48 জনে অসমীয়া, 18 জনে ইংৰাজী আৰু হিন্দী, 16 জনে হিন্দী আৰু অসমীয়া, 14 জনে অসমীয়া আৰু ইংৰাজী, আৰু 7 জনে তিনিওটা পঢ়ে। How many study at least one?",
+   "answer": "112",
+   "rule": "Inclusion and exclusion gives 55 + 50 + 48 - 18 - 16 - 14 + 7 = 112. 115 and 109 come from a wrong correction, and 153 is the plain sum of the three languages",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 37,
+   "question": "In a class of 120 students, 55 study English, 50 study Hindi, 48 study Assamese, 18 study English and Hindi, 16 study Hindi and Assamese, 14 study Assamese and English, and 7 study all three. 120 জন ছাত্ৰৰ এটা শ্ৰেণীত 55 জনে ইংৰাজী, 50 জনে হিন্দী, 48 জনে অসমীয়া, 18 জনে ইংৰাজী আৰু হিন্দী, 16 জনে হিন্দী আৰু অসমীয়া, 14 জনে অসমীয়া আৰু ইংৰাজী, আৰু 7 জনে তিনিওটা পঢ়ে। How many study only English?",
+   "answer": "30",
+   "rule": "Only English is 55 - 18 - 14 + 7 = 30. 32 and 28 add or drop the triple, and 55 is the whole English circle. Check: 30 students study only English",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 38,
+   "question": "In a class of 120 students, 55 study English, 50 study Hindi, 48 study Assamese, 18 study English and Hindi, 16 study Hindi and Assamese, 14 study Assamese and English, and 7 study all three. 120 জন ছাত্ৰৰ এটা শ্ৰেণীত 55 জনে ইংৰাজী, 50 জনে হিন্দী, 48 জনে অসমীয়া, 18 জনে ইংৰাজী আৰু হিন্দী, 16 জনে হিন্দী আৰু অসমীয়া, 14 জনে অসমীয়া আৰু ইংৰাজী, আৰু 7 জনে তিনিওটা পঢ়ে। How many study none of the three?",
+   "answer": "8",
+   "rule": "The union is 112, so the students studying none of the three number 120 - 112 = 8. 6 and 4 are wrong subtractions, and 112 is the union. Check: 8 students study none of the three languages",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 39,
+   "question": "In a class of 120 students, 55 study English, 50 study Hindi, 48 study Assamese, 18 study English and Hindi, 16 study Hindi and Assamese, 14 study Assamese and English, and 7 study all three. 120 জন ছাত্ৰৰ এটা শ্ৰেণীত 55 জনে ইংৰাজী, 50 জনে হিন্দী, 48 জনে অসমীয়া, 18 জনে ইংৰাজী আৰু হিন্দী, 16 জনে হিন্দী আৰু অসমীয়া, 14 জনে অসমীয়া আৰু ইংৰাজী, আৰু 7 জনে তিনিওটা পঢ়ে। How many study exactly two languages?",
+   "answer": "27",
+   "rule": "Exactly two is (18 - 7) + (16 - 7) + (14 - 7) = 11 + 9 + 7 = 27, the pairwise total 48 minus three times the triple 21",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 40,
+   "question": "In a group of 75 people, 42 like Apple, 36 like Mango and 18 like both. How many like at least one?",
+   "answer": "60",
+   "rule": "The union is 42 + 36 - 18 = 60. 62 and 58 are near misses, and 78 adds the totals without the overlap. Check: 60 people like at least one of the two fruits",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 41,
+   "question": "In a group of 75 people, 42 like Apple, 36 like Mango and 18 like both. How many like only Mango?",
+   "answer": "18",
+   "rule": "Only Mango is 36 - 18 = 18. 36 is the whole mango circle, and 20 and 54 are wrong subtractions. Check: 18 people like only Mango. The 18 who like both fruits are already inside the mango total, so one subtraction clears them",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 42,
+   "question": "In a group of 75 people, 42 like Apple, 36 like Mango and 18 like both. How many like neither?",
+   "answer": "15",
+   "rule": "The union is 60, so those outside both are 75 - 60 = 15. 17 and 13 are wrong subtractions, and 3 would need a larger overlap. Check: 15 people like neither fruit",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 43,
+   "question": "In a group of 75 people, 42 like Apple, 36 like Mango and 18 like both. How many like exactly one?",
+   "answer": "42",
+   "rule": "Exactly one is 60 - 18 = 42, the same as (42 - 18) + (36 - 18). 60 counts the 18 twice, and 44 and 78 are wrong. Check: 42 people like exactly one of the two fruits",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 44,
+   "question": "In a group of 65 people, 34 like Cycling, 30 like Swimming and 11 like both. How many like at least one?",
+   "answer": "53",
+   "rule": "The union is 34 + 30 - 11 = 53. 55 and 51 are near misses, and 64 adds the totals without the overlap. Check: 53 people like at least one of the two activities",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 45,
+   "question": "In a group of 65 people, 34 like Cycling, 30 like Swimming and 11 like both. How many like only Swimming?",
+   "answer": "19",
+   "rule": "Only Swimming is 30 - 11 = 19. 30 is the whole swimming circle, 21 and 41 are wrong subtractions. Check: 19 people like only Swimming. The 11 who like both activities are already inside the swimming total, so one subtraction clears them",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 46,
+   "question": "In a group of 65 people, 34 like Cycling, 30 like Swimming and 11 like both. How many like neither?",
+   "answer": "12",
+   "rule": "The union is 53, so those outside both are 65 - 53 = 12. 14 and 10 are wrong subtractions, and 1 would need a much larger overlap. Check: 12 people like neither activity",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 47,
+   "question": "In a group of 65 people, 34 like Cycling, 30 like Swimming and 11 like both. How many like exactly one?",
+   "answer": "42",
+   "rule": "Exactly one is 53 - 11 = 42, the same as (34 - 11) + (30 - 11). 53 counts the 11 twice, and 44 and 64 are wrong. Check: 42 people like exactly one of the two activities",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 48,
+   "question": "In a group of 58 people, 31 like History, 27 like Geography and 13 like both. How many like at least one?",
+   "answer": "45",
+   "rule": "The union is 31 + 27 - 13 = 45. 47 and 43 are near misses, and 58 adds the totals without the overlap. Check: 45 people like at least one of the two subjects",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 49,
+   "question": "In a group of 58 people, 31 like History, 27 like Geography and 13 like both. How many like only Geography?",
+   "answer": "14",
+   "rule": "Only Geography is 27 - 13 = 14. 27 is the whole geography circle, 16 and 40 are wrong subtractions. Check: 14 people like only Geography. The 13 who like both subjects are already inside the geography total, so one subtraction clears them",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 50,
+   "question": "In a group of 58 people, 31 like History, 27 like Geography and 13 like both. How many like neither?",
+   "answer": "13",
+   "rule": "The union is 45, so those outside both are 58 - 45 = 13. 15 and 11 are wrong subtractions, and 0 would mean everyone likes one of the two",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 51,
+   "question": "In a group of 58 people, 31 like History, 27 like Geography and 13 like both. How many like exactly one?",
+   "answer": "32",
+   "rule": "Exactly one is 45 - 13 = 32, the same as (31 - 13) + (27 - 13). 45 counts the 13 twice, and 34 and 58 are wrong. Check: 32 people like exactly one of the two subjects",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 52,
+   "question": "In a group of 52 people, 29 like Painting, 25 like Music and 7 like both. How many like at least one?",
+   "answer": "47",
+   "rule": "The union is 29 + 25 - 7 = 47. 49 and 45 are near misses, and 54 adds the totals without the overlap. Check: 47 people like at least one of the two arts",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 53,
+   "question": "In a group of 52 people, 29 like Painting, 25 like Music and 7 like both. How many like only Music?",
+   "answer": "18",
+   "rule": "Only Music is 25 - 7 = 18. 25 is the whole music circle, 20 and 32 are wrong subtractions. Check: 18 people like only Music. The 7 who like both arts are already inside the music total, so one subtraction clears them",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 54,
+   "question": "In a group of 52 people, 29 like Painting, 25 like Music and 7 like both. How many like neither?",
+   "answer": "5",
+   "rule": "The union is 47, so those outside both are 52 - 47 = 5. 7 and 3 are wrong subtractions, and 1 would need a larger overlap. Check: 5 people like neither art",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 55,
+   "question": "In a group of 52 people, 29 like Painting, 25 like Music and 7 like both. How many like exactly one?",
+   "answer": "40",
+   "rule": "Exactly one is 47 - 7 = 40, the same as (29 - 7) + (25 - 7). 47 counts the 7 twice, and 42 and 54 are wrong. Check: 40 people like exactly one of the two arts",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 56,
+   "question": "In a group of 88 people, 47 like Coffee, 39 like Juice and 16 like both. How many like at least one?",
+   "answer": "70",
+   "rule": "The union is 47 + 39 - 16 = 70. 72 and 68 are near misses, and 86 adds the totals without the overlap. Check: 70 people like at least one of the two drinks",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 57,
+   "question": "In a group of 88 people, 47 like Coffee, 39 like Juice and 16 like both. How many like only Juice?",
+   "answer": "23",
+   "rule": "Only Juice is 39 - 16 = 23. 39 is the whole juice circle, 25 and 55 are wrong subtractions. Check: 23 people like only Juice. The 16 who like both drinks are already inside the juice total, so one subtraction clears them",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 58,
+   "question": "In a group of 88 people, 47 like Coffee, 39 like Juice and 16 like both. How many like neither?",
+   "answer": "18",
+   "rule": "The union is 70, so those outside both are 88 - 70 = 18. 20 and 16 are wrong subtractions, and 2 would need a much larger overlap. Check: 18 people like neither drink",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 59,
+   "question": "In a group of 88 people, 47 like Coffee, 39 like Juice and 16 like both. How many like exactly one?",
+   "answer": "54",
+   "rule": "Exactly one is 70 - 16 = 54, the same as (47 - 16) + (39 - 16). 70 counts the 16 twice, and 56 and 86 are wrong. Check: 54 people like exactly one of the two drinks",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 60,
+   "question": "In a group of 48 people, 27 like Badminton, 22 like Tennis and 6 like both. How many like at least one?",
+   "answer": "43",
+   "rule": "The union is 27 + 22 - 6 = 43. 45 and 41 are near misses, and 49 adds the totals without the overlap. Check: 43 people like at least one of the two games",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 61,
+   "question": "In a group of 48 people, 27 like Badminton, 22 like Tennis and 6 like both. How many like only Tennis?",
+   "answer": "16",
+   "rule": "Only Tennis is 22 - 6 = 16. 22 is the whole tennis circle, 18 and 28 are wrong subtractions. Check: 16 people like only Tennis. The 6 who like both games are already inside the tennis total, so one subtraction clears them",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 62,
+   "question": "In a group of 48 people, 27 like Badminton, 22 like Tennis and 6 like both. How many like neither?",
+   "answer": "5",
+   "rule": "The union is 43, so those outside both are 48 - 43 = 5. 7 and 3 are wrong subtractions, and 1 would need a larger overlap. Check: 5 people like neither game",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 63,
+   "question": "In a group of 48 people, 27 like Badminton, 22 like Tennis and 6 like both. How many like exactly one?",
+   "answer": "37",
+   "rule": "Exactly one is 43 - 6 = 37, the same as (27 - 6) + (22 - 6). 43 counts the 6 twice, and 39 and 49 are wrong. Check: 37 people like exactly one of the two games",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 64,
+   "question": "In a group of 72 people, 40 like Biology, 33 like Physics and 17 like both. How many like at least one?",
+   "answer": "56",
+   "rule": "The union is 40 + 33 - 17 = 56. 58 and 54 are near misses, and 73 adds the totals without the overlap. Check: 56 people like at least one of the two subjects",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 65,
+   "question": "In a group of 72 people, 40 like Biology, 33 like Physics and 17 like both. How many like only Physics?",
+   "answer": "16",
+   "rule": "Only Physics is 33 - 17 = 16. 33 is the whole physics circle, and 18 and 50 are wrong subtractions. Check: 16 people like only Physics. The 17 who like both subjects sit inside the physics total, so they come out of the 33",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 66,
+   "question": "In a group of 72 people, 40 like Biology, 33 like Physics and 17 like both. How many like neither?",
+   "answer": "16",
+   "rule": "The union is 56, so those outside both are 72 - 56 = 16. 18 and 14 are wrong subtractions, and 12 would need a larger overlap. Check: 16 people like neither subject",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 67,
+   "question": "In a group of 72 people, 40 like Biology, 33 like Physics and 17 like both. How many like exactly one?",
+   "answer": "39",
+   "rule": "Exactly one is 56 - 17 = 39, the same as (40 - 17) + (33 - 17). 56 counts the 17 twice, and 41 and 73 are wrong. Check: 39 people like exactly one of the two subjects",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 68,
+   "question": "In a group of 62 people, 36 like Walking, 28 like Jogging and 12 like both. How many like at least one?",
+   "answer": "52",
+   "rule": "The union is 36 + 28 - 12 = 52. 54 and 50 are near misses, and 64 adds the totals without the overlap. Check: 52 people like at least one of the two activities",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 69,
+   "question": "In a group of 62 people, 36 like Walking, 28 like Jogging and 12 like both. How many like only Jogging?",
+   "answer": "16",
+   "rule": "Only Jogging is 28 - 12 = 16. 28 is the whole jogging circle, and 18 and 40 are wrong subtractions. Check: 16 people like only Jogging. The 12 who like both activities sit inside the jogging total, so they come out of the 28",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 70,
+   "question": "In a group of 62 people, 36 like Walking, 28 like Jogging and 12 like both. How many like neither?",
+   "answer": "10",
+   "rule": "The union is 52, so those outside both are 62 - 52 = 10. 12 and 8 are wrong subtractions, and 6 would need a larger overlap. Check: 10 people like neither activity",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 71,
+   "question": "In a group of 62 people, 36 like Walking, 28 like Jogging and 12 like both. How many like exactly one?",
+   "answer": "40",
+   "rule": "Exactly one is 52 - 12 = 40, the same as (36 - 12) + (28 - 12). 52 counts the 12 twice, and 42 and 64 are wrong. Check: 40 people like exactly one of the two activities",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 72,
+   "question": "In a survey of 130 people, 65 use Apple, 58 use Banana, 52 use Mango, 22 use Apple and Banana, 18 use Banana and Mango, 16 use Mango and Apple, and 8 use all three. How many use at least one?",
+   "answer": "127",
+   "rule": "Inclusion and exclusion gives 65 + 58 + 52 - 22 - 18 - 16 + 8 = 127. 130 and 124 come from a wrong correction, and 175 is the plain sum of the three fruits",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 73,
+   "question": "In a survey of 130 people, 65 use Apple, 58 use Banana, 52 use Mango, 22 use Apple and Banana, 18 use Banana and Mango, 16 use Mango and Apple, and 8 use all three. How many use none?",
+   "answer": "3",
+   "rule": "The union is 127, so those using none of the three number 130 - 127 = 3. 5 and 1 are wrong subtractions, and 127 is the union. Check: 3 people use none of the three fruits",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 74,
+   "question": "In a survey of 130 people, 65 use Apple, 58 use Banana, 52 use Mango, 22 use Apple and Banana, 18 use Banana and Mango, 16 use Mango and Apple, and 8 use all three. How many use only Apple?",
+   "answer": "35",
+   "rule": "Only Apple is 65 - 22 - 16 + 8 = 35. 37 and 33 add or drop the triple, and 65 is the whole apple circle. Check: 35 people use only Apple",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 75,
+   "question": "In a survey of 130 people, 65 use Apple, 58 use Banana, 52 use Mango, 22 use Apple and Banana, 18 use Banana and Mango, 16 use Mango and Apple, and 8 use all three. How many use exactly two?",
+   "answer": "32",
+   "rule": "Exactly two is (22 - 8) + (18 - 8) + (16 - 8) = 14 + 10 + 8 = 32, the pairwise total 56 minus three times the triple 24",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 76,
+   "question": "In a survey of 95 people, 48 use Reading, 42 use Writing, 38 use Speaking, 16 use Reading and Writing, 14 use Writing and Speaking, 12 use Speaking and Reading, and 6 use all three. How many use at least one?",
+   "answer": "92",
+   "rule": "Inclusion and exclusion gives 48 + 42 + 38 - 16 - 14 - 12 + 6 = 92. 95 and 89 come from a wrong correction, and 128 is the plain sum of the three skills",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 77,
+   "question": "In a survey of 95 people, 48 use Reading, 42 use Writing, 38 use Speaking, 16 use Reading and Writing, 14 use Writing and Speaking, 12 use Speaking and Reading, and 6 use all three. How many use none?",
+   "answer": "3",
+   "rule": "The union is 92, so those using none number 95 - 92 = 3. 5 and 1 are wrong subtractions, and 92 is the union. Check: 3 people use none of the three skills",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 78,
+   "question": "In a survey of 95 people, 48 use Reading, 42 use Writing, 38 use Speaking, 16 use Reading and Writing, 14 use Writing and Speaking, 12 use Speaking and Reading, and 6 use all three. How many use only Reading?",
+   "answer": "26",
+   "rule": "Only Reading is 48 - 16 - 12 + 6 = 26. 28 and 24 add or drop the triple, and 48 is the whole reading circle. Check: 26 people use only Reading",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 79,
+   "question": "In a survey of 95 people, 48 use Reading, 42 use Writing, 38 use Speaking, 16 use Reading and Writing, 14 use Writing and Speaking, 12 use Speaking and Reading, and 6 use all three. How many use exactly two?",
+   "answer": "24",
+   "rule": "Exactly two is (16 - 6) + (14 - 6) + (12 - 6) = 10 + 8 + 6 = 24, the pairwise total 42 minus three times the triple 18",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 80,
+   "question": "In a survey of 85 people, 40 use Cats, 38 use Dogs, 32 use Birds, 12 use Cats and Dogs, 10 use Dogs and Birds, 9 use Birds and Cats, and 4 use all three. How many use at least one?",
+   "answer": "83",
+   "rule": "Inclusion and exclusion gives 40 + 38 + 32 - 12 - 10 - 9 + 4 = 83. 86 and 80 come from a wrong correction, and 110 is the plain sum of the three pets",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 81,
+   "question": "In a survey of 85 people, 40 use Cats, 38 use Dogs, 32 use Birds, 12 use Cats and Dogs, 10 use Dogs and Birds, 9 use Birds and Cats, and 4 use all three. How many use none?",
+   "answer": "2",
+   "rule": "The union is 83, so those keeping none number 85 - 83 = 2. 4 and 0 are wrong subtractions, and 83 is the union. Check: 2 people keep none of the three pets",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 82,
+   "question": "In a survey of 85 people, 40 use Cats, 38 use Dogs, 32 use Birds, 12 use Cats and Dogs, 10 use Dogs and Birds, 9 use Birds and Cats, and 4 use all three. How many use only Cats?",
+   "answer": "23",
+   "rule": "Only Cats is 40 - 12 - 9 + 4 = 23. 25 and 21 add or drop the triple, and 40 is the whole cats circle. Check: 23 people keep only Cats",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 83,
+   "question": "In a survey of 85 people, 40 use Cats, 38 use Dogs, 32 use Birds, 12 use Cats and Dogs, 10 use Dogs and Birds, 9 use Birds and Cats, and 4 use all three. How many use exactly two?",
+   "answer": "19",
+   "rule": "Exactly two is (12 - 4) + (10 - 4) + (9 - 4) = 8 + 6 + 5 = 19, the pairwise total 31 minus three times the triple 12",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 84,
+   "question": "In a survey of 140 people, 70 use Rice, 62 use Dal, 58 use Curry, 24 use Rice and Dal, 20 use Dal and Curry, 18 use Curry and Rice, and 9 use all three. How many use at least one?",
+   "answer": "137",
+   "rule": "Inclusion and exclusion gives 70 + 62 + 58 - 24 - 20 - 18 + 9 = 137. 140 and 134 come from a wrong correction, and 190 is the plain sum of the three items",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 85,
+   "question": "In a survey of 140 people, 70 use Rice, 62 use Dal, 58 use Curry, 24 use Rice and Dal, 20 use Dal and Curry, 18 use Curry and Rice, and 9 use all three. How many use none?",
+   "answer": "3",
+   "rule": "The union is 137, so those using none number 140 - 137 = 3. 5 and 1 are wrong subtractions, and 137 is the union. Check: 3 people use none of the three items",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 86,
+   "question": "In a survey of 140 people, 70 use Rice, 62 use Dal, 58 use Curry, 24 use Rice and Dal, 20 use Dal and Curry, 18 use Curry and Rice, and 9 use all three. How many use only Rice?",
+   "answer": "37",
+   "rule": "Only Rice is 70 - 24 - 18 + 9 = 37. 39 and 35 add or drop the triple, and 70 is the whole rice circle. Check: 37 people use only Rice",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 87,
+   "question": "In a survey of 140 people, 70 use Rice, 62 use Dal, 58 use Curry, 24 use Rice and Dal, 20 use Dal and Curry, 18 use Curry and Rice, and 9 use all three. How many use exactly two?",
+   "answer": "35",
+   "rule": "Exactly two is (24 - 9) + (20 - 9) + (18 - 9) = 15 + 11 + 9 = 35, the pairwise total 62 minus three times the triple 27",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 88,
+   "question": "In a survey of 105 people, 52 use Red, 46 use Blue, 41 use Green, 17 use Red and Blue, 14 use Blue and Green, 13 use Green and Red, and 6 use all three. How many use at least one?",
+   "answer": "101",
+   "rule": "Inclusion and exclusion gives 52 + 46 + 41 - 17 - 14 - 13 + 6 = 101. 104 and 98 come from a wrong correction, and 139 is the plain sum of the three colours",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 89,
+   "question": "In a survey of 105 people, 52 use Red, 46 use Blue, 41 use Green, 17 use Red and Blue, 14 use Blue and Green, 13 use Green and Red, and 6 use all three. How many use none?",
+   "answer": "4",
+   "rule": "The union is 101, so those using none number 105 - 101 = 4. 6 and 2 are wrong subtractions, and 101 is the union. Check: 4 people use none of the three colours",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 90,
+   "question": "In a survey of 105 people, 52 use Red, 46 use Blue, 41 use Green, 17 use Red and Blue, 14 use Blue and Green, 13 use Green and Red, and 6 use all three. How many use only Red?",
+   "answer": "28",
+   "rule": "Only Red is 52 - 17 - 13 + 6 = 28. 30 and 26 add or drop the triple, and 52 is the whole red circle. Check: 28 people use only Red",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 91,
+   "question": "In a survey of 105 people, 52 use Red, 46 use Blue, 41 use Green, 17 use Red and Blue, 14 use Blue and Green, 13 use Green and Red, and 6 use all three. How many use exactly two?",
+   "answer": "26",
+   "rule": "Exactly two is (17 - 6) + (14 - 6) + (13 - 6) = 11 + 8 + 7 = 26, the pairwise total 44 minus three times the triple 18",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 92,
+   "question": "In a survey of 150 people, 72 use Train, 65 use Bus, 55 use Flight, 26 use Train and Bus, 22 use Bus and Flight, 19 use Flight and Train, and 10 use all three. How many use at least one?",
+   "answer": "135",
+   "rule": "Inclusion and exclusion gives 72 + 65 + 55 - 26 - 22 - 19 + 10 = 135. 138 and 132 come from a wrong correction, and 192 is the plain sum of the three modes",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 93,
+   "question": "In a survey of 150 people, 72 use Train, 65 use Bus, 55 use Flight, 26 use Train and Bus, 22 use Bus and Flight, 19 use Flight and Train, and 10 use all three. How many use none?",
+   "answer": "15",
+   "rule": "The union is 135, so those using none number 150 - 135 = 15. 17 and 13 are wrong subtractions, and 135 is the union. Check: 15 people use none of the three modes of transport",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 94,
+   "question": "In a survey of 150 people, 72 use Train, 65 use Bus, 55 use Flight, 26 use Train and Bus, 22 use Bus and Flight, 19 use Flight and Train, and 10 use all three. How many use only Train?",
+   "answer": "37",
+   "rule": "Only Train is 72 - 26 - 19 + 10 = 37. 39 and 35 add or drop the triple, and 72 is the whole train circle. Check: 37 people use only Train",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 95,
+   "question": "In a survey of 150 people, 72 use Train, 65 use Bus, 55 use Flight, 26 use Train and Bus, 22 use Bus and Flight, 19 use Flight and Train, and 10 use all three. How many use exactly two?",
+   "answer": "37",
+   "rule": "Exactly two is (26 - 10) + (22 - 10) + (19 - 10) = 16 + 12 + 9 = 37, the pairwise total 67 minus three times the triple 30",
+   "source": {
+    "title": "recomputed from the counts printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  }
+ ],
+ "corrections": [
+  {
+   "q": 24,
+   "was": "class of 100 students",
+   "now": "class of 110 students",
+   "why": "the union is 103, so a class of 100 leaves a negative number outside the three circles"
+  },
+  {
+   "q": 25,
+   "was": "class of 100 students",
+   "now": "class of 110 students",
+   "why": "same data set as row 24"
+  },
+  {
+   "q": 26,
+   "was": "class of 100 students, key -3",
+   "now": "class of 110 students, key 7",
+   "why": "the answer was a negative count"
+  },
+  {
+   "q": 27,
+   "was": "class of 100 students",
+   "now": "class of 110 students",
+   "why": "same data set as row 24"
+  },
+  {
+   "q": 32,
+   "was": "class of 90 students",
+   "now": "class of 100 students",
+   "why": "the union is 94, so a class of 90 leaves a negative number outside"
+  },
+  {
+   "q": 33,
+   "was": "class of 90 students",
+   "now": "class of 100 students",
+   "why": "same data set as row 32"
+  },
+  {
+   "q": 34,
+   "was": "class of 90 students, key -4",
+   "now": "class of 100 students, key 6",
+   "why": "the answer was a negative count"
+  },
+  {
+   "q": 35,
+   "was": "class of 90 students",
+   "now": "class of 100 students",
+   "why": "same data set as row 32"
+  },
+  {
+   "q": 36,
+   "was": "class of 110 students",
+   "now": "class of 120 students",
+   "why": "the union is 112, so a class of 110 leaves a negative number outside"
+  },
+  {
+   "q": 37,
+   "was": "class of 110 students",
+   "now": "class of 120 students",
+   "why": "same data set as row 36"
+  },
+  {
+   "q": 38,
+   "was": "class of 110 students, key -2",
+   "now": "class of 120 students, key 8",
+   "why": "the answer was a negative count"
+  },
+  {
+   "q": 39,
+   "was": "class of 110 students",
+   "now": "class of 120 students",
+   "why": "same data set as row 36"
+  },
+  {
+   "q": 2,
+   "was": "option -5",
+   "now": "option 3",
+   "why": "a count of people cannot be negative"
+  },
+  {
+   "q": 6,
+   "was": "option -5",
+   "now": "option 6",
+   "why": "a count of people cannot be negative"
+  },
+  {
+   "q": 10,
+   "was": "options -10 and -2",
+   "now": "options 4 and 1",
+   "why": "a count of people cannot be negative"
+  },
+  {
+   "q": 14,
+   "was": "option -2",
+   "now": "option 6",
+   "why": "a count of people cannot be negative"
+  },
+  {
+   "q": 18,
+   "was": "option -5",
+   "now": "option 7",
+   "why": "a count of people cannot be negative"
+  },
+  {
+   "q": 54,
+   "was": "option -2",
+   "now": "option 1",
+   "why": "a count of people cannot be negative"
+  },
+  {
+   "q": 62,
+   "was": "option -1",
+   "now": "option 1",
+   "why": "a count of people cannot be negative"
+  },
+  {
+   "q": 66,
+   "was": "option -1",
+   "now": "option 12",
+   "why": "a count of people cannot be negative"
+  },
+  {
+   "q": 70,
+   "was": "option -2",
+   "now": "option 6",
+   "why": "a count of people cannot be negative"
+  }
+ ],
+ "findings": [
+  {
+   "q": "explanations below the floor",
+   "rows": "all 96",
+   "note": "every explanation was 3 to 12 words, a bare formula line such as \"53 - 12 = 41.\" with no note on the wrong options and no Check line."
+  },
+  {
+   "q": "impossible answers",
+   "rows": [
+    26,
+    34,
+    38
+   ],
+   "note": "three three-set blocks had a union larger than the stated class, so the key for \"none of the three\" was negative (-3, -4, -2). The class size was raised in each block so that the outside count is a real number."
+  },
+  {
+   "q": "negative options",
+   "rows": [
+    2,
+    6,
+    10,
+    14,
+    18,
+    54,
+    62,
+    66,
+    70
+   ],
+   "note": "nine rows offered a negative number of people as a distractor for \"how many like neither\"."
+  },
+  {
+   "q": "keys",
+   "rows": "all 96",
+   "note": "every other key recomputed with |A∪B| = A + B - both, only-A = A - both, exactly one = union - both, and the three-set inclusion-exclusion with only-A = A - ab - ca + t and exactly two = ab + bc + ca - 3t; all were correct."
+  }
+ ],
+ "summary": {
+  "wrong_keys": 3,
+  "stems_rewritten": 12,
+  "options_rewritten": 12,
+  "rows_rewritten": 96
+ },
+ "limitation": "the pair counts are read as inclusive (they include the people in all three circles), which is the standard reading for this section."
+}
