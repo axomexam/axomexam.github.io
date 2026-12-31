@@ -50,5 +50,24 @@
   "page_confirmed": 23,
   "row_only": 281
  },
- "erratum_2026_12_31": "The key for geography-058 is still 8. The question and explanation now cite the March 2025 declaration."
+ "erratum_2026_12_31": "The key for geography-058 is still 8. The question and explanation now cite the March 2025 declaration.",
+ "follow_up_1315b": {
+  "date": "2026-12-30",
+  "why": "45 rows (0-44) still carried the \"the row asks ... the row describes a process\" template after batch 1315.",
+  "work": "those 45 rewritten; the other 259 rows were already done and left untouched.",
+  "keys": "304 keys re-checked; none changed.",
+  "gates": {
+   "audit_file": "clean 304, failing 0",
+   "advice": "clean 304, failing 0",
+   "crosscheck": "A0 C0 E0 F0 G0",
+   "answer_positions": "PASS",
+   "no_removal": "PASS 304 to 304",
+   "script_check": "PASS",
+   "verified_coverage": "PASS 304 of 304"
+  },
+  "defects_found_and_fixed": [
+   "row 10 carried two Devanagari letters inside an Assamese word; script_check caught it and the word was replaced with pure Assamese."
+  ],
+  "note": "the verified sheet for this file already held 304 entries from batch 1315, so no sheet change was needed."
+ }
 }
