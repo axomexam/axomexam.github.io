@@ -19,6 +19,16 @@ ROW = {'q': {'en': 'Which?', 'as': 'কোনটো?'}, 'options': {'en': ['A', 
 
 
 class SyncTests(unittest.TestCase):
+    def test_spelling_does_not_collapse_translations(self):
+        sample = dict(ROW, options={'en': ['recieve', 'receeve', 'receive', 'receve'],
+                                    'as': ['গ্ৰহণ কৰা'] * 4})
+        row = {lang: sync.normalize(sample, lang) for lang in ('en', 'as')}
+        row['figure'] = ''
+        card = sync.card(row, 'as', 1, True)
+        self.assertIn('recieve (গ্ৰহণ কৰা)', card)
+        self.assertIn('গ) receive (গ্ৰহণ কৰা)', card)
+        self.assertEqual(sync.display_answer(row, 'en'), 'receive')
+
     def setUp(self):
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)

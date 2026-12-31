@@ -1,0 +1,213 @@
+{
+  "batch": 1381,
+  "file": "data/content/gk/assam-governors.json",
+  "date": "2026-12-31",
+  "count": 20,
+  "mode": "Restored existing direct answers from both static pages. Reviewed every answer against dated sources.",
+  "confirmed": [
+    {
+      "q": 0,
+      "question": "Who was Assam’s first Governor after India became independent?",
+      "answer": "Sir Muhammad Saleh Akbar Hydari",
+      "source": {
+        "url": "https://gad.assam.gov.in/home.php/information-and-services/honble-governors-honble-chief-ministers-and-chief-secretaries-assam",
+        "quote": "Sir Muhammad Saleh Akbar Hydari"
+      },
+      "rule": "Start the sequence at independence. The Assam government’s list opens with Hydari on 15 August 1947. Earlier colonial governors belong to a different period. Ronald Francis Lodge appears next because he took over in an acting capacity after Hydari’s death."
+    },
+    {
+      "q": 1,
+      "question": "On what date does Assam’s post-independence record of Hydari’s tenure begin?",
+      "answer": "15 August 1947",
+      "source": {
+        "url": "https://gad.assam.gov.in/home.php/information-and-services/honble-governors-honble-chief-ministers-and-chief-secretaries-assam",
+        "quote": "15 August 1947"
+      },
+      "rule": "Hydari’s entry begins on 15 August 1947, the day India became independent. It marks the beginning of the period covered by this record. The Constitution came into force on 26 January 1950, by which time Sri Prakasa was Governor of Assam."
+    },
+    {
+      "q": 2,
+      "question": "What period does Assam’s post-independence list give for Hydari?",
+      "answer": "15 August 1947 to 28 December 1948",
+      "source": {
+        "url": "https://gad.assam.gov.in/home.php/information-and-services/honble-governors-honble-chief-ministers-and-chief-secretaries-assam",
+        "quote": "28 December 1948"
+      },
+      "rule": "Read both dates in the first row of the Assam government’s table. From August 1947 to August 1948 is one year. The remaining interval to late December adds just over four months. The date in the next row belongs to Lodge."
+    },
+    {
+      "q": 3,
+      "question": "Why did Hydari’s tenure as Governor end in December 1948?",
+      "answer": "He died while serving as Governor.",
+      "source": {
+        "url": "https://en.wikipedia.org/wiki/Muhammad_Saleh_Akbar_Hydari",
+        "quote": "Hydari died from a stroke"
+      },
+      "rule": "Hydari died on 28 December 1948. That date is also the end of his tenure in the official list. The vacancy explains why an acting Governor appears immediately afterwards, before the next regular appointment in February 1949."
+    },
+    {
+      "q": 4,
+      "question": "Who served as acting Governor of Assam immediately after Hydari?",
+      "answer": "Ronald Francis Lodge",
+      "source": {
+        "url": "https://gad.assam.gov.in/home.php/information-and-services/honble-governors-honble-chief-ministers-and-chief-secretaries-assam",
+        "quote": "Ronald Francis Lodge (Acting)"
+      },
+      "rule": "The state’s record explicitly marks Lodge as acting Governor from 30 December 1948 to 16 February 1949. His term bridges two regular appointments. If a question asks who immediately followed Hydari, the word ‘acting’ is important when identifying Lodge."
+    },
+    {
+      "q": 5,
+      "question": "Excluding acting appointments, who was Assam’s second Governor after independence?",
+      "answer": "Sri Prakasa",
+      "source": {
+        "url": "https://gad.assam.gov.in/home.php/information-and-services/honble-governors-honble-chief-ministers-and-chief-secretaries-assam",
+        "quote": "Sri Prakasa"
+      },
+      "rule": "Hydari heads the list and Lodge follows as acting Governor. Excluding that temporary appointment places Sri Prakasa second among regular Governors. The state records his tenure from 16 February 1949 to 27 May 1950, spanning the beginning of the Republic."
+    },
+    {
+      "q": 6,
+      "question": "Which article of the Constitution provides for a Governor for each state?",
+      "answer": "Article 153",
+      "source": {
+        "url": "https://www.legislative.gov.in/static/uploads/2025/08/c78ce4e13be9942f8011d79b6044b875.pdf#page=157",
+        "quote": "Governors of States"
+      },
+      "rule": "Article 153 establishes the office at state level. Its proviso allows the same person to serve as Governor of two or more states. Each state therefore has a Governor even when several states share the same officeholder."
+    },
+    {
+      "q": 7,
+      "question": "Who appoints a state Governor under Article 155?",
+      "answer": "The President of India",
+      "source": {
+        "url": "https://www.legislative.gov.in/static/uploads/2025/08/c78ce4e13be9942f8011d79b6044b875.pdf#page=157",
+        "quote": "appointed by the President"
+      },
+      "rule": "Article 155 requires a formal warrant signed and sealed by the President. The Governor is therefore appointed at the Union level. A vote in the state legislature does not select the Governor, and the Chief Minister cannot issue this warrant."
+    },
+    {
+      "q": 8,
+      "question": "What term does Article 156 specify for a Governor, and what condition applies?",
+      "answer": "Five years, subject to the pleasure of the President",
+      "source": {
+        "url": "https://www.legislative.gov.in/static/uploads/2025/08/c78ce4e13be9942f8011d79b6044b875.pdf#page=157",
+        "quote": "pleasure of the President"
+      },
+      "rule": "The period runs from the day the Governor enters office. The President’s pleasure means that the full five years are not guaranteed. Article 156 also provides continuity after expiry of the term until the successor assumes office."
+    },
+    {
+      "q": 9,
+      "question": "What minimum age must a person have attained to qualify as Governor?",
+      "answer": "35 years (Article 157)",
+      "source": {
+        "url": "https://www.legislative.gov.in/static/uploads/2025/08/c78ce4e13be9942f8011d79b6044b875.pdf#page=157",
+        "quote": "thirty-five years"
+      },
+      "rule": "Article 157 sets two qualifications for appointment. The person must be an Indian citizen and must have completed thirty-five years of age. Someone who has just entered the thirty-fifth year is still thirty-four and has yet to meet the age requirement."
+    },
+    {
+      "q": 10,
+      "question": "Whose continuous term was the longest in Assam’s official list up to Gulab Chand Kataria’s appointment?",
+      "answer": "Lallan Prasad Singh",
+      "source": {
+        "url": "https://gad.assam.gov.in/home.php/information-and-services/honble-governors-honble-chief-ministers-and-chief-secretaries-assam",
+        "quote": "Lallan Prasad Singh"
+      },
+      "rule": "Singh served from 19 September 1973 to 10 August 1981. That uninterrupted stretch fell just short of eight years. Compare each individual interval in the state table, keeping separate appointments apart even when the same name appears twice."
+    },
+    {
+      "q": 11,
+      "question": "Who served as Governor of Assam from 28 March to 15 April 1984?",
+      "answer": "Justice Tribeni Sahai Misra",
+      "source": {
+        "url": "https://gad.assam.gov.in/home.php/information-and-services/honble-governors-honble-chief-ministers-and-chief-secretaries-assam",
+        "quote": "Tribeni Sahai Misra"
+      },
+      "rule": "The Assam government records Misra’s brief term across two calendar months in 1984. Only eighteen days elapsed between the two dates. Counting both the first day and the last would give nineteen calendar dates, so use the recorded endpoints when comparing terms."
+    },
+    {
+      "q": 12,
+      "question": "Who took the oath as Governor of Assam on 30 July 2024?",
+      "answer": "Lakshman Prasad Acharya",
+      "source": {
+        "url": "https://lokbhavan.assam.gov.in/sites/default/files/public_utility/30-07-2024%20%20%20Lakshman%20Prasad%20Acharya%20sworn%20in%20as%20the%20new%20Governor%20of%20Assam.pdf",
+        "quote": "Lakshman Prasad Acharya"
+      },
+      "rule": "The Governor’s Secretariat announced Acharya’s swearing-in on 30 July 2024. The ceremony took place at Srimanta Sankardeva Kalakshetra in Guwahati. The date identifies a particular change of office, so the answer remains the same even after a later appointment."
+    },
+    {
+      "q": 13,
+      "question": "In which city is Lok Bhavan, the office of the Governor of Assam?",
+      "answer": "Guwahati",
+      "source": {
+        "url": "https://lokbhavan.assam.gov.in/contact-us",
+        "quote": "Guwahati-781001"
+      },
+      "rule": "The official contact address of Lok Bhavan gives Guwahati and the postal code 781001. Use the name of the city when answering this question. A venue used for a swearing-in ceremony can differ from the Governor’s regular office address."
+    },
+    {
+      "q": 14,
+      "question": "Was Bishnu Ram Medhi Governor or Chief Minister of Assam?",
+      "answer": "He was Assam’s second Chief Minister.",
+      "source": {
+        "url": "https://gad.assam.gov.in/home.php/information-and-services/honble-governors-honble-chief-ministers-and-chief-secretaries-assam",
+        "quote": "Bishnu Ram Medhi"
+      },
+      "rule": "Medhi succeeded Gopinath Bordoloi as Chief Minister. Assam’s official register places him in the Chief Ministers’ list from 9 August 1950 to 27 December 1957. His later appointment as a Governor was in Madras State, which explains the possible confusion."
+    },
+    {
+      "q": 15,
+      "question": "Which former Chief Minister is remembered as the ‘Iron Man of Assam’ in tributes at Hajo?",
+      "answer": "Bishnu Ram Medhi",
+      "source": {
+        "url": "https://news.webindia123.com/news/articles/India/20240814/4225236.html",
+        "quote": "Iron Man Bishnu Ram Medhi"
+      },
+      "rule": "Reports of the unveiling of Medhi’s statue at Hajo use the description ‘Iron Man’ for him. Hajo and the reference to a former Assam Chief Minister identify the person. This is an honorific used in tributes, separate from the official title of his post."
+    },
+    {
+      "q": 16,
+      "question": "After serving as Chief Minister of Assam, which state did Bishnu Ram Medhi serve as Governor?",
+      "answer": "Madras State",
+      "source": {
+        "url": "https://archives.assam.gov.in/sites/default/files/swf_utility_folder/departments/archives_webcomindia_org_oid_3/portlet/level_1/files/education1895-1982.pdf#page=759",
+        "quote": "Governer of Madras"
+      },
+      "rule": "An Assam State Archives entry concerning an invitation to Gauhati identifies Medhi as Governor of Madras. Distinguish the location of the event from the state he represented. He had led the government in Assam before taking the constitutional office in Madras."
+    },
+    {
+      "q": 17,
+      "question": "Which commission on state boundaries did Justice Saiyid Fazl Ali chair in 1954–55?",
+      "answer": "The States Reorganisation Commission",
+      "source": {
+        "url": "https://www.sci.gov.in/judge/justice-sir-saiyid-fazl-ali/",
+        "quote": "States Reorganization Commission"
+      },
+      "rule": "The Supreme Court’s biographical record connects Justice Fazl Ali with the commission that examined the reorganisation of Indian states. Its work concerned the boundaries and organisation of states. Assam’s register records his subsequent service as Governor from 1956 to 1959."
+    },
+    {
+      "q": 19,
+      "question": "Who is the first retired general listed among Assam’s Governors after independence?",
+      "answer": "General Satyavant Mallannah Shrinagesh",
+      "source": {
+        "url": "https://gad.assam.gov.in/home.php/information-and-services/honble-governors-honble-chief-ministers-and-chief-secretaries-assam",
+        "quote": "Shrinagesh"
+      },
+      "rule": "Shrinagesh first served from 14 October 1959 to 12 November 1960. He returned on 13 January 1961 and served until 7 September 1962. The state list identifies him as a retired general and records these periods in two separate rows."
+    }
+  ],
+  "corrected": [
+    {
+      "q": 18,
+      "question": "How did the official announcement of 30 July 2024 number Lakshman Prasad Acharya among Assam’s Governors?",
+      "answer": "The 32nd Governor",
+      "source": {
+        "url": "https://lokbhavan.assam.gov.in/sites/default/files/public_utility/30-07-2024%20%20%20Lakshman%20Prasad%20Acharya%20sworn%20in%20as%20the%20new%20Governor%20of%20Assam.pdf",
+        "quote": "32nd Governor"
+      },
+      "rule": "The swearing-in release describes Acharya as Assam’s thirty-second Governor. That is the ordinal used for this ceremony. Counting distinct names in a historical table can give a different figure because temporary appointments and repeat terms appear as separate entries.",
+      "before": "30 (undated total)",
+      "after": "The 32nd Governor"
+    }
+  ]
+}

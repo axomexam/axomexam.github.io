@@ -689,7 +689,20 @@
     return Array.isArray(val) ? val.join("\n") : String(val);
   }
 
+  // Spelling tests can have four different spellings with the same translation.
+  // Keep both the options and the resolved key distinguishable in that case.
   function getOptionsList(item, forcedLang) {
+    const lang = forcedLang || (state.mock && state.mock.testLang) || state.lang;
+    const options = rawOptionsList(item, lang);
+    if (lang !== "as" || options.length < 2 || options.some(x => !x.trim()) ||
+        new Set(options).size === options.length) return options;
+    const en = rawOptionsList(item, "en");
+    if (en.length !== options.length || en.some(x => !x.trim()) ||
+        new Set(en).size !== en.length) return options;
+    return options.map((x, i) => options.indexOf(x) === options.lastIndexOf(x) ? x : en[i] + " (" + x + ")");
+  }
+
+  function rawOptionsList(item, forcedLang) {
     if (!item) return [];
     const targetLang = forcedLang || ((state.mock && state.mock.testLang) ? state.mock.testLang : state.lang);
     const longLang = targetLang === "en" ? "english" : "assamese";
@@ -2629,6 +2642,15 @@
     return bits.map((b, i) => (i ? `<span class="bc-sep">/</span>` : "") + b).join("");
   }
 
+  function showQuestionLoadError(main) {
+    const as = state.lang === "as";
+    main.innerHTML = '<section class="section"><div class="container"><p role="alert">' +
+      (as ? "সকলো প্ৰশ্ন লোড কৰিব পৰা নগ’ল।" : "Some questions could not be loaded.") +
+      '</p><button type="button" class="btn btn-primary" data-retry-questions>' +
+      (as ? "পুনৰ চেষ্টা কৰক" : "Try again") + "</button></div></section>";
+    main.querySelector("[data-retry-questions]").onclick = () => location.reload();
+  }
+
   async function renderTopicPage(main, rec) {
     main.innerHTML = `<div class="loader"><div class="spinner"></div><p>${t("load.loading")}</p></div>`;
     try {
@@ -2638,7 +2660,7 @@
         rec.topic.title = rec.topic.title || rec.title;
         rec.nQuestions = (data.questions || []).length;
       }
-    } catch { }
+    } catch { return showQuestionLoadError(main); }
 
     if (rec.cat.id === "study-guides") {
       return renderDedicatedArticlePage(main, rec);
@@ -4037,7 +4059,8 @@
       const titleEn = normalizeText(localized({ en: r.title.en }));
       const titleAs = normalizeText(localized({ as: r.title.as }));
       const tagHits = (r.tags || []).filter((tag) => normalizeText(tag).includes(q));
-      const qHits = (r.topic.questions || []).filter((item) => {
+      const rows = state.searchRows?.[r.path];
+      const qHits = rows ? rows.filter(line => line.includes(q)) : (r.topic.questions || []).filter((item) => {
         const qStr = (typeof item.q === "object" ? allLangs(item.q) : (item.q || item.question_en || "") + " " + (item.question_as || ""));
         const aStr = (typeof item.a === "object" ? allLangs(item.a) : (item.a || item.answer_en || "") + " " + (item.answer_as || ""));
         return normalizeText(qStr).includes(q) || normalizeText(aStr).includes(q);
@@ -4052,33 +4075,21 @@
     return hits.sort((a, b) => b.score - a.score).slice(0, searchLimit);
   }
 
-  /* Full-text search over question/answer bodies needs every topic loaded.
-     Instead of downloading all of them on boot (the old behaviour, ~24 MB),
-     the corpus is loaded on demand the first time the user actually searches,
-     with limited concurrency, and cached for the rest of the session. */
+  // Keep search snippets separate from the full questions used for reading and PDFs.
   let _searchCorpusPromise = null;
   function ensureSearchCorpus() {
     if (state.searchCorpusReady) return Promise.resolve();
     if (_searchCorpusPromise) return _searchCorpusPromise;
     _searchCorpusPromise = (async () => {
-      const queue = state.topicIndex.filter((r) => !(r.topic && Array.isArray(r.topic.questions) && r.topic.questions.length));
-      const worker = async () => {
-        while (queue.length) {
-          const rec = queue.shift();
-          try {
-            const data = await API.getTopic(rec.cat.id, rec.topic.id, rec.sub && rec.sub.id, rec.cat && rec.cat.contentLayout);
-            if (data) {
-              const list = Array.isArray(data) ? data : (Array.isArray(data.questions) ? data.questions : []);
-              rec.topic.questions = list;
-              if (!rec.nQuestions) rec.nQuestions = list.length;
-            }
-          } catch (e) { /* individual topic failures are non-fatal */ }
-        }
-      };
-      const workers = Math.min(8, queue.length);
-      await Promise.all(Array.from({ length: workers }, worker));
+      const res = await fetch("/data/search-questions.json", { cache: "no-cache" });
+      if (!res.ok) throw new Error("Search HTTP " + res.status);
+      const rows = await res.json();
+      if (!rows || typeof rows !== "object" || Array.isArray(rows)) throw new Error("Invalid search index");
+      state.searchRows = rows;
       state.searchCorpusReady = true;
-    })().finally(() => { _searchCorpusPromise = null; });
+    })().catch(() => {
+      // Topic titles and tags remain searchable. Retry on the next search.
+    }).finally(() => { _searchCorpusPromise = null; });
     return _searchCorpusPromise;
   }
 
@@ -5406,7 +5417,7 @@
     let meta = null;
     let questions = [];
     try { meta = await API.getCurrentAffairsCategory(catId); } catch (e) { meta = null; }
-    try { questions = await API.listCurrentAffairsQuestions(catId); } catch (e) { questions = []; }
+    try { questions = await API.listCurrentAffairsQuestions(catId); } catch (e) { return showQuestionLoadError(main); }
     if (!Array.isArray(questions)) questions = [];
 
     if (!meta) {
@@ -6203,7 +6214,7 @@
      paper. Rendered under the question list in the reader's own language. */
   const examNotesCache = {};
   async function examNotesSectionHTML(examId, leafId, lang) {
-    if (!leafId) return "";
+    if (!leafId || !findExam(examId)?.hasNotes) return "";
     if (!examNotesCache[examId]) examNotesCache[examId] = await API.getExamNotes(examId);
     const book = examNotesCache[examId] || {};
     const note = book[leafId];
@@ -6472,7 +6483,7 @@
     const secHref = `/exams/${encodeURIComponent(examId)}/${encodeURIComponent(sectionId)}`;
 
     let questions = [];
-    try { questions = await API.listExamQuestions(examId, sectionId, subId); } catch (e) { questions = []; }
+    try { questions = await API.listExamQuestions(examId, sectionId, subId); } catch (e) { return showQuestionLoadError(main); }
     if (!Array.isArray(questions)) questions = [];
 
     const readLang = state.lang === "as" ? "as" : "en";
@@ -6571,7 +6582,7 @@
     const subHref = `${secHref}/${encodeURIComponent(subId)}`;
 
     let questions = [];
-    try { questions = await API.listExamQuestions(examId, sectionId, subId, childId); } catch (e) { questions = []; }
+    try { questions = await API.listExamQuestions(examId, sectionId, subId, childId); } catch (e) { return showQuestionLoadError(main); }
     if (!Array.isArray(questions)) questions = [];
 
     const readLang = state.lang === "as" ? "as" : "en";
