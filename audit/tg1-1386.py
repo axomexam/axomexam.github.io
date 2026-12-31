@@ -259,3 +259,7 @@ T[28] = ("গতিকে 1 ৰ পৰা 1/2 বাদ দিলে 1/2 ওল�
 T[29] = ("√3 আৰু 1/√3 পৰস্পৰ বিপৰীত, গতিকে গুণফল 1 হয়।")
 T[30] = ("দুয়ো মান 1/√2, গতিকে বৰ্গ কৰি যোগ কৰিলে 1/2 + 1/2 = 1, কিন্তু ইয়াত গুণফলহে সোধা হৈছে।")
 T[31] = ("secant হ'ল cosine ৰ বিপৰীত, গতিকে সৰু cosine এ একতকৈ ডাঙৰ secant দিয়ে।")
+
+X[6] = ("The 30-60-90 triangle has sides in the ratio 1 to √3 to 2, so the cosine of 30° is √3 over 2.")
+X[25] = ("The 8-15-17 triple makes both ratios exact, so no square root is left in the answer.")
+X[30] = ("The product of the two equal values is a half, not one, because each factor is under one.")
