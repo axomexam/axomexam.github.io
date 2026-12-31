@@ -1,0 +1,42 @@
+{
+ "batch": 1388,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/non-verbal-reasoning/embedded-figures/question-001.json"
+ ],
+ "rows": 103,
+ "why": "first audit of this file, and the first figure bank in the run. Each row hides a shape inside an SVG drawing, so the answer can only be checked against the drawing itself. Parsing every figure and enumerating its cycles showed that in 46 rows more than one offered shape closed, and in 23 of those the key shape did not close at all. All 103 explanations were 22 to 28 words drawn from 22 sentences, none naming its own figure, none carrying a Check line. 404 of 412 options had an empty Assamese label, and five option drawings contradicted their own label.",
+ "rows_rewritten": 103,
+ "options_rewritten": 71,
+ "keys_changed": 4,
+ "labels_filled": 404,
+ "figures_repaired": 19,
+ "method": "figure geometry. Each SVG is parsed into segments, vertices merged at 1.2 units, segments split at their crossings, every simple cycle of three to six edges classified by side length and interior angle (triangle, square, rectangle, rhombus, trapezium, parallelogram, pentagon, hexagon). A square counts as a rectangle, a rhombus and a parallelogram, so a row that offers two of those on one figure has two right answers. tooling: audit/fig_shapes.py (classifier), audit/fix-embedded.py (repair), audit/weave-embedded.py (rebuild the drawings that had to be regenerated), audit/gen-embedded.py (explanations).",
+ "key_repairs": {
+  "note": "the key shape closed nowhere in the figure; the key moved to a shape the figure does hold",
+  "rows": [
+   25,
+   26,
+   44,
+   48
+  ]
+ },
+ "figure_repairs": {
+  "note": "strokes pruned, or the drawing rebuilt as the key shape woven into a seven- or eight-sided frame, until exactly one option shape closes",
+  "rows": 19
+ },
+ "option_repairs": {
+  "note": "a second offered shape closed in the same figure, so the option was relabelled to a shape the figure does not hold and redrawn",
+  "count": 71
+ },
+ "gates": {
+  "audit_file": "clean 103 / failing 0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=25 B=27 C=24 D=27, PASS",
+  "no_removal": "PASS",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS, 0 reused reasoning cells"
+ },
+ "limitation": "rows 101 and 102 carry no figure; they are stroke and square counts, checked by hand against the stem."
+}

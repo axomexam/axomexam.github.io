@@ -1,0 +1,3147 @@
+{
+ "batch": 1388,
+ "file": "data/exams/dhs-dme-technical/logical-reasoning/non-verbal-reasoning/embedded-figures/question-001.json",
+ "date": "2026-12-30",
+ "count": 103,
+ "mode": "Figure-level audit. Every figure was parsed from its SVG, its cycles enumerated and classified, and every row repaired until exactly one of its four option shapes closes. Explanations are then written from that row own figure.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 1,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 2,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 3,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 4,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 5,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 6,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 7,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no hexagon and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 8,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 9,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no hexagon and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 10,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 11,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no hexagon and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 12,
+   "question": "Which of the following shapes is NOT embedded in the given figure?",
+   "answer": "rhombus",
+   "rule": "figure geometry: the rhombus is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 13,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rhombus",
+   "rule": "figure geometry: the rhombus is the only option shape whose sides close along drawn strokes (14 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 14,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (13 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 15,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (15 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 16,
+   "question": "Which of the following shapes is NOT embedded in the given figure?",
+   "answer": "pentagon",
+   "rule": "figure geometry: the pentagon is the only option shape whose sides close along drawn strokes (15 strokes in the figure); no trapezium and no triangle and no square closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 17,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no triangle and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 18,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no triangle and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 19,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no triangle and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 20,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no triangle and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 21,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (13 strokes in the figure); no pentagon and no trapezium and no rhombus closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 22,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (13 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 23,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (15 strokes in the figure); no pentagon and no trapezium and no triangle closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 24,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (15 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 25,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rhombus",
+   "rule": "figure geometry: the rhombus is the only option shape whose sides close along drawn strokes (14 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 26,
+   "question": "Which of the following shapes is NOT embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (15 strokes in the figure); no triangle and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 27,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (10 strokes in the figure); no triangle and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 28,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (10 strokes in the figure); no triangle and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 29,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (10 strokes in the figure); no triangle and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 30,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (10 strokes in the figure); no triangle and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 31,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (7 strokes in the figure); no triangle and no trapezium and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 32,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (7 strokes in the figure); no triangle and no trapezium and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 33,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (7 strokes in the figure); no triangle and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 34,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (7 strokes in the figure); no triangle and no trapezium and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 35,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (7 strokes in the figure); no triangle and no trapezium and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 36,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (7 strokes in the figure); no triangle and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 37,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (9 strokes in the figure); no square and no rectangle and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 38,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (9 strokes in the figure); no square and no rectangle and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 39,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (9 strokes in the figure); no square and no rectangle and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 40,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rhombus",
+   "rule": "figure geometry: the rhombus is the only option shape whose sides close along drawn strokes (9 strokes in the figure); no square and no rectangle and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 41,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rhombus",
+   "rule": "figure geometry: the rhombus is the only option shape whose sides close along drawn strokes (9 strokes in the figure); no square and no rectangle and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 42,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rhombus",
+   "rule": "figure geometry: the rhombus is the only option shape whose sides close along drawn strokes (9 strokes in the figure); no square and no rectangle and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 43,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (15 strokes in the figure); no triangle and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 44,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "pentagon",
+   "rule": "figure geometry: the pentagon is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no square and no rhombus and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 45,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "pentagon",
+   "rule": "figure geometry: the pentagon is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no rhombus and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 46,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no rhombus and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 47,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no rhombus and no hexagon and no square closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 48,
+   "question": "Which of the following shapes is NOT embedded in the given figure?",
+   "answer": "pentagon",
+   "rule": "figure geometry: the pentagon is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no square and no rhombus and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 49,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no triangle and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 50,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no triangle and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 51,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rhombus",
+   "rule": "figure geometry: the rhombus is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no trapezium and no hexagon and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 52,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rhombus",
+   "rule": "figure geometry: the rhombus is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 53,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rhombus",
+   "rule": "figure geometry: the rhombus is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 54,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no trapezium and no hexagon and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 55,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 56,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 57,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no trapezium and no hexagon and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 58,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 59,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 60,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no rhombus and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 61,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no rhombus and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 62,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no rhombus and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 63,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no rhombus and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 64,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "trapezium",
+   "rule": "figure geometry: the trapezium is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no rhombus and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 65,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "trapezium",
+   "rule": "figure geometry: the trapezium is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no rhombus and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 66,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no rectangle and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 67,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no rectangle and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 68,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no rectangle and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 69,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no rectangle and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 70,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no rectangle and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 71,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no rectangle and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 72,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rhombus",
+   "rule": "figure geometry: the rhombus is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no rectangle and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 73,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rhombus",
+   "rule": "figure geometry: the rhombus is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no rectangle and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 74,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rhombus",
+   "rule": "figure geometry: the rhombus is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no rectangle and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 75,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (5 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 76,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (5 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 77,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (5 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 78,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (5 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 79,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (5 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 80,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (5 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 81,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (13 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 82,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (15 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 83,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rhombus",
+   "rule": "figure geometry: the rhombus is the only option shape whose sides close along drawn strokes (14 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 84,
+   "question": "Which of the following shapes is NOT embedded in the given figure?",
+   "answer": "pentagon",
+   "rule": "figure geometry: the pentagon is the only option shape whose sides close along drawn strokes (15 strokes in the figure); no trapezium and no hexagon and no rhombus closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 85,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (13 strokes in the figure); no pentagon and no trapezium and no rhombus closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 86,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (13 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 87,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (15 strokes in the figure); no pentagon and no trapezium and no triangle closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 88,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (14 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 89,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no triangle and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 90,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no triangle and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 91,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no triangle and no trapezium and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 92,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no triangle and no trapezium and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 93,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no triangle and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 94,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no triangle and no trapezium and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 95,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no triangle and no trapezium and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 96,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no triangle and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 97,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no hexagon and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 98,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 99,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no hexagon and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 100,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 101,
+   "question": "Embedded figure: a plus sign (+) is made of how many line segments if drawn as two crossing diameters of equal length?",
+   "answer": "2",
+   "rule": "counted by hand from the stem: A plus sign drawn as two crossing diameters is two straight strokes, one horizontal and one vertical, each drawn from end to end",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 102,
+   "question": "Embedded: how many squares in a window of 4 small equal squares (2×2)?",
+   "answer": "5",
+   "rule": "counted by hand from the stem: A two by two window has four small squares, one in each cell",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  }
+ ],
+ "questions": [
+  {
+   "q": 0,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 1,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 2,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 3,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 4,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 5,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 6,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 7,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no hexagon and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 8,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 9,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no hexagon and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 10,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 11,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no hexagon and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 12,
+   "question": "Which of the following shapes is NOT embedded in the given figure?",
+   "answer": "rhombus",
+   "rule": "figure geometry: the rhombus is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 13,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rhombus",
+   "rule": "figure geometry: the rhombus is the only option shape whose sides close along drawn strokes (14 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 14,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (13 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 15,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (15 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 16,
+   "question": "Which of the following shapes is NOT embedded in the given figure?",
+   "answer": "pentagon",
+   "rule": "figure geometry: the pentagon is the only option shape whose sides close along drawn strokes (15 strokes in the figure); no trapezium and no triangle and no square closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 17,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no triangle and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 18,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no triangle and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 19,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no triangle and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 20,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no triangle and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 21,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (13 strokes in the figure); no pentagon and no trapezium and no rhombus closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 22,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (13 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 23,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (15 strokes in the figure); no pentagon and no trapezium and no triangle closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 24,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (15 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 25,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rhombus",
+   "rule": "figure geometry: the rhombus is the only option shape whose sides close along drawn strokes (14 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 26,
+   "question": "Which of the following shapes is NOT embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (15 strokes in the figure); no triangle and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 27,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (10 strokes in the figure); no triangle and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 28,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (10 strokes in the figure); no triangle and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 29,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (10 strokes in the figure); no triangle and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 30,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (10 strokes in the figure); no triangle and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 31,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (7 strokes in the figure); no triangle and no trapezium and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 32,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (7 strokes in the figure); no triangle and no trapezium and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 33,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (7 strokes in the figure); no triangle and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 34,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (7 strokes in the figure); no triangle and no trapezium and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 35,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (7 strokes in the figure); no triangle and no trapezium and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 36,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (7 strokes in the figure); no triangle and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 37,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (9 strokes in the figure); no square and no rectangle and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 38,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (9 strokes in the figure); no square and no rectangle and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 39,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (9 strokes in the figure); no square and no rectangle and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 40,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rhombus",
+   "rule": "figure geometry: the rhombus is the only option shape whose sides close along drawn strokes (9 strokes in the figure); no square and no rectangle and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 41,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rhombus",
+   "rule": "figure geometry: the rhombus is the only option shape whose sides close along drawn strokes (9 strokes in the figure); no square and no rectangle and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 42,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rhombus",
+   "rule": "figure geometry: the rhombus is the only option shape whose sides close along drawn strokes (9 strokes in the figure); no square and no rectangle and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 43,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (15 strokes in the figure); no triangle and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 44,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "pentagon",
+   "rule": "figure geometry: the pentagon is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no square and no rhombus and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 45,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "pentagon",
+   "rule": "figure geometry: the pentagon is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no rhombus and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 46,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no rhombus and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 47,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no rhombus and no hexagon and no square closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 48,
+   "question": "Which of the following shapes is NOT embedded in the given figure?",
+   "answer": "pentagon",
+   "rule": "figure geometry: the pentagon is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no square and no rhombus and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 49,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no triangle and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 50,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no triangle and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 51,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rhombus",
+   "rule": "figure geometry: the rhombus is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no trapezium and no hexagon and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 52,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rhombus",
+   "rule": "figure geometry: the rhombus is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 53,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rhombus",
+   "rule": "figure geometry: the rhombus is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 54,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no trapezium and no hexagon and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 55,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 56,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 57,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no trapezium and no hexagon and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 58,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 59,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 60,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no rhombus and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 61,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no rhombus and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 62,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no rhombus and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 63,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no rhombus and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 64,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "trapezium",
+   "rule": "figure geometry: the trapezium is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no rhombus and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 65,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "trapezium",
+   "rule": "figure geometry: the trapezium is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no rhombus and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 66,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no rectangle and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 67,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no rectangle and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 68,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no rectangle and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 69,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no rectangle and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 70,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no rectangle and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 71,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no rectangle and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 72,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rhombus",
+   "rule": "figure geometry: the rhombus is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no rectangle and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 73,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rhombus",
+   "rule": "figure geometry: the rhombus is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no rectangle and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 74,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rhombus",
+   "rule": "figure geometry: the rhombus is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no rectangle and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 75,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (5 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 76,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (5 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 77,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (5 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 78,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (5 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 79,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (5 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 80,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (5 strokes in the figure); no trapezium and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 81,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (13 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 82,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (15 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 83,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rhombus",
+   "rule": "figure geometry: the rhombus is the only option shape whose sides close along drawn strokes (14 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 84,
+   "question": "Which of the following shapes is NOT embedded in the given figure?",
+   "answer": "pentagon",
+   "rule": "figure geometry: the pentagon is the only option shape whose sides close along drawn strokes (15 strokes in the figure); no trapezium and no hexagon and no rhombus closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 85,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (13 strokes in the figure); no pentagon and no trapezium and no rhombus closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 86,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (13 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 87,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (15 strokes in the figure); no pentagon and no trapezium and no triangle closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 88,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (14 strokes in the figure); no pentagon and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 89,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no triangle and no pentagon and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 90,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (8 strokes in the figure); no triangle and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 91,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no triangle and no trapezium and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 92,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no triangle and no trapezium and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 93,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "square",
+   "rule": "figure geometry: the square is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no triangle and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 94,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no triangle and no trapezium and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 95,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no triangle and no trapezium and no hexagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 96,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "rectangle",
+   "rule": "figure geometry: the rectangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no triangle and no pentagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 97,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no hexagon and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 98,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 99,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no hexagon and no pentagon closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 100,
+   "question": "Which of the following shapes is embedded in the given figure?",
+   "answer": "triangle",
+   "rule": "figure geometry: the triangle is the only option shape whose sides close along drawn strokes (6 strokes in the figure); no square and no hexagon and no trapezium closes",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 101,
+   "question": "Embedded figure: a plus sign (+) is made of how many line segments if drawn as two crossing diameters of equal length?",
+   "answer": "2",
+   "rule": "counted by hand from the stem: A plus sign drawn as two crossing diameters is two straight strokes, one horizontal and one vertical, each drawn from end to end",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 102,
+   "question": "Embedded: how many squares in a window of 4 small equal squares (2×2)?",
+   "answer": "5",
+   "rule": "counted by hand from the stem: A two by two window has four small squares, one in each cell",
+   "source": {
+    "title": "recomputed from the drawn figure with audit/fig_shapes.py",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  }
+ ],
+ "corrections": [
+  {
+   "q": 25,
+   "was": "key trapezium",
+   "now": "key rhombus",
+   "why": "the old key shape does not close anywhere in the figure; the new one does"
+  },
+  {
+   "q": 26,
+   "was": "key pentagon",
+   "now": "key square",
+   "why": "the old key shape does not close anywhere in the figure; the new one does"
+  },
+  {
+   "q": 44,
+   "was": "key square",
+   "now": "key pentagon",
+   "why": "the old key shape does not close anywhere in the figure; the new one does"
+  },
+  {
+   "q": 48,
+   "was": "key rhombus",
+   "now": "key pentagon",
+   "why": "the old key shape does not close anywhere in the figure; the new one does"
+  },
+  {
+   "q": 0,
+   "was": "option \"rhombus\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 0,
+   "was": "option \"rectangle\"",
+   "now": "option \"hexagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 1,
+   "was": "option \"rhombus\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 2,
+   "was": "option \"rhombus\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 2,
+   "was": "option \"rectangle\"",
+   "now": "option \"hexagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 3,
+   "was": "option \"rhombus\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 4,
+   "was": "option \"rhombus\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 4,
+   "was": "option \"rectangle\"",
+   "now": "option \"hexagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 5,
+   "was": "option \"rhombus\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 6,
+   "was": "option \"rhombus\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 7,
+   "was": "option \"rhombus\"",
+   "now": "option \"hexagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 8,
+   "was": "option \"rhombus\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 9,
+   "was": "option \"rhombus\"",
+   "now": "option \"hexagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 10,
+   "was": "option \"rhombus\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 11,
+   "was": "option \"rhombus\"",
+   "now": "option \"hexagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 12,
+   "was": "option \"square\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 12,
+   "was": "option \"rectangle\"",
+   "now": "option \"pentagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 12,
+   "was": "option \"triangle\"",
+   "now": "option \"hexagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 16,
+   "was": "option \"rhombus\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 21,
+   "was": "option \"hexagon\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 23,
+   "was": "option \"hexagon\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 23,
+   "was": "option \"rhombus\"",
+   "now": "option \"triangle\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 31,
+   "was": "option \"rhombus\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 32,
+   "was": "option \"rhombus\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 33,
+   "was": "option \"rhombus\"",
+   "now": "option \"pentagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 34,
+   "was": "option \"rhombus\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 35,
+   "was": "option \"rhombus\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 36,
+   "was": "option \"rhombus\"",
+   "now": "option \"pentagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 39,
+   "was": "option \"parallelogram\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 42,
+   "was": "option \"parallelogram\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 43,
+   "was": "option \"rhombus\"",
+   "now": "option \"triangle\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 47,
+   "was": "option \"pentagon\"",
+   "now": "option \"square\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 48,
+   "was": "option \"triangle\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 51,
+   "was": "option \"square\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 51,
+   "was": "option \"rectangle\"",
+   "now": "option \"hexagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 52,
+   "was": "option \"square\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 52,
+   "was": "option \"rectangle\"",
+   "now": "option \"pentagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 53,
+   "was": "option \"square\"",
+   "now": "option \"pentagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 53,
+   "was": "option \"rectangle\"",
+   "now": "option \"hexagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 54,
+   "was": "option \"square\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 54,
+   "was": "option \"rectangle\"",
+   "now": "option \"hexagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 55,
+   "was": "option \"square\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 55,
+   "was": "option \"rectangle\"",
+   "now": "option \"pentagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 56,
+   "was": "option \"square\"",
+   "now": "option \"pentagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 56,
+   "was": "option \"rectangle\"",
+   "now": "option \"hexagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 57,
+   "was": "option \"square\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 57,
+   "was": "option \"rectangle\"",
+   "now": "option \"hexagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 58,
+   "was": "option \"square\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 58,
+   "was": "option \"rectangle\"",
+   "now": "option \"pentagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 59,
+   "was": "option \"square\"",
+   "now": "option \"pentagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 59,
+   "was": "option \"rectangle\"",
+   "now": "option \"hexagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 75,
+   "was": "option \"rhombus\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 75,
+   "was": "option \"rectangle\"",
+   "now": "option \"hexagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 76,
+   "was": "option \"rhombus\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 77,
+   "was": "option \"rhombus\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 77,
+   "was": "option \"rectangle\"",
+   "now": "option \"hexagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 78,
+   "was": "option \"rhombus\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 79,
+   "was": "option \"rhombus\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 79,
+   "was": "option \"rectangle\"",
+   "now": "option \"hexagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 80,
+   "was": "option \"rhombus\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 84,
+   "was": "option \"triangle\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 84,
+   "was": "option \"square\"",
+   "now": "option \"hexagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 85,
+   "was": "option \"hexagon\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 87,
+   "was": "option \"hexagon\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 87,
+   "was": "option \"rhombus\"",
+   "now": "option \"triangle\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 91,
+   "was": "option \"rhombus\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 92,
+   "was": "option \"rhombus\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 93,
+   "was": "option \"rhombus\"",
+   "now": "option \"pentagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 94,
+   "was": "option \"rhombus\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 95,
+   "was": "option \"rhombus\"",
+   "now": "option \"trapezium\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 96,
+   "was": "option \"rhombus\"",
+   "now": "option \"pentagon\"",
+   "why": "the figure also closed that shape, so the row had two right answers"
+  },
+  {
+   "q": 13,
+   "was": "figure that closed several option shapes",
+   "now": "figure pruned or rebuilt so only the key closes",
+   "why": "a row must have exactly one traceable shape"
+  },
+  {
+   "q": 14,
+   "was": "figure that closed several option shapes",
+   "now": "figure pruned or rebuilt so only the key closes",
+   "why": "a row must have exactly one traceable shape"
+  },
+  {
+   "q": 15,
+   "was": "figure that closed several option shapes",
+   "now": "figure pruned or rebuilt so only the key closes",
+   "why": "a row must have exactly one traceable shape"
+  },
+  {
+   "q": 16,
+   "was": "figure that closed several option shapes",
+   "now": "figure pruned or rebuilt so only the key closes",
+   "why": "a row must have exactly one traceable shape"
+  },
+  {
+   "q": 21,
+   "was": "figure that closed several option shapes",
+   "now": "figure pruned or rebuilt so only the key closes",
+   "why": "a row must have exactly one traceable shape"
+  },
+  {
+   "q": 22,
+   "was": "figure that closed several option shapes",
+   "now": "figure pruned or rebuilt so only the key closes",
+   "why": "a row must have exactly one traceable shape"
+  },
+  {
+   "q": 23,
+   "was": "figure that closed several option shapes",
+   "now": "figure pruned or rebuilt so only the key closes",
+   "why": "a row must have exactly one traceable shape"
+  },
+  {
+   "q": 24,
+   "was": "figure that closed several option shapes",
+   "now": "figure pruned or rebuilt so only the key closes",
+   "why": "a row must have exactly one traceable shape"
+  },
+  {
+   "q": 25,
+   "was": "figure that closed several option shapes",
+   "now": "figure pruned or rebuilt so only the key closes",
+   "why": "a row must have exactly one traceable shape"
+  },
+  {
+   "q": 26,
+   "was": "figure that closed several option shapes",
+   "now": "figure pruned or rebuilt so only the key closes",
+   "why": "a row must have exactly one traceable shape"
+  },
+  {
+   "q": 43,
+   "was": "figure that closed several option shapes",
+   "now": "figure pruned or rebuilt so only the key closes",
+   "why": "a row must have exactly one traceable shape"
+  },
+  {
+   "q": 81,
+   "was": "figure that closed several option shapes",
+   "now": "figure pruned or rebuilt so only the key closes",
+   "why": "a row must have exactly one traceable shape"
+  },
+  {
+   "q": 82,
+   "was": "figure that closed several option shapes",
+   "now": "figure pruned or rebuilt so only the key closes",
+   "why": "a row must have exactly one traceable shape"
+  },
+  {
+   "q": 83,
+   "was": "figure that closed several option shapes",
+   "now": "figure pruned or rebuilt so only the key closes",
+   "why": "a row must have exactly one traceable shape"
+  },
+  {
+   "q": 84,
+   "was": "figure that closed several option shapes",
+   "now": "figure pruned or rebuilt so only the key closes",
+   "why": "a row must have exactly one traceable shape"
+  },
+  {
+   "q": 85,
+   "was": "figure that closed several option shapes",
+   "now": "figure pruned or rebuilt so only the key closes",
+   "why": "a row must have exactly one traceable shape"
+  },
+  {
+   "q": 86,
+   "was": "figure that closed several option shapes",
+   "now": "figure pruned or rebuilt so only the key closes",
+   "why": "a row must have exactly one traceable shape"
+  },
+  {
+   "q": 87,
+   "was": "figure that closed several option shapes",
+   "now": "figure pruned or rebuilt so only the key closes",
+   "why": "a row must have exactly one traceable shape"
+  },
+  {
+   "q": 88,
+   "was": "figure that closed several option shapes",
+   "now": "figure pruned or rebuilt so only the key closes",
+   "why": "a row must have exactly one traceable shape"
+  }
+ ],
+ "findings": [
+  {
+   "q": "missing Assamese labels",
+   "rows": "all 103",
+   "note": "404 of 412 options carried an empty as string, so no option had an Assamese name."
+  },
+  {
+   "q": "option drawings that contradicted their label",
+   "rows": [
+    25,
+    26,
+    43,
+    44,
+    48
+   ],
+   "note": "a \"square\" drawn as a 78 by 62 rectangle and a \"trapezium\" drawn as a rectangle."
+  },
+  {
+   "q": "keys that the figure does not support",
+   "rows": [
+    25,
+    26,
+    44,
+    48
+   ],
+   "note": "the key shape closed nowhere in the figure; the key was re-pointed to a shape the figure does hold."
+  },
+  {
+   "q": "rows with two right answers",
+   "rows": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    16,
+    21,
+    23,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    39,
+    42,
+    43,
+    47,
+    48,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    84,
+    85,
+    87,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96
+   ],
+   "note": "the figure closed the key shape and one or more of the other options at the same time."
+  },
+  {
+   "q": "template explanations",
+   "rows": "all 103",
+   "note": "only 22 distinct sentences, 22 to 28 words, no Check line and no reference to the row own figure."
+  }
+ ],
+ "summary": {
+  "wrong_keys": 4,
+  "figures_rebuilt": 19,
+  "options_relabelled": 71,
+  "labels_filled": 404,
+  "rows_rewritten": 103
+ },
+ "limitation": "the two text-only rows (101, 102) are counted, not traced; they carry no figure."
+}
