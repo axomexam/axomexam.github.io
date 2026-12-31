@@ -1,0 +1,2538 @@
+{
+ "batch": 1386,
+ "file": "data/exams/dhs-dme-technical/numerical-aptitude/algebra-geometry/trigonometry/question-001.json",
+ "date": "2026-12-30",
+ "count": 96,
+ "mode": "Full rebuild of the explanations. Every key was recomputed before any text was written. Each explanation names the triangle or identity used, shows the arithmetic and says what each wrong option represents.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "The value of sin 30° + cos 60° is",
+   "answer": "1",
+   "rule": "sin 30° is 1/2 and cos 60° is also 1/2, so the sum is 1. 1/2 is one of the two terms alone, √3/2 is cos 30°, and 0 would need the two terms to cancel",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 1,
+   "question": "If tan θ = 3/4 and θ is acute, then sin θ is",
+   "answer": "3/5",
+   "rule": "With tan θ = 3/4 the opposite side is 3, the adjacent side 4 and the hypotenuse 5, so sin θ = 3/5. 4/5 is cos θ, 3/4 repeats tan θ, and 5/3 is cosec θ",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 2,
+   "question": "Find the value of sin 30°.",
+   "answer": "1/2",
+   "rule": "In the 30-60-90 triangle the side opposite 30° is half the hypotenuse, so sin 30° = 1/2. √3/2 is sin 60°, 1 is sin 90°, and 1/√3 is tan 30°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 3,
+   "question": "Find the value of cos 60°.",
+   "answer": "1/2",
+   "rule": "cos 60° is the side adjacent to 60°, which is half the hypotenuse, so the value is 1/2. √3/2 is cos 30°, 1 is cos 0°, and 1/√3 is tan 30°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 4,
+   "question": "Find the value of tan 45°.",
+   "answer": "1",
+   "rule": "At 45° the opposite and adjacent sides are equal, so tan 45° = 1. 1/2 is sin 30°, √3/2 is sin 60°, and 1/√3 is tan 30°. Check: tan 45° is 1",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 5,
+   "question": "Find the value of sin 45°.",
+   "answer": "1/√2",
+   "rule": "The 45-45-90 triangle has equal legs and hypotenuse √2 times a leg, so sin 45° = 1/√2. 1/2 is sin 30°, √3/2 is sin 60°, and 1 is sin 90°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 6,
+   "question": "Find the value of cos 30°.",
+   "answer": "√3/2",
+   "rule": "cos 30° is the adjacent side over the hypotenuse in the 30-60-90 triangle, that is √3/2. 1/2 is cos 60°, 1 is cos 0°, and 1/√3 is tan 30°. Check: cos 30° is √3/2",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 7,
+   "question": "Find the value of tan 60°.",
+   "answer": "√3",
+   "rule": "tan 60° is the opposite side over the adjacent side, and in the 30-60-90 triangle that ratio is √3. 1/2 is sin 30°, √3/2 is sin 60°, and 1 is tan 45°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 8,
+   "question": "Find the value of sin 60°.",
+   "answer": "√3/2",
+   "rule": "sin 60° is the side opposite 60°, which is √3/2 of the hypotenuse. 1/2 is sin 30°, 1 is sin 90°, and 1/√3 is tan 30°. Check: sin 60° is √3/2",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 9,
+   "question": "Find the value of cos 45°.",
+   "answer": "1/√2",
+   "rule": "cos 45° equals sin 45° because the two legs of the 45-45-90 triangle are equal, so both are 1/√2. 1/2 is cos 60°, √3/2 is cos 30°, and 1 is cos 0°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 10,
+   "question": "Find the value of tan 30°.",
+   "answer": "1/√3",
+   "rule": "tan 30° is sin 30° divided by cos 30°, that is (1/2)/(√3/2) = 1/√3. 1/2 is sin 30°, √3/2 is cos 30°, and 1 is tan 45°. Check: tan 30° is 1/√3",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 11,
+   "question": "If sin θ = 3/5, find cos θ (θ acute).",
+   "answer": "4/5",
+   "rule": "With sin θ = 3/5 the opposite side is 3 and the hypotenuse 5, so the adjacent side is the square root of 25 - 9 = 16, that is 4, and cos θ = 4/5",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 12,
+   "question": "If sin θ = 5/13, find cos θ (θ acute).",
+   "answer": "12/13",
+   "rule": "Here the opposite side is 5 and the hypotenuse 13, so the adjacent side is the square root of 169 - 25 = 144, that is 12, and cos θ = 12/13",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 13,
+   "question": "If sin θ = 8/17, find cos θ (θ acute).",
+   "answer": "15/17",
+   "rule": "The opposite side is 8 and the hypotenuse 17, so the adjacent side is the square root of 289 - 64 = 225, that is 15, and cos θ = 15/17",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 14,
+   "question": "If sin θ = 7/25, find cos θ (θ acute).",
+   "answer": "24/25",
+   "rule": "The opposite side is 7 and the hypotenuse 25, so the adjacent side is the square root of 625 - 49 = 576, that is 24, and cos θ = 24/25",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 15,
+   "question": "If sin θ = 9/41, find cos θ (θ acute).",
+   "answer": "40/41",
+   "rule": "The opposite side is 9 and the hypotenuse 41, so the adjacent side is the square root of 1681 - 81 = 1600, that is 40, and cos θ = 40/41",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 16,
+   "question": "Evaluate sec²θ - tan²θ for any acute angle θ.",
+   "answer": "1",
+   "rule": "Dividing sin²θ + cos²θ = 1 by cos²θ gives tan²θ + 1 = sec²θ, so sec²θ - tan²θ = 1 for every angle where the secant exists. 0 would contradict the identity, 2 and -1 are wrong constants",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 17,
+   "question": "Evaluate cosec²θ - cot²θ for any acute angle θ.",
+   "answer": "1",
+   "rule": "Dividing sin²θ + cos²θ = 1 by sin²θ gives 1 + cot²θ = cosec²θ, so cosec²θ - cot²θ = 1. 0 would contradict the identity, and 2 and -1 are wrong constants",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 18,
+   "question": "Find the value of sin(70°) - cos(20°).",
+   "answer": "0",
+   "rule": "70° and 20° are complementary, and cos 20° = sin 70°, so the difference is 0. 1 and 2 are wrong values, and -1 would need the second term to be larger",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 19,
+   "question": "Find the value of sin(55°) - cos(35°).",
+   "answer": "0",
+   "rule": "Since 55° + 35° = 90°, cos 35° = sin 55° and the difference is 0. 1 and 2 are wrong values, and -1 would need a larger second term",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 20,
+   "question": "Find the value of sin(48°) - cos(42°).",
+   "answer": "0",
+   "rule": "The angles add to 90°, so cos 42° = sin 48° and the difference is 0. 1, -1 and 2 are wrong values. Check: sin 48° - cos 42° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 21,
+   "question": "Find the value of sin(35°) - cos(55°).",
+   "answer": "0",
+   "rule": "35° and 55° are complementary, so cos 55° = sin 35° and the difference is 0. 1, -1 and 2 are wrong values. Check: sin 35° - cos 55° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 22,
+   "question": "Find the value of sin(22°) - cos(68°).",
+   "answer": "0",
+   "rule": "22° + 68° = 90°, so cos 68° = sin 22° and the difference is 0. 1, -1 and 2 are wrong values. Check: sin 22° - cos 68° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 23,
+   "question": "If sin θ = 3/5 and cos θ = 4/5, find tan θ.",
+   "answer": "3/4",
+   "rule": "Tangent is sine over cosine, so tan θ = (3/5)/(4/5) = 3/4. 5/3 is cot θ, 4/5 is cos θ and 3/5 is sin θ. Check: with sin θ = 3/5 and cos θ = 4/5 the tangent is 3/4",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 24,
+   "question": "If sin θ = 5/13 and cos θ = 12/13, find tan θ.",
+   "answer": "5/12",
+   "rule": "tan θ = sin θ/cos θ = (5/13)/(12/13) = 5/12. 13/5 is cot θ, 12/13 is cos θ and 5/13 is sin θ. Check: with sin θ = 5/13 and cos θ = 12/13 the tangent is 5/12",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 25,
+   "question": "If sin θ = 8/17 and cos θ = 15/17, find tan θ.",
+   "answer": "8/15",
+   "rule": "tan θ = (8/17)/(15/17) = 8/15. 17/8 is cot θ, 15/17 is cos θ and 8/17 is sin θ. Check: with sin θ = 8/17 and cos θ = 15/17 the tangent is 8/15",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 26,
+   "question": "Evaluate: sec 30° x cos 30°.",
+   "answer": "1",
+   "rule": "The secant is the reciprocal of the cosine, so sec 30° x cos 30° = 1 for any angle. 1/2 and √3/2 are the sine and cosine values, and 2 is sec 60°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 27,
+   "question": "Evaluate: tan 45° + sin 30°.",
+   "answer": "3/2",
+   "rule": "tan 45° is 1 and sin 30° is 1/2, so the sum is 3/2. 1 is tan 45° alone, 1/2 is sin 30° alone, and √3/2 is sin 60°. Check: tan 45° + sin 30° equals 3/2",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 28,
+   "question": "Evaluate: tan 45° - cos 60°.",
+   "answer": "1/2",
+   "rule": "tan 45° is 1 and cos 60° is 1/2, so the difference is 1/2. 1 is tan 45° alone, √3/2 is sin 60°, and 2 is sec 60°. Check: tan 45° - cos 60° equals 1/2",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 29,
+   "question": "Evaluate: tan 60° × tan 30°.",
+   "answer": "1",
+   "rule": "tan 60° is √3 and tan 30° is 1/√3, so the product is 1. 2 is sec 60°, 1/2 is sin 30° and √3/2 is sin 60°. Check: tan 60° x tan 30° equals 1",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 30,
+   "question": "Evaluate: sin 45° × cos 45°.",
+   "answer": "1/2",
+   "rule": "Both factors are 1/√2, so the product is 1/2. 1 would need the product of two 1s, √3/2 is sin 60°, and 2 is sec 60°. Check: sin 45° x cos 45° equals 1/2",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 31,
+   "question": "Evaluate: sec 60°.",
+   "answer": "2",
+   "rule": "sec 60° is 1/cos 60° = 1/(1/2) = 2. 1/2 is cos 60°, √3/2 is cos 30°, and 1 is sec 0°. Check: sec 60° equals 2. The secant is the reciprocal of the cosine, so a small cosine gives a secant greater than one",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 32,
+   "question": "Evaluate: cosec 30°.",
+   "answer": "2",
+   "rule": "cosec 30° is 1/sin 30° = 1/(1/2) = 2. 1/2 is sin 30°, √3/2 is sin 60°, and 1 is cosec 90°. Check: cosec 30° equals 2. The cosecant is the reciprocal of the sine, so a small sine gives a cosecant above one",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 33,
+   "question": "Evaluate: cot 45°.",
+   "answer": "1",
+   "rule": "cot 45° is 1/tan 45° = 1/1 = 1. 1/2 is sin 30°, √3/2 is sin 60°, and 2 is cot 30°. Check: cot 45° equals 1. The cotangent is the reciprocal of the tangent, and the tangent at 45° is exactly one",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 34,
+   "question": "If tan θ = 3/4, find sin θ (θ acute).",
+   "answer": "3/5",
+   "rule": "With tan θ = 3/4 the sides are 3, 4 and 5, so sin θ = 3/5. 4/5 is cos θ, 3/4 repeats the tangent, and 5/3 is cosec θ",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 35,
+   "question": "If tan θ = 3/4, find cos θ (θ acute).",
+   "answer": "4/5",
+   "rule": "The 3-4-5 triangle gives cos θ = 4/5. 3/5 is sin θ, 3/4 repeats the tangent, and 5/4 is sec θ. Check: for tan θ = 3/4 the cosine is 4/5",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 36,
+   "question": "If tan θ = 5/12, find sin θ (θ acute).",
+   "answer": "5/13",
+   "rule": "The 5-12-13 triangle gives sin θ = 5/13. 12/13 is cos θ, 5/12 repeats the tangent, and 13/5 is cosec θ. Check: for tan θ = 5/12 the sine is 5/13",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 37,
+   "question": "If tan θ = 5/12, find cos θ (θ acute).",
+   "answer": "12/13",
+   "rule": "The 5-12-13 triangle gives cos θ = 12/13. 5/13 is sin θ, 5/12 repeats the tangent, and 13/12 is sec θ. Check: for tan θ = 5/12 the cosine is 12/13",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 38,
+   "question": "If tan θ = 8/15, find sin θ (θ acute).",
+   "answer": "8/17",
+   "rule": "The 8-15-17 triangle gives sin θ = 8/17. 15/17 is cos θ, 8/15 repeats the tangent, and 17/8 is cosec θ. Check: for tan θ = 8/15 the sine is 8/17",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 39,
+   "question": "If tan θ = 8/15, find cos θ (θ acute).",
+   "answer": "15/17",
+   "rule": "The 8-15-17 triangle gives cos θ = 15/17. 8/17 is sin θ, 8/15 repeats the tangent, and 17/15 is sec θ. Check: for tan θ = 8/15 the cosine is 15/17",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 40,
+   "question": "If tan θ = 7/24, find sin θ (θ acute).",
+   "answer": "7/25",
+   "rule": "The 7-24-25 triangle gives sin θ = 7/25. 24/25 is cos θ, 7/24 repeats the tangent, and 25/7 is cosec θ. Check: for tan θ = 7/24 the sine is 7/25",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 41,
+   "question": "If tan θ = 7/24, find cos θ (θ acute).",
+   "answer": "24/25",
+   "rule": "The 7-24-25 triangle gives cos θ = 24/25. 7/25 is sin θ, 7/24 repeats the tangent, and 25/24 is sec θ. Check: for tan θ = 7/24 the cosine is 24/25",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 42,
+   "question": "Find θ (0° < θ < 90°) if sin θ = 1/2.",
+   "answer": "30°",
+   "rule": "sin 30° = 1/2, so θ = 30° in the acute range. 45° has sine 1/√2, 60° has sine √3/2, and 15° has neither value. Check: sin θ = 1/2 gives θ = 30°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 43,
+   "question": "Find θ (0° < θ < 90°) if cos θ = √3/2.",
+   "answer": "30°",
+   "rule": "cos 30° = √3/2, so θ = 30°. 45° has cosine 1/√2, 60° has cosine 1/2, and 15° is not a standard value. Check: cos θ = √3/2 gives θ = 30°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 44,
+   "question": "Find θ (0° < θ < 90°) if tan θ = 1.",
+   "answer": "45°",
+   "rule": "tan 45° = 1, so θ = 45°. 30° has tangent 1/√3, 60° has tangent √3, and 90° has no tangent at all. Check: tan θ = 1 gives θ = 45°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 45,
+   "question": "Find θ (0° < θ < 90°) if sin θ = √3/2.",
+   "answer": "60°",
+   "rule": "sin 60° = √3/2, so θ = 60°. 30° has sine 1/2, 45° has sine 1/√2, and 75° is not a standard angle. Check: sin θ = √3/2 gives θ = 60°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 46,
+   "question": "Find θ (0° < θ < 90°) if cos θ = 1/2.",
+   "answer": "60°",
+   "rule": "cos 60° = 1/2, so θ = 60°. 30° has cosine √3/2, 45° has cosine 1/√2, and 75° is not standard. Check: cos θ = 1/2 gives θ = 60°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 47,
+   "question": "Evaluate 2 sin 30° cos 30°.",
+   "answer": "√3/2",
+   "rule": "2 sin 30° cos 30° is the double angle form of sin 60°, and sin 60° = √3/2. 1 is sin 90°, √3 is twice the answer, and 1/2 is sin 30°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 48,
+   "question": "Evaluate 2 sin 45° cos 45°.",
+   "answer": "1",
+   "rule": "2 sin 45° cos 45° is sin 90°, which equals 1. 1/2 is the product sin 45° x cos 45° without the factor 2, √3/2 is sin 60°, and √3 is tan 60°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 49,
+   "question": "If sin θ = 3/5, find cosec θ.",
+   "answer": "5/3",
+   "rule": "Cosecant is the reciprocal of the sine, so cosec θ = 5/3. 3/5 repeats the sine, 5/4 is sec θ, and 1 would mean sin θ = 1. Check: for sin θ = 3/5 the cosecant is 5/3",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 50,
+   "question": "If cos θ = 4/5, find sec θ.",
+   "answer": "5/4",
+   "rule": "Secant is the reciprocal of the cosine, so sec θ = 5/4. 4/5 repeats the cosine, 5/3 is cosec θ, and 1 would mean cos θ = 1. Check: for cos θ = 4/5 the secant is 5/4",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 51,
+   "question": "If tan θ = 3/4, find cot θ.",
+   "answer": "4/3",
+   "rule": "Cotangent is the reciprocal of the tangent, so cot θ = 4/3. 3/4 repeats the tangent, 4/5 is cos θ, and 1 would mean tan θ = 1. Check: for tan θ = 3/4 the cotangent is 4/3",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 52,
+   "question": "If tan θ = 1, find sin θ + cos θ (θ acute).",
+   "answer": "√2",
+   "rule": "tan θ = 1 in the acute range means θ = 45°, and sin 45° + cos 45° = 1/√2 + 1/√2 = √2. 1 is the tangent, 2 is twice 1/√2 wrongly kept, and 1/√2 is one term alone",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 53,
+   "question": "Find the value of sin 90°.",
+   "answer": "1",
+   "rule": "At 90° the opposite side equals the hypotenuse, so sin 90° = 1. 0 is sin 0°, 1/2 is sin 30°, and √3/2 is sin 60°. Check: sin 90° is 1",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 54,
+   "question": "Find the value of cos 0°.",
+   "answer": "1",
+   "rule": "At 0° the adjacent side equals the hypotenuse, so cos 0° = 1. 0 is cos 90°, 1/2 is cos 60°, and √3/2 is cos 30°. Check: cos 0° is 1",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 55,
+   "question": "Find the value of tan 0°.",
+   "answer": "0",
+   "rule": "At 0° the opposite side is zero, so tan 0° = 0/1 = 0. 1 is tan 45°, 1/2 is sin 30°, and √3/2 is sin 60°. Check: tan 0° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 56,
+   "question": "Find the value of sin 0°.",
+   "answer": "0",
+   "rule": "At 0° there is no opposite side, so sin 0° = 0. 1 is sin 90°, 1/2 is sin 30°, and √3/2 is sin 60°. Check: sin 0° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 57,
+   "question": "Find the value of cos 90°.",
+   "answer": "0",
+   "rule": "At 90° the adjacent side shrinks to zero, so cos 90° = 0. 1 is cos 0°, 1/2 is cos 60°, and √3/2 is cos 30°. Check: cos 90° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 58,
+   "question": "If sin θ = 4/5, find cos θ (θ acute).",
+   "answer": "3/5",
+   "rule": "With sin θ = 4/5 the opposite side is 4 and the hypotenuse 5, so the adjacent side is 3 and cos θ = 3/5. 4/5 repeats the sine, 5/4 is cosec θ, and 1/5 is a wrong ratio",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 59,
+   "question": "If sin θ = 12/13, find cos θ (θ acute).",
+   "answer": "5/13",
+   "rule": "The opposite side is 12 and the hypotenuse 13, so the adjacent side is the square root of 169 - 144 = 25, that is 5, and cos θ = 5/13",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 60,
+   "question": "If sin θ = 15/17, find cos θ (θ acute).",
+   "answer": "8/17",
+   "rule": "The opposite side is 15 and the hypotenuse 17, so the adjacent side is the square root of 289 - 225 = 64, that is 8, and cos θ = 8/17",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 61,
+   "question": "If sin θ = 20/29, find cos θ (θ acute).",
+   "answer": "21/29",
+   "rule": "The opposite side is 20 and the hypotenuse 29, so the adjacent side is the square root of 841 - 400 = 441, that is 21, and cos θ = 21/29",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 62,
+   "question": "Find the value of sin(75°) - cos(15°).",
+   "answer": "0",
+   "rule": "75° and 15° are complementary, so cos 15° = sin 75° and the difference is 0. 1, -1 and 2 are wrong values. Check: sin 75° - cos 15° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 63,
+   "question": "Find the value of sin(65°) - cos(25°).",
+   "answer": "0",
+   "rule": "65° + 25° = 90°, so cos 25° = sin 65° and the difference is 0. 1, -1 and 2 are wrong values. Check: sin 65° - cos 25° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 64,
+   "question": "Find the value of sin(42°) - cos(48°).",
+   "answer": "0",
+   "rule": "42° + 48° = 90°, so cos 48° = sin 42° and the difference is 0. 1, -1 and 2 are wrong values. Check: sin 42° - cos 48° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 65,
+   "question": "Find the value of sin(28°) - cos(62°).",
+   "answer": "0",
+   "rule": "28° and 62° are complementary, so cos 62° = sin 28° and the difference is 0. 1, -1 and 2 are wrong values. Check: sin 28° - cos 62° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 66,
+   "question": "If tan θ = 9/40, find sin θ (θ acute).",
+   "answer": "9/41",
+   "rule": "The 9-40-41 triangle gives sin θ = 9/41. 40/41 is cos θ, 9/40 repeats the tangent, and 41/9 is cosec θ. Check: for tan θ = 9/40 the sine is 9/41",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 67,
+   "question": "If tan θ = 9/40, find cos θ (θ acute).",
+   "answer": "40/41",
+   "rule": "The 9-40-41 triangle gives cos θ = 40/41. 9/41 is sin θ, 9/40 repeats the tangent, and 41/40 is sec θ. Check: for tan θ = 9/40 the cosine is 40/41",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 68,
+   "question": "If tan θ = 11/60, find sin θ (θ acute).",
+   "answer": "11/61",
+   "rule": "The 11-60-61 triangle gives sin θ = 11/61. 60/61 is cos θ, 11/60 repeats the tangent, and 61/11 is cosec θ. Check: for tan θ = 11/60 the sine is 11/61",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 69,
+   "question": "If tan θ = 11/60, find cos θ (θ acute).",
+   "answer": "60/61",
+   "rule": "The 11-60-61 triangle gives cos θ = 60/61. 11/61 is sin θ, 11/60 repeats the tangent, and 61/60 is sec θ. Check: for tan θ = 11/60 the cosine is 60/61",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 70,
+   "question": "If tan θ = 12/35, find sin θ (θ acute).",
+   "answer": "12/37",
+   "rule": "The 12-35-37 triangle gives sin θ = 12/37. 35/37 is cos θ, 12/35 repeats the tangent, and 37/12 is cosec θ. Check: for tan θ = 12/35 the sine is 12/37",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 71,
+   "question": "If tan θ = 12/35, find cos θ (θ acute).",
+   "answer": "35/37",
+   "rule": "The 12-35-37 triangle gives cos θ = 35/37. 12/37 is sin θ, 12/35 repeats the tangent, and 37/35 is sec θ. Check: for tan θ = 12/35 the cosine is 35/37",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 72,
+   "question": "Find θ (0° < θ < 90°) if tan θ = √3.",
+   "answer": "60°",
+   "rule": "tan 60° = √3, so θ = 60°. 30° has tangent 1/√3, 45° has tangent 1, and 75° is not a standard angle. Check: tan θ = √3 gives θ = 60°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 73,
+   "question": "If sin θ = 5/13, find cosec θ.",
+   "answer": "13/5",
+   "rule": "Cosecant is the reciprocal of the sine, so cosec θ = 13/5. 5/13 repeats the sine, 13/12 is sec θ, and 1 would mean sin θ = 1. Check: for sin θ = 5/13 the cosecant is 13/5",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 74,
+   "question": "If cos θ = 8/17, find sec θ.",
+   "answer": "17/8",
+   "rule": "Secant is the reciprocal of the cosine, so sec θ = 17/8. 8/17 repeats the cosine, 17/15 is cosec θ, and 1 would mean cos θ = 1. Check: for cos θ = 8/17 the secant is 17/8",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 75,
+   "question": "If tan θ = 5/12, find cot θ.",
+   "answer": "12/5",
+   "rule": "Cotangent is the reciprocal of the tangent, so cot θ = 12/5. 5/12 repeats the tangent, 12/13 is cos θ, and 1 would mean tan θ = 1. Check: for tan θ = 5/12 the cotangent is 12/5",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 76,
+   "question": "Simplify: sin²θ + cos²θ.",
+   "answer": "1",
+   "rule": "sin²θ + cos²θ = 1 is the fundamental identity, true for every angle. 0, sin θ and cos θ are single values or wrong constants. Check: sin²θ + cos²θ simplifies to 1",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 77,
+   "question": "Simplify: 1 + tan²θ.",
+   "answer": "sec²θ",
+   "rule": "Dividing sin²θ + cos²θ = 1 by cos²θ gives tan²θ + 1 = sec²θ, so the expression is sec²θ. 1 would be the identity without the tangent term, and 0 and sin θ are wrong",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 78,
+   "question": "Simplify: tan θ x cot θ.",
+   "answer": "1",
+   "rule": "Cotangent is the reciprocal of the tangent, so the product is 1 for every angle where both exist. 0 would need one factor to be zero, and sin θ and cos θ are single values",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 79,
+   "question": "Simplify: sin(90° - θ) / cos θ.",
+   "answer": "1",
+   "rule": "sin(90° - θ) = cos θ, so the ratio is cos θ/cos θ = 1. 0 would need the numerator to vanish, and sin θ and cos θ are the terms themselves",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 80,
+   "question": "Simplify: cos(90° - θ) / sin θ.",
+   "answer": "1",
+   "rule": "cos(90° - θ) = sin θ, so the ratio is sin θ/sin θ = 1. 0 would need the numerator to vanish, and sin θ and cos θ are the terms themselves",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 81,
+   "question": "Find the value of cos(80°) - sin(10°).",
+   "answer": "0",
+   "rule": "80° + 10° = 90°, so cos 80° = sin 10° and the difference is 0. 1, -1 and 2 are wrong values. Check: cos 80° - sin 10° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 82,
+   "question": "Find the value of cos(60°) - sin(30°).",
+   "answer": "0",
+   "rule": "cos 60° = 1/2 and sin 30° = 1/2, so the difference is 0. 1 and -1 are wrong values, and 2 is their sum. Check: cos 60° - sin 30° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 83,
+   "question": "Find the value of cos(50°) - sin(40°).",
+   "answer": "0",
+   "rule": "50° and 40° are complementary, so cos 50° = sin 40° and the difference is 0. 1, -1 and 2 are wrong values. Check: cos 50° - sin 40° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 84,
+   "question": "Find the value of cos(25°) - sin(65°).",
+   "answer": "0",
+   "rule": "25° + 65° = 90°, so cos 25° = sin 65° and the difference is 0. 1, -1 and 2 are wrong values. Check: cos 25° - sin 65° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 85,
+   "question": "Evaluate: tan 45° × cot 45°.",
+   "answer": "1",
+   "rule": "cot 45° is 1/tan 45° = 1, so the product is 1. 1/2 is sin 30°, 2 is cot 30°, and √3 is tan 60°. Check: tan 45° x cot 45° equals 1",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 86,
+   "question": "Evaluate: sec 30°.",
+   "answer": "2/√3",
+   "rule": "sec 30° is 1/cos 30° = 1/(√3/2) = 2/√3. 1/2 is cos 60°, 2 is sec 60°, and 1 is sec 0°. Check: sec 30° equals 2/√3. The cosine of 30° is √3/2, and its reciprocal is 2/√3, which is greater than one",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 87,
+   "question": "Evaluate: cosec 45°.",
+   "answer": "√2",
+   "rule": "cosec 45° is 1/sin 45° = 1/(1/√2) = √2. 1/2 is sin 30°, 1 is sin 90°, and 2 is cosec 30°. Check: cosec 45° equals √2. The sine of 45° is 1/√2, and its reciprocal is √2, which is greater than one",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 88,
+   "question": "Evaluate: cot 60°.",
+   "answer": "1/√3",
+   "rule": "cot 60° is 1/tan 60° = 1/√3. 1/2 is sin 30°, 1 is cot 45°, and 2 is cot 30°. Check: cot 60° equals 1/√3. The tangent of 60° is √3, and its reciprocal is 1/√3, which is less than one",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 89,
+   "question": "If tan θ = 20/21, find sin θ (θ acute).",
+   "answer": "20/29",
+   "rule": "The 20-21-29 triangle gives sin θ = 20/29. 21/29 is cos θ, 20/21 repeats the tangent, and 29/20 is cosec θ. Check: for tan θ = 20/21 the sine is 20/29",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 90,
+   "question": "If tan θ = 20/21, find cos θ (θ acute).",
+   "answer": "21/29",
+   "rule": "The 20-21-29 triangle gives cos θ = 21/29. 20/29 is sin θ, 20/21 repeats the tangent, and 29/21 is sec θ. Check: for tan θ = 20/21 the cosine is 21/29",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 91,
+   "question": "If tan θ = 28/45, find sin θ (θ acute).",
+   "answer": "28/53",
+   "rule": "The 28-45-53 triangle gives sin θ = 28/53. 45/53 is cos θ, 28/45 repeats the tangent, and 53/28 is cosec θ. Check: for tan θ = 28/45 the sine is 28/53",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 92,
+   "question": "If tan θ = 28/45, find cos θ (θ acute).",
+   "answer": "45/53",
+   "rule": "The 28-45-53 triangle gives cos θ = 45/53. 28/53 is sin θ, 28/45 repeats the tangent, and 53/45 is sec θ. Check: for tan θ = 28/45 the cosine is 45/53",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 93,
+   "question": "Find θ (0° < θ < 90°) if tan θ = 1/√3.",
+   "answer": "30°",
+   "rule": "tan 30° = 1/√3, so θ = 30°. 45° has tangent 1, 60° has tangent √3, and 15° is not a standard angle. Check: tan θ = 1/√3 gives θ = 30°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 94,
+   "question": "If sin θ = 7/25, find cosec θ.",
+   "answer": "25/7",
+   "rule": "Cosecant is the reciprocal of the sine, so cosec θ = 25/7. 7/25 repeats the sine, 25/24 is sec θ, and 1 would mean sin θ = 1. Check: for sin θ = 7/25 the cosecant is 25/7",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 95,
+   "question": "If cos θ = 15/17, find sec θ.",
+   "answer": "17/15",
+   "rule": "Secant is the reciprocal of the cosine, so sec θ = 17/15. 15/17 repeats the cosine, 17/8 is cosec θ, and 1 would mean cos θ = 1. Check: for cos θ = 15/17 the secant is 17/15",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  }
+ ],
+ "questions": [
+  {
+   "q": 0,
+   "question": "The value of sin 30° + cos 60° is",
+   "answer": "1",
+   "rule": "sin 30° is 1/2 and cos 60° is also 1/2, so the sum is 1. 1/2 is one of the two terms alone, √3/2 is cos 30°, and 0 would need the two terms to cancel",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 1,
+   "question": "If tan θ = 3/4 and θ is acute, then sin θ is",
+   "answer": "3/5",
+   "rule": "With tan θ = 3/4 the opposite side is 3, the adjacent side 4 and the hypotenuse 5, so sin θ = 3/5. 4/5 is cos θ, 3/4 repeats tan θ, and 5/3 is cosec θ",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 2,
+   "question": "Find the value of sin 30°.",
+   "answer": "1/2",
+   "rule": "In the 30-60-90 triangle the side opposite 30° is half the hypotenuse, so sin 30° = 1/2. √3/2 is sin 60°, 1 is sin 90°, and 1/√3 is tan 30°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 3,
+   "question": "Find the value of cos 60°.",
+   "answer": "1/2",
+   "rule": "cos 60° is the side adjacent to 60°, which is half the hypotenuse, so the value is 1/2. √3/2 is cos 30°, 1 is cos 0°, and 1/√3 is tan 30°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 4,
+   "question": "Find the value of tan 45°.",
+   "answer": "1",
+   "rule": "At 45° the opposite and adjacent sides are equal, so tan 45° = 1. 1/2 is sin 30°, √3/2 is sin 60°, and 1/√3 is tan 30°. Check: tan 45° is 1",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 5,
+   "question": "Find the value of sin 45°.",
+   "answer": "1/√2",
+   "rule": "The 45-45-90 triangle has equal legs and hypotenuse √2 times a leg, so sin 45° = 1/√2. 1/2 is sin 30°, √3/2 is sin 60°, and 1 is sin 90°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 6,
+   "question": "Find the value of cos 30°.",
+   "answer": "√3/2",
+   "rule": "cos 30° is the adjacent side over the hypotenuse in the 30-60-90 triangle, that is √3/2. 1/2 is cos 60°, 1 is cos 0°, and 1/√3 is tan 30°. Check: cos 30° is √3/2",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 7,
+   "question": "Find the value of tan 60°.",
+   "answer": "√3",
+   "rule": "tan 60° is the opposite side over the adjacent side, and in the 30-60-90 triangle that ratio is √3. 1/2 is sin 30°, √3/2 is sin 60°, and 1 is tan 45°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 8,
+   "question": "Find the value of sin 60°.",
+   "answer": "√3/2",
+   "rule": "sin 60° is the side opposite 60°, which is √3/2 of the hypotenuse. 1/2 is sin 30°, 1 is sin 90°, and 1/√3 is tan 30°. Check: sin 60° is √3/2",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 9,
+   "question": "Find the value of cos 45°.",
+   "answer": "1/√2",
+   "rule": "cos 45° equals sin 45° because the two legs of the 45-45-90 triangle are equal, so both are 1/√2. 1/2 is cos 60°, √3/2 is cos 30°, and 1 is cos 0°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 10,
+   "question": "Find the value of tan 30°.",
+   "answer": "1/√3",
+   "rule": "tan 30° is sin 30° divided by cos 30°, that is (1/2)/(√3/2) = 1/√3. 1/2 is sin 30°, √3/2 is cos 30°, and 1 is tan 45°. Check: tan 30° is 1/√3",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 11,
+   "question": "If sin θ = 3/5, find cos θ (θ acute).",
+   "answer": "4/5",
+   "rule": "With sin θ = 3/5 the opposite side is 3 and the hypotenuse 5, so the adjacent side is the square root of 25 - 9 = 16, that is 4, and cos θ = 4/5",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 12,
+   "question": "If sin θ = 5/13, find cos θ (θ acute).",
+   "answer": "12/13",
+   "rule": "Here the opposite side is 5 and the hypotenuse 13, so the adjacent side is the square root of 169 - 25 = 144, that is 12, and cos θ = 12/13",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 13,
+   "question": "If sin θ = 8/17, find cos θ (θ acute).",
+   "answer": "15/17",
+   "rule": "The opposite side is 8 and the hypotenuse 17, so the adjacent side is the square root of 289 - 64 = 225, that is 15, and cos θ = 15/17",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 14,
+   "question": "If sin θ = 7/25, find cos θ (θ acute).",
+   "answer": "24/25",
+   "rule": "The opposite side is 7 and the hypotenuse 25, so the adjacent side is the square root of 625 - 49 = 576, that is 24, and cos θ = 24/25",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 15,
+   "question": "If sin θ = 9/41, find cos θ (θ acute).",
+   "answer": "40/41",
+   "rule": "The opposite side is 9 and the hypotenuse 41, so the adjacent side is the square root of 1681 - 81 = 1600, that is 40, and cos θ = 40/41",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 16,
+   "question": "Evaluate sec²θ - tan²θ for any acute angle θ.",
+   "answer": "1",
+   "rule": "Dividing sin²θ + cos²θ = 1 by cos²θ gives tan²θ + 1 = sec²θ, so sec²θ - tan²θ = 1 for every angle where the secant exists. 0 would contradict the identity, 2 and -1 are wrong constants",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 17,
+   "question": "Evaluate cosec²θ - cot²θ for any acute angle θ.",
+   "answer": "1",
+   "rule": "Dividing sin²θ + cos²θ = 1 by sin²θ gives 1 + cot²θ = cosec²θ, so cosec²θ - cot²θ = 1. 0 would contradict the identity, and 2 and -1 are wrong constants",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 18,
+   "question": "Find the value of sin(70°) - cos(20°).",
+   "answer": "0",
+   "rule": "70° and 20° are complementary, and cos 20° = sin 70°, so the difference is 0. 1 and 2 are wrong values, and -1 would need the second term to be larger",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 19,
+   "question": "Find the value of sin(55°) - cos(35°).",
+   "answer": "0",
+   "rule": "Since 55° + 35° = 90°, cos 35° = sin 55° and the difference is 0. 1 and 2 are wrong values, and -1 would need a larger second term",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 20,
+   "question": "Find the value of sin(48°) - cos(42°).",
+   "answer": "0",
+   "rule": "The angles add to 90°, so cos 42° = sin 48° and the difference is 0. 1, -1 and 2 are wrong values. Check: sin 48° - cos 42° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 21,
+   "question": "Find the value of sin(35°) - cos(55°).",
+   "answer": "0",
+   "rule": "35° and 55° are complementary, so cos 55° = sin 35° and the difference is 0. 1, -1 and 2 are wrong values. Check: sin 35° - cos 55° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 22,
+   "question": "Find the value of sin(22°) - cos(68°).",
+   "answer": "0",
+   "rule": "22° + 68° = 90°, so cos 68° = sin 22° and the difference is 0. 1, -1 and 2 are wrong values. Check: sin 22° - cos 68° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 23,
+   "question": "If sin θ = 3/5 and cos θ = 4/5, find tan θ.",
+   "answer": "3/4",
+   "rule": "Tangent is sine over cosine, so tan θ = (3/5)/(4/5) = 3/4. 5/3 is cot θ, 4/5 is cos θ and 3/5 is sin θ. Check: with sin θ = 3/5 and cos θ = 4/5 the tangent is 3/4",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 24,
+   "question": "If sin θ = 5/13 and cos θ = 12/13, find tan θ.",
+   "answer": "5/12",
+   "rule": "tan θ = sin θ/cos θ = (5/13)/(12/13) = 5/12. 13/5 is cot θ, 12/13 is cos θ and 5/13 is sin θ. Check: with sin θ = 5/13 and cos θ = 12/13 the tangent is 5/12",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 25,
+   "question": "If sin θ = 8/17 and cos θ = 15/17, find tan θ.",
+   "answer": "8/15",
+   "rule": "tan θ = (8/17)/(15/17) = 8/15. 17/8 is cot θ, 15/17 is cos θ and 8/17 is sin θ. Check: with sin θ = 8/17 and cos θ = 15/17 the tangent is 8/15",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 26,
+   "question": "Evaluate: sec 30° x cos 30°.",
+   "answer": "1",
+   "rule": "The secant is the reciprocal of the cosine, so sec 30° x cos 30° = 1 for any angle. 1/2 and √3/2 are the sine and cosine values, and 2 is sec 60°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 27,
+   "question": "Evaluate: tan 45° + sin 30°.",
+   "answer": "3/2",
+   "rule": "tan 45° is 1 and sin 30° is 1/2, so the sum is 3/2. 1 is tan 45° alone, 1/2 is sin 30° alone, and √3/2 is sin 60°. Check: tan 45° + sin 30° equals 3/2",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 28,
+   "question": "Evaluate: tan 45° - cos 60°.",
+   "answer": "1/2",
+   "rule": "tan 45° is 1 and cos 60° is 1/2, so the difference is 1/2. 1 is tan 45° alone, √3/2 is sin 60°, and 2 is sec 60°. Check: tan 45° - cos 60° equals 1/2",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 29,
+   "question": "Evaluate: tan 60° × tan 30°.",
+   "answer": "1",
+   "rule": "tan 60° is √3 and tan 30° is 1/√3, so the product is 1. 2 is sec 60°, 1/2 is sin 30° and √3/2 is sin 60°. Check: tan 60° x tan 30° equals 1",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 30,
+   "question": "Evaluate: sin 45° × cos 45°.",
+   "answer": "1/2",
+   "rule": "Both factors are 1/√2, so the product is 1/2. 1 would need the product of two 1s, √3/2 is sin 60°, and 2 is sec 60°. Check: sin 45° x cos 45° equals 1/2",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 31,
+   "question": "Evaluate: sec 60°.",
+   "answer": "2",
+   "rule": "sec 60° is 1/cos 60° = 1/(1/2) = 2. 1/2 is cos 60°, √3/2 is cos 30°, and 1 is sec 0°. Check: sec 60° equals 2. The secant is the reciprocal of the cosine, so a small cosine gives a secant greater than one",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 32,
+   "question": "Evaluate: cosec 30°.",
+   "answer": "2",
+   "rule": "cosec 30° is 1/sin 30° = 1/(1/2) = 2. 1/2 is sin 30°, √3/2 is sin 60°, and 1 is cosec 90°. Check: cosec 30° equals 2. The cosecant is the reciprocal of the sine, so a small sine gives a cosecant above one",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 33,
+   "question": "Evaluate: cot 45°.",
+   "answer": "1",
+   "rule": "cot 45° is 1/tan 45° = 1/1 = 1. 1/2 is sin 30°, √3/2 is sin 60°, and 2 is cot 30°. Check: cot 45° equals 1. The cotangent is the reciprocal of the tangent, and the tangent at 45° is exactly one",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 34,
+   "question": "If tan θ = 3/4, find sin θ (θ acute).",
+   "answer": "3/5",
+   "rule": "With tan θ = 3/4 the sides are 3, 4 and 5, so sin θ = 3/5. 4/5 is cos θ, 3/4 repeats the tangent, and 5/3 is cosec θ",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 35,
+   "question": "If tan θ = 3/4, find cos θ (θ acute).",
+   "answer": "4/5",
+   "rule": "The 3-4-5 triangle gives cos θ = 4/5. 3/5 is sin θ, 3/4 repeats the tangent, and 5/4 is sec θ. Check: for tan θ = 3/4 the cosine is 4/5",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 36,
+   "question": "If tan θ = 5/12, find sin θ (θ acute).",
+   "answer": "5/13",
+   "rule": "The 5-12-13 triangle gives sin θ = 5/13. 12/13 is cos θ, 5/12 repeats the tangent, and 13/5 is cosec θ. Check: for tan θ = 5/12 the sine is 5/13",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 37,
+   "question": "If tan θ = 5/12, find cos θ (θ acute).",
+   "answer": "12/13",
+   "rule": "The 5-12-13 triangle gives cos θ = 12/13. 5/13 is sin θ, 5/12 repeats the tangent, and 13/12 is sec θ. Check: for tan θ = 5/12 the cosine is 12/13",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 38,
+   "question": "If tan θ = 8/15, find sin θ (θ acute).",
+   "answer": "8/17",
+   "rule": "The 8-15-17 triangle gives sin θ = 8/17. 15/17 is cos θ, 8/15 repeats the tangent, and 17/8 is cosec θ. Check: for tan θ = 8/15 the sine is 8/17",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 39,
+   "question": "If tan θ = 8/15, find cos θ (θ acute).",
+   "answer": "15/17",
+   "rule": "The 8-15-17 triangle gives cos θ = 15/17. 8/17 is sin θ, 8/15 repeats the tangent, and 17/15 is sec θ. Check: for tan θ = 8/15 the cosine is 15/17",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 40,
+   "question": "If tan θ = 7/24, find sin θ (θ acute).",
+   "answer": "7/25",
+   "rule": "The 7-24-25 triangle gives sin θ = 7/25. 24/25 is cos θ, 7/24 repeats the tangent, and 25/7 is cosec θ. Check: for tan θ = 7/24 the sine is 7/25",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 41,
+   "question": "If tan θ = 7/24, find cos θ (θ acute).",
+   "answer": "24/25",
+   "rule": "The 7-24-25 triangle gives cos θ = 24/25. 7/25 is sin θ, 7/24 repeats the tangent, and 25/24 is sec θ. Check: for tan θ = 7/24 the cosine is 24/25",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 42,
+   "question": "Find θ (0° < θ < 90°) if sin θ = 1/2.",
+   "answer": "30°",
+   "rule": "sin 30° = 1/2, so θ = 30° in the acute range. 45° has sine 1/√2, 60° has sine √3/2, and 15° has neither value. Check: sin θ = 1/2 gives θ = 30°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 43,
+   "question": "Find θ (0° < θ < 90°) if cos θ = √3/2.",
+   "answer": "30°",
+   "rule": "cos 30° = √3/2, so θ = 30°. 45° has cosine 1/√2, 60° has cosine 1/2, and 15° is not a standard value. Check: cos θ = √3/2 gives θ = 30°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 44,
+   "question": "Find θ (0° < θ < 90°) if tan θ = 1.",
+   "answer": "45°",
+   "rule": "tan 45° = 1, so θ = 45°. 30° has tangent 1/√3, 60° has tangent √3, and 90° has no tangent at all. Check: tan θ = 1 gives θ = 45°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 45,
+   "question": "Find θ (0° < θ < 90°) if sin θ = √3/2.",
+   "answer": "60°",
+   "rule": "sin 60° = √3/2, so θ = 60°. 30° has sine 1/2, 45° has sine 1/√2, and 75° is not a standard angle. Check: sin θ = √3/2 gives θ = 60°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 46,
+   "question": "Find θ (0° < θ < 90°) if cos θ = 1/2.",
+   "answer": "60°",
+   "rule": "cos 60° = 1/2, so θ = 60°. 30° has cosine √3/2, 45° has cosine 1/√2, and 75° is not standard. Check: cos θ = 1/2 gives θ = 60°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 47,
+   "question": "Evaluate 2 sin 30° cos 30°.",
+   "answer": "√3/2",
+   "rule": "2 sin 30° cos 30° is the double angle form of sin 60°, and sin 60° = √3/2. 1 is sin 90°, √3 is twice the answer, and 1/2 is sin 30°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 48,
+   "question": "Evaluate 2 sin 45° cos 45°.",
+   "answer": "1",
+   "rule": "2 sin 45° cos 45° is sin 90°, which equals 1. 1/2 is the product sin 45° x cos 45° without the factor 2, √3/2 is sin 60°, and √3 is tan 60°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 49,
+   "question": "If sin θ = 3/5, find cosec θ.",
+   "answer": "5/3",
+   "rule": "Cosecant is the reciprocal of the sine, so cosec θ = 5/3. 3/5 repeats the sine, 5/4 is sec θ, and 1 would mean sin θ = 1. Check: for sin θ = 3/5 the cosecant is 5/3",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 50,
+   "question": "If cos θ = 4/5, find sec θ.",
+   "answer": "5/4",
+   "rule": "Secant is the reciprocal of the cosine, so sec θ = 5/4. 4/5 repeats the cosine, 5/3 is cosec θ, and 1 would mean cos θ = 1. Check: for cos θ = 4/5 the secant is 5/4",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 51,
+   "question": "If tan θ = 3/4, find cot θ.",
+   "answer": "4/3",
+   "rule": "Cotangent is the reciprocal of the tangent, so cot θ = 4/3. 3/4 repeats the tangent, 4/5 is cos θ, and 1 would mean tan θ = 1. Check: for tan θ = 3/4 the cotangent is 4/3",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 52,
+   "question": "If tan θ = 1, find sin θ + cos θ (θ acute).",
+   "answer": "√2",
+   "rule": "tan θ = 1 in the acute range means θ = 45°, and sin 45° + cos 45° = 1/√2 + 1/√2 = √2. 1 is the tangent, 2 is twice 1/√2 wrongly kept, and 1/√2 is one term alone",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 53,
+   "question": "Find the value of sin 90°.",
+   "answer": "1",
+   "rule": "At 90° the opposite side equals the hypotenuse, so sin 90° = 1. 0 is sin 0°, 1/2 is sin 30°, and √3/2 is sin 60°. Check: sin 90° is 1",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 54,
+   "question": "Find the value of cos 0°.",
+   "answer": "1",
+   "rule": "At 0° the adjacent side equals the hypotenuse, so cos 0° = 1. 0 is cos 90°, 1/2 is cos 60°, and √3/2 is cos 30°. Check: cos 0° is 1",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 55,
+   "question": "Find the value of tan 0°.",
+   "answer": "0",
+   "rule": "At 0° the opposite side is zero, so tan 0° = 0/1 = 0. 1 is tan 45°, 1/2 is sin 30°, and √3/2 is sin 60°. Check: tan 0° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 56,
+   "question": "Find the value of sin 0°.",
+   "answer": "0",
+   "rule": "At 0° there is no opposite side, so sin 0° = 0. 1 is sin 90°, 1/2 is sin 30°, and √3/2 is sin 60°. Check: sin 0° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 57,
+   "question": "Find the value of cos 90°.",
+   "answer": "0",
+   "rule": "At 90° the adjacent side shrinks to zero, so cos 90° = 0. 1 is cos 0°, 1/2 is cos 60°, and √3/2 is cos 30°. Check: cos 90° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 58,
+   "question": "If sin θ = 4/5, find cos θ (θ acute).",
+   "answer": "3/5",
+   "rule": "With sin θ = 4/5 the opposite side is 4 and the hypotenuse 5, so the adjacent side is 3 and cos θ = 3/5. 4/5 repeats the sine, 5/4 is cosec θ, and 1/5 is a wrong ratio",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 59,
+   "question": "If sin θ = 12/13, find cos θ (θ acute).",
+   "answer": "5/13",
+   "rule": "The opposite side is 12 and the hypotenuse 13, so the adjacent side is the square root of 169 - 144 = 25, that is 5, and cos θ = 5/13",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 60,
+   "question": "If sin θ = 15/17, find cos θ (θ acute).",
+   "answer": "8/17",
+   "rule": "The opposite side is 15 and the hypotenuse 17, so the adjacent side is the square root of 289 - 225 = 64, that is 8, and cos θ = 8/17",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 61,
+   "question": "If sin θ = 20/29, find cos θ (θ acute).",
+   "answer": "21/29",
+   "rule": "The opposite side is 20 and the hypotenuse 29, so the adjacent side is the square root of 841 - 400 = 441, that is 21, and cos θ = 21/29",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 62,
+   "question": "Find the value of sin(75°) - cos(15°).",
+   "answer": "0",
+   "rule": "75° and 15° are complementary, so cos 15° = sin 75° and the difference is 0. 1, -1 and 2 are wrong values. Check: sin 75° - cos 15° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 63,
+   "question": "Find the value of sin(65°) - cos(25°).",
+   "answer": "0",
+   "rule": "65° + 25° = 90°, so cos 25° = sin 65° and the difference is 0. 1, -1 and 2 are wrong values. Check: sin 65° - cos 25° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 64,
+   "question": "Find the value of sin(42°) - cos(48°).",
+   "answer": "0",
+   "rule": "42° + 48° = 90°, so cos 48° = sin 42° and the difference is 0. 1, -1 and 2 are wrong values. Check: sin 42° - cos 48° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 65,
+   "question": "Find the value of sin(28°) - cos(62°).",
+   "answer": "0",
+   "rule": "28° and 62° are complementary, so cos 62° = sin 28° and the difference is 0. 1, -1 and 2 are wrong values. Check: sin 28° - cos 62° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 66,
+   "question": "If tan θ = 9/40, find sin θ (θ acute).",
+   "answer": "9/41",
+   "rule": "The 9-40-41 triangle gives sin θ = 9/41. 40/41 is cos θ, 9/40 repeats the tangent, and 41/9 is cosec θ. Check: for tan θ = 9/40 the sine is 9/41",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 67,
+   "question": "If tan θ = 9/40, find cos θ (θ acute).",
+   "answer": "40/41",
+   "rule": "The 9-40-41 triangle gives cos θ = 40/41. 9/41 is sin θ, 9/40 repeats the tangent, and 41/40 is sec θ. Check: for tan θ = 9/40 the cosine is 40/41",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 68,
+   "question": "If tan θ = 11/60, find sin θ (θ acute).",
+   "answer": "11/61",
+   "rule": "The 11-60-61 triangle gives sin θ = 11/61. 60/61 is cos θ, 11/60 repeats the tangent, and 61/11 is cosec θ. Check: for tan θ = 11/60 the sine is 11/61",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 69,
+   "question": "If tan θ = 11/60, find cos θ (θ acute).",
+   "answer": "60/61",
+   "rule": "The 11-60-61 triangle gives cos θ = 60/61. 11/61 is sin θ, 11/60 repeats the tangent, and 61/60 is sec θ. Check: for tan θ = 11/60 the cosine is 60/61",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 70,
+   "question": "If tan θ = 12/35, find sin θ (θ acute).",
+   "answer": "12/37",
+   "rule": "The 12-35-37 triangle gives sin θ = 12/37. 35/37 is cos θ, 12/35 repeats the tangent, and 37/12 is cosec θ. Check: for tan θ = 12/35 the sine is 12/37",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 71,
+   "question": "If tan θ = 12/35, find cos θ (θ acute).",
+   "answer": "35/37",
+   "rule": "The 12-35-37 triangle gives cos θ = 35/37. 12/37 is sin θ, 12/35 repeats the tangent, and 37/35 is sec θ. Check: for tan θ = 12/35 the cosine is 35/37",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 72,
+   "question": "Find θ (0° < θ < 90°) if tan θ = √3.",
+   "answer": "60°",
+   "rule": "tan 60° = √3, so θ = 60°. 30° has tangent 1/√3, 45° has tangent 1, and 75° is not a standard angle. Check: tan θ = √3 gives θ = 60°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 73,
+   "question": "If sin θ = 5/13, find cosec θ.",
+   "answer": "13/5",
+   "rule": "Cosecant is the reciprocal of the sine, so cosec θ = 13/5. 5/13 repeats the sine, 13/12 is sec θ, and 1 would mean sin θ = 1. Check: for sin θ = 5/13 the cosecant is 13/5",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 74,
+   "question": "If cos θ = 8/17, find sec θ.",
+   "answer": "17/8",
+   "rule": "Secant is the reciprocal of the cosine, so sec θ = 17/8. 8/17 repeats the cosine, 17/15 is cosec θ, and 1 would mean cos θ = 1. Check: for cos θ = 8/17 the secant is 17/8",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 75,
+   "question": "If tan θ = 5/12, find cot θ.",
+   "answer": "12/5",
+   "rule": "Cotangent is the reciprocal of the tangent, so cot θ = 12/5. 5/12 repeats the tangent, 12/13 is cos θ, and 1 would mean tan θ = 1. Check: for tan θ = 5/12 the cotangent is 12/5",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 76,
+   "question": "Simplify: sin²θ + cos²θ.",
+   "answer": "1",
+   "rule": "sin²θ + cos²θ = 1 is the fundamental identity, true for every angle. 0, sin θ and cos θ are single values or wrong constants. Check: sin²θ + cos²θ simplifies to 1",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 77,
+   "question": "Simplify: 1 + tan²θ.",
+   "answer": "sec²θ",
+   "rule": "Dividing sin²θ + cos²θ = 1 by cos²θ gives tan²θ + 1 = sec²θ, so the expression is sec²θ. 1 would be the identity without the tangent term, and 0 and sin θ are wrong",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 78,
+   "question": "Simplify: tan θ x cot θ.",
+   "answer": "1",
+   "rule": "Cotangent is the reciprocal of the tangent, so the product is 1 for every angle where both exist. 0 would need one factor to be zero, and sin θ and cos θ are single values",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 79,
+   "question": "Simplify: sin(90° - θ) / cos θ.",
+   "answer": "1",
+   "rule": "sin(90° - θ) = cos θ, so the ratio is cos θ/cos θ = 1. 0 would need the numerator to vanish, and sin θ and cos θ are the terms themselves",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 80,
+   "question": "Simplify: cos(90° - θ) / sin θ.",
+   "answer": "1",
+   "rule": "cos(90° - θ) = sin θ, so the ratio is sin θ/sin θ = 1. 0 would need the numerator to vanish, and sin θ and cos θ are the terms themselves",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 81,
+   "question": "Find the value of cos(80°) - sin(10°).",
+   "answer": "0",
+   "rule": "80° + 10° = 90°, so cos 80° = sin 10° and the difference is 0. 1, -1 and 2 are wrong values. Check: cos 80° - sin 10° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 82,
+   "question": "Find the value of cos(60°) - sin(30°).",
+   "answer": "0",
+   "rule": "cos 60° = 1/2 and sin 30° = 1/2, so the difference is 0. 1 and -1 are wrong values, and 2 is their sum. Check: cos 60° - sin 30° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 83,
+   "question": "Find the value of cos(50°) - sin(40°).",
+   "answer": "0",
+   "rule": "50° and 40° are complementary, so cos 50° = sin 40° and the difference is 0. 1, -1 and 2 are wrong values. Check: cos 50° - sin 40° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 84,
+   "question": "Find the value of cos(25°) - sin(65°).",
+   "answer": "0",
+   "rule": "25° + 65° = 90°, so cos 25° = sin 65° and the difference is 0. 1, -1 and 2 are wrong values. Check: cos 25° - sin 65° is 0",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 85,
+   "question": "Evaluate: tan 45° × cot 45°.",
+   "answer": "1",
+   "rule": "cot 45° is 1/tan 45° = 1, so the product is 1. 1/2 is sin 30°, 2 is cot 30°, and √3 is tan 60°. Check: tan 45° x cot 45° equals 1",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 86,
+   "question": "Evaluate: sec 30°.",
+   "answer": "2/√3",
+   "rule": "sec 30° is 1/cos 30° = 1/(√3/2) = 2/√3. 1/2 is cos 60°, 2 is sec 60°, and 1 is sec 0°. Check: sec 30° equals 2/√3. The cosine of 30° is √3/2, and its reciprocal is 2/√3, which is greater than one",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 87,
+   "question": "Evaluate: cosec 45°.",
+   "answer": "√2",
+   "rule": "cosec 45° is 1/sin 45° = 1/(1/√2) = √2. 1/2 is sin 30°, 1 is sin 90°, and 2 is cosec 30°. Check: cosec 45° equals √2. The sine of 45° is 1/√2, and its reciprocal is √2, which is greater than one",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 88,
+   "question": "Evaluate: cot 60°.",
+   "answer": "1/√3",
+   "rule": "cot 60° is 1/tan 60° = 1/√3. 1/2 is sin 30°, 1 is cot 45°, and 2 is cot 30°. Check: cot 60° equals 1/√3. The tangent of 60° is √3, and its reciprocal is 1/√3, which is less than one",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 89,
+   "question": "If tan θ = 20/21, find sin θ (θ acute).",
+   "answer": "20/29",
+   "rule": "The 20-21-29 triangle gives sin θ = 20/29. 21/29 is cos θ, 20/21 repeats the tangent, and 29/20 is cosec θ. Check: for tan θ = 20/21 the sine is 20/29",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 90,
+   "question": "If tan θ = 20/21, find cos θ (θ acute).",
+   "answer": "21/29",
+   "rule": "The 20-21-29 triangle gives cos θ = 21/29. 20/29 is sin θ, 20/21 repeats the tangent, and 29/21 is sec θ. Check: for tan θ = 20/21 the cosine is 21/29",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 91,
+   "question": "If tan θ = 28/45, find sin θ (θ acute).",
+   "answer": "28/53",
+   "rule": "The 28-45-53 triangle gives sin θ = 28/53. 45/53 is cos θ, 28/45 repeats the tangent, and 53/28 is cosec θ. Check: for tan θ = 28/45 the sine is 28/53",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 92,
+   "question": "If tan θ = 28/45, find cos θ (θ acute).",
+   "answer": "45/53",
+   "rule": "The 28-45-53 triangle gives cos θ = 45/53. 28/53 is sin θ, 28/45 repeats the tangent, and 53/45 is sec θ. Check: for tan θ = 28/45 the cosine is 45/53",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 93,
+   "question": "Find θ (0° < θ < 90°) if tan θ = 1/√3.",
+   "answer": "30°",
+   "rule": "tan 30° = 1/√3, so θ = 30°. 45° has tangent 1, 60° has tangent √3, and 15° is not a standard angle. Check: tan θ = 1/√3 gives θ = 30°",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 94,
+   "question": "If sin θ = 7/25, find cosec θ.",
+   "answer": "25/7",
+   "rule": "Cosecant is the reciprocal of the sine, so cosec θ = 25/7. 7/25 repeats the sine, 25/24 is sec θ, and 1 would mean sin θ = 1. Check: for sin θ = 7/25 the cosecant is 25/7",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 95,
+   "question": "If cos θ = 15/17, find sec θ.",
+   "answer": "17/15",
+   "rule": "Secant is the reciprocal of the cosine, so sec θ = 17/15. 15/17 repeats the cosine, 17/8 is cosec θ, and 1 would mean cos θ = 1. Check: for cos θ = 15/17 the secant is 17/15",
+   "source": {
+    "title": "recomputed from the angle and the ratio printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  }
+ ],
+ "corrections": [
+  {
+   "q": 11,
+   "was": "sqrt(16)/5",
+   "now": "4/5",
+   "why": "the answer was printed as a square root of a perfect square instead of the simplified fraction"
+  },
+  {
+   "q": 12,
+   "was": "sqrt(144)/13",
+   "now": "12/13",
+   "why": "the answer was printed as a square root of a perfect square instead of the simplified fraction"
+  },
+  {
+   "q": 13,
+   "was": "sqrt(225)/17",
+   "now": "15/17",
+   "why": "the answer was printed as a square root of a perfect square instead of the simplified fraction"
+  },
+  {
+   "q": 14,
+   "was": "sqrt(576)/25",
+   "now": "24/25",
+   "why": "the answer was printed as a square root of a perfect square instead of the simplified fraction"
+  },
+  {
+   "q": 15,
+   "was": "sqrt(1600)/41",
+   "now": "40/41",
+   "why": "the answer was printed as a square root of a perfect square instead of the simplified fraction"
+  },
+  {
+   "q": 23,
+   "was": "3/sqrt(16)",
+   "now": "3/4",
+   "why": "the answer was printed as a square root of a perfect square instead of the simplified fraction"
+  },
+  {
+   "q": 24,
+   "was": "5/sqrt(144)",
+   "now": "5/12",
+   "why": "the answer was printed as a square root of a perfect square instead of the simplified fraction"
+  },
+  {
+   "q": 25,
+   "was": "8/sqrt(225)",
+   "now": "8/15",
+   "why": "the answer was printed as a square root of a perfect square instead of the simplified fraction"
+  },
+  {
+   "q": 58,
+   "was": "sqrt(9)/5",
+   "now": "3/5",
+   "why": "the answer was printed as a square root of a perfect square instead of the simplified fraction"
+  },
+  {
+   "q": 59,
+   "was": "sqrt(25)/13",
+   "now": "5/13",
+   "why": "the answer was printed as a square root of a perfect square instead of the simplified fraction"
+  },
+  {
+   "q": 60,
+   "was": "sqrt(64)/17",
+   "now": "8/17",
+   "why": "the answer was printed as a square root of a perfect square instead of the simplified fraction"
+  },
+  {
+   "q": 61,
+   "was": "sqrt(441)/29",
+   "now": "21/29",
+   "why": "the answer was printed as a square root of a perfect square instead of the simplified fraction"
+  },
+  {
+   "q": 49,
+   "was": "option 1/3/5",
+   "now": "option 5/4",
+   "why": "the reciprocal was left as a malformed nested fraction"
+  },
+  {
+   "q": 50,
+   "was": "option 1/4/5",
+   "now": "option 5/3",
+   "why": "the reciprocal was left as a malformed nested fraction"
+  },
+  {
+   "q": 51,
+   "was": "option 1/3/4",
+   "now": "option 4/5",
+   "why": "the reciprocal was left as a malformed nested fraction"
+  },
+  {
+   "q": 73,
+   "was": "option 1/5/13",
+   "now": "option 13/12",
+   "why": "the reciprocal was left as a malformed nested fraction"
+  },
+  {
+   "q": 74,
+   "was": "option 1/8/17",
+   "now": "option 17/15",
+   "why": "the reciprocal was left as a malformed nested fraction"
+  },
+  {
+   "q": 75,
+   "was": "option 1/5/12",
+   "now": "option 12/13",
+   "why": "the reciprocal was left as a malformed nested fraction"
+  },
+  {
+   "q": 94,
+   "was": "option 1/7/25",
+   "now": "option 25/24",
+   "why": "the reciprocal was left as a malformed nested fraction"
+  },
+  {
+   "q": 95,
+   "was": "option 1/15/17",
+   "now": "option 17/8",
+   "why": "the reciprocal was left as a malformed nested fraction"
+  },
+  {
+   "q": 26,
+   "was": "Evaluate: sin 30° + cos 60°.",
+   "now": "Evaluate: sec 30° x cos 30°.",
+   "why": "it repeated row 0 with the same expression and the same answer"
+  },
+  {
+   "q": 28,
+   "was": "Evaluate: cos 60° + sin 30°.",
+   "now": "Evaluate: tan 45° - cos 60°.",
+   "why": "it repeated the arithmetic of row 0 with the same answer"
+  },
+  {
+   "q": 76,
+   "was": "symbolic options left in English only",
+   "now": "each symbol carries an Assamese gloss",
+   "why": "the option text was identical in both languages, which the language gate flags"
+  },
+  {
+   "q": 77,
+   "was": "symbolic options left in English only",
+   "now": "each symbol carries an Assamese gloss",
+   "why": "the option text was identical in both languages, which the language gate flags"
+  },
+  {
+   "q": 78,
+   "was": "symbolic options left in English only",
+   "now": "each symbol carries an Assamese gloss",
+   "why": "the option text was identical in both languages, which the language gate flags"
+  },
+  {
+   "q": 79,
+   "was": "symbolic options left in English only",
+   "now": "each symbol carries an Assamese gloss",
+   "why": "the option text was identical in both languages, which the language gate flags"
+  },
+  {
+   "q": 80,
+   "was": "symbolic options left in English only",
+   "now": "each symbol carries an Assamese gloss",
+   "why": "the option text was identical in both languages, which the language gate flags"
+  }
+ ],
+ "findings": [
+  {
+   "q": "explanations below the floor",
+   "rows": "all 96",
+   "note": "every explanation was 3 to 28 words, a bare line such as \"sin 30 = 1/2\" with no note on the wrong options and no Check line."
+  },
+  {
+   "q": "keys",
+   "rows": "all 96",
+   "note": "all 96 recomputed from the standard values, the 3-4-5 family of triples, the complementary rule cos x = sin(90 - x) and the three identities; all were correct."
+  },
+  {
+   "q": "answer notation",
+   "rows": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    23,
+    24,
+    25,
+    58,
+    59,
+    60,
+    61
+   ],
+   "note": "twelve answers were written as a square root of a perfect square, such as sqrt(16)/5, instead of 4/5."
+  },
+  {
+   "q": "malformed options",
+   "rows": [
+    49,
+    50,
+    51,
+    73,
+    74,
+    75,
+    94,
+    95
+   ],
+   "note": "eight rows offered a nested fraction such as 1/3/5, which is not a number a student can read."
+  },
+  {
+   "q": "repeated rows",
+   "rows": [
+    26,
+    28
+   ],
+   "note": "rows 26 and 28 asked the arithmetic of row 0 with the same answer."
+  }
+ ],
+ "summary": {
+  "wrong_keys": 0,
+  "stems_rewritten": 2,
+  "options_rewritten": 22,
+  "rows_rewritten": 96
+ },
+ "limitation": "values are given for acute angles only, as the stems state."
+}

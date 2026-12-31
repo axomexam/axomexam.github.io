@@ -1,0 +1,68 @@
+{
+ "batch": 1386,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/numerical-aptitude/algebra-geometry/trigonometry/question-001.json"
+ ],
+ "rows": 96,
+ "why": "first audit of this file. Every explanation was 3 to 28 words, a bare line with no note on the wrong options and no Check line. Twelve answers were printed as a square root of a perfect square (sqrt(16)/5 instead of 4/5), eight options were malformed nested fractions (1/3/5), rows 26 and 28 repeated row 0, and the symbolic options in rows 76-80 carried no Assamese gloss.",
+ "rows_rewritten": 96,
+ "stems_rewritten": 2,
+ "options_rewritten": 22,
+ "keys_changed": 0,
+ "method": "all 96 keys recomputed before any text was written: standard values, the 3-4-5 family of triples, the complementary rule cos x = sin(90 - x), the Pythagorean identities and the reciprocal identities. All 96 were correct. Each explanation names the triangle or identity, shows the arithmetic and says what each wrong option represents.",
+ "option_repairs": {
+  "note": "simplified radical answers, malformed reciprocals and symbolic options",
+  "rows": [
+   11,
+   12,
+   13,
+   14,
+   15,
+   23,
+   24,
+   25,
+   49,
+   50,
+   51,
+   58,
+   59,
+   60,
+   61,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   94,
+   95
+  ]
+ },
+ "gates": {
+  "audit_file": "PASS 96 clean, 0 failing, 0 advisory",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A25 B26 C23 D22",
+  "no_removal": "PASS 96->96 rows, 384->384 options",
+  "verified_coverage": "PASS 96/96",
+  "digits945": "PASS",
+  "scan_quality": "PASS 96 rows, 0 reused cells",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 35,
+  "en_median": 45,
+  "as_min": 35,
+  "as_median": 43
+ },
+ "verified": {
+  "rows": 96,
+  "page_confirmed": 0,
+  "row_only": 96,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "limitation": "values are given for acute angles only, as the stems state."
+}
