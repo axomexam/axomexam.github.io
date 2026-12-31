@@ -1,0 +1,58 @@
+{
+ "batch": 1409,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/numerical-aptitude/arithmetic/problems-on-ages/question-001.json"
+ ],
+ "rows": 102,
+ "why": "first audit. Nine rows printed the answer in the stem, eight rows had a minus sign on every option, one row had no whole-number solution, and every explanation was thin.",
+ "rows_rewritten": 102,
+ "options_rewritten": 60,
+ "keys_changed": 0,
+ "stems_rewritten": 13,
+ "method": "audit/ages.py recomputes each row: age plus years, ratio split by a sum or a difference, a ratio that changes after n years solved for one part, father twice the son after n years, sum and difference, father m times now and k times after n years, father m times n years ago and k times now, and family averages. audit/gen_ages.py writes the working in both languages and names each wrong option by the quantity it equals.",
+ "stem_repairs": {
+  "note": "rows 0, 17, 28, 30, 60, 63, 72, 99, 101 no longer print the answer; row 44 given a solution in whole numbers",
+  "rows": [
+   0,
+   17,
+   28,
+   30,
+   44,
+   60,
+   63,
+   72,
+   99,
+   101
+  ]
+ },
+ "option_repairs": {
+  "note": "rows 35-38 and 78-81 lost the minus signs; the rewritten rows got matching options",
+  "rows": [
+   35,
+   36,
+   37,
+   38,
+   78,
+   79,
+   80,
+   81
+  ]
+ },
+ "key_changes": {
+  "note": "none",
+  "rows": []
+ },
+ "gates": {
+  "audit_file": "clean 102 / failing 0, advice clean",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=26 B=25 C=26 D=25, PASS",
+  "no_removal": "PASS 102 to 102",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS 0 reused cells",
+  "numtrace": "PASS 97 sums re-evaluated, 0 wrong",
+  "skeleton": "PASS biggest skeleton 5%",
+  "hand_check": "10 random rows recomputed by hand, all correct"
+ }
+}
