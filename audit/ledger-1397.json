@@ -1,0 +1,38 @@
+{
+ "batch": 1397,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/numerical-aptitude/arithmetic/decimals-fractions/question-001.json"
+ ],
+ "rows": 100,
+ "why": "first audit of this file. Every key was recomputed with exact fractions and all 100 held except the two rows that were copies: row 69 repeated row 66 word for word (same stem, same four options, same key) and row 88 asked row 20's comparison with the pair reversed, on identical options. Explanations ran 5 to 28 words and stated the answer without a method.",
+ "rows_rewritten": 100,
+ "options_rewritten": 8,
+ "keys_changed": 1,
+ "stems_rewritten": 2,
+ "method": "recurring decimals through the 9s rule (block over as many 9s, minus the non-repeating part over 9s and 0s), comparisons by cross multiplication, orderings by decimal value, mixed numbers by whole x denominator + numerator, products of fractions divided by their reciprocals, the value of a fraction of a number, and terminating decimals by the 2s-and-5s test on the reduced denominator.",
+ "key_repairs": {
+  "note": "the two replaced rows carry their own keys now",
+  "rows": [
+   69,
+   88
+  ]
+ },
+ "stem_repairs": {
+  "note": "the duplicate pair was rewritten with new numbers",
+  "rows": [
+   69,
+   88
+  ]
+ },
+ "gates": {
+  "audit_file": "clean 100 / failing 0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=26 B=26 C=25 D=23, PASS",
+  "no_removal": "PASS 100 to 100 and 400 to 400",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS, 0 reused cells",
+  "note": "crosscheck rule A now exempts a 'which is greater: X or Y' stem, where both candidates are printed by the shape of the question; the 12 hits were exactly those rows"
+ }
+}

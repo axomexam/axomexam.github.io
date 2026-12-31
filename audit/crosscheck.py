@@ -101,6 +101,9 @@ def check_file(path):
         # by construction. That is the task, not a leak.
         ordering = bool(re.search(r'arrange the sentences in the correct order|which sentence comes|'
                                   r'immediately after this sentence|which pair of sentences', s, re.I))
+        # A "which is greater: X or Y" row prints both candidates in the stem, so whichever one wins is already
+        # written there. That is the shape of the question, not a leak.
+        pair = bool(re.search(r'which (?:\w+ )?is (?:greater|larger|smaller)', s, re.I))
         # A comprehension row prints the passage it asks about, so its title, its summary and its "which sentence is
         # true" answer are phrases of the stem by construction. That is the task, not a leak.
         # A row that prints its own passage has the answer inside the stem by design: that is what reading
@@ -115,7 +118,7 @@ def check_file(path):
         nsh = re.sub(r'\s+', ' ', re.sub(r'[^a-z0-9 -]', ' ', str(s).lower())).strip()
         token = re.search(r'(?<![\d\w-])' + re.escape(na) + r'(?![\d\w-])', nsh) if na else None
         if len(na) > 3 and token and not (selection or comparison or formation or improvement or ordering
-                                     or comprehension):
+                                     or comprehension or pair):
             out.append(('A', i, f'answer text is printed in the stem: {a}'))
         # Only a four-digit year in the answer is compared: "500 and 1000 rupee notes" is a correct answer to a stem
         # that mentions 2016, and the digits there are a denomination, not a year.
