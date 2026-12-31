@@ -1,0 +1,64 @@
+{
+ "batch": 1414,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/verbal-reasoning/classification-odd-one-out/question-001.json"
+ ],
+ "rows": 108,
+ "why": "first audit. Twenty-nine rows broke the rule their own stem states: the stem promised three options in the class and the row did not deliver three.",
+ "rows_rewritten": 108,
+ "options_rewritten": 66,
+ "keys_changed": 0,
+ "stems_rewritten": 0,
+ "method": "Each row was tested against the class its stem names: perfect square, perfect cube, prime, multiple of n, even number, or a letter pair with exactly one letter between. A row is accepted only when exactly three options belong and the key is the one that does not. Rows 0-15 and the twelve word-category rows were checked one at a time.",
+ "option_repairs": {
+  "note": "eleven numeric rows had only one or two members of the named class, e.g. row 27 offered 110, 225, 111, 112 as perfect squares; the non-member options were replaced by members nearest the odd value. Eighteen letter-pair rows claimed three pairs with one letter between but carried only one; the three others were adjacent pairs and were replaced",
+  "rows": [
+   26,
+   27,
+   34,
+   35,
+   46,
+   47,
+   58,
+   59,
+   68,
+   69,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95
+  ]
+ },
+ "key_changes": {
+  "note": "none",
+  "rows": []
+ },
+ "gates": {
+  "audit_file": "clean 108 / failing 0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=28 B=27 C=26 D=27, PASS",
+  "no_removal": "PASS 108 to 108",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS 0 reused cells",
+  "skeleton": "PASS",
+  "class_check": "0 rows left with a member count other than three"
+ },
+ "cross_file_repairs": {}
+}
