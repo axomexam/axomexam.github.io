@@ -1,0 +1,45 @@
+{
+ "batch": 1390,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/numerical-aptitude/arithmetic/time-work/question-001.json"
+ ],
+ "rows": 97,
+ "why": "first audit of this file. Every row was solved from its stem in work-per-day rates and in man-days before any text was written, and 87 keys were right. Five alternate-day rows keyed the next whole day because the exact time was not offered: 14 days 8 hours, 9 days 12 hours, 16 days 16 hours, 10 days 6 hours and 21 days 12 hours. Seven rows repeated another row's numbers exactly (55, 56, 57, 58, 70, 87, 95 against 6, 3, 5, 4, 22, 39, 49). Two wage rows carried 3601 and 4801 beside the true share, a rounding slip no rate produces. All 97 explanations were 11 to 37 words of English and 8 to 33 of Assamese, a rate line with no note on the wrong options and no Check line.",
+ "rows_rewritten": 97,
+ "options_rewritten": 48,
+ "keys_changed": 10,
+ "stems_rewritten": 7,
+ "method": "work per day throughout: joint rate = 1/a + 1/b, time = 1 divided by the joint rate; the man-days rows keep m1 x d1 constant and divide by the new gang size; the wage rows split the money in the ratio of the rates, not the days; the efficiency rows turn the ratio into a rate before adding; the alternate-day rows use one two-day cycle and then the part of the last day that is needed.",
+ "key_repairs": {
+  "note": "the exact time was not among the options, so the option set was rebuilt to carry it",
+  "rows": [
+   29,
+   30,
+   76,
+   78,
+   79
+  ]
+ },
+ "stem_repairs": {
+  "note": "these rows repeated another row's numbers exactly and were given new numbers with clean answers",
+  "rows": [
+   55,
+   56,
+   57,
+   58,
+   70,
+   87,
+   95
+  ]
+ },
+ "gates": {
+  "audit_file": "clean 97 / failing 0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=24 B=25 C=25 D=23, PASS",
+  "no_removal": "PASS 97 to 97 and 388 to 388",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS, 0 reused cells"
+ }
+}
