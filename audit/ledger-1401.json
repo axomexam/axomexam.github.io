@@ -1,0 +1,42 @@
+{
+ "batch": 1401,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/rrb-ntpc/general-awareness/economy/assam-economy/question-001.json"
+ ],
+ "rows": 100,
+ "why": "first audit of this file. Six rows carried a real fault: row 22 keyed ONGC while its own explanation named Oil India at Duliajan; row 49 asked which district was formed from Majuli when Majuli was formed from Jorhat; row 52 repeated row 51 and row 87 repeated row 71; row 92 asserted a tea auction centre at Silchar, which does not exist; row 94 repeated the Bokajan cement fact of row 63. All 100 explanations ran 10 to 19 words with no reason and no distractor analysis, two options were untranslated, and two rows wrote National Waterway 2 in Assamese numerals.",
+ "rows_rewritten": 100,
+ "options_rewritten": 2,
+ "keys_changed": 2,
+ "stems_rewritten": 6,
+ "method": "each row checked against the state fact it names: the first commercial tea garden at Chabua in 1837, Tocklai and CMERI, the four refineries with their years, the Naharkatiya and Moran fields, the GI products, the bridges with their end points, the national parks with their signature animals, the three Bihus, and the district headquarters.",
+ "stem_repairs": {
+  "note": "two reversed or non-existent facts and three rows that repeated another row",
+  "rows": [
+   22,
+   49,
+   52,
+   87,
+   92,
+   94
+  ]
+ },
+ "option_repairs": {
+  "note": "Deepor Beel and Jagiroad carried no Assamese, and rows 87 and 94 needed new options for their new stems",
+  "rows": [
+   87,
+   94
+  ]
+ },
+ "gates": {
+  "audit_file": "clean 100 / failing 0, advice clean",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=27 B=25 C=24 D=24, PASS",
+  "no_removal": "PASS 100 to 100 and 400 to 400",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS, 0 reused cells",
+  "note": "the advice rule fired on rows 10, 29, 31 and 33 because the explanation named the key in a form other than the option text; the wording was changed to quote the option, not the rule"
+ }
+}
