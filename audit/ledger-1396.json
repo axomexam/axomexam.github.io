@@ -1,0 +1,38 @@
+{
+ "batch": 1396,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/non-verbal-reasoning/paper-cutting-folding/question-001.json"
+ ],
+ "rows": 99,
+ "why": "first audit of this file. Every pattern row was recomputed from its own drawing: the punch cell is read off the stem and the unfolded sheet is the orbit of that punch under the creases the stem names. Rows 5, 7 and 8 drew the same punch as row 4 and answered a punch they never drew, so those stems now draw the punch their own options answer. Rows 45, 50 and 51 had one option with no text at all. 40 rows carried the English sentence in the Assamese cell, word for word.",
+ "rows_rewritten": 99,
+ "options_rewritten": 3,
+ "keys_changed": 0,
+ "stems_rewritten": 5,
+ "method": "the punch cell read from the stem, the fold taken from the stem text, and the unfolded pattern as the orbit of the punch under the creases; the count rows from the layers each fold makes, with a punch on the crease left undoubled.",
+ "key_repairs": {
+  "note": "no key moved: every keyed option already carried the orbit of its own punch",
+  "rows": []
+ },
+ "stem_repairs": {
+  "note": "five stems now draw the punch their options answer",
+  "rows": [
+   5,
+   7,
+   8,
+   9,
+   11
+  ]
+ },
+ "gates": {
+  "audit_file": "clean 99 / failing 0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=24 B=24 C=26 D=25, PASS",
+  "no_removal": "PASS 99 to 99 and 396 to 396",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS, 0 reused cells",
+  "pattern_check": "audit/pcf_check.py: 98 pattern rows, 0 problems"
+ }
+}
