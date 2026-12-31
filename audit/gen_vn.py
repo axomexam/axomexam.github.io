@@ -3,7 +3,7 @@
 import importlib.util as u
 import json
 
-FILES = ('audit/vn1-1385.py', 'audit/vn2-1385.py')
+FILES = ('audit/vn1-1385.py', 'audit/vn2-1385.py', 'audit/vn3-1385.py')
 P = 'data/exams/dhs-dme-technical/logical-reasoning/analytical-critical-reasoning/venn-diagrams/question-001.json'
 
 
