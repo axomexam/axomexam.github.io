@@ -1,0 +1,49 @@
+{
+ "batch": 1405,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/numerical-aptitude/algebra-geometry/mensuration-2d/question-001.json"
+ ],
+ "rows": 101,
+ "why": "first audit. Four sector rows carried answers one short of the exact value, eight rows had untranslated option units, and every explanation named a formula without ever putting the row's numbers through it.",
+ "rows_rewritten": 101,
+ "options_rewritten": 15,
+ "keys_changed": 0,
+ "stems_rewritten": 0,
+ "method": "every row recomputed from its stem with pi = 22/7 and compared as exact fractions: circle and semicircle, rectangle, square, triangle by base and height and by Heron, trapezium, parallelogram, rhombus, sector area and arc, ring, equilateral triangle, and the three rectangle-plus-semicircle rows. The four mismatches were all sector answers truncated instead of rounded.",
+ "stem_repairs": {
+  "note": "none",
+  "rows": []
+ },
+ "option_repairs": {
+  "note": "rows 56-59 got exact values in every option so the distractors are real quantities; rows 65-69 and 98-100 got বৰ্গ ছে.মি. in the Assamese options",
+  "rows": [
+   56,
+   57,
+   58,
+   59,
+   65,
+   66,
+   67,
+   68,
+   69,
+   98,
+   99,
+   100
+  ]
+ },
+ "key_changes": {
+  "note": "none; the key letter stayed, only the truncated number in the keyed option was corrected",
+  "rows": []
+ },
+ "gates": {
+  "audit_file": "clean 101 / failing 0, advice clean",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=26 B=25 C=25 D=25, PASS",
+  "no_removal": "PASS 101 to 101",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS, 0 reused cells",
+  "note": "audit/mens.py recomputes the rows; audit/gen_mens.py writes the text and names each distractor"
+ }
+}
