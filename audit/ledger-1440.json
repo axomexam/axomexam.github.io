@@ -1,0 +1,45 @@
+{
+ "batch": 1440,
+ "date": "2026-12-31",
+ "files": [
+  "data/exams/rrb-ntpc/general-awareness/polity/governance/question-001.json"
+ ],
+ "rows": 360,
+ "rows_below_35_before": 360,
+ "rows_below_35_after": 0,
+ "method": "The governance record in nine stages: the President and Vice-President, the Prime Minister and the Council of Ministers, the Chief Minister and the state ministry, the two Houses and their officers, money bills and the budget, the lists and centre-state relations, the courts from the Supreme Court down, emergencies, and the panchayats with the Governor.",
+ "key_check": "No row was confirmed against an outside page in this pass; every row is recorded unconfirmed in the verified sheet with a note and no quote.",
+ "fixes": {
+  "detail": "see report-batch-1440.md",
+  "stems": [
+   118,
+   120,
+   126,
+   134,
+   136,
+   350,
+   351
+  ],
+  "keys": [],
+  "options_rebuilt": []
+ },
+ "verified": {
+  "rows": 360,
+  "page_confirmed": 0,
+  "row_only": 0,
+  "unverified_owner": 360,
+  "unverified_rows": "all rows, listed as unconfirmed in the verified sheet"
+ },
+ "gates": {
+  "audit_file": "PASS 360 clean 0 failing",
+  "advice": "PASS 360 clean 0 failing",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS",
+  "coverage": "PASS 1374 files audited, 4 pending"
+ },
+ "notes": "Four stems printed their own answer. Row 118 asked during whose pleasure ministers hold office while the stem already said 'appointed by the President'; it became 'during the pleasure of which authority'. Row 120 asked which House a Rajya Sabha Prime Minister can vote in and became 'a member of the upper House'. Row 126 asked on whose advice state ministers are appointed while naming the Chief Minister in the stem; it became 'the ministers other than the head of the government'. Rows 350 and 351 carried 'President' inside 'President's rule' and were reworded. No key or option changed."
+}
