@@ -1,0 +1,74 @@
+{
+ "batch": 1419,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/verbal-reasoning/analogy/question-001.json"
+ ],
+ "rows": 112,
+ "why": "first audit. Twenty-three numeric rows carried a second defensible answer, four keys followed no rule at all, and five options ended in the template word 'only'.",
+ "rows_rewritten": 112,
+ "options_rewritten": 29,
+ "keys_changed": 6,
+ "stems_repaired": 0,
+ "method": "For every numeric row the rule was read off the first pair and applied to the third number, then nineteen simple rules were tested against that pair to see whether any of them would produce one of the wrong options. Letter rows were solved by the alphabet step, word rows by the relation named in the stem.",
+ "option_repairs": {
+  "note": "a competing option that a second rule produced was replaced by a value no rule fitting the pair produces",
+  "rows": [
+   15,
+   17,
+   25,
+   26,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   74,
+   75,
+   88,
+   89,
+   94
+  ]
+ },
+ "key_changes": {
+  "note": "rows 78-81 were rebuilt on n²+n+1 (keys 21, 31, 43, 57) and rows 93, 95, 96 on ×5 (keys 15, 25, 30) because the old keys matched no rule on their own pair",
+  "rows": [
+   79,
+   80,
+   93,
+   95,
+   96
+  ]
+ },
+ "text_repairs": {
+  "note": "options 'Book only', 'Paper only', 'Sea only', 'Student only', 'Heat only' lost the template tail; Library, Cap, Net and Baker replaced the ones that became defensible",
+  "rows": [
+   3,
+   6,
+   8,
+   9,
+   12
+  ]
+ },
+ "gates": {
+  "audit_file": "clean 112 / failing 0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=28 B=30 C=27 D=27, PASS",
+  "no_removal": "PASS 112 to 112",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS 0 reused cells",
+  "skeleton": "PASS",
+  "ambiguity": "0 rows left where a second simple rule reaches a wrong option"
+ },
+ "cross_file_repairs": {}
+}
