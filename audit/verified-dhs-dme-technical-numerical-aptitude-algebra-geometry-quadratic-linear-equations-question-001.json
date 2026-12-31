@@ -1,0 +1,712 @@
+{
+ "batch": 1383,
+ "file": "data/exams/dhs-dme-technical/numerical-aptitude/algebra-geometry/quadratic-linear-equations/question-001.json",
+ "count": 97,
+ "date": "2026-12-31",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "The roots of x² - 7x + 12 = 0 are",
+   "answer": "3 and 4",
+   "rule": "Use the quadratic formula with a = 1, b = -7 and c = 12. The discriminant is (-7)² − 4 × 1 × (12) = 1, whose square root is 1. Dividing (7 − 1) and (7 + 1) by 2 gives the two roots 3 and 4. Their product is 12, equal to c/a."
+  },
+  {
+   "q": 1,
+   "question": "The solution of 2x + 3y = 12 and 3x + 2y = 13 is",
+   "answer": "x = 3, y = 2",
+   "rule": "Subtract the first equation from the second to obtain x − y = 1. Adding them gives 5x + 5y = 25, hence x + y = 5. Together these imply 2x = 6. Thus x = 3 and y = 2. Both equations are satisfied because 6 + 6 = 12 and 9 + 4 = 13."
+  },
+  {
+   "q": 2,
+   "question": "If α and β are the roots of x² - 7x + 12 = 0, find α + β.",
+   "answer": "7",
+   "rule": "Dividing the equation by its leading coefficient 1 makes the coefficient of x² equal to 1. In the expansion of (x − α)(x − β), the coefficient of x is −(α + β). Here that coefficient is -7, so reversing its sign gives α + β = 7. The constant term 12 represents the product."
+  },
+  {
+   "q": 3,
+   "question": "If α and β are the roots of 2x² - 9x + 4 = 0, find α + β.",
+   "answer": "9/2",
+   "rule": "Dividing the equation by its leading coefficient 2 makes the coefficient of x² equal to 1. In the expansion of (x − α)(x − β), the coefficient of x is −(α + β). Here that coefficient is -9/2, so reversing its sign gives α + β = 9/2. The constant term 2 represents the product."
+  },
+  {
+   "q": 4,
+   "question": "If α and β are the roots of 3x² + 5x - 2 = 0, find α + β.",
+   "answer": "-5/3",
+   "rule": "Dividing the equation by its leading coefficient 3 makes the coefficient of x² equal to 1. In the expansion of (x − α)(x − β), the coefficient of x is −(α + β). Here that coefficient is 5/3, so reversing its sign gives α + β = -5/3. The constant term -2/3 represents the product."
+  },
+  {
+   "q": 5,
+   "question": "If α and β are the roots of x² + 3x - 10 = 0, find α + β.",
+   "answer": "-3",
+   "rule": "Dividing the equation by its leading coefficient 1 makes the coefficient of x² equal to 1. In the expansion of (x − α)(x − β), the coefficient of x is −(α + β). Here that coefficient is 3, so reversing its sign gives α + β = -3. The constant term -10 represents the product."
+  },
+  {
+   "q": 6,
+   "question": "If α and β are the roots of 2x² + 7x + 3 = 0, find α + β.",
+   "answer": "-7/2",
+   "rule": "Dividing the equation by its leading coefficient 2 makes the coefficient of x² equal to 1. In the expansion of (x − α)(x − β), the coefficient of x is −(α + β). Here that coefficient is 7/2, so reversing its sign gives α + β = -7/2. The constant term 3/2 represents the product."
+  },
+  {
+   "q": 7,
+   "question": "If α and β are the roots of 5x² - 11x + 2 = 0, find α + β.",
+   "answer": "11/5",
+   "rule": "Dividing the equation by its leading coefficient 5 makes the coefficient of x² equal to 1. In the expansion of (x − α)(x − β), the coefficient of x is −(α + β). Here that coefficient is -11/5, so reversing its sign gives α + β = 11/5. The constant term 2/5 represents the product."
+  },
+  {
+   "q": 8,
+   "question": "Form the quadratic equation whose roots are 3 and 5.",
+   "answer": "x² - 8x + 15 = 0",
+   "rule": "A monic quadratic has the negative of the sum of its roots as the coefficient of x. Here the sum of 3 and 5 is 8, giving coefficient -8. Their product, 3 × 5 = 15, is the constant term. Combining these gives x² − 8x + 15 = 0."
+  },
+  {
+   "q": 12,
+   "question": "Form the quadratic equation whose roots are 5 and 5.",
+   "answer": "x² - 10x + 25 = 0",
+   "rule": "A monic quadratic has the negative of the sum of its roots as the coefficient of x. Here the sum of 5 and 5 is 10, giving coefficient -10. Their product, 5 × 5 = 25, is the constant term. Combining these gives x² − 10x + 25 = 0."
+  },
+  {
+   "q": 13,
+   "question": "Find the discriminant of x² - 5x + 6 = 0 and state the nature of its roots.",
+   "answer": "1",
+   "rule": "In the quadratic formula, the expression under the square root is the discriminant. With a = 1, b = -5 and c = 6, it is (-5)² − 4 × 1 × (6) = 25 − (24) = 1. Its value is positive, giving two distinct real roots."
+  },
+  {
+   "q": 14,
+   "question": "Find the discriminant of 2x² + 3x + 1 = 0 and state the nature of its roots.",
+   "answer": "1",
+   "rule": "In the quadratic formula, the expression under the square root is the discriminant. With a = 2, b = 3 and c = 1, it is (3)² − 4 × 2 × (1) = 9 − (8) = 1. Its value is positive, giving two distinct real roots."
+  },
+  {
+   "q": 15,
+   "question": "Find the discriminant of x² + 2x + 5 = 0 and state the nature of its roots.",
+   "answer": "-16",
+   "rule": "In the quadratic formula, the expression under the square root is the discriminant. With a = 1, b = 2 and c = 5, it is (2)² − 4 × 1 × (5) = 4 − (20) = -16. Its value is negative, so neither root is real."
+  },
+  {
+   "q": 16,
+   "question": "Find the discriminant of 3x² - 4x + 2 = 0 and state the nature of its roots.",
+   "answer": "-8",
+   "rule": "In the quadratic formula, the expression under the square root is the discriminant. With a = 3, b = -4 and c = 2, it is (-4)² − 4 × 3 × (2) = 16 − (24) = -8. Its value is negative, so neither root is real."
+  },
+  {
+   "q": 17,
+   "question": "Find the discriminant of x² - 4x + 4 = 0 and state the nature of its roots.",
+   "answer": "0",
+   "rule": "In the quadratic formula, the expression under the square root is the discriminant. With a = 1, b = -4 and c = 4, it is (-4)² − 4 × 1 × (4) = 16 − (16) = 0. Its value is zero, giving a repeated real root."
+  },
+  {
+   "q": 19,
+   "question": "Solve the equation x² + 5x + 6 = 0.",
+   "answer": "-3, -2",
+   "rule": "Use the quadratic formula with a = 1, b = 5 and c = 6. The discriminant is (5)² − 4 × 1 × (6) = 1, whose square root is 1. Dividing (-5 − 1) and (-5 + 1) by 2 gives the two roots -3 and -2. Their product is 6, equal to c/a."
+  },
+  {
+   "q": 20,
+   "question": "Solve the equation x² - 3x - 10 = 0.",
+   "answer": "-2, 5",
+   "rule": "Use the quadratic formula with a = 1, b = -3 and c = -10. The discriminant is (-3)² − 4 × 1 × (-10) = 49, whose square root is 7. Dividing (3 − 7) and (3 + 7) by 2 gives the two roots -2 and 5. Their product is -10, equal to c/a."
+  },
+  {
+   "q": 25,
+   "question": "The sum of two numbers is 25 and their difference is 5. Find the numbers.",
+   "answer": "15, 10",
+   "rule": "Let the larger number be x and the smaller one y. Adding x + y = 25 and x − y = 5 cancels y and leaves 2x = 30. Dividing by two gives x = 15. The smaller number is 25 − 15 = 10, and their difference is 15 − 10 = 5."
+  },
+  {
+   "q": 26,
+   "question": "The sum of two numbers is 30 and their difference is 6. Find the numbers.",
+   "answer": "18, 12",
+   "rule": "Let the larger number be x and the smaller one y. Adding x + y = 30 and x − y = 6 cancels y and leaves 2x = 36. Dividing by two gives x = 18. The smaller number is 30 − 18 = 12, and their difference is 18 − 12 = 6."
+  },
+  {
+   "q": 27,
+   "question": "The sum of two numbers is 40 and their difference is 8. Find the numbers.",
+   "answer": "24, 16",
+   "rule": "Let the larger number be x and the smaller one y. Adding x + y = 40 and x − y = 8 cancels y and leaves 2x = 48. Dividing by two gives x = 24. The smaller number is 40 − 24 = 16, and their difference is 24 − 16 = 8."
+  },
+  {
+   "q": 28,
+   "question": "The sum of two numbers is 35 and their difference is 7. Find the numbers.",
+   "answer": "21, 14",
+   "rule": "Let the larger number be x and the smaller one y. Adding x + y = 35 and x − y = 7 cancels y and leaves 2x = 42. Dividing by two gives x = 21. The smaller number is 35 − 21 = 14, and their difference is 21 − 14 = 7."
+  },
+  {
+   "q": 29,
+   "question": "Find the positive value of k for which x² + kx + 9 = 0 has equal roots.",
+   "answer": "6",
+   "rule": "Equal roots occur when the square root in the quadratic formula vanishes. This requires k² − 4 × 1 × 9 = 0. Hence k² = 36. Both 6 and −6 have this square. The question specifies a positive value, which selects k = 6."
+  },
+  {
+   "q": 30,
+   "question": "Find the positive value of k for which x² + kx + 16 = 0 has equal roots.",
+   "answer": "8",
+   "rule": "Equal roots occur when the square root in the quadratic formula vanishes. This requires k² − 4 × 1 × 16 = 0. Hence k² = 64. Both 8 and −8 have this square. The question specifies a positive value, which selects k = 8."
+  },
+  {
+   "q": 31,
+   "question": "Find the positive value of k for which 4x² + kx + 9 = 0 has equal roots.",
+   "answer": "12",
+   "rule": "Equal roots occur when the square root in the quadratic formula vanishes. This requires k² − 4 × 4 × 9 = 0. Hence k² = 144. Both 12 and −12 have this square. The question specifies a positive value, which selects k = 12."
+  },
+  {
+   "q": 32,
+   "question": "Find the positive value of k for which 9x² + kx + 16 = 0 has equal roots.",
+   "answer": "24",
+   "rule": "Equal roots occur when the square root in the quadratic formula vanishes. This requires k² − 4 × 9 × 16 = 0. Hence k² = 576. Both 24 and −24 have this square. The question specifies a positive value, which selects k = 24."
+  },
+  {
+   "q": 33,
+   "question": "Find the positive value of k for which x² + kx + 25 = 0 has equal roots.",
+   "answer": "10",
+   "rule": "Equal roots occur when the square root in the quadratic formula vanishes. This requires k² − 4 × 1 × 25 = 0. Hence k² = 100. Both 10 and −10 have this square. The question specifies a positive value, which selects k = 10."
+  },
+  {
+   "q": 34,
+   "question": "Solve for x: (x + 1)/(x - 1) = 3.",
+   "answer": "2",
+   "rule": "The denominator x − 1 cannot be zero. Multiply through by it to obtain x + 1 = 3x − 3. Moving the x terms to one side gives 2x = 4. This yields x = 2. The result differs from 1, so division in the original equation is valid."
+  },
+  {
+   "q": 35,
+   "question": "Solve for x: (x + 2)/(x - 1) = 3.",
+   "answer": "5/2",
+   "rule": "The denominator x − 1 cannot be zero. Multiply through by it to obtain x + 2 = 3x − 3. Moving the x terms to one side gives 2x = 5. This yields x = 5/2. The result differs from 1, so division in the original equation is valid."
+  },
+  {
+   "q": 36,
+   "question": "Solve for x: (x + 3)/(x - 2) = 3.",
+   "answer": "9/2",
+   "rule": "The denominator x − 2 cannot be zero. Multiply through by it to obtain x + 3 = 3x − 6. Moving the x terms to one side gives 2x = 9. This yields x = 9/2. The result differs from 2, so division in the original equation is valid."
+  },
+  {
+   "q": 37,
+   "question": "One root of x² - 5x + k = 0 is 2. Find k.",
+   "answer": "6",
+   "rule": "A root makes the polynomial equal to zero. Put x = 2 in the equation to get 4 + (-10) + k = 0. The two known terms add to -6, so k must cancel this amount. Taking k = 6 gives -6 + (6) = 0, confirming the root."
+  },
+  {
+   "q": 38,
+   "question": "One root of x² - 7x + k = 0 is 3. Find k.",
+   "answer": "12",
+   "rule": "A root makes the polynomial equal to zero. Put x = 3 in the equation to get 9 + (-21) + k = 0. The two known terms add to -12, so k must cancel this amount. Taking k = 12 gives -12 + (12) = 0, confirming the root."
+  },
+  {
+   "q": 39,
+   "question": "One root of x² + 3x + k = 0 is 5. Find k.",
+   "answer": "-40",
+   "rule": "A root makes the polynomial equal to zero. Put x = 5 in the equation to get 25 + (15) + k = 0. The two known terms add to 40, so k must cancel this amount. Taking k = -40 gives 40 + (-40) = 0, confirming the root."
+  },
+  {
+   "q": 40,
+   "question": "One root of x² - 9x + k = 0 is 4. Find k.",
+   "answer": "20",
+   "rule": "A root makes the polynomial equal to zero. Put x = 4 in the equation to get 16 + (-36) + k = 0. The two known terms add to -20, so k must cancel this amount. Taking k = 20 gives -20 + (20) = 0, confirming the root."
+  },
+  {
+   "q": 41,
+   "question": "Two numbers differ by 4 and their sum is 20. Find the larger number.",
+   "answer": "12",
+   "rule": "Let the larger number be x and the smaller one y. Adding x + y = 20 and x − y = 4 cancels y and leaves 2x = 24. Dividing by two gives x = 12. The smaller number is 20 − 12 = 8, and their difference is 12 − 8 = 4."
+  },
+  {
+   "q": 42,
+   "question": "Two numbers differ by 5 and their sum is 25. Find the larger number.",
+   "answer": "15",
+   "rule": "Imagine removing the larger number’s extra 5 so that the two numbers become equal. Their new total is 25 − 5 = 20, leaving 10 in each share. Return the removed 5 to one share to obtain the larger number, 15. The smaller number remains 10."
+  },
+  {
+   "q": 43,
+   "question": "Two numbers differ by 15 and their sum is 25. Find the larger number.",
+   "answer": "20",
+   "rule": "Let the larger number be x and the smaller one y. Adding x + y = 25 and x − y = 15 cancels y and leaves 2x = 40. Dividing by two gives x = 20. The smaller number is 25 − 20 = 5, and their difference is 20 − 5 = 15."
+  },
+  {
+   "q": 44,
+   "question": "Form the quadratic equation whose roots satisfy x + 1/x = 3.",
+   "answer": "x² - 3x + 1 = 0",
+   "rule": "The reciprocal requires x to be nonzero. Multiplying both sides by x clears the denominator and turns the left side into x² + 1. Moving 3x to the left gives x² - 3x + 1 = 0. Its constant term is 1, so zero cannot be a root introduced by the multiplication."
+  },
+  {
+   "q": 45,
+   "question": "Form the quadratic equation whose roots satisfy x + 1/x = 4.",
+   "answer": "x² - 4x + 1 = 0",
+   "rule": "The reciprocal requires x to be nonzero. Multiplying both sides by x clears the denominator and turns the left side into x² + 1. Moving 4x to the left gives x² - 4x + 1 = 0. Its constant term is 1, so zero cannot be a root introduced by the multiplication."
+  },
+  {
+   "q": 46,
+   "question": "Form the quadratic equation whose roots satisfy x + 1/x = 5.",
+   "answer": "x² - 5x + 1 = 0",
+   "rule": "The reciprocal requires x to be nonzero. Multiplying both sides by x clears the denominator and turns the left side into x² + 1. Moving 5x to the left gives x² - 5x + 1 = 0. Its constant term is 1, so zero cannot be a root introduced by the multiplication."
+  },
+  {
+   "q": 47,
+   "question": "Form the quadratic equation whose roots satisfy x + 1/x = 6.",
+   "answer": "x² - 6x + 1 = 0",
+   "rule": "The reciprocal requires x to be nonzero. Multiplying both sides by x clears the denominator and turns the left side into x² + 1. Moving 6x to the left gives x² - 6x + 1 = 0. Its constant term is 1, so zero cannot be a root introduced by the multiplication."
+  },
+  {
+   "q": 48,
+   "question": "If α and β are the roots of x² - 8x + 15 = 0, find α + β.",
+   "answer": "8",
+   "rule": "Dividing the equation by its leading coefficient 1 makes the coefficient of x² equal to 1. In the expansion of (x − α)(x − β), the coefficient of x is −(α + β). Here that coefficient is -8, so reversing its sign gives α + β = 8. The constant term 15 represents the product."
+  },
+  {
+   "q": 49,
+   "question": "If α and β are the roots of 2x² - 11x + 5 = 0, find α + β.",
+   "answer": "11/2",
+   "rule": "Dividing the equation by its leading coefficient 2 makes the coefficient of x² equal to 1. In the expansion of (x − α)(x − β), the coefficient of x is −(α + β). Here that coefficient is -11/2, so reversing its sign gives α + β = 11/2. The constant term 5/2 represents the product."
+  },
+  {
+   "q": 50,
+   "question": "If α and β are the roots of x² + 4x - 12 = 0, find α + β.",
+   "answer": "-4",
+   "rule": "Dividing the equation by its leading coefficient 1 makes the coefficient of x² equal to 1. In the expansion of (x − α)(x − β), the coefficient of x is −(α + β). Here that coefficient is 4, so reversing its sign gives α + β = -4. The constant term -12 represents the product."
+  },
+  {
+   "q": 51,
+   "question": "If α and β are the roots of 3x² - 10x + 3 = 0, find α + β.",
+   "answer": "10/3",
+   "rule": "Dividing the equation by its leading coefficient 3 makes the coefficient of x² equal to 1. In the expansion of (x − α)(x − β), the coefficient of x is −(α + β). Here that coefficient is -10/3, so reversing its sign gives α + β = 10/3. The constant term 1 represents the product."
+  },
+  {
+   "q": 52,
+   "question": "If α and β are the roots of x² - 6x + 8 = 0, find α + β.",
+   "answer": "6",
+   "rule": "Dividing the equation by its leading coefficient 1 makes the coefficient of x² equal to 1. In the expansion of (x − α)(x − β), the coefficient of x is −(α + β). Here that coefficient is -6, so reversing its sign gives α + β = 6. The constant term 8 represents the product."
+  },
+  {
+   "q": 53,
+   "question": "Form the quadratic equation whose roots are 6 and 2.",
+   "answer": "x² - 8x + 12 = 0",
+   "rule": "A monic quadratic has the negative of the sum of its roots as the coefficient of x. Here the sum of 6 and 2 is 8, giving coefficient -8. Their product, 6 × 2 = 12, is the constant term. Combining these gives x² − 8x + 12 = 0."
+  },
+  {
+   "q": 56,
+   "question": "Form the quadratic equation whose roots are 2 and 2.",
+   "answer": "x² - 4x + 4 = 0",
+   "rule": "A monic quadratic has the negative of the sum of its roots as the coefficient of x. Here the sum of 2 and 2 is 4, giving coefficient -4. Their product, 2 × 2 = 4, is the constant term. Combining these gives x² − 4x + 4 = 0."
+  },
+  {
+   "q": 57,
+   "question": "Find the discriminant of x² + 6x + 9 = 0 and state the nature of its roots.",
+   "answer": "0",
+   "rule": "In the quadratic formula, the expression under the square root is the discriminant. With a = 1, b = 6 and c = 9, it is (6)² − 4 × 1 × (9) = 36 − (36) = 0. Its value is zero, giving a repeated real root."
+  },
+  {
+   "q": 58,
+   "question": "Find the discriminant of 2x² + 5x + 2 = 0 and state the nature of its roots.",
+   "answer": "9",
+   "rule": "In the quadratic formula, the expression under the square root is the discriminant. With a = 2, b = 5 and c = 2, it is (5)² − 4 × 2 × (2) = 25 − (16) = 9. Its value is positive, giving two distinct real roots."
+  },
+  {
+   "q": 59,
+   "question": "Find the discriminant of x² - 2x - 3 = 0 and state the nature of its roots.",
+   "answer": "16",
+   "rule": "In the quadratic formula, the expression under the square root is the discriminant. With a = 1, b = -2 and c = -3, it is (-2)² − 4 × 1 × (-3) = 4 − (-12) = 16. Its value is positive, giving two distinct real roots."
+  },
+  {
+   "q": 60,
+   "question": "Find the discriminant of 4x² - 4x + 1 = 0 and state the nature of its roots.",
+   "answer": "0",
+   "rule": "In the quadratic formula, the expression under the square root is the discriminant. With a = 4, b = -4 and c = 1, it is (-4)² − 4 × 4 × (1) = 16 − (16) = 0. Its value is zero, giving a repeated real root."
+  },
+  {
+   "q": 61,
+   "question": "Solve the equation x² - 9x + 20 = 0.",
+   "answer": "4, 5",
+   "rule": "Use the quadratic formula with a = 1, b = -9 and c = 20. The discriminant is (-9)² − 4 × 1 × (20) = 1, whose square root is 1. Dividing (9 − 1) and (9 + 1) by 2 gives the two roots 4 and 5. Their product is 20, equal to c/a."
+  },
+  {
+   "q": 62,
+   "question": "Solve the equation x² + 2x - 15 = 0.",
+   "answer": "-5, 3",
+   "rule": "Use the quadratic formula with a = 1, b = 2 and c = -15. The discriminant is (2)² − 4 × 1 × (-15) = 64, whose square root is 8. Dividing (-2 − 8) and (-2 + 8) by 2 gives the two roots -5 and 3. Their product is -15, equal to c/a."
+  },
+  {
+   "q": 63,
+   "question": "Solve the equation x² - 4x + 3 = 0.",
+   "answer": "1, 3",
+   "rule": "Use the quadratic formula with a = 1, b = -4 and c = 3. The discriminant is (-4)² − 4 × 1 × (3) = 4, whose square root is 2. Dividing (4 − 2) and (4 + 2) by 2 gives the two roots 1 and 3. Their product is 3, equal to c/a."
+  },
+  {
+   "q": 66,
+   "question": "The sum of two numbers is 45 and their difference is 9. Find the numbers.",
+   "answer": "27, 18",
+   "rule": "Let the larger number be x and the smaller one y. Adding x + y = 45 and x − y = 9 cancels y and leaves 2x = 54. Dividing by two gives x = 27. The smaller number is 45 − 27 = 18, and their difference is 27 − 18 = 9."
+  },
+  {
+   "q": 67,
+   "question": "The sum of two numbers is 50 and their difference is 10. Find the numbers.",
+   "answer": "30, 20",
+   "rule": "Let the larger number be x and the smaller one y. Adding x + y = 50 and x − y = 10 cancels y and leaves 2x = 60. Dividing by two gives x = 30. The smaller number is 50 − 30 = 20, and their difference is 30 − 20 = 10."
+  },
+  {
+   "q": 68,
+   "question": "The sum of two numbers is 28 and their difference is 4. Find the numbers.",
+   "answer": "16, 12",
+   "rule": "Let the larger number be x and the smaller one y. Adding x + y = 28 and x − y = 4 cancels y and leaves 2x = 32. Dividing by two gives x = 16. The smaller number is 28 − 16 = 12, and their difference is 16 − 12 = 4."
+  },
+  {
+   "q": 69,
+   "question": "If α and β are the roots of 2x² - 7x + 6 = 0, find α² + β².",
+   "answer": "25/4",
+   "rule": "Squaring the sum of the roots counts their product twice. From the coefficients, α + β = 7/2 and αβ = 3. Subtracting the two extra products gives α² + β² = (7/2)² − 2 × (3) = 49/4 − (6) = 25/4. The sign of the product matters when performing the subtraction."
+  },
+  {
+   "q": 70,
+   "question": "If α and β are the roots of x² + 5x - 14 = 0, find α² + β².",
+   "answer": "53",
+   "rule": "Squaring the sum of the roots counts their product twice. From the coefficients, α + β = -5 and αβ = -14. Subtracting the two extra products gives α² + β² = (-5)² − 2 × (-14) = 25 − (-28) = 53. The sign of the product matters when performing the subtraction."
+  },
+  {
+   "q": 71,
+   "question": "Find the positive value of k for which x² + kx + 36 = 0 has equal roots.",
+   "answer": "12",
+   "rule": "Equal roots occur when the square root in the quadratic formula vanishes. This requires k² − 4 × 1 × 36 = 0. Hence k² = 144. Both 12 and −12 have this square. The question specifies a positive value, which selects k = 12."
+  },
+  {
+   "q": 72,
+   "question": "Find the positive value of k for which 4x² + kx + 25 = 0 has equal roots.",
+   "answer": "20",
+   "rule": "Equal roots occur when the square root in the quadratic formula vanishes. This requires k² − 4 × 4 × 25 = 0. Hence k² = 400. Both 20 and −20 have this square. The question specifies a positive value, which selects k = 20."
+  },
+  {
+   "q": 73,
+   "question": "Find the positive value of k for which 9x² + kx + 25 = 0 has equal roots.",
+   "answer": "30",
+   "rule": "Equal roots occur when the square root in the quadratic formula vanishes. This requires k² − 4 × 9 × 25 = 0. Hence k² = 900. Both 30 and −30 have this square. The question specifies a positive value, which selects k = 30."
+  },
+  {
+   "q": 74,
+   "question": "One root of x² - 6x + k = 0 is 2. Find k.",
+   "answer": "8",
+   "rule": "A root makes the polynomial equal to zero. Put x = 2 in the equation to get 4 + (-12) + k = 0. The two known terms add to -8, so k must cancel this amount. Taking k = 8 gives -8 + (8) = 0, confirming the root."
+  },
+  {
+   "q": 75,
+   "question": "One root of x² - 8x + k = 0 is 3. Find k.",
+   "answer": "15",
+   "rule": "A root makes the polynomial equal to zero. Put x = 3 in the equation to get 9 + (-24) + k = 0. The two known terms add to -15, so k must cancel this amount. Taking k = 15 gives -15 + (15) = 0, confirming the root."
+  },
+  {
+   "q": 76,
+   "question": "One root of x² + 2x + k = 0 is 4. Find k.",
+   "answer": "-24",
+   "rule": "A root makes the polynomial equal to zero. Put x = 4 in the equation to get 16 + (8) + k = 0. The two known terms add to 24, so k must cancel this amount. Taking k = -24 gives 24 + (-24) = 0, confirming the root."
+  },
+  {
+   "q": 77,
+   "question": "Form the quadratic equation whose roots satisfy x + 1/x = 7.",
+   "answer": "x² - 7x + 1 = 0",
+   "rule": "The reciprocal requires x to be nonzero. Multiplying both sides by x clears the denominator and turns the left side into x² + 1. Moving 7x to the left gives x² - 7x + 1 = 0. Its constant term is 1, so zero cannot be a root introduced by the multiplication."
+  },
+  {
+   "q": 78,
+   "question": "Form the quadratic equation whose roots satisfy x + 1/x = 8.",
+   "answer": "x² - 8x + 1 = 0",
+   "rule": "The reciprocal requires x to be nonzero. Multiplying both sides by x clears the denominator and turns the left side into x² + 1. Moving 8x to the left gives x² - 8x + 1 = 0. Its constant term is 1, so zero cannot be a root introduced by the multiplication."
+  },
+  {
+   "q": 79,
+   "question": "If α and β are the roots of x² - 9x + 18 = 0, find α + β.",
+   "answer": "9",
+   "rule": "Dividing the equation by its leading coefficient 1 makes the coefficient of x² equal to 1. In the expansion of (x − α)(x − β), the coefficient of x is −(α + β). Here that coefficient is -9, so reversing its sign gives α + β = 9. The constant term 18 represents the product."
+  },
+  {
+   "q": 80,
+   "question": "If α and β are the roots of x² + 7x + 10 = 0, find α + β.",
+   "answer": "-7",
+   "rule": "Dividing the equation by its leading coefficient 1 makes the coefficient of x² equal to 1. In the expansion of (x − α)(x − β), the coefficient of x is −(α + β). Here that coefficient is 7, so reversing its sign gives α + β = -7. The constant term 10 represents the product."
+  },
+  {
+   "q": 81,
+   "question": "If α and β are the roots of 3x² - 8x + 4 = 0, find α + β.",
+   "answer": "8/3",
+   "rule": "Dividing the equation by its leading coefficient 3 makes the coefficient of x² equal to 1. In the expansion of (x − α)(x − β), the coefficient of x is −(α + β). Here that coefficient is -8/3, so reversing its sign gives α + β = 8/3. The constant term 4/3 represents the product."
+  },
+  {
+   "q": 82,
+   "question": "Form the quadratic equation whose roots are 8 and 3.",
+   "answer": "x² - 11x + 24 = 0",
+   "rule": "A monic quadratic has the negative of the sum of its roots as the coefficient of x. Here the sum of 8 and 3 is 11, giving coefficient -11. Their product, 8 × 3 = 24, is the constant term. Combining these gives x² − 11x + 24 = 0."
+  },
+  {
+   "q": 84,
+   "question": "Form the quadratic equation whose roots are 4 and 4.",
+   "answer": "x² - 8x + 16 = 0",
+   "rule": "A monic quadratic has the negative of the sum of its roots as the coefficient of x. Here the sum of 4 and 4 is 8, giving coefficient -8. Their product, 4 × 4 = 16, is the constant term. Combining these gives x² − 8x + 16 = 0."
+  },
+  {
+   "q": 85,
+   "question": "Find the discriminant of x² + 3x - 4 = 0 and state the nature of its roots.",
+   "answer": "25",
+   "rule": "In the quadratic formula, the expression under the square root is the discriminant. With a = 1, b = 3 and c = -4, it is (3)² − 4 × 1 × (-4) = 9 − (-16) = 25. Its value is positive, giving two distinct real roots."
+  },
+  {
+   "q": 86,
+   "question": "Find the discriminant of 2x² - 4x + 3 = 0 and state the nature of its roots.",
+   "answer": "-8",
+   "rule": "In the quadratic formula, the expression under the square root is the discriminant. With a = 2, b = -4 and c = 3, it is (-4)² − 4 × 2 × (3) = 16 − (24) = -8. Its value is negative, so neither root is real."
+  },
+  {
+   "q": 87,
+   "question": "Solve the equation x² - 8x + 12 = 0.",
+   "answer": "2, 6",
+   "rule": "Use the quadratic formula with a = 1, b = -8 and c = 12. The discriminant is (-8)² − 4 × 1 × (12) = 16, whose square root is 4. Dividing (8 − 4) and (8 + 4) by 2 gives the two roots 2 and 6. Their product is 12, equal to c/a."
+  },
+  {
+   "q": 88,
+   "question": "Solve the equation x² - 5x + 4 = 0.",
+   "answer": "1, 4",
+   "rule": "Use the quadratic formula with a = 1, b = -5 and c = 4. The discriminant is (-5)² − 4 × 1 × (4) = 9, whose square root is 3. Dividing (5 − 3) and (5 + 3) by 2 gives the two roots 1 and 4. Their product is 4, equal to c/a."
+  },
+  {
+   "q": 91,
+   "question": "The sum of two numbers is 60 and their difference is 12. Find the numbers.",
+   "answer": "36, 24",
+   "rule": "Let the larger number be x and the smaller one y. Adding x + y = 60 and x − y = 12 cancels y and leaves 2x = 72. Dividing by two gives x = 36. The smaller number is 60 − 36 = 24, and their difference is 36 − 24 = 12."
+  },
+  {
+   "q": 92,
+   "question": "The sum of two numbers is 38 and their difference is 6. Find the numbers.",
+   "answer": "22, 16",
+   "rule": "Let the larger number be x and the smaller one y. Adding x + y = 38 and x − y = 6 cancels y and leaves 2x = 44. Dividing by two gives x = 22. The smaller number is 38 − 22 = 16, and their difference is 22 − 16 = 6."
+  },
+  {
+   "q": 93,
+   "question": "Find the positive value of k for which x² + kx + 49 = 0 has equal roots.",
+   "answer": "14",
+   "rule": "Equal roots occur when the square root in the quadratic formula vanishes. This requires k² − 4 × 1 × 49 = 0. Hence k² = 196. Both 14 and −14 have this square. The question specifies a positive value, which selects k = 14."
+  },
+  {
+   "q": 94,
+   "question": "Find the positive value of k for which 9x² + kx + 4 = 0 has equal roots.",
+   "answer": "12",
+   "rule": "Equal roots occur when the square root in the quadratic formula vanishes. This requires k² − 4 × 9 × 4 = 0. Hence k² = 144. Both 12 and −12 have this square. The question specifies a positive value, which selects k = 12."
+  },
+  {
+   "q": 95,
+   "question": "One root of x² - 6x + k = 0 is 3. Find k.",
+   "answer": "9",
+   "rule": "A root makes the polynomial equal to zero. Put x = 3 in the equation to get 9 + (-18) + k = 0. The two known terms add to -9, so k must cancel this amount. Taking k = 9 gives -9 + (9) = 0, confirming the root."
+  },
+  {
+   "q": 96,
+   "question": "One root of x² - 4x + k = 0 is 1. Find k.",
+   "answer": "3",
+   "rule": "A root makes the polynomial equal to zero. Put x = 1 in the equation to get 1 + (-4) + k = 0. The two known terms add to -3, so k must cancel this amount. Taking k = 3 gives -3 + (3) = 0, confirming the root."
+  }
+ ],
+ "corrected": [
+  {
+   "q": 9,
+   "question": "Form the quadratic equation whose roots are -2 and 7.",
+   "answer": "x² - 5x - 14 = 0",
+   "rule": "A monic quadratic has the negative of the sum of its roots as the coefficient of x. Here the sum of -2 and 7 is 5, giving coefficient -5. Their product, -2 × 7 = -14, is the constant term. Combining these gives x² − 5x − 14 = 0.",
+   "was": [
+    "Form the quadratic equation whose roots are -2 and 7.",
+    "x² - 5x + -14 = 0"
+   ],
+   "now": [
+    "Form the quadratic equation whose roots are -2 and 7.",
+    "x² - 5x - 14 = 0"
+   ]
+  },
+  {
+   "q": 10,
+   "question": "Form the quadratic equation whose roots are 4 and -6.",
+   "answer": "x² + 2x - 24 = 0",
+   "rule": "A monic quadratic has the negative of the sum of its roots as the coefficient of x. Here the sum of 4 and -6 is -2, giving coefficient 2. Their product, 4 × -6 = -24, is the constant term. Combining these gives x² + 2x − 24 = 0.",
+   "was": [
+    "Form the quadratic equation whose roots are 4 and -6.",
+    "x² + 2x + -24 = 0"
+   ],
+   "now": [
+    "Form the quadratic equation whose roots are 4 and -6.",
+    "x² + 2x - 24 = 0"
+   ]
+  },
+  {
+   "q": 11,
+   "question": "Form the quadratic equation whose roots are 1 and -8.",
+   "answer": "x² + 7x - 8 = 0",
+   "rule": "A monic quadratic has the negative of the sum of its roots as the coefficient of x. Here the sum of 1 and -8 is -7, giving coefficient 7. Their product, 1 × -8 = -8, is the constant term. Combining these gives x² + 7x − 8 = 0.",
+   "was": [
+    "Form the quadratic equation whose roots are 1 and -8.",
+    "x² + 7x + -8 = 0"
+   ],
+   "now": [
+    "Form the quadratic equation whose roots are 1 and -8.",
+    "x² + 7x - 8 = 0"
+   ]
+  },
+  {
+   "q": 18,
+   "question": "Solve x² − 8x + 15 = 0 by factorisation.",
+   "answer": "3, 5",
+   "rule": "For the constant term 15, the positive factor pairs are 1 and 15, or 3 and 5. Only the second pair adds to 8. Both factors need a negative sign to produce −8x, so (x − 3)(x − 5) = 0. Either factor can vanish, giving roots 3 and 5.",
+   "was": [
+    "Solve the equation x² - 7x + 12 = 0.",
+    "3, 4"
+   ],
+   "now": [
+    "Solve x² − 8x + 15 = 0 by factorisation.",
+    "3, 5"
+   ]
+  },
+  {
+   "q": 21,
+   "question": "Solve the equation 2x² - 7x + 3 = 0.",
+   "answer": "1/2, 3",
+   "rule": "Use the quadratic formula with a = 2, b = -7 and c = 3. The discriminant is (-7)² − 4 × 2 × (3) = 25, whose square root is 5. Dividing (7 − 5) and (7 + 5) by 4 gives the two roots 1/2 and 3. Their product is 3/2, equal to c/a.",
+   "was": [
+    "Solve the equation 2x² - 7x + 3 = 0.",
+    "1, 3"
+   ],
+   "now": [
+    "Solve the equation 2x² - 7x + 3 = 0.",
+    "1/2, 3"
+   ]
+  },
+  {
+   "q": 22,
+   "question": "Solve the system: 2x + 3y = 12 and 3x - 2y = 5.",
+   "answer": "x = 3, y = 2",
+   "rule": "Multiply the first equation by 2 and the second by 3. Adding cancels the y terms because their coefficients are 6 and -6. This leaves 13x = 39, so x = 3. The first equation now gives 3y = 12 − 6 = 6, hence y = 2. The second equation checks out since 9 − 4 = 5.",
+   "was": [
+    "Solve the system: 2x + 3y = 12 and 3x + -2y = 5.",
+    "x = 3, y = 2"
+   ],
+   "now": [
+    "Solve the system: 2x + 3y = 12 and 3x - 2y = 5.",
+    "x = 3, y = 2"
+   ]
+  },
+  {
+   "q": 23,
+   "question": "Solve the system: 3x + 2y = 16 and 2x - 3y = -11.",
+   "answer": "x = 2, y = 5",
+   "rule": "Multiply the first equation by 3 and the second by 2. Adding cancels the y terms because their coefficients are 6 and -6. This leaves 13x = 26, so x = 2. The first equation now gives 2y = 16 − 6 = 10, hence y = 5. The second equation checks out since 4 − 15 = -11.",
+   "was": [
+    "Solve the system: 3x + 2y = 16 and 2x + -3y = -5.",
+    "x = 2, y = 5"
+   ],
+   "now": [
+    "Solve the system: 3x + 2y = 16 and 2x - 3y = -11.",
+    "x = 2, y = 5"
+   ]
+  },
+  {
+   "q": 24,
+   "question": "Solve the system: 5x + 4y = 22 and 3x - 2y = 0.",
+   "answer": "x = 2, y = 3",
+   "rule": "Multiply the first equation by 1 and the second by 2. Adding cancels the y terms because their coefficients are 4 and -4. This leaves 11x = 22, so x = 2. The first equation now gives 4y = 22 − 10 = 12, hence y = 3. The second equation checks out since 6 − 6 = 0.",
+   "was": [
+    "Solve the system: 5x + 4y = 22 and 3x + -2y = 4.",
+    "x = 2, y = 3"
+   ],
+   "now": [
+    "Solve the system: 5x + 4y = 22 and 3x - 2y = 0.",
+    "x = 2, y = 3"
+   ]
+  },
+  {
+   "q": 54,
+   "question": "Form the quadratic equation whose roots are -3 and 9.",
+   "answer": "x² - 6x - 27 = 0",
+   "rule": "A monic quadratic has the negative of the sum of its roots as the coefficient of x. Here the sum of -3 and 9 is 6, giving coefficient -6. Their product, -3 × 9 = -27, is the constant term. Combining these gives x² − 6x − 27 = 0.",
+   "was": [
+    "Form the quadratic equation whose roots are -3 and 9.",
+    "x² - 6x + -27 = 0"
+   ],
+   "now": [
+    "Form the quadratic equation whose roots are -3 and 9.",
+    "x² - 6x - 27 = 0"
+   ]
+  },
+  {
+   "q": 55,
+   "question": "Form the quadratic equation whose roots are 7 and -4.",
+   "answer": "x² - 3x - 28 = 0",
+   "rule": "A monic quadratic has the negative of the sum of its roots as the coefficient of x. Here the sum of 7 and -4 is 3, giving coefficient -3. Their product, 7 × -4 = -28, is the constant term. Combining these gives x² − 3x − 28 = 0.",
+   "was": [
+    "Form the quadratic equation whose roots are 7 and -4.",
+    "x² - 3x + -28 = 0"
+   ],
+   "now": [
+    "Form the quadratic equation whose roots are 7 and -4.",
+    "x² - 3x - 28 = 0"
+   ]
+  },
+  {
+   "q": 64,
+   "question": "Solve the system: 4x + 3y = 18 and 2x - 3y = 0.",
+   "answer": "x = 3, y = 2",
+   "rule": "Multiply the first equation by 1 and the second by 1. Adding cancels the y terms because their coefficients are 3 and -3. This leaves 6x = 18, so x = 3. The first equation now gives 3y = 18 − 12 = 6, hence y = 2. The second equation checks out since 6 − 6 = 0.",
+   "was": [
+    "Solve the system: 4x + 3y = 18 and 2x + -3y = 0.",
+    "x = 3, y = 2"
+   ],
+   "now": [
+    "Solve the system: 4x + 3y = 18 and 2x - 3y = 0.",
+    "x = 3, y = 2"
+   ]
+  },
+  {
+   "q": 65,
+   "question": "Solve the system: 2x + 5y = 19 and 3x - 2y = 0.",
+   "answer": "x = 2, y = 3",
+   "rule": "Multiply the first equation by 2 and the second by 5. Adding cancels the y terms because their coefficients are 10 and -10. This leaves 19x = 38, so x = 2. The first equation now gives 5y = 19 − 4 = 15, hence y = 3. The second equation checks out since 6 − 6 = 0.",
+   "was": [
+    "Solve the system: 2x + 5y = 19 and 3x + -2y = 4.",
+    "x = 2, y = 3"
+   ],
+   "now": [
+    "Solve the system: 2x + 5y = 19 and 3x - 2y = 0.",
+    "x = 2, y = 3"
+   ]
+  },
+  {
+   "q": 83,
+   "question": "Form the quadratic equation whose roots are -5 and 2.",
+   "answer": "x² + 3x - 10 = 0",
+   "rule": "A monic quadratic has the negative of the sum of its roots as the coefficient of x. Here the sum of -5 and 2 is -3, giving coefficient 3. Their product, -5 × 2 = -10, is the constant term. Combining these gives x² + 3x − 10 = 0.",
+   "was": [
+    "Form the quadratic equation whose roots are -5 and 2.",
+    "x² + 3x + -10 = 0"
+   ],
+   "now": [
+    "Form the quadratic equation whose roots are -5 and 2.",
+    "x² + 3x - 10 = 0"
+   ]
+  },
+  {
+   "q": 89,
+   "question": "Solve the system: 3x + 4y = 24 and 2x - y = 5.",
+   "answer": "x = 4, y = 3",
+   "rule": "Multiply the first equation by 1 and the second by 4. Adding cancels the y terms because their coefficients are 4 and -4. This leaves 11x = 44, so x = 4. The first equation now gives 4y = 24 − 12 = 12, hence y = 3. The second equation checks out since 8 − 3 = 5.",
+   "was": [
+    "Solve the system: 3x + 4y = 24 and 2x + -1y = 5.",
+    "x = 4, y = 3"
+   ],
+   "now": [
+    "Solve the system: 3x + 4y = 24 and 2x - y = 5.",
+    "x = 4, y = 3"
+   ]
+  },
+  {
+   "q": 90,
+   "question": "Solve the system: 2x + 3y = 16 and 4x - y = 18.",
+   "answer": "x = 5, y = 2",
+   "rule": "Multiply the first equation by 1 and the second by 3. Adding cancels the y terms because their coefficients are 3 and -3. This leaves 14x = 70, so x = 5. The first equation now gives 3y = 16 − 10 = 6, hence y = 2. The second equation checks out since 20 − 2 = 18.",
+   "was": [
+    "Solve the system: 2x + 3y = 16 and 4x + -1y = 18.",
+    "x = 5, y = 2"
+   ],
+   "now": [
+    "Solve the system: 2x + 3y = 16 and 4x - y = 18.",
+    "x = 5, y = 2"
+   ]
+  }
+ ]
+}

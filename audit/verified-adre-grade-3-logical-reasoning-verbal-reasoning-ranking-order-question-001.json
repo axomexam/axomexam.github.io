@@ -1,0 +1,362 @@
+{
+ "batch": 906,
+ "file": "data/exams/adre-grade-3/logical-reasoning/verbal-reasoning/ranking-order/question-001.json",
+ "count": 56,
+ "date": "2026-12-31",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "In a row, a person is 7th from the left and 5th from the right. How many persons are in the row?",
+   "answer": "11",
+   "rule": "Counting from the left puts the person at place 7, and counting from the right puts him at place 5. He is counted in both totals, so adding them counts him twice: 7 + 5 = 12, and taking one away gives 11. The row therefore holds 11 persons, and a row of 12 would leave 6 places on his right instead of 5."
+  },
+  {
+   "q": 1,
+   "question": "In a row, a person is 8th from the left and 6th from the right. How many persons are in the row?",
+   "answer": "13",
+   "rule": "Counting from the left puts the person at place 8, and counting from the right puts him at place 6. He is counted in both totals, so adding them counts him twice: 8 + 6 = 14, and taking one away gives 13. The row therefore holds 13 persons, and a row of 14 would leave 7 places on his right instead of 6."
+  },
+  {
+   "q": 2,
+   "question": "In a row, a person is 10th from the left and 9th from the right. How many persons are in the row?",
+   "answer": "18",
+   "rule": "Counting from the left puts the person at place 10, and counting from the right puts him at place 9. He is counted in both totals, so adding them counts him twice: 10 + 9 = 19, and taking one away gives 18. The row therefore holds 18 persons, and a row of 19 would leave 10 places on his right instead of 9."
+  },
+  {
+   "q": 3,
+   "question": "In a row, a person is 12th from the left and 9th from the right. How many persons are in the row?",
+   "answer": "20",
+   "rule": "Counting from the left puts the person at place 12, and counting from the right puts him at place 9. He is counted in both totals, so adding them counts him twice: 12 + 9 = 21, and taking one away gives 20. The row therefore holds 20 persons, and a row of 21 would leave 10 places on his right instead of 9."
+  },
+  {
+   "q": 4,
+   "question": "In a row, a person is 9th from the left and 4th from the right. How many persons are in the row?",
+   "answer": "12",
+   "rule": "Counting from the left puts the person at place 9, and counting from the right puts him at place 4. He is counted in both totals, so adding them counts him twice: 9 + 4 = 13, and taking one away gives 12. The row therefore holds 12 persons, and a row of 13 would leave 5 places on his right instead of 4."
+  },
+  {
+   "q": 5,
+   "question": "In a row, a person is 15th from the left and 10th from the right. How many persons are in the row?",
+   "answer": "24",
+   "rule": "Counting from the left puts the person at place 15, and counting from the right puts him at place 10. He is counted in both totals, so adding them counts him twice: 15 + 10 = 25, and taking one away gives 24. The row therefore holds 24 persons, and a row of 25 would leave 11 places on his right instead of 10."
+  },
+  {
+   "q": 6,
+   "question": "In a row, a person is 9th from the left and 8th from the right. How many persons are in the row?",
+   "answer": "16",
+   "rule": "Counting from the left puts the person at place 9, and counting from the right puts him at place 8. He is counted in both totals, so adding them counts him twice: 9 + 8 = 17, and taking one away gives 16. The row therefore holds 16 persons, and a row of 17 would leave 9 places on his right instead of 8."
+  },
+  {
+   "q": 7,
+   "question": "In a row, a person is 11th from the left and 4th from the right. How many persons are in the row?",
+   "answer": "14",
+   "rule": "Counting from the left puts the person at place 11, and counting from the right puts him at place 4. He is counted in both totals, so adding them counts him twice: 11 + 4 = 15, and taking one away gives 14. The row therefore holds 14 persons, and a row of 15 would leave 5 places on his right instead of 4."
+  },
+  {
+   "q": 8,
+   "question": "In a row, a person is 20th from the left and 13th from the right. How many persons are in the row?",
+   "answer": "32",
+   "rule": "Counting from the left puts the person at place 20, and counting from the right puts him at place 13. He is counted in both totals, so adding them counts him twice: 20 + 13 = 33, and taking one away gives 32. The row therefore holds 32 persons, and a row of 33 would leave 14 places on his right instead of 13."
+  },
+  {
+   "q": 9,
+   "question": "In a row, a person is 16th from the left and 7th from the right. How many persons are in the row?",
+   "answer": "22",
+   "rule": "Counting from the left puts the person at place 16, and counting from the right puts him at place 7. He is counted in both totals, so adding them counts him twice: 16 + 7 = 23, and taking one away gives 22. The row therefore holds 22 persons, and a row of 23 would leave 8 places on his right instead of 7."
+  },
+  {
+   "q": 10,
+   "question": "In a row of 20 persons, a person is 7th from the left. What is his position from the right?",
+   "answer": "14",
+   "rule": "Counting from the left places 6 people before the person in question. Of the 20 people in all, remove those 6 to count everyone from the right through this person. The position is 20 − 6 = 14. Subtracting 7 instead would leave out the person whose position we need."
+  },
+  {
+   "q": 11,
+   "question": "In a row of 25 persons, a person is 10th from the left. What is his position from the right?",
+   "answer": "16",
+   "rule": "Counting from the left places 9 people before the person in question. Of the 25 people in all, remove those 9 to count everyone from the right through this person. The position is 25 − 9 = 16. Subtracting 10 instead would leave out the person whose position we need."
+  },
+  {
+   "q": 12,
+   "question": "In a row of 30 persons, a person is 12th from the left. What is his position from the right?",
+   "answer": "19",
+   "rule": "Counting from the left places 11 people before the person in question. Of the 30 people in all, remove those 11 to count everyone from the right through this person. The position is 30 − 11 = 19. Subtracting 12 instead would leave out the person whose position we need."
+  },
+  {
+   "q": 13,
+   "question": "In a row of 15 persons, a person is 6th from the left. What is his position from the right?",
+   "answer": "10",
+   "rule": "Counting from the left places 5 people before the person in question. Of the 15 people in all, remove those 5 to count everyone from the right through this person. The position is 15 − 5 = 10. Subtracting 6 instead would leave out the person whose position we need."
+  },
+  {
+   "q": 14,
+   "question": "In a row of 18 persons, a person is 11th from the left. What is his position from the right?",
+   "answer": "8",
+   "rule": "The first 11 positions measured from the left include the person being located. This leaves 18 − 11 = 7 people nearer the right. Counting those people and then the person gives position 8. The smaller rank makes sense because the person is closer to the right than to the left."
+  },
+  {
+   "q": 15,
+   "question": "In a row of 22 persons, a person is 14th from the left. What is his position from the right?",
+   "answer": "9",
+   "rule": "The first 14 positions measured from the left include the person being located. This leaves 22 − 14 = 8 people nearer the right. Counting those people and then the person gives position 9. The smaller rank makes sense because the person is closer to the right than to the left."
+  },
+  {
+   "q": 16,
+   "question": "In a row of 45 persons, a person is 19th from the left. What is his position from the right?",
+   "answer": "27",
+   "rule": "Counting from the left places 18 people before the person in question. Of the 45 people in all, remove those 18 to count everyone from the right through this person. The position is 45 − 18 = 27. Subtracting 19 instead would leave out the person whose position we need."
+  },
+  {
+   "q": 17,
+   "question": "In a row of 50 persons, a person is 33rd from the left. What is his position from the right?",
+   "answer": "18",
+   "rule": "The first 33 positions measured from the left include the person being located. This leaves 50 − 33 = 17 people nearer the right. Counting those people and then the person gives position 18. The smaller rank makes sense because the person is closer to the right than to the left."
+  },
+  {
+   "q": 18,
+   "question": "In a row of 12 persons, a person is 2nd from the left. What is his position from the right?",
+   "answer": "11",
+   "rule": "Counting from the left places 1 people before the person in question. Of the 12 people in all, remove those 1 to count everyone from the right through this person. The position is 12 − 1 = 11. Subtracting 2 instead would leave out the person whose position we need."
+  },
+  {
+   "q": 19,
+   "question": "In a row of 28 persons, a person is 17th from the left. What is his position from the right?",
+   "answer": "12",
+   "rule": "The first 17 positions measured from the left include the person being located. This leaves 28 − 17 = 11 people nearer the right. Counting those people and then the person gives position 12. The smaller rank makes sense because the person is closer to the right than to the left."
+  },
+  {
+   "q": 20,
+   "question": "In a row, A is 5th from the left and B is 9th from the left. How many persons are there between A and B?",
+   "answer": "3",
+   "rule": "Both places are counted from the same end, so the persons between them are the places from 6 to 8. Counting those places gives 8 − 5 = 3, which is the same as subtracting the two places and taking one away: 9 − 5 − 1 = 3. The places themselves are not counted, only the people standing between them."
+  },
+  {
+   "q": 21,
+   "question": "In a row, A is 3rd from the left and B is 10th from the left. How many persons are there between A and B?",
+   "answer": "6",
+   "rule": "Both places are counted from the same end, so the persons between them are the places from 4 to 9. Counting those places gives 9 − 3 = 6, which is the same as subtracting the two places and taking one away: 10 − 3 − 1 = 6. The places themselves are not counted, only the people standing between them."
+  },
+  {
+   "q": 22,
+   "question": "In a row, A is 7th from the left and B is 12th from the left. How many persons are there between A and B?",
+   "answer": "4",
+   "rule": "Both places are counted from the same end, so the persons between them are the places from 8 to 11. Counting those places gives 11 − 7 = 4, which is the same as subtracting the two places and taking one away: 12 − 7 − 1 = 4. The places themselves are not counted, only the people standing between them."
+  },
+  {
+   "q": 23,
+   "question": "In a row, A is 6th from the left and B is 8th from the left. How many persons are there between A and B?",
+   "answer": "1",
+   "rule": "Both places are counted from the same end, so the persons between them are the places from 7 to 7. Counting those places gives 7 − 6 = 1, which is the same as subtracting the two places and taking one away: 8 − 6 − 1 = 1. The places themselves are not counted, only the people standing between them."
+  },
+  {
+   "q": 24,
+   "question": "In a row, A is 10th from the left and B is 16th from the left. How many persons are there between A and B?",
+   "answer": "5",
+   "rule": "Both places are counted from the same end, so the persons between them are the places from 11 to 15. Counting those places gives 15 − 10 = 5, which is the same as subtracting the two places and taking one away: 16 − 10 − 1 = 5. The places themselves are not counted, only the people standing between them."
+  },
+  {
+   "q": 25,
+   "question": "In a row, A is 4th from the left and B is 13th from the left. How many persons are there between A and B?",
+   "answer": "8",
+   "rule": "Both places are counted from the same end, so the persons between them are the places from 5 to 12. Counting those places gives 12 − 4 = 8, which is the same as subtracting the two places and taking one away: 13 − 4 − 1 = 8. The places themselves are not counted, only the people standing between them."
+  },
+  {
+   "q": 26,
+   "question": "In a row, A is 8th from the left and B is 19th from the left. How many persons are there between A and B?",
+   "answer": "10",
+   "rule": "Both places are counted from the same end, so the persons between them are the places from 9 to 18. Counting those places gives 18 − 8 = 10, which is the same as subtracting the two places and taking one away: 19 − 8 − 1 = 10. The places themselves are not counted, only the people standing between them."
+  },
+  {
+   "q": 27,
+   "question": "In a row, A is 2nd from the left and B is 12th from the left. How many persons are there between A and B?",
+   "answer": "9",
+   "rule": "Both places are counted from the same end, so the persons between them are the places from 3 to 11. Counting those places gives 11 − 2 = 9, which is the same as subtracting the two places and taking one away: 12 − 2 − 1 = 9. The places themselves are not counted, only the people standing between them."
+  },
+  {
+   "q": 28,
+   "question": "In a row of 20, A is 6th from the left and B is 9th from the right. How many persons stand between A and B?",
+   "answer": "5",
+   "rule": "A is 6th from the left, so 6 places are taken at that end, counting A himself. B is 9th from the right, so 9 places are taken at the other end, counting B. What is left of the row stands between them: 20 − 6 − 9 = 5. No plus one or minus one is needed here, because neither A nor B is counted twice."
+  },
+  {
+   "q": 29,
+   "question": "In a row of 25, A is 10th from the left and B is 12th from the right. How many persons stand between A and B?",
+   "answer": "3",
+   "rule": "A is 10th from the left, so 10 places are taken at that end, counting A himself. B is 12th from the right, so 12 places are taken at the other end, counting B. What is left of the row stands between them: 25 − 10 − 12 = 3. No plus one or minus one is needed here, because neither A nor B is counted twice."
+  },
+  {
+   "q": 30,
+   "question": "In a row of 30, A is 9th from the left and B is 15th from the right. How many persons stand between A and B?",
+   "answer": "6",
+   "rule": "A is 9th from the left, so 9 places are taken at that end, counting A himself. B is 15th from the right, so 15 places are taken at the other end, counting B. What is left of the row stands between them: 30 − 9 − 15 = 6. No plus one or minus one is needed here, because neither A nor B is counted twice."
+  },
+  {
+   "q": 31,
+   "question": "In a row of 16, A is 5th from the left and B is 4th from the right. How many persons stand between A and B?",
+   "answer": "7",
+   "rule": "A is 5th from the left, so 5 places are taken at that end, counting A himself. B is 4th from the right, so 4 places are taken at the other end, counting B. What is left of the row stands between them: 16 − 5 − 4 = 7. No plus one or minus one is needed here, because neither A nor B is counted twice."
+  },
+  {
+   "q": 32,
+   "question": "In a row of 18, A is 6th from the left and B is 4th from the right. How many persons stand between A and B?",
+   "answer": "8",
+   "rule": "A is 6th from the left, so 6 places are taken at that end, counting A himself. B is 4th from the right, so 4 places are taken at the other end, counting B. What is left of the row stands between them: 18 − 6 − 4 = 8. No plus one or minus one is needed here, because neither A nor B is counted twice."
+  },
+  {
+   "q": 33,
+   "question": "In a row of 24, A is 14th from the left and B is 6th from the right. How many persons stand between A and B?",
+   "answer": "4",
+   "rule": "A is 14th from the left, so 14 places are taken at that end, counting A himself. B is 6th from the right, so 6 places are taken at the other end, counting B. What is left of the row stands between them: 24 − 14 − 6 = 4. No plus one or minus one is needed here, because neither A nor B is counted twice."
+  },
+  {
+   "q": 34,
+   "question": "In a row of 40, A is 19th from the left and B is 12th from the right. How many persons stand between A and B?",
+   "answer": "9",
+   "rule": "A is 19th from the left, so 19 places are taken at that end, counting A himself. B is 12th from the right, so 12 places are taken at the other end, counting B. What is left of the row stands between them: 40 − 19 − 12 = 9. No plus one or minus one is needed here, because neither A nor B is counted twice."
+  },
+  {
+   "q": 35,
+   "question": "In a row of 12, A is 4th from the left and B is 6th from the right. How many persons stand between A and B?",
+   "answer": "2",
+   "rule": "A is 4th from the left, so 4 places are taken at that end, counting A himself. B is 6th from the right, so 6 places are taken at the other end, counting B. What is left of the row stands between them: 12 − 4 − 6 = 2. No plus one or minus one is needed here, because neither A nor B is counted twice."
+  },
+  {
+   "q": 36,
+   "question": "In a class, a student ranks 12th from the top and 18th from the bottom. How many students are in the class?",
+   "answer": "29",
+   "rule": "The student is 12th from the top and 18th from the bottom, and he is one person, so he has been counted in both ranks. Adding the ranks counts him twice, and taking one away puts him back once: 12 + 18 − 1 = 29. Adding without that correction would give 30, one student too many for every class counted this way."
+  },
+  {
+   "q": 37,
+   "question": "In a class, a student ranks 15th from the top and 20th from the bottom. How many students are in the class?",
+   "answer": "34",
+   "rule": "The student is 15th from the top and 20th from the bottom, and he is one person, so he has been counted in both ranks. Adding the ranks counts him twice, and taking one away puts him back once: 15 + 20 − 1 = 34. Adding without that correction would give 35, one student too many for every class counted this way."
+  },
+  {
+   "q": 38,
+   "question": "In a class, a student ranks 10th from the top and 26th from the bottom. How many students are in the class?",
+   "answer": "35",
+   "rule": "The student is 10th from the top and 26th from the bottom, and he is one person, so he has been counted in both ranks. Adding the ranks counts him twice, and taking one away puts him back once: 10 + 26 − 1 = 35. Adding without that correction would give 36, one student too many for every class counted this way."
+  },
+  {
+   "q": 39,
+   "question": "In a class, a student ranks 8th from the top and 30th from the bottom. How many students are in the class?",
+   "answer": "37",
+   "rule": "The student is 8th from the top and 30th from the bottom, and he is one person, so he has been counted in both ranks. Adding the ranks counts him twice, and taking one away puts him back once: 8 + 30 − 1 = 37. Adding without that correction would give 38, one student too many for every class counted this way."
+  },
+  {
+   "q": 40,
+   "question": "In a class, a student ranks 21st from the top and 16th from the bottom. How many students are in the class?",
+   "answer": "36",
+   "rule": "The student is 21st from the top and 16th from the bottom, and he is one person, so he has been counted in both ranks. Adding the ranks counts him twice, and taking one away puts him back once: 21 + 16 − 1 = 36. Adding without that correction would give 37, one student too many for every class counted this way."
+  },
+  {
+   "q": 41,
+   "question": "In a class, a student ranks 27th from the top and 12th from the bottom. How many students are in the class?",
+   "answer": "38",
+   "rule": "The student is 27th from the top and 12th from the bottom, and he is one person, so he has been counted in both ranks. Adding the ranks counts him twice, and taking one away puts him back once: 27 + 12 − 1 = 38. Adding without that correction would give 39, one student too many for every class counted this way."
+  },
+  {
+   "q": 42,
+   "question": "In a class, a student ranks 19th from the top and 23rd from the bottom. How many students are in the class?",
+   "answer": "41",
+   "rule": "The student is 19th from the top and 23rd from the bottom, and he is one person, so he has been counted in both ranks. Adding the ranks counts him twice, and taking one away puts him back once: 19 + 23 − 1 = 41. Adding without that correction would give 42, one student too many for every class counted this way."
+  },
+  {
+   "q": 43,
+   "question": "In a class, a student ranks 32nd from the top and 14th from the bottom. How many students are in the class?",
+   "answer": "45",
+   "rule": "The student is 32nd from the top and 14th from the bottom, and he is one person, so he has been counted in both ranks. Adding the ranks counts him twice, and taking one away puts him back once: 32 + 14 − 1 = 45. Adding without that correction would give 46, one student too many for every class counted this way."
+  },
+  {
+   "q": 44,
+   "question": "In a class, a student ranks 11th from the top and 15th from the bottom. How many students are in the class?",
+   "answer": "25",
+   "rule": "The student is 11th from the top and 15th from the bottom, and he is one person, so he has been counted in both ranks. Adding the ranks counts him twice, and taking one away puts him back once: 11 + 15 − 1 = 25. Adding without that correction would give 26, one student too many for every class counted this way."
+  },
+  {
+   "q": 45,
+   "question": "In a class, a student ranks 9th from the top and 11th from the bottom. How many students are in the class?",
+   "answer": "19",
+   "rule": "The student is 9th from the top and 11th from the bottom, and he is one person, so he has been counted in both ranks. Adding the ranks counts him twice, and taking one away puts him back once: 9 + 11 − 1 = 19. Adding without that correction would give 20, one student too many for every class counted this way."
+  },
+  {
+   "q": 47,
+   "question": "If A > B, B > C and C > D in marks, who scored the lowest?",
+   "answer": "D",
+   "rule": "The marks fall in the order A > B > C > D, so the chain has four places and D sits at the bottom. Reading the signs from left to right, each step is a fall, and the last letter in the chain is the one with the fewest marks."
+  },
+  {
+   "q": 48,
+   "question": "Ram is taller than Shyam but shorter than Mohan. Who is taller between Shyam and Mohan?",
+   "answer": "Mohan",
+   "rule": "Ram is taller than Shyam, so Ram > Shyam. Ram is shorter than Mohan, so Mohan > Ram. Putting the two together gives Mohan > Ram > Shyam, and the question asks only about the two ends of that chain: Mohan is taller than Shyam, and the answer can be read straight off."
+  },
+  {
+   "q": 49,
+   "question": "P is heavier than Q, R is lighter than Q. Who is the lightest?",
+   "answer": "R",
+   "rule": "P is heavier than Q, so P > Q. R is lighter than Q, which is the same as Q > R. The chain is therefore P > Q > R, and R is at the bottom of it, so R is the lightest of the three."
+  },
+  {
+   "q": 50,
+   "question": "In a class, A got more marks than B, C got less than B, and D got more than A. Who got the highest marks?",
+   "answer": "D",
+   "rule": "A is above B, C is below B, and D is above A. The chain is D > A > B > C, with four places in all. D is above every other letter in it, so D scored the highest; A is next, which is why A is offered as a trap."
+  },
+  {
+   "q": 51,
+   "question": "Five students A, B, C, D and E stand in a line from the shortest on the left to the tallest on the right. C is taller than B, B is taller than E, D is taller than C, and A is taller than D. Who stands third from the left?",
+   "answer": "C",
+   "rule": "Reading the comparisons from shortest to tallest: E is below B, B is below C, C is below D, and D is below A. The line from the left is therefore E, B, C, D, A, so the third from the left is C. Counting the other way from the tallest gives the same place, because C is third from the right as well."
+  },
+  {
+   "q": 52,
+   "question": "A is taller than B. C is shorter than B. Who is the tallest among the three?",
+   "answer": "A",
+   "rule": "A is taller than B, and C is shorter than B, so B stands between them: A > B > C. A is above both of the others, so A is the tallest, and C is the shortest of the three."
+  },
+  {
+   "q": 54,
+   "question": "Mohan is older than Sohan but younger than Rohan. Who is the youngest?",
+   "answer": "Sohan",
+   "rule": "Mohan is older than Sohan, so Mohan > Sohan in age. Mohan is younger than Rohan, so Rohan > Mohan. The chain is Rohan > Mohan > Sohan, and Sohan is at the bottom, so Sohan is the youngest of the three."
+  },
+  {
+   "q": 55,
+   "question": "In a line of 7, if A is 4th from the left and B is 2nd from the right, how many stand between A and B?",
+   "answer": "1",
+   "rule": "B is 2nd from the right in a line of 7, so B stands at place 7 − 2 + 1 = 6 from the left. A stands at place 4, so the places between them are 5 only, which is one person. Counting 7 − 4 − 2 = 1 reaches the same number another way."
+  }
+ ],
+ "corrected": [
+  {
+   "q": 46,
+   "question": "Among four friends, A is taller than B but shorter than C. D is taller than C. Who is tallest?",
+   "answer": "D",
+   "rule": "Start with B and A. Since A is taller, B comes before A in increasing order. C is taller than A and D is taller than C. This gives B < A < C < D. Every other friend is below D in this order, making D the tallest.",
+   "was": [
+    "In a row of five friends, A is taller than B but shorter than C. D is taller than C. Who is the tallest?",
+    "D"
+   ],
+   "now": [
+    "Among four friends, A is taller than B but shorter than C. D is taller than C. Who is tallest?",
+    "D"
+   ]
+  },
+  {
+   "q": 53,
+   "question": "If 1st is Anil, 2nd is Bina, 3rd is Chand and 4th is Deep in a race with four finishers, who finished last?",
+   "answer": "Deep",
+   "rule": "The race has four places and they are given in order: Anil first, Bina second, Chand third and Deep fourth. The last place is the fourth, so Deep finished last, and Chand is the one just before him.",
+   "was": [
+    "If 1st is Anil, 2nd is Bina, 3rd is Chand and 4th is Deep in a race, who finished last?",
+    "Deep"
+   ],
+   "now": [
+    "If 1st is Anil, 2nd is Bina, 3rd is Chand and 4th is Deep in a race with four finishers, who finished last?",
+    "Deep"
+   ]
+  }
+ ]
+}
