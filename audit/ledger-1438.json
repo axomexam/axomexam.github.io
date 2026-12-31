@@ -1,0 +1,39 @@
+{
+ "batch": 1438,
+ "date": "2026-12-31",
+ "files": [
+  "data/exams/rrb-ntpc/general-awareness/polity/constitution/question-001.json"
+ ],
+ "rows": 350,
+ "rows_below_35_before": 350,
+ "rows_below_35_after": 0,
+ "method": "The constitution record in nine stages: the Constituent Assembly and adoption, the Preamble, federal features, Fundamental Rights article by article, Directive Principles and Fundamental Duties, citizenship, Schedules and amendments, the union and state executives, and the courts and commissions.",
+ "key_check": "No row was confirmed against an outside page in this pass; every row is recorded unconfirmed in the verified sheet with a note and no quote.",
+ "fixes": {
+  "detail": "see report-batch-1438.md",
+  "stems": [
+   131
+  ],
+  "keys": [],
+  "options_rebuilt": []
+ },
+ "verified": {
+  "rows": 350,
+  "page_confirmed": 0,
+  "row_only": 0,
+  "unverified_owner": 350,
+  "unverified_rows": "all rows, listed as unconfirmed in the verified sheet"
+ },
+ "gates": {
+  "audit_file": "PASS 350 clean 0 failing",
+  "advice": "PASS 350 clean 0 failing",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS",
+  "coverage": "PASS 1374 files audited, 6 pending"
+ },
+ "notes": "One stem repair: row 131 asked which right is NOT a Fundamental Right and keyed the right to property, so the negative stem was turned into 'Which right was removed from the list of Fundamental Rights by the 44th Amendment?'. Crosscheck E fell from 1 to 0."
+}
