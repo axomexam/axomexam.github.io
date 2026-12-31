@@ -3,7 +3,7 @@
 import importlib.util as u
 import json
 
-FILES = ('audit/pc1-1383.py',)
+FILES = ('audit/pc1-1383.py', 'audit/pc2-1383.py')
 P = 'data/exams/dhs-dme-technical/numerical-aptitude/data-combinatorics/permutation-combination/question-001.json'
 
 
