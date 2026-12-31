@@ -346,3 +346,12 @@ woven into a 7/8-sided frame (`audit/weave-embedded.py` — carry two of the sha
 answer is obvious). Explanations are generated per row from measured facts (stroke count, crossings, side lengths,
 position, option letter) — anything less fails `scan_quality` as a reused cell.
 Trap: an option labelled `rhombus` drawn as a rotated square is really a **square**; 21 rows had that.
+## axomexam audit (current)
+- Live state 2026-12-30: 5 batches closed (1373b indian-history 629, 1374b awards-honours 315, 992b bihu 150,
+  993b folk-dances 150, 995b sankardeva-madhabdeva 150). Open: **994b literature-awardees**, 50/150 done.
+- Remaining queue: 32 template files, ~7,660 rows. Batch closes only when the whole file is clean.
+- Gate traps worth remembering: (1) the Assamese danda `।` is U+0964, inside the Devanagari block — never scan
+  `[\u0900-\u097F]`, use `script_check.py`; (2) `en_off_topic` fires when the explanation does not mention the
+  option's exact spelling (Brajavali not Brajabuli) or omits a qualifier the stem names ("the Dhemaji area");
+  (3) when two rows in one file contradict each other, one key is wrong — the other rows decide which.
+- Push needs the owner's PAT (sandbox token 403s); remove it from the remote URL right after pushing.
