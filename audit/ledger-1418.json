@@ -1,0 +1,39 @@
+{
+ "batch": 1418,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/numerical-aptitude/arithmetic/average/question-001.json"
+ ],
+ "rows": 111,
+ "why": "first audit. 109 keys reproduce; two missing-number rows carried data that made the answer negative.",
+ "rows_rewritten": 111,
+ "options_rewritten": 8,
+ "keys_changed": 1,
+ "stems_rewritten": 2,
+ "method": "Every row recomputed from its own numbers: total over count, the midpoint rule for a run of integers, sum of squares over n, the shared-number trick for the two-group rows, harmonic mean for equal-distance journeys, the rise spread over the class for replacement rows, and total minus given sum for missing-number rows.",
+ "stem_repairs": {
+  "note": "rows 103 and 104 asked for a missing number whose value came out negative (-1 and -80) because the given numbers already exceeded the total. The given lists were replaced so the missing number is positive (20 and 40) and the options now offer the total and the given sum as distractors",
+  "rows": [
+   103,
+   104
+  ]
+ },
+ "key_changes": {
+  "note": "row 104: the key moved to the slot that now holds 40; row 103 keeps slot A with the value 20",
+  "rows": [
+   104
+  ]
+ },
+ "gates": {
+  "audit_file": "clean 111 / failing 0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=29 B=28 C=27 D=27, PASS",
+  "no_removal": "PASS 111 to 111",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS 0 reused cells",
+  "skeleton": "PASS",
+  "recompute": "111/111 keys reproduce after the two repairs"
+ },
+ "cross_file_repairs": {}
+}

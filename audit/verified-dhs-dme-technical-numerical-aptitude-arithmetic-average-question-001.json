@@ -1,0 +1,2697 @@
+{
+ "batch": 1418,
+ "file": "data/exams/dhs-dme-technical/numerical-aptitude/arithmetic/average/question-001.json",
+ "date": "2026-12-30",
+ "count": 111,
+ "mode": "Every row recomputed from its own numbers: totals over counts, the midpoint rule for a run of integers, sum of squares over n, the shared-number trick for the two-group rows, harmonic mean for the equal-distance rows, and total minus given sum for the missing-number rows.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "The average of 11 numbers is 60. If the average of the first six is 58 and of the last six is 63, the sixth number is",
+   "answer": "66",
+   "rule": "the shared number by adding the two group totals and subtracting the whole total: 66",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 1,
+   "question": "The average age of a class of 30 students is 15 years. When the teacher joins, the average becomes 16 years. The teacher's age is",
+   "answer": "46 years",
+   "rule": "new total minus class total: 46",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 2,
+   "question": "Find the average of 24, 36, 48, 60, 72.",
+   "answer": "48.0",
+   "rule": "total over count: 48",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 3,
+   "question": "Find the average of 15, 25, 35, 45, 55, 65.",
+   "answer": "40.0",
+   "rule": "total over count: 40",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 4,
+   "question": "Find the average of 12, 18, 24, 30, 36, 42.",
+   "answer": "27.0",
+   "rule": "total over count: 27",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 5,
+   "question": "Find the average of 45, 55, 65, 75, 85.",
+   "answer": "65.0",
+   "rule": "total over count: 65",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 6,
+   "question": "Find the average of 8, 16, 24, 32, 40, 48, 56.",
+   "answer": "32.0",
+   "rule": "total over count: 32",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 7,
+   "question": "Find the average of 21, 28, 35, 42, 49, 56.",
+   "answer": "38.5",
+   "rule": "total over count: 38.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 8,
+   "question": "Find the average of 90, 110, 130, 150, 170.",
+   "answer": "130.0",
+   "rule": "total over count: 130",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 9,
+   "question": "Find the average of 64, 72, 80, 88, 96.",
+   "answer": "80.0",
+   "rule": "total over count: 80",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 10,
+   "question": "Find the average of all integers from 15 to 45 inclusive.",
+   "answer": "30.0",
+   "rule": "midpoint of the range: 30",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 11,
+   "question": "Find the average of all integers from 23 to 67 inclusive.",
+   "answer": "45.0",
+   "rule": "midpoint of the range: 45",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 12,
+   "question": "Find the average of all integers from 101 to 149 inclusive.",
+   "answer": "125.0",
+   "rule": "midpoint of the range: 125",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 13,
+   "question": "Find the average of all integers from 8 to 72 inclusive.",
+   "answer": "40.0",
+   "rule": "midpoint of the range: 40",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 14,
+   "question": "Find the average of all integers from 250 to 310 inclusive.",
+   "answer": "280.0",
+   "rule": "midpoint of the range: 280",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 15,
+   "question": "Find the average of all integers from 37 to 83 inclusive.",
+   "answer": "60.0",
+   "rule": "midpoint of the range: 60",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 16,
+   "question": "The average of 10 numbers is 24. When a new number 46 is included, the new average is",
+   "answer": "26.0",
+   "rule": "new total over n+1: 26",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 17,
+   "question": "The average of 15 numbers is 32. When a new number 64 is included, the new average is",
+   "answer": "34.0",
+   "rule": "new total over n+1: 34",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 18,
+   "question": "The average of 20 numbers is 45. When a new number 85 is included, the new average is",
+   "answer": "46.9",
+   "rule": "new total over n+1: 46.9",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 19,
+   "question": "The average of 12 numbers is 18. When a new number 42 is included, the new average is",
+   "answer": "19.85",
+   "rule": "new total over n+1: 19.85",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 20,
+   "question": "The average of 25 numbers is 36. When a new number 76 is included, the new average is",
+   "answer": "37.54",
+   "rule": "new total over n+1: 37.54",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 21,
+   "question": "The average of 8 numbers is 50. When a new number 90 is included, the new average is",
+   "answer": "54.44",
+   "rule": "new total over n+1: 54.44",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 22,
+   "question": "The average of 18 numbers is 27. When a new number 63 is included, the new average is",
+   "answer": "28.89",
+   "rule": "new total over n+1: 28.89",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 23,
+   "question": "The average of 30 numbers is 40. When a new number 100 is included, the new average is",
+   "answer": "41.94",
+   "rule": "new total over n+1: 41.94",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 24,
+   "question": "The average of 12 numbers is 36. If one number 24 is removed, the new average is",
+   "answer": "37.09",
+   "rule": "total minus the removed number, over n-1: 37.09",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 25,
+   "question": "The average of 15 numbers is 42. If one number 30 is removed, the new average is",
+   "answer": "42.86",
+   "rule": "total minus the removed number, over n-1: 42.86",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 26,
+   "question": "The average of 20 numbers is 55. If one number 75 is removed, the new average is",
+   "answer": "53.95",
+   "rule": "total minus the removed number, over n-1: 53.95",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 27,
+   "question": "The average of 10 numbers is 28. If one number 18 is removed, the new average is",
+   "answer": "29.11",
+   "rule": "total minus the removed number, over n-1: 29.11",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 28,
+   "question": "The average of 25 numbers is 48. If one number 98 is removed, the new average is",
+   "answer": "45.92",
+   "rule": "total minus the removed number, over n-1: 45.92",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 29,
+   "question": "The average of 18 numbers is 33. If one number 15 is removed, the new average is",
+   "answer": "34.06",
+   "rule": "total minus the removed number, over n-1: 34.06",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 30,
+   "question": "The average of 16 numbers is 40. If one number 56 is removed, the new average is",
+   "answer": "38.93",
+   "rule": "total minus the removed number, over n-1: 38.93",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 31,
+   "question": "The average of 24 numbers is 50. If one number 26 is removed, the new average is",
+   "answer": "51.04",
+   "rule": "total minus the removed number, over n-1: 51.04",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 32,
+   "question": "The average age of 20 students is 30 years. If a student aged 24 is replaced by one aged 44, the new average is",
+   "answer": "31.0",
+   "rule": "the rise spread over the class: 31",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 33,
+   "question": "The average age of 15 students is 25 years. If a student aged 18 is replaced by one aged 38, the new average is",
+   "answer": "26.33",
+   "rule": "the rise spread over the class: 26.33",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 34,
+   "question": "The average age of 12 students is 40 years. If a student aged 35 is replaced by one aged 55, the new average is",
+   "answer": "41.67",
+   "rule": "the rise spread over the class: 41.67",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 35,
+   "question": "The average age of 25 students is 36 years. If a student aged 30 is replaced by one aged 60, the new average is",
+   "answer": "37.2",
+   "rule": "the rise spread over the class: 37.2",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 36,
+   "question": "The average age of 18 students is 45 years. If a student aged 40 is replaced by one aged 70, the new average is",
+   "answer": "46.67",
+   "rule": "the rise spread over the class: 46.67",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 37,
+   "question": "The average age of 10 students is 50 years. If a student aged 42 is replaced by one aged 62, the new average is",
+   "answer": "52.0",
+   "rule": "the rise spread over the class: 52",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 38,
+   "question": "A car travels from A to B at 30 km/h and returns at 60 km/h. Find its average speed for the whole journey.",
+   "answer": "40.0",
+   "rule": "harmonic mean 2ab/(a+b): 40",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 39,
+   "question": "A car travels from A to B at 40 km/h and returns at 60 km/h. Find its average speed for the whole journey.",
+   "answer": "48.0",
+   "rule": "harmonic mean 2ab/(a+b): 48",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 40,
+   "question": "A car travels from A to B at 20 km/h and returns at 30 km/h. Find its average speed for the whole journey.",
+   "answer": "24.0",
+   "rule": "harmonic mean 2ab/(a+b): 24",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 41,
+   "question": "A car travels from A to B at 50 km/h and returns at 70 km/h. Find its average speed for the whole journey.",
+   "answer": "58.33",
+   "rule": "harmonic mean 2ab/(a+b): 58.33",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 42,
+   "question": "A car travels from A to B at 12 km/h and returns at 18 km/h. Find its average speed for the whole journey.",
+   "answer": "14.4",
+   "rule": "harmonic mean 2ab/(a+b): 14.4",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 43,
+   "question": "A car travels from A to B at 25 km/h and returns at 75 km/h. Find its average speed for the whole journey.",
+   "answer": "37.5",
+   "rule": "harmonic mean 2ab/(a+b): 37.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 44,
+   "question": "In a class, 20 students have an average of 30 marks and 30 students have an average of 40 marks. Find the average of the whole class.",
+   "answer": "36.0",
+   "rule": "marks total over students: 36",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 45,
+   "question": "In a class, 15 students have an average of 25 marks and 25 students have an average of 45 marks. Find the average of the whole class.",
+   "answer": "37.5",
+   "rule": "marks total over students: 37.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 46,
+   "question": "In a class, 10 students have an average of 50 marks and 20 students have an average of 35 marks. Find the average of the whole class.",
+   "answer": "40.0",
+   "rule": "marks total over students: 40",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 47,
+   "question": "In a class, 12 students have an average of 40 marks and 18 students have an average of 60 marks. Find the average of the whole class.",
+   "answer": "52.0",
+   "rule": "marks total over students: 52",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 48,
+   "question": "In a class, 25 students have an average of 20 marks and 15 students have an average of 40 marks. Find the average of the whole class.",
+   "answer": "27.5",
+   "rule": "marks total over students: 27.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 49,
+   "question": "In a class, 8 students have an average of 60 marks and 12 students have an average of 45 marks. Find the average of the whole class.",
+   "answer": "51.0",
+   "rule": "marks total over students: 51",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 50,
+   "question": "A batsman has an average of 40 runs in 10 innings. How many runs must he score in the next innings to raise his average to 45?",
+   "answer": "95",
+   "rule": "target total minus runs made: 95",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 51,
+   "question": "A batsman has an average of 35 runs in 12 innings. How many runs must he score in the next innings to raise his average to 40?",
+   "answer": "100",
+   "rule": "target total minus runs made: 100",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 52,
+   "question": "A batsman has an average of 50 runs in 15 innings. How many runs must he score in the next innings to raise his average to 55?",
+   "answer": "130",
+   "rule": "target total minus runs made: 130",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 53,
+   "question": "A batsman has an average of 30 runs in 8 innings. How many runs must he score in the next innings to raise his average to 36?",
+   "answer": "84",
+   "rule": "target total minus runs made: 84",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 54,
+   "question": "A batsman has an average of 45 runs in 20 innings. How many runs must he score in the next innings to raise his average to 48?",
+   "answer": "108",
+   "rule": "target total minus runs made: 108",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 55,
+   "question": "The average age of 10 children is 20 years. What will be their average age after 5 years?",
+   "answer": "25",
+   "rule": "every age rises by k: 25",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 56,
+   "question": "The average age of 15 children is 24 years. What will be their average age after 3 years?",
+   "answer": "27",
+   "rule": "every age rises by k: 27",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 57,
+   "question": "The average age of 8 children is 30 years. What will be their average age after 4 years?",
+   "answer": "34",
+   "rule": "every age rises by k: 34",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 58,
+   "question": "The average age of 12 children is 18 years. What will be their average age after 6 years?",
+   "answer": "24",
+   "rule": "every age rises by k: 24",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 59,
+   "question": "The average age of 20 children is 25 years. What will be their average age after 2 years?",
+   "answer": "27",
+   "rule": "every age rises by k: 27",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 60,
+   "question": "The average of 6 numbers is 30. If 5 of them are 20, 25, 35, 40, 45, find the missing number.",
+   "answer": "15",
+   "rule": "total minus the given sum: 15",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 61,
+   "question": "The average of 8 numbers is 45. If 7 of them are 30, 40, 50, 60, 35, 55, 65, find the missing number.",
+   "answer": "25",
+   "rule": "total minus the given sum: 25",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 62,
+   "question": "The average of 5 numbers is 24. If 4 of them are 18, 22, 26, 30, find the missing number.",
+   "answer": "24",
+   "rule": "total minus the given sum: 24",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 63,
+   "question": "The average of 10 numbers is 36. If 9 of them are 20, 30, 40, 50, 60, 25, 35, 45, 55, find the missing number.",
+   "answer": "0",
+   "rule": "total minus the given sum: 0",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 64,
+   "question": "Find the average of the first 20 natural numbers.",
+   "answer": "10.5",
+   "rule": "(n+1)/2: 10.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 65,
+   "question": "Find the average of the first 25 natural numbers.",
+   "answer": "13.0",
+   "rule": "(n+1)/2: 13",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 66,
+   "question": "Find the average of the first 40 natural numbers.",
+   "answer": "20.5",
+   "rule": "(n+1)/2: 20.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 67,
+   "question": "Find the average of the first 50 natural numbers.",
+   "answer": "25.5",
+   "rule": "(n+1)/2: 25.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 68,
+   "question": "Find the average of the first 60 natural numbers.",
+   "answer": "30.5",
+   "rule": "(n+1)/2: 30.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 69,
+   "question": "Find the average of the first 80 natural numbers.",
+   "answer": "40.5",
+   "rule": "(n+1)/2: 40.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 70,
+   "question": "Find the average of the squares of the first 10 natural numbers.",
+   "answer": "38.5",
+   "rule": "sum of squares over n: 38.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 71,
+   "question": "Find the average of the squares of the first 12 natural numbers.",
+   "answer": "54.17",
+   "rule": "sum of squares over n: 54.17",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 72,
+   "question": "Find the average of the squares of the first 15 natural numbers.",
+   "answer": "82.67",
+   "rule": "sum of squares over n: 82.67",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 73,
+   "question": "Find the average of the squares of the first 20 natural numbers.",
+   "answer": "143.5",
+   "rule": "sum of squares over n: 143.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 74,
+   "question": "The total marks obtained by a student in 5 subjects is 425. Find the average marks per subject.",
+   "answer": "85.0",
+   "rule": "total over subjects: 85",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 75,
+   "question": "The total marks obtained by a student in 6 subjects is 468. Find the average marks per subject.",
+   "answer": "78.0",
+   "rule": "total over subjects: 78",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 76,
+   "question": "The total marks obtained by a student in 4 subjects is 356. Find the average marks per subject.",
+   "answer": "89.0",
+   "rule": "total over subjects: 89",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 77,
+   "question": "The total marks obtained by a student in 8 subjects is 632. Find the average marks per subject.",
+   "answer": "79.0",
+   "rule": "total over subjects: 79",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 78,
+   "question": "The total marks obtained by a student in 5 subjects is 385. Find the average marks per subject.",
+   "answer": "77.0",
+   "rule": "total over subjects: 77",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 79,
+   "question": "Find the average of 33, 44, 55, 66, 77.",
+   "answer": "55.0",
+   "rule": "total over count: 55",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 80,
+   "question": "Find the average of 18, 27, 36, 45, 54, 63.",
+   "answer": "40.5",
+   "rule": "total over count: 40.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 81,
+   "question": "Find the average of 120, 140, 160, 180, 200.",
+   "answer": "160.0",
+   "rule": "total over count: 160",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 82,
+   "question": "Find the average of 75, 85, 95, 105.",
+   "answer": "90.0",
+   "rule": "total over count: 90",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 83,
+   "question": "Find the average of all integers from 11 to 55 inclusive.",
+   "answer": "33.0",
+   "rule": "midpoint of the range: 33",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 84,
+   "question": "Find the average of all integers from 40 to 100 inclusive.",
+   "answer": "70.0",
+   "rule": "midpoint of the range: 70",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 85,
+   "question": "Find the average of all integers from 7 to 49 inclusive.",
+   "answer": "28.0",
+   "rule": "midpoint of the range: 28",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 86,
+   "question": "Find the average of all integers from 150 to 250 inclusive.",
+   "answer": "200.0",
+   "rule": "midpoint of the range: 200",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 87,
+   "question": "The average of 9 numbers is 28. When a new number 55 is included, the new average is",
+   "answer": "30.7",
+   "rule": "new total over n+1: 30.7",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 88,
+   "question": "The average of 14 numbers is 36. When a new number 78 is included, the new average is",
+   "answer": "38.8",
+   "rule": "new total over n+1: 38.8",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 89,
+   "question": "The average of 22 numbers is 42. When a new number 96 is included, the new average is",
+   "answer": "44.35",
+   "rule": "new total over n+1: 44.35",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 90,
+   "question": "The average of 14 numbers is 38. If one number 52 is removed, the new average is",
+   "answer": "36.92",
+   "rule": "total minus the removed number, over n-1: 36.92",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 91,
+   "question": "The average of 21 numbers is 46. If one number 88 is removed, the new average is",
+   "answer": "43.9",
+   "rule": "total minus the removed number, over n-1: 43.9",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 92,
+   "question": "The average of 13 numbers is 30. If one number 17 is removed, the new average is",
+   "answer": "31.08",
+   "rule": "total minus the removed number, over n-1: 31.08",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 93,
+   "question": "The average age of 16 students is 34 years. If a student aged 28 is replaced by one aged 52, the new average is",
+   "answer": "35.5",
+   "rule": "the rise spread over the class: 35.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 94,
+   "question": "The average age of 22 students is 40 years. If a student aged 36 is replaced by one aged 62, the new average is",
+   "answer": "41.18",
+   "rule": "the rise spread over the class: 41.18",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 95,
+   "question": "A car travels from A to B at 15 km/h and returns at 30 km/h. Find its average speed for the whole journey.",
+   "answer": "20.0",
+   "rule": "harmonic mean 2ab/(a+b): 20",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 96,
+   "question": "A car travels from A to B at 45 km/h and returns at 90 km/h. Find its average speed for the whole journey.",
+   "answer": "60.0",
+   "rule": "harmonic mean 2ab/(a+b): 60",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 97,
+   "question": "In a class, 18 students have an average of 35 marks and 12 students have an average of 50 marks. Find the average of the whole class.",
+   "answer": "41.0",
+   "rule": "marks total over students: 41",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 98,
+   "question": "In a class, 30 students have an average of 28 marks and 20 students have an average of 43 marks. Find the average of the whole class.",
+   "answer": "34.0",
+   "rule": "marks total over students: 34",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 99,
+   "question": "A batsman has an average of 38 runs in 9 innings. How many runs must he score in the next innings to raise his average to 44?",
+   "answer": "98",
+   "rule": "target total minus runs made: 98",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 100,
+   "question": "A batsman has an average of 42 runs in 16 innings. How many runs must he score in the next innings to raise his average to 50?",
+   "answer": "178",
+   "rule": "target total minus runs made: 178",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 101,
+   "question": "The average age of 25 children is 22 years. What will be their average age after 5 years?",
+   "answer": "27",
+   "rule": "every age rises by k: 27",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 102,
+   "question": "The average age of 14 children is 19 years. What will be their average age after 7 years?",
+   "answer": "26",
+   "rule": "every age rises by k: 26",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 103,
+   "question": "The average of 7 numbers is 32. If 6 of them are 24, 28, 32, 36, 40, 44, find the missing number.",
+   "answer": "20",
+   "rule": "total minus the given sum: 20",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 104,
+   "question": "The average of 9 numbers is 40. If 8 of them are 20, 25, 30, 35, 40, 45, 50, 75, find the missing number.",
+   "answer": "40",
+   "rule": "total minus the given sum: 40",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 105,
+   "question": "Find the average of the first 100 natural numbers.",
+   "answer": "50.5",
+   "rule": "(n+1)/2: 50.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 106,
+   "question": "Find the average of the first 45 natural numbers.",
+   "answer": "23.0",
+   "rule": "(n+1)/2: 23",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 107,
+   "question": "Find the average of the squares of the first 25 natural numbers.",
+   "answer": "221.0",
+   "rule": "sum of squares over n: 221",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 108,
+   "question": "Find the average of the squares of the first 30 natural numbers.",
+   "answer": "315.17",
+   "rule": "sum of squares over n: 315.17",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 109,
+   "question": "The total marks obtained by a student in 7 subjects is 553. Find the average marks per subject.",
+   "answer": "79.0",
+   "rule": "total over subjects: 79",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 110,
+   "question": "The total marks obtained by a student in 10 subjects is 780. Find the average marks per subject.",
+   "answer": "78.0",
+   "rule": "total over subjects: 78",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  }
+ ],
+ "questions": [
+  {
+   "q": 0,
+   "question": "The average of 11 numbers is 60. If the average of the first six is 58 and of the last six is 63, the sixth number is",
+   "answer": "66",
+   "rule": "the shared number by adding the two group totals and subtracting the whole total: 66",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 1,
+   "question": "The average age of a class of 30 students is 15 years. When the teacher joins, the average becomes 16 years. The teacher's age is",
+   "answer": "46 years",
+   "rule": "new total minus class total: 46",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 2,
+   "question": "Find the average of 24, 36, 48, 60, 72.",
+   "answer": "48.0",
+   "rule": "total over count: 48",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 3,
+   "question": "Find the average of 15, 25, 35, 45, 55, 65.",
+   "answer": "40.0",
+   "rule": "total over count: 40",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 4,
+   "question": "Find the average of 12, 18, 24, 30, 36, 42.",
+   "answer": "27.0",
+   "rule": "total over count: 27",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 5,
+   "question": "Find the average of 45, 55, 65, 75, 85.",
+   "answer": "65.0",
+   "rule": "total over count: 65",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 6,
+   "question": "Find the average of 8, 16, 24, 32, 40, 48, 56.",
+   "answer": "32.0",
+   "rule": "total over count: 32",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 7,
+   "question": "Find the average of 21, 28, 35, 42, 49, 56.",
+   "answer": "38.5",
+   "rule": "total over count: 38.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 8,
+   "question": "Find the average of 90, 110, 130, 150, 170.",
+   "answer": "130.0",
+   "rule": "total over count: 130",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 9,
+   "question": "Find the average of 64, 72, 80, 88, 96.",
+   "answer": "80.0",
+   "rule": "total over count: 80",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 10,
+   "question": "Find the average of all integers from 15 to 45 inclusive.",
+   "answer": "30.0",
+   "rule": "midpoint of the range: 30",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 11,
+   "question": "Find the average of all integers from 23 to 67 inclusive.",
+   "answer": "45.0",
+   "rule": "midpoint of the range: 45",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 12,
+   "question": "Find the average of all integers from 101 to 149 inclusive.",
+   "answer": "125.0",
+   "rule": "midpoint of the range: 125",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 13,
+   "question": "Find the average of all integers from 8 to 72 inclusive.",
+   "answer": "40.0",
+   "rule": "midpoint of the range: 40",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 14,
+   "question": "Find the average of all integers from 250 to 310 inclusive.",
+   "answer": "280.0",
+   "rule": "midpoint of the range: 280",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 15,
+   "question": "Find the average of all integers from 37 to 83 inclusive.",
+   "answer": "60.0",
+   "rule": "midpoint of the range: 60",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 16,
+   "question": "The average of 10 numbers is 24. When a new number 46 is included, the new average is",
+   "answer": "26.0",
+   "rule": "new total over n+1: 26",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 17,
+   "question": "The average of 15 numbers is 32. When a new number 64 is included, the new average is",
+   "answer": "34.0",
+   "rule": "new total over n+1: 34",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 18,
+   "question": "The average of 20 numbers is 45. When a new number 85 is included, the new average is",
+   "answer": "46.9",
+   "rule": "new total over n+1: 46.9",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 19,
+   "question": "The average of 12 numbers is 18. When a new number 42 is included, the new average is",
+   "answer": "19.85",
+   "rule": "new total over n+1: 19.85",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 20,
+   "question": "The average of 25 numbers is 36. When a new number 76 is included, the new average is",
+   "answer": "37.54",
+   "rule": "new total over n+1: 37.54",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 21,
+   "question": "The average of 8 numbers is 50. When a new number 90 is included, the new average is",
+   "answer": "54.44",
+   "rule": "new total over n+1: 54.44",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 22,
+   "question": "The average of 18 numbers is 27. When a new number 63 is included, the new average is",
+   "answer": "28.89",
+   "rule": "new total over n+1: 28.89",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 23,
+   "question": "The average of 30 numbers is 40. When a new number 100 is included, the new average is",
+   "answer": "41.94",
+   "rule": "new total over n+1: 41.94",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 24,
+   "question": "The average of 12 numbers is 36. If one number 24 is removed, the new average is",
+   "answer": "37.09",
+   "rule": "total minus the removed number, over n-1: 37.09",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 25,
+   "question": "The average of 15 numbers is 42. If one number 30 is removed, the new average is",
+   "answer": "42.86",
+   "rule": "total minus the removed number, over n-1: 42.86",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 26,
+   "question": "The average of 20 numbers is 55. If one number 75 is removed, the new average is",
+   "answer": "53.95",
+   "rule": "total minus the removed number, over n-1: 53.95",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 27,
+   "question": "The average of 10 numbers is 28. If one number 18 is removed, the new average is",
+   "answer": "29.11",
+   "rule": "total minus the removed number, over n-1: 29.11",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 28,
+   "question": "The average of 25 numbers is 48. If one number 98 is removed, the new average is",
+   "answer": "45.92",
+   "rule": "total minus the removed number, over n-1: 45.92",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 29,
+   "question": "The average of 18 numbers is 33. If one number 15 is removed, the new average is",
+   "answer": "34.06",
+   "rule": "total minus the removed number, over n-1: 34.06",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 30,
+   "question": "The average of 16 numbers is 40. If one number 56 is removed, the new average is",
+   "answer": "38.93",
+   "rule": "total minus the removed number, over n-1: 38.93",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 31,
+   "question": "The average of 24 numbers is 50. If one number 26 is removed, the new average is",
+   "answer": "51.04",
+   "rule": "total minus the removed number, over n-1: 51.04",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 32,
+   "question": "The average age of 20 students is 30 years. If a student aged 24 is replaced by one aged 44, the new average is",
+   "answer": "31.0",
+   "rule": "the rise spread over the class: 31",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 33,
+   "question": "The average age of 15 students is 25 years. If a student aged 18 is replaced by one aged 38, the new average is",
+   "answer": "26.33",
+   "rule": "the rise spread over the class: 26.33",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 34,
+   "question": "The average age of 12 students is 40 years. If a student aged 35 is replaced by one aged 55, the new average is",
+   "answer": "41.67",
+   "rule": "the rise spread over the class: 41.67",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 35,
+   "question": "The average age of 25 students is 36 years. If a student aged 30 is replaced by one aged 60, the new average is",
+   "answer": "37.2",
+   "rule": "the rise spread over the class: 37.2",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 36,
+   "question": "The average age of 18 students is 45 years. If a student aged 40 is replaced by one aged 70, the new average is",
+   "answer": "46.67",
+   "rule": "the rise spread over the class: 46.67",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 37,
+   "question": "The average age of 10 students is 50 years. If a student aged 42 is replaced by one aged 62, the new average is",
+   "answer": "52.0",
+   "rule": "the rise spread over the class: 52",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 38,
+   "question": "A car travels from A to B at 30 km/h and returns at 60 km/h. Find its average speed for the whole journey.",
+   "answer": "40.0",
+   "rule": "harmonic mean 2ab/(a+b): 40",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 39,
+   "question": "A car travels from A to B at 40 km/h and returns at 60 km/h. Find its average speed for the whole journey.",
+   "answer": "48.0",
+   "rule": "harmonic mean 2ab/(a+b): 48",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 40,
+   "question": "A car travels from A to B at 20 km/h and returns at 30 km/h. Find its average speed for the whole journey.",
+   "answer": "24.0",
+   "rule": "harmonic mean 2ab/(a+b): 24",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 41,
+   "question": "A car travels from A to B at 50 km/h and returns at 70 km/h. Find its average speed for the whole journey.",
+   "answer": "58.33",
+   "rule": "harmonic mean 2ab/(a+b): 58.33",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 42,
+   "question": "A car travels from A to B at 12 km/h and returns at 18 km/h. Find its average speed for the whole journey.",
+   "answer": "14.4",
+   "rule": "harmonic mean 2ab/(a+b): 14.4",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 43,
+   "question": "A car travels from A to B at 25 km/h and returns at 75 km/h. Find its average speed for the whole journey.",
+   "answer": "37.5",
+   "rule": "harmonic mean 2ab/(a+b): 37.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 44,
+   "question": "In a class, 20 students have an average of 30 marks and 30 students have an average of 40 marks. Find the average of the whole class.",
+   "answer": "36.0",
+   "rule": "marks total over students: 36",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 45,
+   "question": "In a class, 15 students have an average of 25 marks and 25 students have an average of 45 marks. Find the average of the whole class.",
+   "answer": "37.5",
+   "rule": "marks total over students: 37.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 46,
+   "question": "In a class, 10 students have an average of 50 marks and 20 students have an average of 35 marks. Find the average of the whole class.",
+   "answer": "40.0",
+   "rule": "marks total over students: 40",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 47,
+   "question": "In a class, 12 students have an average of 40 marks and 18 students have an average of 60 marks. Find the average of the whole class.",
+   "answer": "52.0",
+   "rule": "marks total over students: 52",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 48,
+   "question": "In a class, 25 students have an average of 20 marks and 15 students have an average of 40 marks. Find the average of the whole class.",
+   "answer": "27.5",
+   "rule": "marks total over students: 27.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 49,
+   "question": "In a class, 8 students have an average of 60 marks and 12 students have an average of 45 marks. Find the average of the whole class.",
+   "answer": "51.0",
+   "rule": "marks total over students: 51",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 50,
+   "question": "A batsman has an average of 40 runs in 10 innings. How many runs must he score in the next innings to raise his average to 45?",
+   "answer": "95",
+   "rule": "target total minus runs made: 95",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 51,
+   "question": "A batsman has an average of 35 runs in 12 innings. How many runs must he score in the next innings to raise his average to 40?",
+   "answer": "100",
+   "rule": "target total minus runs made: 100",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 52,
+   "question": "A batsman has an average of 50 runs in 15 innings. How many runs must he score in the next innings to raise his average to 55?",
+   "answer": "130",
+   "rule": "target total minus runs made: 130",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 53,
+   "question": "A batsman has an average of 30 runs in 8 innings. How many runs must he score in the next innings to raise his average to 36?",
+   "answer": "84",
+   "rule": "target total minus runs made: 84",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 54,
+   "question": "A batsman has an average of 45 runs in 20 innings. How many runs must he score in the next innings to raise his average to 48?",
+   "answer": "108",
+   "rule": "target total minus runs made: 108",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 55,
+   "question": "The average age of 10 children is 20 years. What will be their average age after 5 years?",
+   "answer": "25",
+   "rule": "every age rises by k: 25",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 56,
+   "question": "The average age of 15 children is 24 years. What will be their average age after 3 years?",
+   "answer": "27",
+   "rule": "every age rises by k: 27",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 57,
+   "question": "The average age of 8 children is 30 years. What will be their average age after 4 years?",
+   "answer": "34",
+   "rule": "every age rises by k: 34",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 58,
+   "question": "The average age of 12 children is 18 years. What will be their average age after 6 years?",
+   "answer": "24",
+   "rule": "every age rises by k: 24",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 59,
+   "question": "The average age of 20 children is 25 years. What will be their average age after 2 years?",
+   "answer": "27",
+   "rule": "every age rises by k: 27",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 60,
+   "question": "The average of 6 numbers is 30. If 5 of them are 20, 25, 35, 40, 45, find the missing number.",
+   "answer": "15",
+   "rule": "total minus the given sum: 15",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 61,
+   "question": "The average of 8 numbers is 45. If 7 of them are 30, 40, 50, 60, 35, 55, 65, find the missing number.",
+   "answer": "25",
+   "rule": "total minus the given sum: 25",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 62,
+   "question": "The average of 5 numbers is 24. If 4 of them are 18, 22, 26, 30, find the missing number.",
+   "answer": "24",
+   "rule": "total minus the given sum: 24",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 63,
+   "question": "The average of 10 numbers is 36. If 9 of them are 20, 30, 40, 50, 60, 25, 35, 45, 55, find the missing number.",
+   "answer": "0",
+   "rule": "total minus the given sum: 0",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 64,
+   "question": "Find the average of the first 20 natural numbers.",
+   "answer": "10.5",
+   "rule": "(n+1)/2: 10.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 65,
+   "question": "Find the average of the first 25 natural numbers.",
+   "answer": "13.0",
+   "rule": "(n+1)/2: 13",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 66,
+   "question": "Find the average of the first 40 natural numbers.",
+   "answer": "20.5",
+   "rule": "(n+1)/2: 20.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 67,
+   "question": "Find the average of the first 50 natural numbers.",
+   "answer": "25.5",
+   "rule": "(n+1)/2: 25.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 68,
+   "question": "Find the average of the first 60 natural numbers.",
+   "answer": "30.5",
+   "rule": "(n+1)/2: 30.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 69,
+   "question": "Find the average of the first 80 natural numbers.",
+   "answer": "40.5",
+   "rule": "(n+1)/2: 40.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 70,
+   "question": "Find the average of the squares of the first 10 natural numbers.",
+   "answer": "38.5",
+   "rule": "sum of squares over n: 38.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 71,
+   "question": "Find the average of the squares of the first 12 natural numbers.",
+   "answer": "54.17",
+   "rule": "sum of squares over n: 54.17",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 72,
+   "question": "Find the average of the squares of the first 15 natural numbers.",
+   "answer": "82.67",
+   "rule": "sum of squares over n: 82.67",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 73,
+   "question": "Find the average of the squares of the first 20 natural numbers.",
+   "answer": "143.5",
+   "rule": "sum of squares over n: 143.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 74,
+   "question": "The total marks obtained by a student in 5 subjects is 425. Find the average marks per subject.",
+   "answer": "85.0",
+   "rule": "total over subjects: 85",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 75,
+   "question": "The total marks obtained by a student in 6 subjects is 468. Find the average marks per subject.",
+   "answer": "78.0",
+   "rule": "total over subjects: 78",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 76,
+   "question": "The total marks obtained by a student in 4 subjects is 356. Find the average marks per subject.",
+   "answer": "89.0",
+   "rule": "total over subjects: 89",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 77,
+   "question": "The total marks obtained by a student in 8 subjects is 632. Find the average marks per subject.",
+   "answer": "79.0",
+   "rule": "total over subjects: 79",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 78,
+   "question": "The total marks obtained by a student in 5 subjects is 385. Find the average marks per subject.",
+   "answer": "77.0",
+   "rule": "total over subjects: 77",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 79,
+   "question": "Find the average of 33, 44, 55, 66, 77.",
+   "answer": "55.0",
+   "rule": "total over count: 55",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 80,
+   "question": "Find the average of 18, 27, 36, 45, 54, 63.",
+   "answer": "40.5",
+   "rule": "total over count: 40.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 81,
+   "question": "Find the average of 120, 140, 160, 180, 200.",
+   "answer": "160.0",
+   "rule": "total over count: 160",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 82,
+   "question": "Find the average of 75, 85, 95, 105.",
+   "answer": "90.0",
+   "rule": "total over count: 90",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 83,
+   "question": "Find the average of all integers from 11 to 55 inclusive.",
+   "answer": "33.0",
+   "rule": "midpoint of the range: 33",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 84,
+   "question": "Find the average of all integers from 40 to 100 inclusive.",
+   "answer": "70.0",
+   "rule": "midpoint of the range: 70",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 85,
+   "question": "Find the average of all integers from 7 to 49 inclusive.",
+   "answer": "28.0",
+   "rule": "midpoint of the range: 28",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 86,
+   "question": "Find the average of all integers from 150 to 250 inclusive.",
+   "answer": "200.0",
+   "rule": "midpoint of the range: 200",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 87,
+   "question": "The average of 9 numbers is 28. When a new number 55 is included, the new average is",
+   "answer": "30.7",
+   "rule": "new total over n+1: 30.7",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 88,
+   "question": "The average of 14 numbers is 36. When a new number 78 is included, the new average is",
+   "answer": "38.8",
+   "rule": "new total over n+1: 38.8",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 89,
+   "question": "The average of 22 numbers is 42. When a new number 96 is included, the new average is",
+   "answer": "44.35",
+   "rule": "new total over n+1: 44.35",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 90,
+   "question": "The average of 14 numbers is 38. If one number 52 is removed, the new average is",
+   "answer": "36.92",
+   "rule": "total minus the removed number, over n-1: 36.92",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 91,
+   "question": "The average of 21 numbers is 46. If one number 88 is removed, the new average is",
+   "answer": "43.9",
+   "rule": "total minus the removed number, over n-1: 43.9",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 92,
+   "question": "The average of 13 numbers is 30. If one number 17 is removed, the new average is",
+   "answer": "31.08",
+   "rule": "total minus the removed number, over n-1: 31.08",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 93,
+   "question": "The average age of 16 students is 34 years. If a student aged 28 is replaced by one aged 52, the new average is",
+   "answer": "35.5",
+   "rule": "the rise spread over the class: 35.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 94,
+   "question": "The average age of 22 students is 40 years. If a student aged 36 is replaced by one aged 62, the new average is",
+   "answer": "41.18",
+   "rule": "the rise spread over the class: 41.18",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 95,
+   "question": "A car travels from A to B at 15 km/h and returns at 30 km/h. Find its average speed for the whole journey.",
+   "answer": "20.0",
+   "rule": "harmonic mean 2ab/(a+b): 20",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 96,
+   "question": "A car travels from A to B at 45 km/h and returns at 90 km/h. Find its average speed for the whole journey.",
+   "answer": "60.0",
+   "rule": "harmonic mean 2ab/(a+b): 60",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 97,
+   "question": "In a class, 18 students have an average of 35 marks and 12 students have an average of 50 marks. Find the average of the whole class.",
+   "answer": "41.0",
+   "rule": "marks total over students: 41",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 98,
+   "question": "In a class, 30 students have an average of 28 marks and 20 students have an average of 43 marks. Find the average of the whole class.",
+   "answer": "34.0",
+   "rule": "marks total over students: 34",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 99,
+   "question": "A batsman has an average of 38 runs in 9 innings. How many runs must he score in the next innings to raise his average to 44?",
+   "answer": "98",
+   "rule": "target total minus runs made: 98",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 100,
+   "question": "A batsman has an average of 42 runs in 16 innings. How many runs must he score in the next innings to raise his average to 50?",
+   "answer": "178",
+   "rule": "target total minus runs made: 178",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 101,
+   "question": "The average age of 25 children is 22 years. What will be their average age after 5 years?",
+   "answer": "27",
+   "rule": "every age rises by k: 27",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 102,
+   "question": "The average age of 14 children is 19 years. What will be their average age after 7 years?",
+   "answer": "26",
+   "rule": "every age rises by k: 26",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 103,
+   "question": "The average of 7 numbers is 32. If 6 of them are 24, 28, 32, 36, 40, 44, find the missing number.",
+   "answer": "20",
+   "rule": "total minus the given sum: 20",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 104,
+   "question": "The average of 9 numbers is 40. If 8 of them are 20, 25, 30, 35, 40, 45, 50, 75, find the missing number.",
+   "answer": "40",
+   "rule": "total minus the given sum: 40",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 105,
+   "question": "Find the average of the first 100 natural numbers.",
+   "answer": "50.5",
+   "rule": "(n+1)/2: 50.5",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 106,
+   "question": "Find the average of the first 45 natural numbers.",
+   "answer": "23.0",
+   "rule": "(n+1)/2: 23",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 107,
+   "question": "Find the average of the squares of the first 25 natural numbers.",
+   "answer": "221.0",
+   "rule": "sum of squares over n: 221",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 108,
+   "question": "Find the average of the squares of the first 30 natural numbers.",
+   "answer": "315.17",
+   "rule": "sum of squares over n: 315.17",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 109,
+   "question": "The total marks obtained by a student in 7 subjects is 553. Find the average marks per subject.",
+   "answer": "79.0",
+   "rule": "total over subjects: 79",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 110,
+   "question": "The total marks obtained by a student in 10 subjects is 780. Find the average marks per subject.",
+   "answer": "78.0",
+   "rule": "total over subjects: 78",
+   "source": {
+    "title": "recomputed from the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  }
+ ],
+ "corrections": [
+  {
+   "q": "row 103",
+   "was": "the six given numbers already added to 225 against a total of 224, so the missing number came out as −1 and all four options were negative",
+   "now": "the given numbers are 24, 28, 32, 36, 40, 44 (sum 204) and the missing number is 20, with the total and the given sum as distractors",
+   "why": "a negative answer is impossible for a set of numbers and every option was negative"
+  },
+  {
+   "q": "row 104",
+   "was": "the eight given numbers added to 440 against a total of 360, so the missing number was −80 and every option was negative",
+   "now": "the given numbers are 20, 25, 30, 35, 40, 45, 50, 75 (sum 320) and the missing number is 40",
+   "why": "same defect"
+  }
+ ],
+ "summary": {
+  "keys_changed": 1,
+  "options_changed": 8,
+  "stems_repaired": 2,
+  "rows_rewritten": 111
+ },
+ "cross_file_repairs": {},
+ "limitation": "the other 109 keys all reproduce; only the two missing-number rows carried impossible data."
+}
