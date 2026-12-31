@@ -27,6 +27,11 @@ def main():
     a = ap.parse_args()
     qs = json.load(open(a.data, encoding='utf8'))
     qs = qs['questions'] if isinstance(qs, dict) else qs
+    for q in qs:
+        # Some files store options as parallel en/as lists rather than one object per option.
+        o = q.get('options')
+        if isinstance(o, dict) and isinstance(o.get('en'), list):
+            q['options'] = [{'en': e, 'as': a} for e, a in zip(o['en'], o.get('as') or o['en'])]
     v = json.load(open(a.verified, encoding='utf8'))
     rows = v.get('questions') or v.get('confirmed') if isinstance(v, dict) else v
     v = {r['q']: r for r in rows}

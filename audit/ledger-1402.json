@@ -1,0 +1,32 @@
+{
+ "batch": 1402,
+ "date": "2026-12-30",
+ "files": [
+  "data/trending-topics/assam-gk-special.json"
+ ],
+ "rows": 100,
+ "why": "first audit of this file. All 100 keys held when each row was checked against the fact it names, so no key, stem or option needed repair. The explanations were the defect: 86 restated the answer as a tautology, 61 ran six to nineteen words with no reason and no distractor analysis, and the Assamese in 78 rows was a word-for-word stub of the English.",
+ "rows_rewritten": 100,
+ "options_rewritten": 0,
+ "keys_changed": 0,
+ "stems_rewritten": 0,
+ "method": "each row checked against its own fact: statehood on 26 January 1950, Bordoloi, Hydari and Medhi, the Tsangpo-Siung-Padma chain, the state symbols, the Ahom and Koch lines, the literary titles and their owners, Joymoti and its director, the three legislatures with 14, 7 and 126 seats, Article 371B, and the 1985 World Heritage entries for Kaziranga and Manas.",
+ "stem_repairs": {
+  "note": "none",
+  "rows": []
+ },
+ "option_repairs": {
+  "note": "none",
+  "rows": []
+ },
+ "gates": {
+  "audit_file": "clean 100 / failing 0, advice clean",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=25 B=25 C=25 D=25, PASS",
+  "no_removal": "PASS 100 to 100 and 400 to 400",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS, 0 reused cells",
+  "note": "this file stores options as parallel en/as lists, so audit/mkscan.py now normalises that shape before labelling the key"
+ }
+}
