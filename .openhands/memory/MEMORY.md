@@ -322,3 +322,15 @@ non-zero when a hard test fires. Do not start a batch without running it.
   1375 awaits the owner's push. Batch 1375 lessons are in the daily log: a bank with parallel sections repeats
   the same fact (34 rows), the Assamese stems can be mistranslations even when the explanations pass, and
   counts that change (ASEAN 11 since Oct 2025) must be re-read on Wikipedia.
+
+## Embedded-figure banks (batch 1388, 2026-12-30)
+A shape-in-a-drawing row is sound only when **exactly one** of its four option shapes can be traced. The check is
+`audit/fig_shapes.py`: parse `<line>`/`<polygon>`, merge vertices (tol 1.2), split segments at crossings, enumerate
+simple cycles of 3-6 edges, classify by side lengths + interior angles, then close the set (square ⇒ rectangle,
+rhombus, parallelogram; rectangle ⇒ parallelogram). A row that offers two of those on one drawing has two answers.
+Repair order that works: (1) re-point the key to a shape the drawing holds, (2) relabel colliding options to shapes
+the drawing does not hold (`audit/fix-embedded.py`), (3) prune strokes, (4) rebuild the drawing as the key shape
+woven into a 7/8-sided frame (`audit/weave-embedded.py` — carry two of the shape's sides out to the frame, or the
+answer is obvious). Explanations are generated per row from measured facts (stroke count, crossings, side lengths,
+position, option letter) — anything less fails `scan_quality` as a reused cell.
+Trap: an option labelled `rhombus` drawn as a rotated square is really a **square**; 21 rows had that.
