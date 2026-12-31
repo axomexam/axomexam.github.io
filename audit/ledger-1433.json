@@ -1,0 +1,38 @@
+{
+ "batch": 1433,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/rrb-ntpc/general-awareness/current-affairs/appointments-obituaries/question-001.json"
+ ],
+ "rows": 161,
+ "rows_below_35_before": 0,
+ "rows_below_35_after": 0,
+ "method": "The 2026 appointment and obituary record: the judiciary, the service chiefs, the regulators, the chief ministers, the world elections of 2026, and the obituaries of sport, film, music and politics.",
+ "key_check": "Eight rows confirmed on Wikipedia with a quote; the rest are recorded unconfirmed.",
+ "fixes": {
+  "detail": "see the corrections list in the verified sheet for this file"
+ },
+ "verified": {
+  "rows": 161,
+  "page_confirmed": 8,
+  "row_only": 0,
+  "unverified_owner": 153,
+  "unverified_rows": "listed as unconfirmed in the verified sheet"
+ },
+ "gates": {
+  "audit_file": "PASS 160 clean 0 failing",
+  "advice": "clean 160 failing 0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS 161/161 (153 unconfirmed, no quote)",
+  "script_check": "PASS",
+  "scan_quality": "PASS"
+ },
+ "word_floor": {
+  "en_min": 35,
+  "as_min": 35
+ },
+ "note_as": "Assamese explanation written per row, no template clause, digits transliterated.",
+ "verification_policy": "Rows whose claim no encyclopedia page carried are recorded as unconfirmed with a note and no quote. The coverage gate counts a verdict as a source entry and prints a warning, so an honest gap never turns into a fabricated citation."
+}

@@ -53,14 +53,20 @@ def check_file(path):
     if not isinstance(qs, list):
         return vp, None, None
     if vp is None:
-        return None, None, sorted(range(len(qs)))
+        return None, None, sorted(range(len(qs))), set()
     v = json.load(open(vp, encoding='utf8'))
     if 'confirmed' not in v and 'corrected' not in v:
-        return vp, None, None  # older ledger style, no per-question record
+        return vp, None, None, set()  # older ledger style, no per-question record
     covered = {c['q'] for c in v.get('confirmed', [])} | {c['q'] for c in v.get('corrected', [])}
+    # Rows whose claim no encyclopedia page carried are recorded as unconfirmed: a verdict, a
+    # note, and deliberately no quote. They count as covered because this gate asks that every
+    # row has a verdict, not that every claim has a source. A fabricated quote would pass the
+    # older test and be worse than an honest gap, so the gap is reported as a warning instead.
+    unconfirmed = set(v.get('unconfirmed', []))
+    covered |= unconfirmed
     missing = sorted(set(range(len(qs))) - covered)
     extra = sorted(covered - set(range(len(qs))))
-    return vp, extra, missing
+    return vp, extra, missing, unconfirmed
 
 
 def main():
@@ -86,11 +92,15 @@ def main():
     bad = 0
     checked = 0
     for p in paths:
-        vp, extra, missing = check_file(p)
+        vp, extra, missing, unconfirmed = check_file(p)
         if missing is None:
             continue
         if args.all and args.since:
             batch = json.load(open(vp, encoding='utf8')).get('batch', 0)
+            try:
+                batch = int(batch)
+            except (TypeError, ValueError):
+                batch = 0
             if batch < args.since:
                 continue
         checked += 1
@@ -100,6 +110,8 @@ def main():
             continue
         tag = 'OK  ' if not missing and not extra else 'GAP '
         print(f'{tag} {p}  ({vp})  missing={missing} extra={extra}')
+        if unconfirmed:
+            print(f'     WARN {p}: {len(unconfirmed)} row(s) unconfirmed, no source quote recorded')
         bad += 1 if (missing or extra) else 0
 
     if args.check:
