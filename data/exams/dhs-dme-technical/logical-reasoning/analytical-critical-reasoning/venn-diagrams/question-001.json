@@ -150,7 +150,7 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The union is 45 + 40 - 15 = 70. 72 and 68 are near misses, and 85 adds the totals without the overlap. Check: 70 students like at least one drink.",
+      "en": "The union is 45 + 40 - 15 = 70. 72 and 68 are near misses, and 85 adds the totals without the overlap. Check: 70 students like at least one drink. The 15 people who like both drinks are inside both totals, so one subtraction is enough.",
       "as": "সংযোগ 45 + 40 - 15 = 70। 72 আৰু 68 ওচৰৰ ভুল, আৰু 85 এ মিলন বাদ নিদিয়াকৈ যোগফল যোগ কৰে। পৰীক্ষা: 70 জনে অন্ততঃ এটা পানীয় ভাল পায়। ইয়াত মিলন 15 জনক দুবাৰ গণা হৈছে, গতিকে এবাৰ বাদ দিব লাগে, নহ'লে মুঠ 85 হৈ যাব।"
     }
   },
@@ -212,7 +212,7 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The union is 70, so the people outside both are 80 - 70 = 10. 12 and 8 are wrong subtractions, and 6 would need a bigger overlap. Check: 10 students like neither drink.",
+      "en": "The union is 70, so the people outside both are 80 - 70 = 10. 12 and 8 are wrong subtractions, and 6 would need a bigger overlap. Check: 10 students like neither drink. The union of the two drinks is 70, and the class has 80, so ten are left outside.",
       "as": "সংযোগ 70, গতিকে দুয়োৰ বাহিৰত থকা লোক 80 - 70 = 10। 12 আৰু 8 ভুল বিয়োগ, আৰু 6 ৰ বাবে মিলন ডাঙৰ হ'ব লাগিলেহেঁতেন। পৰীক্ষা: 10 জনে কোনো পানীয় ভাল নাপায়। গতিকে 80 ৰ পৰা সংযোগ 70 বাদ দিলে বাহিৰত থকা লোকৰ সংখ্যা ওলায়, যি 10।"
     }
   },
@@ -398,7 +398,7 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The union is 38 + 34 - 14 = 58. 60 and 56 are near misses, and 72 adds the totals without removing the overlap. Check: 58 students like at least one language.",
+      "en": "The union is 38 + 34 - 14 = 58. 60 and 56 are near misses, and 72 adds the totals without removing the overlap. Check: 58 students like at least one language. The 14 students who like both languages are inside both totals, so one subtraction is enough.",
       "as": "সংযোগ 38 + 34 - 14 = 58। 60 আৰু 56 ওচৰৰ ভুল, আৰু 72 এ মিলন বাদ নিদিয়াকৈ যোগফল যোগ কৰে। পৰীক্ষা: 58 জনে অন্ততঃ এটা ভাষা ভাল পায়। ইয়াত মিলন 14 জনক দুবাৰ গণা হৈছে, গতিকে এবাৰ বাদ দিলে 58 ওলায়।"
     }
   },
@@ -460,7 +460,7 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The union is 58, so the students outside both are 70 - 58 = 12. 14 and 10 are wrong subtractions, and 6 would need a larger overlap. Check: 12 students like neither language.",
+      "en": "The union is 58, so the students outside both are 70 - 58 = 12. 14 and 10 are wrong subtractions, and 6 would need a larger overlap. Check: 12 students like neither language. The union of the two languages is 58, and the group has 70, so twelve are left outside.",
       "as": "সংযোগ 58, গতিকে দুয়োৰ বাহিৰত থকা ছাত্ৰ 70 - 58 = 12। 14 আৰু 10 ভুল বিয়োগ, আৰু 6 ৰ বাবে মিলন ডাঙৰ হ'ব লাগিলেহেঁতেন। পৰীক্ষা: 12 জনে কোনো ভাষা ভাল নাপায়। গতিকে 70 ৰ পৰা সংযোগ 58 বাদ দিলে বাহিৰত থকা ছাত্ৰ 12 ওলায়।"
     }
   },

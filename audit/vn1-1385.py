@@ -271,3 +271,8 @@ T[22] = ("গতিকে 55 ৰ পৰা সংযোগ 46 বাদ দি�
 T[26] = ("তিনিওটা পঢ়া 5 জনক তিনিবাৰ গণা হৈছিল আৰু তিনিবাৰ বাদ পৰিছিল, গতিকে এবাৰ ঘূৰাই যোগ কৰা হয়।")
 T[29] = ("কেৱল চাহত চাহৰ মুঠৰ পৰা দুয়ো মিলন বাদ যায় আৰু তিনিওটাৰ সংখ্যা এবাৰ ঘূৰি আহে।")
 T[30] = ("গতিকে 120 ৰ পৰা সংযোগ 114 বাদ দিলে তিনিওটাৰ বাহিৰত থকা ছাত্ৰ 6 ওলায়।")
+
+X[4] = ("The 15 people who like both drinks are inside both totals, so one subtraction is enough.")
+X[6] = ("The union of the two drinks is 70, and the class has 80, so ten are left outside.")
+X[12] = ("The 14 students who like both languages are inside both totals, so one subtraction is enough.")
+X[14] = ("The union of the two languages is 58, and the group has 70, so twelve are left outside.")
