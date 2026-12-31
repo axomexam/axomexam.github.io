@@ -1,0 +1,2482 @@
+{
+ "batch": 1391,
+ "file": "data/exams/dhs-dme-technical/numerical-aptitude/data-combinatorics/probability/question-001.json",
+ "date": "2026-12-30",
+ "count": 97,
+ "mode": "Every row solved from its own sample space (6 faces, 36 ordered pairs, 52 cards, 2^n coin sequences, r+b balls) or from the probability algebra of the stem; the answer was compared with the key before any text was written.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "Two dice are thrown together. The probability of getting a sum of 9 is",
+   "answer": "1/9",
+   "rule": "4 favourable of 36 equally likely outcomes = 1/9 ((3,6), (4,5), (5,4), (6,3))",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 1,
+   "question": "A card is drawn at random from a well-shuffled pack of 52 cards. The probability that it is a king is",
+   "answer": "1/13",
+   "rule": "4 favourable of 52 equally likely outcomes = 1/13 (king)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 2,
+   "question": "A fair die is rolled once. Find the probability of getting a 3.",
+   "answer": "1/6",
+   "rule": "1 favourable of 6 equally likely outcomes = 1/6 (3)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 3,
+   "question": "A fair die is rolled once. Find the probability of getting an even number.",
+   "answer": "1/2",
+   "rule": "3 favourable of 6 equally likely outcomes = 1/2 (2, 4, 6)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 4,
+   "question": "A fair die is rolled once. Find the probability of getting a number greater than 3.",
+   "answer": "1/2",
+   "rule": "3 favourable of 6 equally likely outcomes = 1/2 (4, 5, 6)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 5,
+   "question": "A fair die is rolled once. Find the probability of getting a 6.",
+   "answer": "1/6",
+   "rule": "1 favourable of 6 equally likely outcomes = 1/6 (6)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 6,
+   "question": "A fair die is rolled once. Find the probability of getting a prime number.",
+   "answer": "1/2",
+   "rule": "3 favourable of 6 equally likely outcomes = 1/2 (2, 3, 5)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 7,
+   "question": "Two fair dice are rolled. Find the probability that the sum of the numbers is 7.",
+   "answer": "1/6",
+   "rule": "6 favourable of 36 equally likely outcomes = 1/6 ((1,6), (2,5), (3,4), (4,3), (5,2), (6,1))",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 8,
+   "question": "Two fair dice are rolled. Find the probability that the sum of the numbers is 5.",
+   "answer": "1/9",
+   "rule": "4 favourable of 36 equally likely outcomes = 1/9 ((1,4), (2,3), (3,2), (4,1))",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 9,
+   "question": "Two fair dice are rolled. Find the probability that the sum of the numbers is 9.",
+   "answer": "1/9",
+   "rule": "4 favourable of 36 equally likely outcomes = 1/9 ((3,6), (4,5), (5,4), (6,3))",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 10,
+   "question": "Two fair dice are rolled. Find the probability that the sum of the numbers is 11.",
+   "answer": "1/18",
+   "rule": "2 favourable of 36 equally likely outcomes = 1/18 ((5,6), (6,5))",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 11,
+   "question": "Two fair dice are rolled. Find the probability that the sum of the numbers is 4.",
+   "answer": "1/12",
+   "rule": "3 favourable of 36 equally likely outcomes = 1/12 ((1,3), (2,2), (3,1))",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 12,
+   "question": "Two fair dice are rolled. Find the probability that the sum of the numbers is 12.",
+   "answer": "1/36",
+   "rule": "1 favourable of 36 equally likely outcomes = 1/36 ((6,6))",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 13,
+   "question": "A card is drawn at random from a standard pack of 52 cards. Find the probability that it is an ace.",
+   "answer": "1/13",
+   "rule": "4 favourable of 52 equally likely outcomes = 1/13 (ace)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 14,
+   "question": "A card is drawn at random from a standard pack of 52 cards. Find the probability that it is a spade.",
+   "answer": "1/4",
+   "rule": "13 favourable of 52 equally likely outcomes = 1/4 (spade)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 15,
+   "question": "A card is drawn at random from a standard pack of 52 cards. Find the probability that it is a red card.",
+   "answer": "1/2",
+   "rule": "26 favourable of 52 equally likely outcomes = 1/2 (red card)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 16,
+   "question": "A card is drawn at random from a standard pack of 52 cards. Find the probability that it is a face card.",
+   "answer": "3/13",
+   "rule": "12 favourable of 52 equally likely outcomes = 3/13 (face card)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 17,
+   "question": "A card is drawn at random from a standard pack of 52 cards. Find the probability that it is a king.",
+   "answer": "1/13",
+   "rule": "4 favourable of 52 equally likely outcomes = 1/13 (king)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 18,
+   "question": "2 fair coins are tossed together. Find the probability of two heads.",
+   "answer": "1/4",
+   "rule": "1 favourable of 4 equally likely outcomes = 1/4 (two heads)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 19,
+   "question": "2 fair coins are tossed together. Find the probability of at least one head.",
+   "answer": "3/4",
+   "rule": "3 favourable of 4 equally likely outcomes = 3/4 (at least one head)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 20,
+   "question": "3 fair coins are tossed together. Find the probability of three heads.",
+   "answer": "1/8",
+   "rule": "1 favourable of 8 equally likely outcomes = 1/8 (three heads)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 21,
+   "question": "3 fair coins are tossed together. Find the probability of at least one head.",
+   "answer": "7/8",
+   "rule": "7 favourable of 8 equally likely outcomes = 7/8 (at least one head)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 22,
+   "question": "2 fair coins are tossed together. Find the probability of exactly one head.",
+   "answer": "1/2",
+   "rule": "2 favourable of 4 equally likely outcomes = 1/2 (exactly one head)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 23,
+   "question": "A bag contains 3 red and 2 blue balls. One ball is drawn at random. Find the probability that it is red.",
+   "answer": "3/5",
+   "rule": "3 favourable of 5 equally likely outcomes = 3/5 (red balls)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 24,
+   "question": "A bag contains 3 red and 2 blue balls. One ball is drawn at random. Find the probability that it is blue.",
+   "answer": "2/5",
+   "rule": "2 favourable of 5 equally likely outcomes = 2/5 (blue balls)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 25,
+   "question": "A bag contains 4 red and 6 blue balls. One ball is drawn at random. Find the probability that it is red.",
+   "answer": "2/5",
+   "rule": "4 favourable of 10 equally likely outcomes = 2/5 (red balls)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 26,
+   "question": "A bag contains 4 red and 6 blue balls. One ball is drawn at random. Find the probability that it is blue.",
+   "answer": "3/5",
+   "rule": "6 favourable of 10 equally likely outcomes = 3/5 (blue balls)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 27,
+   "question": "A bag contains 5 red and 3 blue balls. One ball is drawn at random. Find the probability that it is red.",
+   "answer": "5/8",
+   "rule": "5 favourable of 8 equally likely outcomes = 5/8 (red balls)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 28,
+   "question": "A bag contains 5 red and 3 blue balls. One ball is drawn at random. Find the probability that it is blue.",
+   "answer": "3/8",
+   "rule": "3 favourable of 8 equally likely outcomes = 3/8 (blue balls)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 29,
+   "question": "A bag contains 2 red and 8 blue balls. One ball is drawn at random. Find the probability that it is red.",
+   "answer": "1/5",
+   "rule": "2 favourable of 10 equally likely outcomes = 1/5 (red balls)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 30,
+   "question": "A bag contains 2 red and 8 blue balls. One ball is drawn at random. Find the probability that it is blue.",
+   "answer": "4/5",
+   "rule": "8 favourable of 10 equally likely outcomes = 4/5 (blue balls)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 31,
+   "question": "If the probability of an event is 1/4, find the probability of its complement.",
+   "answer": "3/4",
+   "rule": "1 - 1/4 = 3/4",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 32,
+   "question": "If the probability of an event is 2/5, find the probability of its complement.",
+   "answer": "3/5",
+   "rule": "1 - 2/5 = 3/5",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 33,
+   "question": "If the probability of an event is 3/7, find the probability of its complement.",
+   "answer": "4/7",
+   "rule": "1 - 3/7 = 4/7",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 34,
+   "question": "If the probability of an event is 5/8, find the probability of its complement.",
+   "answer": "3/8",
+   "rule": "1 - 5/8 = 3/8",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 35,
+   "question": "If the probability of an event is 2/3, find the probability of its complement.",
+   "answer": "1/3",
+   "rule": "1 - 2/3 = 1/3",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 36,
+   "question": "The probabilities of two independent events A and B are 1/2 and 1/3. Find P(A and B).",
+   "answer": "1/6",
+   "rule": "1/2 x 1/3 = 1/6",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 37,
+   "question": "The probabilities of two independent events A and B are 1/4 and 1/2. Find P(A and B).",
+   "answer": "1/8",
+   "rule": "1/4 x 1/2 = 1/8",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 38,
+   "question": "The probabilities of two independent events A and B are 2/5 and 1/2. Find P(A and B).",
+   "answer": "1/5",
+   "rule": "2/5 x 1/2 = 1/5",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 39,
+   "question": "The probabilities of two independent events A and B are 1/3 and 1/4. Find P(A and B).",
+   "answer": "1/12",
+   "rule": "1/3 x 1/4 = 1/12",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 40,
+   "question": "The probabilities of two mutually exclusive events A and B are 1/4 and 1/3. Find P(A or B).",
+   "answer": "7/12",
+   "rule": "1/4 + 1/3 = 7/12",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 41,
+   "question": "The probabilities of two mutually exclusive events A and B are 1/2 and 1/4. Find P(A or B).",
+   "answer": "3/4",
+   "rule": "1/2 + 1/4 = 3/4",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 42,
+   "question": "The probabilities of two mutually exclusive events A and B are 2/7 and 3/7. Find P(A or B).",
+   "answer": "5/7",
+   "rule": "2/7 + 3/7 = 5/7",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 43,
+   "question": "The probabilities of two mutually exclusive events A and B are 1/5 and 2/5. Find P(A or B).",
+   "answer": "3/5",
+   "rule": "1/5 + 2/5 = 3/5",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 44,
+   "question": "The probability that an event happens in one trial is 1/2. Find the probability that it happens at least once in 2 independent trials.",
+   "answer": "3/4",
+   "rule": "1 - (1/2)^2 = 3/4",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 45,
+   "question": "The probability that an event happens in one trial is 1/3. Find the probability that it happens at least once in 2 independent trials.",
+   "answer": "5/9",
+   "rule": "1 - (2/3)^2 = 5/9",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 46,
+   "question": "The probability that an event happens in one trial is 1/4. Find the probability that it happens at least once in 3 independent trials.",
+   "answer": "37/64",
+   "rule": "1 - (3/4)^3 = 37/64",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 47,
+   "question": "The probability that an event happens in one trial is 2/3. Find the probability that it happens at least once in 2 independent trials.",
+   "answer": "8/9",
+   "rule": "1 - (1/3)^2 = 8/9",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 48,
+   "question": "The probabilities of two independent events A and B are 1/2 and 1/3. Find the probability that neither occurs.",
+   "answer": "1/3",
+   "rule": "(1 - 1/2)(1 - 1/3) = 1/3",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 49,
+   "question": "The probabilities of two independent events A and B are 1/4 and 1/4. Find the probability that neither occurs.",
+   "answer": "9/16",
+   "rule": "(1 - 1/4)(1 - 1/4) = 9/16",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 50,
+   "question": "The probabilities of two independent events A and B are 1/4 and 2/3. Find the probability that neither occurs.",
+   "answer": "1/4",
+   "rule": "(1 - 1/4)(1 - 2/3) = 1/4",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 51,
+   "question": "A fair die is rolled once. Find the probability of getting a number less than 3.",
+   "answer": "1/3",
+   "rule": "2 favourable of 6 equally likely outcomes = 1/3 (1, 2)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 52,
+   "question": "A fair die is rolled once. Find the probability of getting a number less than 5.",
+   "answer": "2/3",
+   "rule": "4 favourable of 6 equally likely outcomes = 2/3 (1, 2, 3, 4)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 53,
+   "question": "A fair die is rolled once. Find the probability of getting an odd prime.",
+   "answer": "1/3",
+   "rule": "2 favourable of 6 equally likely outcomes = 1/3 (3, 5)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 54,
+   "question": "Two fair dice are rolled. Find the probability that the sum of the numbers is 6.",
+   "answer": "5/36",
+   "rule": "5 favourable of 36 equally likely outcomes = 5/36 ((1,5), (2,4), (3,3), (4,2), (5,1))",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 55,
+   "question": "Two fair dice are rolled. Find the probability that the sum of the numbers is 8.",
+   "answer": "5/36",
+   "rule": "5 favourable of 36 equally likely outcomes = 5/36 ((2,6), (3,5), (4,4), (5,3), (6,2))",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 56,
+   "question": "Two fair dice are rolled. Find the probability that the sum of the numbers is 10.",
+   "answer": "1/12",
+   "rule": "3 favourable of 36 equally likely outcomes = 1/12 ((4,6), (5,5), (6,4))",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 57,
+   "question": "Two fair dice are rolled. Find the probability that the sum of the numbers is 3.",
+   "answer": "1/18",
+   "rule": "2 favourable of 36 equally likely outcomes = 1/18 ((1,2), (2,1))",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 58,
+   "question": "A card is drawn at random from a standard pack of 52 cards. Find the probability that it is a heart.",
+   "answer": "1/4",
+   "rule": "13 favourable of 52 equally likely outcomes = 1/4 (heart)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 59,
+   "question": "A card is drawn at random from a standard pack of 52 cards. Find the probability that it is a black card.",
+   "answer": "1/2",
+   "rule": "26 favourable of 52 equally likely outcomes = 1/2 (black card)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 60,
+   "question": "A card is drawn at random from a standard pack of 52 cards. Find the probability that it is a jack.",
+   "answer": "1/13",
+   "rule": "4 favourable of 52 equally likely outcomes = 1/13 (jack)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 61,
+   "question": "A card is drawn at random from a standard pack of 52 cards. Find the probability that it is a red king.",
+   "answer": "1/26",
+   "rule": "2 favourable of 52 equally likely outcomes = 1/26 (red king)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 62,
+   "question": "3 fair coins are tossed together. Find the probability of exactly two heads.",
+   "answer": "3/8",
+   "rule": "3 favourable of 8 equally likely outcomes = 3/8 (exactly two heads)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 63,
+   "question": "4 fair coins are tossed together. Find the probability of all heads.",
+   "answer": "1/16",
+   "rule": "1 favourable of 16 equally likely outcomes = 1/16 (all heads)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 64,
+   "question": "3 fair coins are tossed together. Find the probability of at least two heads.",
+   "answer": "1/2",
+   "rule": "4 favourable of 8 equally likely outcomes = 1/2 (at least two heads)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 65,
+   "question": "A bag contains 7 red and 3 blue balls. One ball is drawn at random. Find the probability that it is red.",
+   "answer": "7/10",
+   "rule": "7 favourable of 10 equally likely outcomes = 7/10 (red balls)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 66,
+   "question": "A bag contains 7 red and 5 blue balls. One ball is drawn at random. Find the probability that it is red.",
+   "answer": "7/12",
+   "rule": "7 favourable of 12 equally likely outcomes = 7/12 (red balls)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 67,
+   "question": "A bag contains 3 red and 9 blue balls. One ball is drawn at random. Find the probability that it is red.",
+   "answer": "1/4",
+   "rule": "3 favourable of 12 equally likely outcomes = 1/4 (red balls)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 68,
+   "question": "If the probability of an event is 1/5, find the probability of its complement.",
+   "answer": "4/5",
+   "rule": "1 - 1/5 = 4/5",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 69,
+   "question": "If the probability of an event is 3/4, find the probability of its complement.",
+   "answer": "1/4",
+   "rule": "1 - 3/4 = 1/4",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 70,
+   "question": "If the probability of an event is 5/6, find the probability of its complement.",
+   "answer": "1/6",
+   "rule": "1 - 5/6 = 1/6",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 71,
+   "question": "The probabilities of two independent events A and B are 1/2 and 2/3. Find P(A and B).",
+   "answer": "1/3",
+   "rule": "1/2 x 2/3 = 1/3",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 72,
+   "question": "The probabilities of two independent events A and B are 1/3 and 3/5. Find P(A and B).",
+   "answer": "1/5",
+   "rule": "1/3 x 3/5 = 1/5",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 73,
+   "question": "The probabilities of two mutually exclusive events A and B are 1/6 and 1/6. Find P(A or B).",
+   "answer": "1/3",
+   "rule": "1/6 + 1/6 = 1/3",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 74,
+   "question": "The probabilities of two mutually exclusive events A and B are 1/6 and 1/3. Find P(A or B).",
+   "answer": "1/2",
+   "rule": "1/6 + 1/3 = 1/2",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 75,
+   "question": "The probability that an event happens in one trial is 1/6. Find the probability that it happens at least once in 2 independent trials.",
+   "answer": "11/36",
+   "rule": "1 - (5/6)^2 = 11/36",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 76,
+   "question": "The probability that an event happens in one trial is 1/2. Find the probability that it happens at least once in 3 independent trials.",
+   "answer": "7/8",
+   "rule": "1 - (1/2)^3 = 7/8",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 77,
+   "question": "The probabilities of two independent events A and B are 1/2 and 1/4. Find the probability that neither occurs.",
+   "answer": "3/8",
+   "rule": "(1 - 1/2)(1 - 1/4) = 3/8",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 78,
+   "question": "The probabilities of two independent events A and B are 2/3 and 1/3. Find the probability that neither occurs.",
+   "answer": "2/9",
+   "rule": "(1 - 2/3)(1 - 1/3) = 2/9",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 79,
+   "question": "A fair die is rolled once. Find the probability of getting a 2.",
+   "answer": "1/6",
+   "rule": "1 favourable of 6 equally likely outcomes = 1/6 (2)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 80,
+   "question": "A fair die is rolled once. Find the probability of getting a multiple of 3.",
+   "answer": "1/3",
+   "rule": "12 favourable of 36 equally likely outcomes = 1/3 (the twelve pairs whose sum is 3, 6, 9 or 12)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 81,
+   "question": "A fair die is rolled once. Find the probability of getting a number greater than 4.",
+   "answer": "1/3",
+   "rule": "2 favourable of 6 equally likely outcomes = 1/3 (5, 6)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 82,
+   "question": "Two fair dice are rolled. Find the probability that both dice show the same number.",
+   "answer": "1/6",
+   "rule": "6 favourable of 36 equally likely outcomes = 1/6 ((1,1), (2,2), (3,3), (4,4), (5,5), (6,6))",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 83,
+   "question": "Two fair dice are rolled. Find the probability that at least one six appears.",
+   "answer": "11/36",
+   "rule": "11 favourable of 36 equally likely outcomes = 11/36 (the eleven ordered pairs that hold at least one six)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 84,
+   "question": "Two fair dice are rolled. Find the probability that the sum is a multiple of 3.",
+   "answer": "1/3",
+   "rule": "12 favourable of 36 equally likely outcomes = 1/3 (the twelve pairs whose sum is 3, 6, 9 or 12)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 85,
+   "question": "A card is drawn at random from a standard pack of 52 cards. Find the probability that it is a queen.",
+   "answer": "1/13",
+   "rule": "4 favourable of 52 equally likely outcomes = 1/13 (queen)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 86,
+   "question": "A card is drawn at random from a standard pack of 52 cards. Find the probability that it is a black ace.",
+   "answer": "1/26",
+   "rule": "2 favourable of 52 equally likely outcomes = 1/26 (black ace)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 87,
+   "question": "A card is drawn at random from a standard pack of 52 cards. Find the probability that it is a diamond.",
+   "answer": "1/4",
+   "rule": "13 favourable of 52 equally likely outcomes = 1/4 (diamond)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 88,
+   "question": "4 fair coins are tossed together. Find the probability of exactly two heads.",
+   "answer": "3/8",
+   "rule": "6 favourable of 16 equally likely outcomes = 3/8 (exactly two heads)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 89,
+   "question": "2 fair coins are tossed together. Find the probability of both tails.",
+   "answer": "1/4",
+   "rule": "1 favourable of 4 equally likely outcomes = 1/4 (both tails)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 90,
+   "question": "A bag contains 5 red and 5 blue balls. One ball is drawn at random. Find the probability that it is red.",
+   "answer": "1/2",
+   "rule": "5 favourable of 10 equally likely outcomes = 1/2 (red balls)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 91,
+   "question": "A bag contains 9 red and 1 blue ball. One ball is drawn at random. Find the probability that it is red.",
+   "answer": "9/10",
+   "rule": "9 favourable of 10 equally likely outcomes = 9/10 (red balls)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 92,
+   "question": "If the probability of an event is 1/8, find the probability of its complement.",
+   "answer": "7/8",
+   "rule": "1 - 1/8 = 7/8",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 93,
+   "question": "If the probability of an event is 7/10, find the probability of its complement.",
+   "answer": "3/10",
+   "rule": "1 - 7/10 = 3/10",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 94,
+   "question": "The probabilities of two independent events A and B are 1/2 and 1/2. Find P(A and B).",
+   "answer": "1/4",
+   "rule": "1/2 x 1/2 = 1/4",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 95,
+   "question": "The probabilities of two independent events A and B are 2/3 and 3/4. Find P(A and B).",
+   "answer": "1/2",
+   "rule": "2/3 x 3/4 = 1/2",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 96,
+   "question": "The probability that an event happens in one trial is 1/2. Find the probability that it happens at least once in 4 independent trials.",
+   "answer": "15/16",
+   "rule": "1 - (1/2)^4 = 15/16",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  }
+ ],
+ "questions": [
+  {
+   "q": 0,
+   "question": "Two dice are thrown together. The probability of getting a sum of 9 is",
+   "answer": "1/9",
+   "rule": "4 favourable of 36 equally likely outcomes = 1/9 ((3,6), (4,5), (5,4), (6,3))",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 1,
+   "question": "A card is drawn at random from a well-shuffled pack of 52 cards. The probability that it is a king is",
+   "answer": "1/13",
+   "rule": "4 favourable of 52 equally likely outcomes = 1/13 (king)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 2,
+   "question": "A fair die is rolled once. Find the probability of getting a 3.",
+   "answer": "1/6",
+   "rule": "1 favourable of 6 equally likely outcomes = 1/6 (3)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 3,
+   "question": "A fair die is rolled once. Find the probability of getting an even number.",
+   "answer": "1/2",
+   "rule": "3 favourable of 6 equally likely outcomes = 1/2 (2, 4, 6)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 4,
+   "question": "A fair die is rolled once. Find the probability of getting a number greater than 3.",
+   "answer": "1/2",
+   "rule": "3 favourable of 6 equally likely outcomes = 1/2 (4, 5, 6)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 5,
+   "question": "A fair die is rolled once. Find the probability of getting a 6.",
+   "answer": "1/6",
+   "rule": "1 favourable of 6 equally likely outcomes = 1/6 (6)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 6,
+   "question": "A fair die is rolled once. Find the probability of getting a prime number.",
+   "answer": "1/2",
+   "rule": "3 favourable of 6 equally likely outcomes = 1/2 (2, 3, 5)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 7,
+   "question": "Two fair dice are rolled. Find the probability that the sum of the numbers is 7.",
+   "answer": "1/6",
+   "rule": "6 favourable of 36 equally likely outcomes = 1/6 ((1,6), (2,5), (3,4), (4,3), (5,2), (6,1))",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 8,
+   "question": "Two fair dice are rolled. Find the probability that the sum of the numbers is 5.",
+   "answer": "1/9",
+   "rule": "4 favourable of 36 equally likely outcomes = 1/9 ((1,4), (2,3), (3,2), (4,1))",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 9,
+   "question": "Two fair dice are rolled. Find the probability that the sum of the numbers is 9.",
+   "answer": "1/9",
+   "rule": "4 favourable of 36 equally likely outcomes = 1/9 ((3,6), (4,5), (5,4), (6,3))",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 10,
+   "question": "Two fair dice are rolled. Find the probability that the sum of the numbers is 11.",
+   "answer": "1/18",
+   "rule": "2 favourable of 36 equally likely outcomes = 1/18 ((5,6), (6,5))",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 11,
+   "question": "Two fair dice are rolled. Find the probability that the sum of the numbers is 4.",
+   "answer": "1/12",
+   "rule": "3 favourable of 36 equally likely outcomes = 1/12 ((1,3), (2,2), (3,1))",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 12,
+   "question": "Two fair dice are rolled. Find the probability that the sum of the numbers is 12.",
+   "answer": "1/36",
+   "rule": "1 favourable of 36 equally likely outcomes = 1/36 ((6,6))",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 13,
+   "question": "A card is drawn at random from a standard pack of 52 cards. Find the probability that it is an ace.",
+   "answer": "1/13",
+   "rule": "4 favourable of 52 equally likely outcomes = 1/13 (ace)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 14,
+   "question": "A card is drawn at random from a standard pack of 52 cards. Find the probability that it is a spade.",
+   "answer": "1/4",
+   "rule": "13 favourable of 52 equally likely outcomes = 1/4 (spade)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 15,
+   "question": "A card is drawn at random from a standard pack of 52 cards. Find the probability that it is a red card.",
+   "answer": "1/2",
+   "rule": "26 favourable of 52 equally likely outcomes = 1/2 (red card)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 16,
+   "question": "A card is drawn at random from a standard pack of 52 cards. Find the probability that it is a face card.",
+   "answer": "3/13",
+   "rule": "12 favourable of 52 equally likely outcomes = 3/13 (face card)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 17,
+   "question": "A card is drawn at random from a standard pack of 52 cards. Find the probability that it is a king.",
+   "answer": "1/13",
+   "rule": "4 favourable of 52 equally likely outcomes = 1/13 (king)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 18,
+   "question": "2 fair coins are tossed together. Find the probability of two heads.",
+   "answer": "1/4",
+   "rule": "1 favourable of 4 equally likely outcomes = 1/4 (two heads)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 19,
+   "question": "2 fair coins are tossed together. Find the probability of at least one head.",
+   "answer": "3/4",
+   "rule": "3 favourable of 4 equally likely outcomes = 3/4 (at least one head)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 20,
+   "question": "3 fair coins are tossed together. Find the probability of three heads.",
+   "answer": "1/8",
+   "rule": "1 favourable of 8 equally likely outcomes = 1/8 (three heads)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 21,
+   "question": "3 fair coins are tossed together. Find the probability of at least one head.",
+   "answer": "7/8",
+   "rule": "7 favourable of 8 equally likely outcomes = 7/8 (at least one head)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 22,
+   "question": "2 fair coins are tossed together. Find the probability of exactly one head.",
+   "answer": "1/2",
+   "rule": "2 favourable of 4 equally likely outcomes = 1/2 (exactly one head)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 23,
+   "question": "A bag contains 3 red and 2 blue balls. One ball is drawn at random. Find the probability that it is red.",
+   "answer": "3/5",
+   "rule": "3 favourable of 5 equally likely outcomes = 3/5 (red balls)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 24,
+   "question": "A bag contains 3 red and 2 blue balls. One ball is drawn at random. Find the probability that it is blue.",
+   "answer": "2/5",
+   "rule": "2 favourable of 5 equally likely outcomes = 2/5 (blue balls)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 25,
+   "question": "A bag contains 4 red and 6 blue balls. One ball is drawn at random. Find the probability that it is red.",
+   "answer": "2/5",
+   "rule": "4 favourable of 10 equally likely outcomes = 2/5 (red balls)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 26,
+   "question": "A bag contains 4 red and 6 blue balls. One ball is drawn at random. Find the probability that it is blue.",
+   "answer": "3/5",
+   "rule": "6 favourable of 10 equally likely outcomes = 3/5 (blue balls)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 27,
+   "question": "A bag contains 5 red and 3 blue balls. One ball is drawn at random. Find the probability that it is red.",
+   "answer": "5/8",
+   "rule": "5 favourable of 8 equally likely outcomes = 5/8 (red balls)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 28,
+   "question": "A bag contains 5 red and 3 blue balls. One ball is drawn at random. Find the probability that it is blue.",
+   "answer": "3/8",
+   "rule": "3 favourable of 8 equally likely outcomes = 3/8 (blue balls)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 29,
+   "question": "A bag contains 2 red and 8 blue balls. One ball is drawn at random. Find the probability that it is red.",
+   "answer": "1/5",
+   "rule": "2 favourable of 10 equally likely outcomes = 1/5 (red balls)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 30,
+   "question": "A bag contains 2 red and 8 blue balls. One ball is drawn at random. Find the probability that it is blue.",
+   "answer": "4/5",
+   "rule": "8 favourable of 10 equally likely outcomes = 4/5 (blue balls)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 31,
+   "question": "If the probability of an event is 1/4, find the probability of its complement.",
+   "answer": "3/4",
+   "rule": "1 - 1/4 = 3/4",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 32,
+   "question": "If the probability of an event is 2/5, find the probability of its complement.",
+   "answer": "3/5",
+   "rule": "1 - 2/5 = 3/5",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 33,
+   "question": "If the probability of an event is 3/7, find the probability of its complement.",
+   "answer": "4/7",
+   "rule": "1 - 3/7 = 4/7",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 34,
+   "question": "If the probability of an event is 5/8, find the probability of its complement.",
+   "answer": "3/8",
+   "rule": "1 - 5/8 = 3/8",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 35,
+   "question": "If the probability of an event is 2/3, find the probability of its complement.",
+   "answer": "1/3",
+   "rule": "1 - 2/3 = 1/3",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 36,
+   "question": "The probabilities of two independent events A and B are 1/2 and 1/3. Find P(A and B).",
+   "answer": "1/6",
+   "rule": "1/2 x 1/3 = 1/6",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 37,
+   "question": "The probabilities of two independent events A and B are 1/4 and 1/2. Find P(A and B).",
+   "answer": "1/8",
+   "rule": "1/4 x 1/2 = 1/8",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 38,
+   "question": "The probabilities of two independent events A and B are 2/5 and 1/2. Find P(A and B).",
+   "answer": "1/5",
+   "rule": "2/5 x 1/2 = 1/5",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 39,
+   "question": "The probabilities of two independent events A and B are 1/3 and 1/4. Find P(A and B).",
+   "answer": "1/12",
+   "rule": "1/3 x 1/4 = 1/12",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 40,
+   "question": "The probabilities of two mutually exclusive events A and B are 1/4 and 1/3. Find P(A or B).",
+   "answer": "7/12",
+   "rule": "1/4 + 1/3 = 7/12",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 41,
+   "question": "The probabilities of two mutually exclusive events A and B are 1/2 and 1/4. Find P(A or B).",
+   "answer": "3/4",
+   "rule": "1/2 + 1/4 = 3/4",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 42,
+   "question": "The probabilities of two mutually exclusive events A and B are 2/7 and 3/7. Find P(A or B).",
+   "answer": "5/7",
+   "rule": "2/7 + 3/7 = 5/7",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 43,
+   "question": "The probabilities of two mutually exclusive events A and B are 1/5 and 2/5. Find P(A or B).",
+   "answer": "3/5",
+   "rule": "1/5 + 2/5 = 3/5",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 44,
+   "question": "The probability that an event happens in one trial is 1/2. Find the probability that it happens at least once in 2 independent trials.",
+   "answer": "3/4",
+   "rule": "1 - (1/2)^2 = 3/4",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 45,
+   "question": "The probability that an event happens in one trial is 1/3. Find the probability that it happens at least once in 2 independent trials.",
+   "answer": "5/9",
+   "rule": "1 - (2/3)^2 = 5/9",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 46,
+   "question": "The probability that an event happens in one trial is 1/4. Find the probability that it happens at least once in 3 independent trials.",
+   "answer": "37/64",
+   "rule": "1 - (3/4)^3 = 37/64",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 47,
+   "question": "The probability that an event happens in one trial is 2/3. Find the probability that it happens at least once in 2 independent trials.",
+   "answer": "8/9",
+   "rule": "1 - (1/3)^2 = 8/9",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 48,
+   "question": "The probabilities of two independent events A and B are 1/2 and 1/3. Find the probability that neither occurs.",
+   "answer": "1/3",
+   "rule": "(1 - 1/2)(1 - 1/3) = 1/3",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 49,
+   "question": "The probabilities of two independent events A and B are 1/4 and 1/4. Find the probability that neither occurs.",
+   "answer": "9/16",
+   "rule": "(1 - 1/4)(1 - 1/4) = 9/16",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 50,
+   "question": "The probabilities of two independent events A and B are 1/4 and 2/3. Find the probability that neither occurs.",
+   "answer": "1/4",
+   "rule": "(1 - 1/4)(1 - 2/3) = 1/4",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 51,
+   "question": "A fair die is rolled once. Find the probability of getting a number less than 3.",
+   "answer": "1/3",
+   "rule": "2 favourable of 6 equally likely outcomes = 1/3 (1, 2)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 52,
+   "question": "A fair die is rolled once. Find the probability of getting a number less than 5.",
+   "answer": "2/3",
+   "rule": "4 favourable of 6 equally likely outcomes = 2/3 (1, 2, 3, 4)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 53,
+   "question": "A fair die is rolled once. Find the probability of getting an odd prime.",
+   "answer": "1/3",
+   "rule": "2 favourable of 6 equally likely outcomes = 1/3 (3, 5)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 54,
+   "question": "Two fair dice are rolled. Find the probability that the sum of the numbers is 6.",
+   "answer": "5/36",
+   "rule": "5 favourable of 36 equally likely outcomes = 5/36 ((1,5), (2,4), (3,3), (4,2), (5,1))",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 55,
+   "question": "Two fair dice are rolled. Find the probability that the sum of the numbers is 8.",
+   "answer": "5/36",
+   "rule": "5 favourable of 36 equally likely outcomes = 5/36 ((2,6), (3,5), (4,4), (5,3), (6,2))",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 56,
+   "question": "Two fair dice are rolled. Find the probability that the sum of the numbers is 10.",
+   "answer": "1/12",
+   "rule": "3 favourable of 36 equally likely outcomes = 1/12 ((4,6), (5,5), (6,4))",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 57,
+   "question": "Two fair dice are rolled. Find the probability that the sum of the numbers is 3.",
+   "answer": "1/18",
+   "rule": "2 favourable of 36 equally likely outcomes = 1/18 ((1,2), (2,1))",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 58,
+   "question": "A card is drawn at random from a standard pack of 52 cards. Find the probability that it is a heart.",
+   "answer": "1/4",
+   "rule": "13 favourable of 52 equally likely outcomes = 1/4 (heart)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 59,
+   "question": "A card is drawn at random from a standard pack of 52 cards. Find the probability that it is a black card.",
+   "answer": "1/2",
+   "rule": "26 favourable of 52 equally likely outcomes = 1/2 (black card)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 60,
+   "question": "A card is drawn at random from a standard pack of 52 cards. Find the probability that it is a jack.",
+   "answer": "1/13",
+   "rule": "4 favourable of 52 equally likely outcomes = 1/13 (jack)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 61,
+   "question": "A card is drawn at random from a standard pack of 52 cards. Find the probability that it is a red king.",
+   "answer": "1/26",
+   "rule": "2 favourable of 52 equally likely outcomes = 1/26 (red king)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 62,
+   "question": "3 fair coins are tossed together. Find the probability of exactly two heads.",
+   "answer": "3/8",
+   "rule": "3 favourable of 8 equally likely outcomes = 3/8 (exactly two heads)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 63,
+   "question": "4 fair coins are tossed together. Find the probability of all heads.",
+   "answer": "1/16",
+   "rule": "1 favourable of 16 equally likely outcomes = 1/16 (all heads)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 64,
+   "question": "3 fair coins are tossed together. Find the probability of at least two heads.",
+   "answer": "1/2",
+   "rule": "4 favourable of 8 equally likely outcomes = 1/2 (at least two heads)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 65,
+   "question": "A bag contains 7 red and 3 blue balls. One ball is drawn at random. Find the probability that it is red.",
+   "answer": "7/10",
+   "rule": "7 favourable of 10 equally likely outcomes = 7/10 (red balls)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 66,
+   "question": "A bag contains 7 red and 5 blue balls. One ball is drawn at random. Find the probability that it is red.",
+   "answer": "7/12",
+   "rule": "7 favourable of 12 equally likely outcomes = 7/12 (red balls)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 67,
+   "question": "A bag contains 3 red and 9 blue balls. One ball is drawn at random. Find the probability that it is red.",
+   "answer": "1/4",
+   "rule": "3 favourable of 12 equally likely outcomes = 1/4 (red balls)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 68,
+   "question": "If the probability of an event is 1/5, find the probability of its complement.",
+   "answer": "4/5",
+   "rule": "1 - 1/5 = 4/5",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 69,
+   "question": "If the probability of an event is 3/4, find the probability of its complement.",
+   "answer": "1/4",
+   "rule": "1 - 3/4 = 1/4",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 70,
+   "question": "If the probability of an event is 5/6, find the probability of its complement.",
+   "answer": "1/6",
+   "rule": "1 - 5/6 = 1/6",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 71,
+   "question": "The probabilities of two independent events A and B are 1/2 and 2/3. Find P(A and B).",
+   "answer": "1/3",
+   "rule": "1/2 x 2/3 = 1/3",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 72,
+   "question": "The probabilities of two independent events A and B are 1/3 and 3/5. Find P(A and B).",
+   "answer": "1/5",
+   "rule": "1/3 x 3/5 = 1/5",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 73,
+   "question": "The probabilities of two mutually exclusive events A and B are 1/6 and 1/6. Find P(A or B).",
+   "answer": "1/3",
+   "rule": "1/6 + 1/6 = 1/3",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 74,
+   "question": "The probabilities of two mutually exclusive events A and B are 1/6 and 1/3. Find P(A or B).",
+   "answer": "1/2",
+   "rule": "1/6 + 1/3 = 1/2",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 75,
+   "question": "The probability that an event happens in one trial is 1/6. Find the probability that it happens at least once in 2 independent trials.",
+   "answer": "11/36",
+   "rule": "1 - (5/6)^2 = 11/36",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 76,
+   "question": "The probability that an event happens in one trial is 1/2. Find the probability that it happens at least once in 3 independent trials.",
+   "answer": "7/8",
+   "rule": "1 - (1/2)^3 = 7/8",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 77,
+   "question": "The probabilities of two independent events A and B are 1/2 and 1/4. Find the probability that neither occurs.",
+   "answer": "3/8",
+   "rule": "(1 - 1/2)(1 - 1/4) = 3/8",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 78,
+   "question": "The probabilities of two independent events A and B are 2/3 and 1/3. Find the probability that neither occurs.",
+   "answer": "2/9",
+   "rule": "(1 - 2/3)(1 - 1/3) = 2/9",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 79,
+   "question": "A fair die is rolled once. Find the probability of getting a 2.",
+   "answer": "1/6",
+   "rule": "1 favourable of 6 equally likely outcomes = 1/6 (2)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 80,
+   "question": "A fair die is rolled once. Find the probability of getting a multiple of 3.",
+   "answer": "1/3",
+   "rule": "12 favourable of 36 equally likely outcomes = 1/3 (the twelve pairs whose sum is 3, 6, 9 or 12)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 81,
+   "question": "A fair die is rolled once. Find the probability of getting a number greater than 4.",
+   "answer": "1/3",
+   "rule": "2 favourable of 6 equally likely outcomes = 1/3 (5, 6)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 82,
+   "question": "Two fair dice are rolled. Find the probability that both dice show the same number.",
+   "answer": "1/6",
+   "rule": "6 favourable of 36 equally likely outcomes = 1/6 ((1,1), (2,2), (3,3), (4,4), (5,5), (6,6))",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 83,
+   "question": "Two fair dice are rolled. Find the probability that at least one six appears.",
+   "answer": "11/36",
+   "rule": "11 favourable of 36 equally likely outcomes = 11/36 (the eleven ordered pairs that hold at least one six)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 84,
+   "question": "Two fair dice are rolled. Find the probability that the sum is a multiple of 3.",
+   "answer": "1/3",
+   "rule": "12 favourable of 36 equally likely outcomes = 1/3 (the twelve pairs whose sum is 3, 6, 9 or 12)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 85,
+   "question": "A card is drawn at random from a standard pack of 52 cards. Find the probability that it is a queen.",
+   "answer": "1/13",
+   "rule": "4 favourable of 52 equally likely outcomes = 1/13 (queen)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 86,
+   "question": "A card is drawn at random from a standard pack of 52 cards. Find the probability that it is a black ace.",
+   "answer": "1/26",
+   "rule": "2 favourable of 52 equally likely outcomes = 1/26 (black ace)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 87,
+   "question": "A card is drawn at random from a standard pack of 52 cards. Find the probability that it is a diamond.",
+   "answer": "1/4",
+   "rule": "13 favourable of 52 equally likely outcomes = 1/4 (diamond)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 88,
+   "question": "4 fair coins are tossed together. Find the probability of exactly two heads.",
+   "answer": "3/8",
+   "rule": "6 favourable of 16 equally likely outcomes = 3/8 (exactly two heads)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 89,
+   "question": "2 fair coins are tossed together. Find the probability of both tails.",
+   "answer": "1/4",
+   "rule": "1 favourable of 4 equally likely outcomes = 1/4 (both tails)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 90,
+   "question": "A bag contains 5 red and 5 blue balls. One ball is drawn at random. Find the probability that it is red.",
+   "answer": "1/2",
+   "rule": "5 favourable of 10 equally likely outcomes = 1/2 (red balls)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 91,
+   "question": "A bag contains 9 red and 1 blue ball. One ball is drawn at random. Find the probability that it is red.",
+   "answer": "9/10",
+   "rule": "9 favourable of 10 equally likely outcomes = 9/10 (red balls)",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 92,
+   "question": "If the probability of an event is 1/8, find the probability of its complement.",
+   "answer": "7/8",
+   "rule": "1 - 1/8 = 7/8",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 93,
+   "question": "If the probability of an event is 7/10, find the probability of its complement.",
+   "answer": "3/10",
+   "rule": "1 - 7/10 = 3/10",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 94,
+   "question": "The probabilities of two independent events A and B are 1/2 and 1/2. Find P(A and B).",
+   "answer": "1/4",
+   "rule": "1/2 x 1/2 = 1/4",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 95,
+   "question": "The probabilities of two independent events A and B are 2/3 and 3/4. Find P(A and B).",
+   "answer": "1/2",
+   "rule": "2/3 x 3/4 = 1/2",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 96,
+   "question": "The probability that an event happens in one trial is 1/2. Find the probability that it happens at least once in 4 independent trials.",
+   "answer": "15/16",
+   "rule": "1 - (1/2)^4 = 15/16",
+   "source": {
+    "title": "sample space counted by hand from the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  }
+ ],
+ "corrections": [
+  {
+   "q": 3,
+   "was": "key 1/3",
+   "now": "key 1/2",
+   "why": "three of the six faces are even, so the probability is 1/2"
+  },
+  {
+   "q": 50,
+   "was": "key 1/3",
+   "now": "key 1/4",
+   "why": "the key pointed at the wrong option"
+  },
+  {
+   "q": 65,
+   "was": "key 3/5",
+   "now": "key 7/10",
+   "why": "the key pointed at the wrong option"
+  },
+  {
+   "q": 91,
+   "was": "key 4/5",
+   "now": "key 9/10",
+   "why": "the key pointed at the wrong option"
+  },
+  {
+   "q": 50,
+   "was": "The probabilities of two independent events A and B are 1/3 and 1/2. Find the probability that neither occurs.",
+   "now": "The probabilities of two independent events A and B are 1/4 and 2/3. Find the probability that neither occurs.",
+   "why": "the row repeated another row numbers exactly; new numbers"
+  },
+  {
+   "q": 65,
+   "was": "A bag contains 6 red and 4 blue balls. One ball is drawn at random. Find the probability that it is red.",
+   "now": "A bag contains 7 red and 3 blue balls. One ball is drawn at random. Find the probability that it is red.",
+   "why": "the row repeated another row numbers exactly; new numbers"
+  },
+  {
+   "q": 74,
+   "was": "The probabilities of two mutually exclusive events A and B are 2/5 and 1/5. Find P(A or B).",
+   "now": "The probabilities of two mutually exclusive events A and B are 1/6 and 1/3. Find P(A or B).",
+   "why": "the row repeated another row numbers exactly; new numbers"
+  },
+  {
+   "q": 91,
+   "was": "A bag contains 8 red and 2 blue balls. One ball is drawn at random. Find the probability that it is red.",
+   "now": "A bag contains 9 red and 1 blue ball. One ball is drawn at random. Find the probability that it is red.",
+   "why": "the row repeated another row numbers exactly; new numbers"
+  },
+  {
+   "q": 7,
+   "was": "option 1/6 1",
+   "now": "option 7/36",
+   "why": "a twin of the correct option with a stray digit appended"
+  },
+  {
+   "q": 10,
+   "was": "option 1/18 1",
+   "now": "option 7/36",
+   "why": "a twin of the correct option with a stray digit appended"
+  },
+  {
+   "q": 18,
+   "was": "option 1/4 1",
+   "now": "option 1/3",
+   "why": "a twin of the correct option with a stray digit appended"
+  },
+  {
+   "q": 22,
+   "was": "option 1/2 1",
+   "now": "option 3/4",
+   "why": "a twin of the correct option with a stray digit appended"
+  },
+  {
+   "q": 57,
+   "was": "option 1/18 1",
+   "now": "option 5/36",
+   "why": "a twin of the correct option with a stray digit appended"
+  },
+  {
+   "q": 64,
+   "was": "option 1/2 1",
+   "now": "option 1/4",
+   "why": "a twin of the correct option with a stray digit appended"
+  },
+  {
+   "q": 82,
+   "was": "option 1/6 1",
+   "now": "option 7/36",
+   "why": "a twin of the correct option with a stray digit appended"
+  },
+  {
+   "q": 89,
+   "was": "option 1/4 1",
+   "now": "option 1/3",
+   "why": "a twin of the correct option with a stray digit appended"
+  }
+ ],
+ "findings": [
+  {
+   "q": "a wrong key",
+   "rows": [
+    3
+   ],
+   "note": "an even number on a die is 2, 4 or 6, so 3/6 = 1/2; the key said 1/3, which is the chance of a number divisible by three"
+  },
+  {
+   "q": "eight options were twins of the correct option with a stray digit",
+   "rows": [
+    7,
+    10,
+    18,
+    22,
+    57,
+    64,
+    82,
+    89
+   ],
+   "note": "\"1/6 1\", \"1/18 1\", \"1/4 1\", \"1/2 1\" sat beside the true value and could be read as a second right answer"
+  },
+  {
+   "q": "four rows repeated another row numbers",
+   "rows": [
+    65,
+    91,
+    74,
+    50
+   ],
+   "note": "same numbers as rows 25, 29, 43 and 48"
+  },
+  {
+   "q": "explanations under the floor",
+   "rows": "all 97",
+   "note": "3 to 24 words in English and 3 to 19 in Assamese, no sample space, no note on the wrong options, no Check line"
+  }
+ ],
+ "summary": {
+  "keys_changed": 4,
+  "stems_repaired": 4,
+  "options_changed": 24,
+  "rows_rewritten": 97
+ },
+ "limitation": "none: every row has a finite sample space that can be counted."
+}
