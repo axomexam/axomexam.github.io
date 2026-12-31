@@ -5,6 +5,18 @@ A wrong answer in a vocabulary item is almost always **a distractor that is itse
 reliably; a lexicon does. `audit/vocab_check.py` (T1–T10) is the mandatory first step on every vocabulary file, and it exits
 non-zero when a hard test fires. Do not start a batch without running it.
 
+## Numeric files (2026-12-30): recompute, then measure the prose
+- Solve every row from its stem (`audit/{alpha,mens,boats,ci,lcm,ages}.py`), then write the working with
+  `audit/gen_*.py`. Keys hold far more often than not; the defects are in the **options** (trailing `.0`, minus
+  signs, invalid `0` as a divisor), the **stems** (duplicate rows, the answer printed in the stem, no integer
+  solution) and the **prose** (one thin line, templated).
+- Two standing gates: `audit/numtrace.py` re-evaluates every "expression = value" and every "N = prime factors"
+  in the English text; `audit/skeleton.py` fails a file whose biggest digit-stripped skeleton covers >20% of rows.
+- Prose rules that follow: write arithmetic with `=` (so it can be checked) but write algebra with the word
+  "equals" (`4s + 6 = 3(s + 6)` makes the checker read "6 = 3"); name each wrong option by the quantity it equals;
+  give Assamese its own working line, not just "the answer is X".
+- Detail and per-batch numbers: `.openhands/memory/2026-12-30.md`.
+
 ## Tools built here
 - `audit/vocab_check.py` — WordNet battery: distractor==key, one headword/two keys, reused option sets, distractor
   contains headword, two options in one synset, lemma bridge (`break` beside `demolish`), antonym keys without a
