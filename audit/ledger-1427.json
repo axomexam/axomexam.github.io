@@ -1,0 +1,48 @@
+{
+ "batch": 1427,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/rrb-ntpc/general-awareness/static-gk-computers/basic-computers/question-001.json"
+ ],
+ "rows": 301,
+ "why": "first audit. Eight rows were defective before prose could start: five printed their own answer in the stem, two carried an option set that could not answer the question at all, and one repeated the firewall row.",
+ "rows_rewritten": 301,
+ "stems_rewritten": 8,
+ "keys_changed": 1,
+ "method": "Each row checked on the one fact it asks for: the device, protocol, shortcut, function or number system. Where two rows shared a fact the pair was split onto a different fact of the same subject.",
+ "stem_repairs": {
+  "note": "rows 60, 135, 136, 209 and 226 printed the answer in the stem; row 131 asked for an Excel function while offering Letters/Numbers/Roman numerals/Symbols; row 132 asked for MIN's job with the same data-type options; row 245 repeated row 237's firewall fact",
+  "rows": [
+   60,
+   131,
+   132,
+   135,
+   136,
+   209,
+   226,
+   245
+  ]
+ },
+ "key_changes": {
+  "note": "row 245 moved from Firewall to Compiler, on the executable-before-the-run fact",
+  "rows": [
+   245
+  ]
+ },
+ "option_repairs": {
+  "count": 65,
+  "note": "option cells whose Assamese text was the bare English acronym now carry the Assamese name with the acronym in brackets"
+ },
+ "gates": {
+  "audit_file": "clean 301 / failing 0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=75 B=76 C=75 D=75, PASS",
+  "no_removal": "PASS 301 to 301",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS 0 reused cells",
+  "skeleton": "PASS"
+ },
+ "cross_file_repairs": {},
+ "notes": "rows 185 and 186 both concern browsers and rows 250 and 251 are the compiler/interpreter pair; each explanation names the neighbouring row so the pairs read as deliberate."
+}
