@@ -1,0 +1,31 @@
+{
+ "batch": 1417,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/assam-police-si/general-knowledge-science-current-affairs/indian-world-geography/question-001.json"
+ ],
+ "rows": 8,
+ "why": "first audit. Row 2 answered a count question with a figure that was not in the option list.",
+ "rows_rewritten": 8,
+ "options_rewritten": 1,
+ "keys_changed": 1,
+ "stems_rewritten": 0,
+ "method": "each fact checked against its standard figure: peak heights, the Kaziranga date, the seven national parks of Assam, planetary distances, the Brahmaputra names by country, tributary discharge, hill stations and river lengths inside India",
+ "key_changes": {
+  "note": "row 2: the stem asks how many national parks Assam has, the explanation ends 'so the answer is 7', and 7 was not among the options while the key pointed at 8. Option D now reads 7 and the key is unchanged",
+  "rows": [
+   2
+  ]
+ },
+ "gates": {
+  "audit_file": "clean 8 / failing 0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=4 B=2 D=2, PASS",
+  "no_removal": "PASS 8 to 8",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS",
+  "skeleton": "PASS"
+ },
+ "cross_file_repairs": {}
+}
