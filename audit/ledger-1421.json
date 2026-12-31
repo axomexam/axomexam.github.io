@@ -1,0 +1,42 @@
+{
+ "batch": 1421,
+ "date": "2026-12-30",
+ "files": [
+  "data/trending-topics/assam-freedom-fighters.json"
+ ],
+ "rows": 150,
+ "why": "first audit of the trending-topic bank. Two rows named a leader for a revolt he could not have led, two rows asked the same thing twice, one row carried an unsupported family relation, one an unverifiable conference, and one invited a year mismatch.",
+ "rows_rewritten": 150,
+ "options_rewritten": 24,
+ "keys_changed": 0,
+ "stems_rewritten": 7,
+ "method": "Every row checked against the record of its event: the date of a hanging or a firing, the district of a site, the office a leader held, the year an organisation was founded. Where a row could not be supported, the question was replaced by a fact that can be checked rather than the key being moved.",
+ "stem_repairs": {
+  "note": "rows 41 and 127 answered the 1893-94 Kamrup and Rangiya protests with Gomdhar Konwar, who rose in 1828; row 62 called Nabin Chandra Bordoloi the father of Gopinath Bordoloi; row 95 placed an All India Women's Conference in Assam in 1937; row 143 repeated row 131; row 144 repeated row 92 and called a Naga leader Assamese; row 113 named 1919 in the stem with 1921 as the answer",
+  "rows": [
+   41,
+   62,
+   95,
+   113,
+   127,
+   143,
+   144
+  ]
+ },
+ "key_changes": {
+  "note": "no key was moved; the six rewritten rows carry a new answer at the same slot",
+  "rows": []
+ },
+ "gates": {
+  "audit_file": "clean 150 / failing 0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=42 B=37 C=35 D=36, PASS",
+  "no_removal": "PASS 150 to 150",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS 0 reused cells",
+  "skeleton": "PASS"
+ },
+ "cross_file_repairs": {},
+ "notes": "two rows rest on local tradition rather than a printed record: Laluk as leader of the Phulaguri peasants and the figure of about 140 dead at Patharughat. Both are the figures the Assamese accounts give and both rows agree with each other."
+}
