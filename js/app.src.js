@@ -689,7 +689,20 @@
     return Array.isArray(val) ? val.join("\n") : String(val);
   }
 
+  // Spelling tests can have four different spellings with the same translation.
+  // Keep both the options and the resolved key distinguishable in that case.
   function getOptionsList(item, forcedLang) {
+    const lang = forcedLang || (state.mock && state.mock.testLang) || state.lang;
+    const options = rawOptionsList(item, lang);
+    if (lang !== "as" || options.length < 2 || options.some(x => !x.trim()) ||
+        new Set(options).size === options.length) return options;
+    const en = rawOptionsList(item, "en");
+    if (en.length !== options.length || en.some(x => !x.trim()) ||
+        new Set(en).size !== en.length) return options;
+    return options.map((x, i) => options.indexOf(x) === options.lastIndexOf(x) ? x : en[i] + " (" + x + ")");
+  }
+
+  function rawOptionsList(item, forcedLang) {
     if (!item) return [];
     const targetLang = forcedLang || ((state.mock && state.mock.testLang) ? state.mock.testLang : state.lang);
     const longLang = targetLang === "en" ? "english" : "assamese";
@@ -1943,7 +1956,7 @@
     resetScroll();
     updateSEO();
     syncCurrentAffairsStaticBlock(segs[0] === "current-affairs" ? (segs[1] || "index") : null);
-    syncExtraStaticBlock(segs.length ? window.location.pathname : null);
+    syncExtraStaticBlock(segs.length && segs[0] !== "updates" ? window.location.pathname : null);
     clearReadProgress();
 
     if (segs[0] !== "mock-test" && state.mock && state.mock.timerId) {
@@ -2629,6 +2642,15 @@
     return bits.map((b, i) => (i ? `<span class="bc-sep">/</span>` : "") + b).join("");
   }
 
+  function showQuestionLoadError(main) {
+    const as = state.lang === "as";
+    main.innerHTML = '<section class="section"><div class="container"><p role="alert">' +
+      (as ? "সকলো প্ৰশ্ন লোড কৰিব পৰা নগ’ল।" : "Some questions could not be loaded.") +
+      '</p><button type="button" class="btn btn-primary" data-retry-questions>' +
+      (as ? "পুনৰ চেষ্টা কৰক" : "Try again") + "</button></div></section>";
+    main.querySelector("[data-retry-questions]").onclick = () => location.reload();
+  }
+
   async function renderTopicPage(main, rec) {
     main.innerHTML = `<div class="loader"><div class="spinner"></div><p>${t("load.loading")}</p></div>`;
     try {
@@ -2638,7 +2660,7 @@
         rec.topic.title = rec.topic.title || rec.title;
         rec.nQuestions = (data.questions || []).length;
       }
-    } catch { }
+    } catch { return showQuestionLoadError(main); }
 
     if (rec.cat.id === "study-guides") {
       return renderDedicatedArticlePage(main, rec);
@@ -3036,7 +3058,7 @@
   }
 
   /* ================= Detailed Bilingual Legal Pages ================= */
-  function renderStatic(main, key) {
+  async function renderStatic(main, key) {
     const isAs = state.lang === "as";
     let title = "";
     let desc = "";
@@ -3721,111 +3743,35 @@
     } else if (key === "updates") {
       title = isAs ? "সমল হালনাগাদ" : "Content Updates";
       desc = isAs ? "axomexam.in ৰ অধ্যয়ন সামগ্ৰীত কৰা সংশোধন, পাঠ্যক্ৰমৰ হালনাগাদ, নতুন শিতান আৰু সম্পাদকীয় পৰিৱৰ্তনৰ তাৰিখসহ ৰেকৰ্ড।" : "A dated record of corrections, syllabus updates, new sections and editorial changes made to axomexam.in study material.";
-      content = isAs ? `
-        <p>এই পৃষ্ঠাই অধ্যয়ন সামগ্ৰী আৰু ছাইট পৰিচালনাৰ পদ্ধতিত কৰা উল্লেখযোগ্য পৰিৱৰ্তন লিপিবদ্ধ কৰে। সৰু বানান সংশোধন তালিকাভুক্ত নকৰা হয়, কিন্তু পাঠ্যক্ৰমৰ পৰিৱৰ্তন, নতুন শিতান, উত্তৰৰ সংশোধন আৰু নীতিৰ পৰিৱৰ্তন লিপিবদ্ধ কৰা হয়। নতুন ভুক্তি প্ৰথমে দেখুওৱা হয়।</p>
-
-        <h2>5 নৱেম্বৰ 2026 &mdash; এঘাৰখন বিষয় পৃষ্ঠাত অসমীয়া টোকা</h2>
-        <ul>
-          <li>কেৱল ইংৰাজী প্ৰবন্ধ থকা এঘাৰখন বিষয় পৃষ্ঠাত অসমীয়া অধ্যয়ন টোকা যোগ কৰা হৈছে, যাতে প্ৰতিখন পৃষ্ঠা আৰু তাৰ অসমীয়া সংস্কৰণত দুয়োটা ভাষাৰ সমল থাকে।</li>
-          <li>সেই অসমীয়া টোকা লিখা build ধাপটোও যোগ কৰা হৈছে, যাতে ভৱিষ্যতে পুনৰ নিৰ্মাণ কৰিলেও সেয়া হেৰাই নাযায়।</li>
-        </ul>
-
-        <h2>4 নৱেম্বৰ 2026 &mdash; প্ৰতিখন সূচী পৃষ্ঠাত অধ্যয়ন সামগ্ৰী যোগ</h2>
-        <ul>
-          <li>শ্ৰেণী, পৰীক্ষা, মক-টেষ্ট, পূৰ্বৰ বছৰৰ প্ৰশ্ন আৰু বিষয় সূচী পৃষ্ঠাসমূহক চমু লিংক-তালিকাৰ পৰা বিষয়ভিত্তিক পৰিসৰ, জীৱন্ত প্ৰশ্নসংখ্যা, সমাধান কৰা নমুনা প্ৰশ্ন আৰু পুনৰালোচনা টোকাসহ সম্পূৰ্ণ অধ্যয়ন পৃষ্ঠালৈ বৃদ্ধি কৰা হৈছে।</li>
-          <li>একেই পৃষ্ঠাসমূহত অসমীয়া আৰু ইংৰাজী দুয়োটা ভাষাত চমু সঘনাই সোধা প্ৰশ্ন শিতান যোগ কৰা হৈছে।</li>
-          <li>এই পৃষ্ঠাসমূহৰ অসমীয়া সংস্কৰণ পুনৰ নিৰ্মাণ কৰা হৈছে যাতে দুয়োটা ভাষাই একে সামগ্ৰী বহন কৰে।</li>
-        </ul>
-
-        <h2>3 নৱেম্বৰ 2026 &mdash; প্ৰতিষ্ঠাপকৰ পৰিচয় আৰু সম্পাদকীয় স্বচ্ছতা</h2>
-        <ul>
-          <li>প্ৰতিষ্ঠাপক আৰু মুখ্য সম্পাদক বপন বৰ্মনক সম্পাদকীয় দল পৃষ্ঠাত দৃশ্যমান পৰিচয় আৰু ৰাজহুৱা যোগাযোগ লিংকসহ যোগ কৰা হৈছে।</li>
-          <li>প্ৰতিষ্ঠাপকক ছাইটৰ Organization structured data ত এজন ব্যক্তি হিচাপে লিপিবদ্ধ কৰা হৈছে আৰু তেওঁৰ পৰিচয় পৃষ্ঠাৰ সৈতে সংযোগ কৰা হৈছে, যাতে ছাইট এজন নামযুক্ত আৰু দায়বদ্ধ প্ৰকাশকৰ নামত চলিব পাৰে।</li>
-          <li>সম্পাদকীয় নীতি, সংশোধন নীতি আৰু প্ৰকাশকৰ যোগাযোগৰ তথ্য Organization structured data ত প্ৰকাশ কৰা হৈছে, যাতে সন্ধান ইঞ্জিনে ছাইটৰ দায়িত্ব কাৰ ওপৰত আছে সেয়া যাচাই কৰিব পাৰে।</li>
-        </ul>
-
-
-        <h2>23 অক্টোবৰ 2026 &mdash; সম্পাদকীয় গুণগত পৰ্যালোচনা</h2>
-        <ul>
-          <li>লেখক পৰিচয়, উৎসৰ টোকা আৰু শেষ হালনাগাদৰ তাৰিখকে ধৰি প্ৰতিটো বিষয় পৃষ্ঠাৰ সম্পাদকীয় উপস্থাপন পৰ্যালোচনা কৰা হৈছে।</li>
-          <li>সন্ধান ইঞ্জিনে ব্যৱহাৰ নকৰা আৰু পাঠকক সহায় নকৰা keyword meta টেগ আঁতৰোৱা হৈছে।</li>
-          <li>বাণিজ্যিক প্ৰসংগ পুথিৰ উল্লেখ চৰকাৰী পাঠ্যক্ৰম আৰু ৰাজহুৱা উৎসৰ উল্লেখেৰে সলনি কৰা হৈছে, আৰু প্ৰভাৱিত বাক্যবোৰ নিজৰ শব্দত পুনৰ লিখা হৈছে।</li>
-          <li>এই পৰিৱৰ্তন-তালিকা, <a href="/editorial-policy/">সম্পাদকীয় নীতি</a>, <a href="/editorial-team/">সম্পাদকীয় দল</a> পৃষ্ঠা আৰু <a href="/sources/">চৰকাৰী উৎস</a> পৃষ্ঠা যোগ কৰা হৈছে।</li>
-          <li>ভুল পৃষ্ঠা, ৰিডাইৰেক্ট পৃষ্ঠা, সন্ধান পৃষ্ঠা আৰু অধ্যয়ন সামগ্ৰী নথকা অন্য স্ক্ৰীনৰ পৰা বিজ্ঞাপন আঁতৰোৱা হৈছে।</li>
-        </ul>
-
-        <h2>22 অক্টোবৰ 2026 &mdash; নকল বিৱৰণৰ সংশোধন</h2>
-        <ul>
-          <li>সন্ধান ইঞ্জিনৰ ছাইট স্কেনত ধৰা পৰা এখন নকল meta description টেগ আঁতৰোৱা হৈছে।</li>
-        </ul>
-
-        <h2>2 অক্টোবৰ 2026 &mdash; চলিত ঘটনাৱলীৰ হালনাগাদ</h2>
-        <ul>
-          <li>অৰ্থনীতি আৰু বেংকিং, পৰিৱেশ আৰু পৰিৱেশ বিজ্ঞান, শীৰ্ষ সন্মিলন, ৰেংকিং আৰু প্ৰতিবেদন, আৰু মৃতকৰ্মকে ধৰি চলিত ঘটনাৱলীৰ শিতানসমূহ হালনাগাদ কৰা হৈছে।</li>
-        </ul>
-
-        <h2>18 ছেপ্তেম্বৰ 2026 &mdash; ছাইট প্ৰকাশ</h2>
-        <ul>
-          <li>অসমৰ প্ৰতিযোগিতামূলক পৰীক্ষাৰ বাবে বিষয়ভিত্তিক দ্বিভাষিক প্ৰশ্ন-সংগ্ৰহ, মক টেষ্ট, বিগত বৰ্ষৰ প্ৰশ্নকাকত আৰু PDF নোট প্ৰকাশ কৰা হৈছে।</li>
-        </ul>
-
-        <h2>হালনাগাদ কেনেদৰে লিপিবদ্ধ কৰা হয়</h2>
-        <p>কোনো পৃষ্ঠা সংশোধন কৰিলে তাৰ শেষ হালনাগাদৰ তাৰিখ সলনি হয়, আৰু পাঠকে শিকা বা নিৰ্ভৰ কৰা তথ্যত প্ৰভাৱ পৰিলে পৰিৱৰ্তনৰ সাৰাংশ ইয়াত দিয়া হয়। পৰীক্ষাৰ জাননী, পাঠ্যক্ৰমৰ পৰিৱৰ্তন আৰু উত্তৰৰ সংশোধন সদায় লিপিবদ্ধ কৰা হয়। নতুন সামগ্ৰী <a href="/feed.xml">RSS ফীড</a>ৰ জৰিয়তে অনুসৰণ কৰিব পাৰে বা <a href="/contact/">যোগাযোগ পৃষ্ঠা</a>ৰ জৰিয়তে প্ৰয়োজনীয় সংশোধন জনাব পাৰে।</p>
-
-        <p style="margin-top:24px; padding-top:16px; border-top:1px solid var(--border,#e2e8f0); font-size:0.88rem; color:#64748b;"><strong>শেষ হালনাগাদ:</strong> 5 নৱেম্বৰ 2026 &middot; প্ৰকাশক: axomexam.in</p>
-      ` : `
-        <p>This page records substantive changes to the study material and to the way the site is run. Small spelling fixes are not listed, but syllabus changes, new sections, corrections to answers and policy changes are. The newest entries appear first.</p>
-
-        <h2>5 November 2026 &mdash; Assamese notes on eleven topic pages</h2>
-        <ul>
-          <li>Added Assamese study notes to eleven topic pages that carried only the English article, so each page and its Assamese version now show content in both languages.</li>
-          <li>Added the build step that writes those Assamese notes, so a future rebuild cannot drop them again.</li>
-        </ul>
-
-        <h2>4 November 2026 &mdash; Study content added to every index page</h2>
-        <ul>
-          <li>Expanded the category, exam, mock-test, previous-year and topic index pages from short link lists into full study pages with topic-wise coverage, live question counts, worked sample questions and revision notes.</li>
-          <li>Added a short frequently-asked-questions section to the same pages, written in both English and Assamese.</li>
-          <li>Rebuilt the Assamese versions of those pages so the two languages carry the same content.</li>
-        </ul>
-
-        <h2>3 November 2026 &mdash; Founder attribution and editorial transparency</h2>
-        <ul>
-          <li>Added the founder and editor-in-chief, Bapon Barmon, to the editorial team page with a visible profile and a public contact link.</li>
-          <li>Recorded the founder in the site&#39;s Organization structured data as a Person, linked to the founder&#39;s profile page, so that the site is attributed to a named and accountable publisher.</li>
-          <li>Published the editorial policy, corrections policy and publisher contact details in the Organization structured data so that search engines can verify who is responsible for the site.</li>
-        </ul>
-
-
-        <h2>23 October 2026 &mdash; Editorial quality review</h2>
-        <ul>
-          <li>Reviewed the editorial presentation of every topic page, including author attribution, source notes and last-updated dates.</li>
-          <li>Removed keyword meta tags that were not used by search engines and did not help readers.</li>
-          <li>Replaced references to commercial reference books with official syllabus and public-source references, and rewrote the affected sentences in our own words.</li>
-          <li>Added this changelog, the <a href="/editorial-policy/">editorial policy</a>, the <a href="/editorial-team/">editorial team</a> page and the <a href="/sources/">official sources</a> page.</li>
-          <li>Removed advertising from error pages, redirect pages, search pages and other screens without study content.</li>
-        </ul>
-
-        <h2>22 October 2026 &mdash; Duplicate description fix</h2>
-        <ul>
-          <li>Removed a duplicate meta description tag that had been flagged during a search-engine site scan.</li>
-        </ul>
-
-        <h2>2 October 2026 &mdash; Current affairs update</h2>
-        <ul>
-          <li>Updated the current affairs sections, including economy and banking, environment and ecology, summits and conferences, rankings and reports, and obituaries.</li>
-        </ul>
-
-        <h2>18 September 2026 &mdash; Site published</h2>
-        <ul>
-          <li>Published the topic-wise bilingual question banks, mock tests, previous year papers and PDF notes for Assam competitive examinations.</li>
-        </ul>
-
-        <h2>How updates are recorded</h2>
-        <p>When a page is corrected, its last-updated date changes and the change is summarised here if it affects what a reader learns or relies on. Exam notifications, syllabus changes and corrections to answers are always recorded. You can follow new material through the <a href="/feed.xml">RSS feed</a> or report a needed correction through the <a href="/contact/">contact page</a>.</p>
-
-        <p style="margin-top:24px; padding-top:16px; border-top:1px solid var(--border,#e2e8f0); font-size:0.88rem; color:#64748b;"><strong>Last updated:</strong> 5 November 2026 &middot; Publisher: axomexam.in</p>
-      `;
+      // The bilingual static articles are the change log. Reuse the initial
+      // document on direct loads and read the matching page on SPA navigation.
+      const lang = isAs ? "as" : "en";
+      const selector = 'article[data-updates="' + lang + '"]';
+      let article = main.querySelector(selector);
+      if (!article) {
+        const url = isAs ? "/as/updates/" : "/updates/";
+        const marker = document.createElement("div");
+        marker.className = "loader";
+        marker.textContent = t("load.loading");
+        main.replaceChildren(marker);
+        try {
+          const response = await fetch(url, { cache: "no-cache" });
+          if (!response.ok) throw new Error("Updates unavailable");
+          const doc = new DOMParser().parseFromString(await response.text(), "text/html");
+          article = doc.querySelector(selector);
+          if (!article) throw new Error("Missing updates article");
+        } catch {
+          if (marker.parentNode === main) {
+            const link = document.createElement("a");
+            link.href = url;
+            link.textContent = isAs ? "পুনৰ চেষ্টা কৰক" : "Try loading the updates again";
+            marker.replaceChildren(link);
+          }
+          return;
+        }
+        if (marker.parentNode !== main || state.lang !== lang || parsePath()[0] !== "updates") return;
+      }
+      content = article.innerHTML;
     } else {
       content = `<p>${t(`page.${key}.p1`)}</p>`;
     }
@@ -4037,7 +3983,8 @@
       const titleEn = normalizeText(localized({ en: r.title.en }));
       const titleAs = normalizeText(localized({ as: r.title.as }));
       const tagHits = (r.tags || []).filter((tag) => normalizeText(tag).includes(q));
-      const qHits = (r.topic.questions || []).filter((item) => {
+      const rows = state.searchRows?.[r.path];
+      const qHits = rows ? rows.filter(line => line.includes(q)) : (r.topic.questions || []).filter((item) => {
         const qStr = (typeof item.q === "object" ? allLangs(item.q) : (item.q || item.question_en || "") + " " + (item.question_as || ""));
         const aStr = (typeof item.a === "object" ? allLangs(item.a) : (item.a || item.answer_en || "") + " " + (item.answer_as || ""));
         return normalizeText(qStr).includes(q) || normalizeText(aStr).includes(q);
@@ -4052,33 +3999,21 @@
     return hits.sort((a, b) => b.score - a.score).slice(0, searchLimit);
   }
 
-  /* Full-text search over question/answer bodies needs every topic loaded.
-     Instead of downloading all of them on boot (the old behaviour, ~24 MB),
-     the corpus is loaded on demand the first time the user actually searches,
-     with limited concurrency, and cached for the rest of the session. */
+  // Keep search snippets separate from the full questions used for reading and PDFs.
   let _searchCorpusPromise = null;
   function ensureSearchCorpus() {
     if (state.searchCorpusReady) return Promise.resolve();
     if (_searchCorpusPromise) return _searchCorpusPromise;
     _searchCorpusPromise = (async () => {
-      const queue = state.topicIndex.filter((r) => !(r.topic && Array.isArray(r.topic.questions) && r.topic.questions.length));
-      const worker = async () => {
-        while (queue.length) {
-          const rec = queue.shift();
-          try {
-            const data = await API.getTopic(rec.cat.id, rec.topic.id, rec.sub && rec.sub.id, rec.cat && rec.cat.contentLayout);
-            if (data) {
-              const list = Array.isArray(data) ? data : (Array.isArray(data.questions) ? data.questions : []);
-              rec.topic.questions = list;
-              if (!rec.nQuestions) rec.nQuestions = list.length;
-            }
-          } catch (e) { /* individual topic failures are non-fatal */ }
-        }
-      };
-      const workers = Math.min(8, queue.length);
-      await Promise.all(Array.from({ length: workers }, worker));
+      const res = await fetch("/data/search-questions.json", { cache: "no-cache" });
+      if (!res.ok) throw new Error("Search HTTP " + res.status);
+      const rows = await res.json();
+      if (!rows || typeof rows !== "object" || Array.isArray(rows)) throw new Error("Invalid search index");
+      state.searchRows = rows;
       state.searchCorpusReady = true;
-    })().finally(() => { _searchCorpusPromise = null; });
+    })().catch(() => {
+      // Topic titles and tags remain searchable. Retry on the next search.
+    }).finally(() => { _searchCorpusPromise = null; });
     return _searchCorpusPromise;
   }
 
@@ -5406,7 +5341,7 @@
     let meta = null;
     let questions = [];
     try { meta = await API.getCurrentAffairsCategory(catId); } catch (e) { meta = null; }
-    try { questions = await API.listCurrentAffairsQuestions(catId); } catch (e) { questions = []; }
+    try { questions = await API.listCurrentAffairsQuestions(catId); } catch (e) { return showQuestionLoadError(main); }
     if (!Array.isArray(questions)) questions = [];
 
     if (!meta) {
@@ -6203,7 +6138,7 @@
      paper. Rendered under the question list in the reader's own language. */
   const examNotesCache = {};
   async function examNotesSectionHTML(examId, leafId, lang) {
-    if (!leafId) return "";
+    if (!leafId || !findExam(examId)?.hasNotes) return "";
     if (!examNotesCache[examId]) examNotesCache[examId] = await API.getExamNotes(examId);
     const book = examNotesCache[examId] || {};
     const note = book[leafId];
@@ -6472,7 +6407,7 @@
     const secHref = `/exams/${encodeURIComponent(examId)}/${encodeURIComponent(sectionId)}`;
 
     let questions = [];
-    try { questions = await API.listExamQuestions(examId, sectionId, subId); } catch (e) { questions = []; }
+    try { questions = await API.listExamQuestions(examId, sectionId, subId); } catch (e) { return showQuestionLoadError(main); }
     if (!Array.isArray(questions)) questions = [];
 
     const readLang = state.lang === "as" ? "as" : "en";
@@ -6571,7 +6506,7 @@
     const subHref = `${secHref}/${encodeURIComponent(subId)}`;
 
     let questions = [];
-    try { questions = await API.listExamQuestions(examId, sectionId, subId, childId); } catch (e) { questions = []; }
+    try { questions = await API.listExamQuestions(examId, sectionId, subId, childId); } catch (e) { return showQuestionLoadError(main); }
     if (!Array.isArray(questions)) questions = [];
 
     const readLang = state.lang === "as" ? "as" : "en";

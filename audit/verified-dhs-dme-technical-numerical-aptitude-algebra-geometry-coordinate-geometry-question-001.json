@@ -1,2455 +1,612 @@
 {
  "batch": 1382,
  "file": "data/exams/dhs-dme-technical/numerical-aptitude/algebra-geometry/coordinate-geometry/question-001.json",
- "date": "2026-12-30",
  "count": 95,
- "mode": "Full rebuild of the explanations. Every key was recomputed from the coordinates or constants in the stem before any text was written. Each explanation applies the formula, shows the arithmetic and says what each wrong option represents.",
+ "date": "2026-12-31",
  "confirmed": [
   {
    "q": 0,
    "question": "The distance between the points (0, 0) and (3, 4) is",
    "answer": "5 units",
-   "rule": "The distance between two points is found with the square root of the sum of the squared differences: here the differences are 3 - 0 = 3 and 4 - 0 = 4, so the distance is the square root of 9 + 16 = 25, which is 5 units",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The horizontal change from 0 to 3 is 3, and the vertical change from 0 to 4 is 4. These form the perpendicular sides of a right triangle. By Pythagoras the squared distance is 3² + 4² = 25. The required length is the positive square root, 5 units."
   },
   {
    "q": 1,
    "question": "The midpoint of the line joining (2, 6) and (8, 4) is",
    "answer": "(5, 5)",
-   "rule": "The midpoint of two points is the average of their x-coordinates and the average of their y-coordinates: (2 + 8)/2 = 5 and (6 + 4)/2 = 5, so the midpoint is (5, 5)",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 2,
-   "question": "Find the distance between the points (0, 0) and (8, 6).",
-   "answer": "10",
-   "rule": "The differences are 8 - 0 = 8 and 6 - 0 = 6, so the distance is the square root of 64 + 36 = 100, that is 10 units",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "A midpoint splits the displacement equally in both directions. Average the horizontal coordinates first, (2 + 8) ÷ 2 = 5. Average the vertical coordinates separately, (6 + 4) ÷ 2 = 5. Keeping the horizontal coordinate first gives (5, 5). Doubling these coordinates recovers the original sums 10 and 10."
   },
   {
    "q": 3,
    "question": "Find the distance between the points (1, 2) and (4, 6).",
    "answer": "5",
-   "rule": "The differences are 4 - 1 = 3 and 6 - 2 = 4, so the distance is the square root of 9 + 16 = 25 = 5. 6 is the sum of the differences, 4 is one difference, and 7 is the sum of the coordinates of the second point",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The horizontal change from 1 to 4 is 3, and the vertical change from 2 to 6 is 4. These form the perpendicular sides of a right triangle. By Pythagoras the squared distance is 3² + 4² = 25. The required length is the positive square root, 5 units."
   },
   {
    "q": 4,
    "question": "Find the distance between the points (-2, 3) and (4, 11).",
    "answer": "10",
-   "rule": "The differences are 4 - (-2) = 6 and 11 - 3 = 8, so the distance is the square root of 36 + 64 = 100 = 10. 11 is one coordinate, 9 is the sum of the two differences, and 14 is the sum of the y-coordinates",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 5,
-   "question": "Find the distance between the points (-4, 1) and (5, 1).",
-   "answer": "9",
-   "rule": "Both points sit on the line y = 1, so the distance is simply the gap between the x-coordinates: 5 - (-4) = 9 units. 10 would need a vertical offset as well, 8 is the gap between the two numbers without the sign, and 13 is the sum of the coordinates 4 and 9",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The horizontal change from -2 to 4 is 6, and the vertical change from 3 to 11 is 8. These form the perpendicular sides of a right triangle. By Pythagoras the squared distance is 6² + 8² = 100. The required length is the positive square root, 10 units."
   },
   {
    "q": 6,
    "question": "Find the distance between the points (2, 3) and (8, 11).",
    "answer": "10",
-   "rule": "The differences are 8 - 2 = 6 and 11 - 3 = 8, so the distance is the square root of 36 + 64 = 100 = 10. 11 is one coordinate, 9 is the sum of the differences, and 14 is the sum of the x-coordinates",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The horizontal change from 2 to 8 is 6, and the vertical change from 3 to 11 is 8. These form the perpendicular sides of a right triangle. By Pythagoras the squared distance is 6² + 8² = 100. The required length is the positive square root, 10 units."
   },
   {
    "q": 7,
    "question": "Find the midpoint of the line segment joining (2, 4) and (8, 10).",
    "answer": "(5, 7)",
-   "rule": "A midpoint averages each coordinate separately: (2 + 8)/2 = 5 and (4 + 10)/2 = 7, so the answer is (5, 7). (10, 14) is the sum without dividing, (6, 6) treats both coordinates alike, and (7, 5) has the two numbers swapped",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "A midpoint splits the displacement equally in both directions. Average the horizontal coordinates first, (2 + 8) ÷ 2 = 5. Average the vertical coordinates separately, (4 + 10) ÷ 2 = 7. Keeping the horizontal coordinate first gives (5, 7). Doubling these coordinates recovers the original sums 10 and 14."
   },
   {
    "q": 8,
    "question": "Find the midpoint of the line segment joining (-3, 5) and (7, -1).",
    "answer": "(2, 2)",
-   "rule": "Averaging the coordinates gives ((-3 + 7)/2, (5 + (-1))/2) = (4/2, 4/2) = (2, 2). (4, 4) is the sum without dividing, (10, -6) mixes the coordinates, and (3, 1) halves the differences instead of the sums",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "A midpoint splits the displacement equally in both directions. Average the horizontal coordinates first, (-3 + 7) ÷ 2 = 2. Average the vertical coordinates separately, (5 + -1) ÷ 2 = 2. Keeping the horizontal coordinate first gives (2, 2). Doubling these coordinates recovers the original sums 4 and 4."
   },
   {
    "q": 9,
    "question": "Find the midpoint of the line segment joining (0, 0) and (6, 8).",
    "answer": "(3, 4)",
-   "rule": "The midpoints are (0 + 6)/2 = 3 and (0 + 8)/2 = 4, so the point is (3, 4). (6, 8) is the end point itself, (4, 3) has the coordinates swapped, and (4, 6) halves the wrong pair",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "A midpoint splits the displacement equally in both directions. Average the horizontal coordinates first, (0 + 6) ÷ 2 = 3. Average the vertical coordinates separately, (0 + 8) ÷ 2 = 4. Keeping the horizontal coordinate first gives (3, 4). Doubling these coordinates recovers the original sums 6 and 8."
   },
   {
    "q": 10,
    "question": "Find the midpoint of the line segment joining (4, -2) and (10, 6).",
    "answer": "(7, 2)",
-   "rule": "The averages are (4 + 10)/2 = 7 and (-2 + 6)/2 = 2, so the midpoint is (7, 2). (14, 4) is the sum of the coordinates without dividing, (6, 8) is the difference of the coordinates, and (8, 1) halves the wrong pair",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "A midpoint splits the displacement equally in both directions. Average the horizontal coordinates first, (4 + 10) ÷ 2 = 7. Average the vertical coordinates separately, (-2 + 6) ÷ 2 = 2. Keeping the horizontal coordinate first gives (7, 2). Doubling these coordinates recovers the original sums 14 and 4."
   },
   {
    "q": 11,
    "question": "Find the midpoint of the line segment joining (1, 3) and (9, 11).",
    "answer": "(5, 7)",
-   "rule": "The midpoint averages the coordinates: (1 + 9)/2 = 5 and (3 + 11)/2 = 7, giving (5, 7). (10, 14) is the sum, (8, 8) is the difference of the coordinates, and (6, 6) is a wrong average",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "A midpoint splits the displacement equally in both directions. Average the horizontal coordinates first, (1 + 9) ÷ 2 = 5. Average the vertical coordinates separately, (3 + 11) ÷ 2 = 7. Keeping the horizontal coordinate first gives (5, 7). Doubling these coordinates recovers the original sums 10 and 14."
   },
   {
    "q": 12,
    "question": "Find the point dividing the line segment joining (2, 3) and (8, 9) internally in the ratio 1 : 2.",
    "answer": "(4, 5)",
-   "rule": "The section formula weights each end by the opposite ratio: x = (1 x 8 + 2 x 2)/3 = 12/3 = 4 and y = (1 x 9 + 2 x 3)/3 = 15/3 = 5, so the point is (4, 5)",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The ratio 1 to 2 splits the segment into 3 equal parts. Starting at (2, 3), travel 1/3 of the way to (8, 9). The full coordinate changes are 6 and 6, so the required changes are 2 and 2. Adding these to the starting coordinates gives (4, 5)."
   },
   {
    "q": 13,
    "question": "Find the point dividing the line segment joining (1, 1) and (7, 13) internally in the ratio 2 : 1.",
    "answer": "(5, 9)",
-   "rule": "With the ratio 2 : 1 the weights are 2 and 1: x = (2 x 7 + 1 x 1)/3 = 15/3 = 5 and y = (2 x 13 + 1 x 1)/3 = 27/3 = 9, so the point is (5, 9)",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The ratio 2 to 1 splits the segment into 3 equal parts. Starting at (1, 1), travel 2/3 of the way to (7, 13). The full coordinate changes are 6 and 12, so the required changes are 4 and 8. Adding these to the starting coordinates gives (5, 9)."
   },
   {
    "q": 14,
    "question": "Find the point dividing the line segment joining (0, 2) and (6, 8) internally in the ratio 1 : 1.",
    "answer": "(3, 5)",
-   "rule": "The ratio 1 : 1 means the point is the midpoint: x = (0 + 6)/2 = 3 and y = (2 + 8)/2 = 5, so (3, 5). (5, 3) swaps the coordinates, (6, 10) is the sum, and (4, 4) is a wrong average",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The ratio 1 to 1 splits the segment into 2 equal parts. Starting at (0, 2), travel 1/2 of the way to (6, 8). The full coordinate changes are 6 and 6, so the required changes are 3 and 3. Adding these to the starting coordinates gives (3, 5)."
   },
   {
    "q": 15,
    "question": "Find the point dividing the line segment joining (4, 1) and (10, 7) internally in the ratio 2 : 3.",
    "answer": "(32/5, 17/5)",
-   "rule": "For the ratio 2 : 3 the weights are 2 and 3: x = (2 x 10 + 3 x 4)/5 = 32/5 and y = (2 x 7 + 3 x 1)/5 = 17/5, so the point is (32/5, 17/5)",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The ratio 2 to 3 splits the segment into 5 equal parts. Starting at (4, 1), travel 2/5 of the way to (10, 7). The full coordinate changes are 6 and 6, so the required changes are 12/5 and 12/5. Adding these to the starting coordinates gives (32/5, 17/5)."
   },
   {
    "q": 16,
    "question": "Find the area of the triangle with vertices (0, 0), (4, 0) and (0, 3).",
    "answer": "6",
-   "rule": "This is a right triangle with the right angle at the origin: the base is 4 units along the x-axis and the height 3 units along the y-axis, so the area is half of 4 x 3 = 6",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The first two vertices have the same y coordinate, 0, so the base is horizontal and measures 4 units. The third vertex is at height 3, a perpendicular distance of 3 units from that base. The area is half the corresponding rectangle, 4 × 3 ÷ 2 = 6 square units."
   },
   {
    "q": 17,
    "question": "Find the area of the triangle with vertices (1, 2), (5, 2) and (3, 7).",
    "answer": "10",
-   "rule": "The first two vertices lie on y = 2, so the base is 5 - 1 = 4 units, and the third vertex is 7 - 2 = 5 units above that line, so the area is 4 x 5 / 2 = 10",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 18,
-   "question": "Find the area of the triangle with vertices (-2, 1), (3, 1) and (1, 6).",
-   "answer": "12",
-   "rule": "The first two vertices lie on y = 1, so the base is 4 - (-2) = 6 units, and the third vertex is 5 - 1 = 4 units above that line, so the area is 6 x 4 / 2 = 12",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The first two vertices have the same y coordinate, 2, so the base is horizontal and measures 4 units. The third vertex is at height 7, a perpendicular distance of 5 units from that base. The area is half the corresponding rectangle, 4 × 5 ÷ 2 = 10 square units."
   },
   {
    "q": 19,
    "question": "Find the area of the triangle with vertices (0, 0), (6, 0) and (0, 8).",
    "answer": "24",
-   "rule": "The legs run 6 units along the x-axis and 8 units along the y-axis with the right angle at the origin, so the area is 6 x 8 / 2 = 24",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The first two vertices have the same y coordinate, 0, so the base is horizontal and measures 6 units. The third vertex is at height 8, a perpendicular distance of 8 units from that base. The area is half the corresponding rectangle, 6 × 8 ÷ 2 = 24 square units."
   },
   {
    "q": 20,
    "question": "Find the area of the triangle with vertices (2, 3), (8, 3) and (5, 9).",
    "answer": "18",
-   "rule": "The first two vertices lie on y = 3, so the base is 8 - 2 = 6 units, and the third vertex is 9 - 3 = 6 units above, so the area is 6 x 6 / 2 = 18",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The first two vertices have the same y coordinate, 3, so the base is horizontal and measures 6 units. The third vertex is at height 9, a perpendicular distance of 6 units from that base. The area is half the corresponding rectangle, 6 × 6 ÷ 2 = 18 square units."
   },
   {
    "q": 21,
    "question": "Find the slope of the line joining (1, 2) and (5, 10).",
    "answer": "2",
-   "rule": "Slope is the change in y over the change in x: (10 - 2)/(5 - 1) = 8/4 = 2. -2 has the sign reversed, 1/2 inverts the ratio, and 3 uses the wrong difference",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Use the same point order for both differences. Moving from (1, 2) to (5, 10) changes x by 4 and y by 8. Slope measures the vertical change per unit of horizontal change, so divide 8 by 4 to obtain 2. Reversing both differences leaves the quotient unchanged."
   },
   {
    "q": 22,
    "question": "Find the slope of the line joining (2, 3) and (6, 11).",
    "answer": "2",
-   "rule": "The slope is (11 - 3)/(6 - 2) = 8/4 = 2. -2 reverses the sign, 1/2 turns the fraction upside down, and 3 is a wrong difference. Check: the line joining (2, 3) and (6, 11) has slope 2",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Use the same point order for both differences. Moving from (2, 3) to (6, 11) changes x by 4 and y by 8. Slope measures the vertical change per unit of horizontal change, so divide 8 by 4 to obtain 2. Reversing both differences leaves the quotient unchanged."
   },
   {
    "q": 23,
    "question": "Find the slope of the line joining (-1, 4) and (3, 8).",
    "answer": "1",
-   "rule": "The slope is (8 - 4)/(3 - (-1)) = 4/4 = 1, a line rising at 45 degrees. -1 reverses the sign, 2 doubles the true slope, and 1/2 inverts the ratio",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Use the same point order for both differences. Moving from (-1, 4) to (3, 8) changes x by 4 and y by 4. Slope measures the vertical change per unit of horizontal change, so divide 4 by 4 to obtain 1. Reversing both differences leaves the quotient unchanged."
   },
   {
    "q": 24,
    "question": "Find the slope of the line joining (3, 5) and (7, 2).",
    "answer": "-3/4",
-   "rule": "The change in y is 2 - 5 = -3 and the change in x is 7 - 3 = 4, so the slope is -3/4: the line falls as it moves right",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Use the same point order for both differences. Moving from (3, 5) to (7, 2) changes x by 4 and y by -3. Slope measures the vertical change per unit of horizontal change, so divide -3 by 4 to obtain -3/4. Reversing both differences leaves the quotient unchanged."
   },
   {
    "q": 25,
    "question": "Find the slope of the line joining (0, 0) and (4, 6).",
    "answer": "3/2",
-   "rule": "From the origin the slope is simply y/x: (6 - 0)/(4 - 0) = 6/4 = 3/2. -3/2 has the wrong sign, 2/3 inverts the fraction, and 5/2 uses a wrong difference",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Use the same point order for both differences. Moving from (0, 0) to (4, 6) changes x by 4 and y by 6. Slope measures the vertical change per unit of horizontal change, so divide 6 by 4 to obtain 3/2. Reversing both differences leaves the quotient unchanged."
   },
   {
    "q": 26,
    "question": "Find the equation of the line with slope 2 and y-intercept 3.",
    "answer": "y = 2x + 3",
-   "rule": "The slope-intercept form is y = mx + c, so with m = 2 and c = 3 the line is y = 2x + 3. y = 2x - 3 puts the intercept below the axis, y = 3x + 2 swaps slope and intercept, and y = -2x + 3 reverses the slope",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The intercept gives the point (0, 3) because the vertical axis has x = 0. A step of one unit to the right changes y by 2, so the next point is (1, 5). The line y = 2x + 3 passes through both points and has the required slope."
   },
   {
    "q": 27,
    "question": "Find the equation of the line with slope -3 and y-intercept 5.",
    "answer": "y = -3x + 5",
-   "rule": "With slope -3 and y-intercept 5 the form y = mx + c gives y = -3x + 5. y = -3x - 5 puts the intercept at -5, y = 5x - 3 swaps the two numbers, and y = 3x + 5 drops the minus sign on the slope",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The intercept gives the point (0, 5) because the vertical axis has x = 0. A step of one unit to the right changes y by -3, so the next point is (1, 2). The line y = -3x + 5 passes through both points and has the required slope."
   },
   {
    "q": 28,
    "question": "Find the equation of the line with slope 4 and y-intercept -2.",
    "answer": "y = 4x - 2",
-   "rule": "The form y = mx + c with m = 4 and c = -2 gives y = 4x - 2. y = 4x + 2 puts the intercept at +2, y = -2x + 4 swaps slope and intercept, and y = -4x - 2 reverses the slope",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The intercept gives the point (0, -2) because the vertical axis has x = 0. A step of one unit to the right changes y by 4, so the next point is (1, 2). The line y = 4x - 2 passes through both points and has the required slope."
   },
   {
    "q": 29,
    "question": "Find the equation of the line with slope -1 and y-intercept 7.",
-   "answer": "y = -x + 7",
-   "rule": "Slope -1 and y-intercept 7 give y = -x + 7, since m = -1 is written simply as -x. y = -x - 7 puts the intercept below the axis, y = 7x - 1 swaps the numbers, and y = -7x + 1 uses 7 as the slope",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "answer": "y = -1x + 7",
+   "rule": "The intercept gives the point (0, 7) because the vertical axis has x = 0. A step of one unit to the right changes y by -1, so the next point is (1, 6). The line y = -1x + 7 passes through both points and has the required slope."
   },
   {
    "q": 30,
-   "question": "Find the equation of the line parallel to y = 3x + 4 passing through (1, 2).",
+   "question": "Find the equation of the line parallel to y = 3x + 1 passing through (1, 2).",
    "answer": "y = 3x - 1",
-   "rule": "Parallel lines share the slope, so the new line has m = 3. Putting (1, 2) into y = 3x + c gives 2 = 3 + c, so c = -1 and the line is y = 3x - 1",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Parallel lines share their slope, so keep 3 and write the new line as y = 3x + c. Using the given point (1, 2) gives 2 = 3 + c. The intercept is therefore -1, giving y = 3x - 1. Substituting x = 1 returns y = 2, as required."
   },
   {
    "q": 31,
-   "question": "Find the equation of the line parallel to y = 2x + 4 passing through (3, 5).",
+   "question": "Find the equation of the line parallel to y = 2x + 1 passing through (3, 5).",
    "answer": "y = 2x - 1",
-   "rule": "A parallel line keeps the slope 2, and substituting (3, 5) into y = 2x + c gives 5 = 6 + c, so c = -1: the line is y = 2x - 1",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Parallel lines share their slope, so keep 2 and write the new line as y = 2x + c. Using the given point (3, 5) gives 5 = 6 + c. The intercept is therefore -1, giving y = 2x - 1. Substituting x = 3 returns y = 5, as required."
   },
   {
    "q": 32,
    "question": "Find the equation of the line parallel to y = -4x + 1 passing through (2, 1).",
    "answer": "y = -4x + 9",
-   "rule": "A parallel line keeps m = -4, and substituting (2, 1) into y = -4x + c gives 1 = -8 + c, so c = 9: the line is y = -4x + 9",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Parallel lines share their slope, so keep -4 and write the new line as y = -4x + c. Using the given point (2, 1) gives 1 = -8 + c. The intercept is therefore 9, giving y = -4x + 9. Substituting x = 2 returns y = 1, as required."
   },
   {
    "q": 33,
    "question": "Find the slope of a line perpendicular to a line of slope 2.",
    "answer": "-1/2",
-   "rule": "Two lines are perpendicular when the product of their slopes is -1, so the slope here is -1/2. 2 is the given slope itself, -2 keeps the magnitude and only flips the sign, and 1/2 flips the sign of the reciprocal in the wrong direction",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Imagine a step of 1 unit horizontally and 2 units vertically along the original line. A quarter turn interchanges the components and reverses one sign. The new slope is the negative reciprocal, −1 ÷ (2) = -1/2. Multiplying -1/2 by 2 gives −1, confirming perpendicularity."
   },
   {
    "q": 34,
    "question": "Find the slope of a line perpendicular to a line of slope 3.",
    "answer": "-1/3",
-   "rule": "The perpendicular slope is the negative reciprocal, so -1/3. 3 is the original slope, -3 keeps the size and changes only the sign, and 1/3 forgets the minus sign. Check: a line perpendicular to a line of slope 3 has slope -1/3",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Imagine a step of 1 unit horizontally and 3 units vertically along the original line. A quarter turn interchanges the components and reverses one sign. The new slope is the negative reciprocal, −1 ÷ (3) = -1/3. Multiplying -1/3 by 3 gives −1, confirming perpendicularity."
   },
   {
    "q": 35,
    "question": "Find the slope of a line perpendicular to a line of slope -4.",
    "answer": "1/4",
-   "rule": "For a slope of -4 the perpendicular slope is the negative reciprocal: -1/(-4) = 1/4, which is positive. -4 is the given slope, 4 keeps the magnitude without inverting it, and -1/4 forgets that the product must be -1",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Imagine a step of 1 unit horizontally and -4 units vertically along the original line. A quarter turn interchanges the components and reverses one sign. The new slope is the negative reciprocal, −1 ÷ (-4) = 1/4. Multiplying 1/4 by -4 gives −1, confirming perpendicularity."
   },
   {
    "q": 36,
    "question": "Find the slope of a line perpendicular to a line of slope 5.",
    "answer": "-1/5",
-   "rule": "The negative reciprocal of 5 is -1/5. 5 is the original slope, -5 changes only the sign, and 1/5 drops the minus. Check: a line perpendicular to a line of slope 5 has slope -1/5",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Imagine a step of 1 unit horizontally and 5 units vertically along the original line. A quarter turn interchanges the components and reverses one sign. The new slope is the negative reciprocal, −1 ÷ (5) = -1/5. Multiplying -1/5 by 5 gives −1, confirming perpendicularity."
   },
   {
    "q": 37,
    "question": "Check whether the points (1, 2), (2, 4) and (3, 6) are collinear.",
    "answer": "Yes",
-   "rule": "Yes: the slope from the first point to the second is (4 - 2)/(2 - 1) = 2 and from the second to the third it is also (6 - 4)/(3 - 2) = 2, so the three points lie on one straight line y = 2x",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Use (1, 2) as the common starting point. The slope towards (2, 4) is 2/1 = 2. Towards (3, 6) it is 4/2 = 2. Two lines through the same point coincide exactly when their slopes agree. These slopes agree, so all three points lie on one line."
   },
   {
    "q": 38,
    "question": "Check whether the points (1, 1), (2, 3) and (4, 5) are collinear.",
    "answer": "No",
-   "rule": "The first slope is (3 - 1)/(2 - 1) = 2 and the second is (5 - 3)/(4 - 2) = 1; the slopes differ, so the points do not lie on one line",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Use (1, 1) as the common starting point. The slope towards (2, 3) is 2/1 = 2. Towards (4, 5) it is 4/3 = 4/3. Two lines through the same point coincide exactly when their slopes agree. These slopes differ, so the third point lies off the first line."
   },
   {
    "q": 39,
    "question": "Check whether the points (0, 0), (2, 2) and (5, 5) are collinear.",
    "answer": "Yes",
-   "rule": "Yes: each step gives the same slope: (2 - 0)/(2 - 0) = 1 and (5 - 2)/(5 - 2) = 1, so all three points sit on y = x",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Use (0, 0) as the common starting point. The slope towards (2, 2) is 2/2 = 1. Towards (5, 5) it is 5/5 = 1. Two lines through the same point coincide exactly when their slopes agree. These slopes agree, so all three points lie on one line."
   },
   {
    "q": 40,
    "question": "Find the x-intercept of the line 4x + 3y = 12.",
    "answer": "3",
-   "rule": "The x-intercept is where y = 0, so 4x = 12 and x = 3. 4 is the coefficient of x, 12 is the constant on the right, and 7 is the sum of the two coefficients",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Every point on the x axis has y coordinate zero. Substitute y = 0 in 4x + 3y = 12. The other term alone must equal 12, leaving 4x = 12. Dividing both sides by 4 gives x = 3, the coordinate where the line crosses this axis."
   },
   {
    "q": 41,
    "question": "Find the y-intercept of the line 4x + 3y = 12.",
    "answer": "4",
-   "rule": "The y-intercept is where x = 0, so 3y = 12 and y = 4. 3 is the coefficient of y, 12 is the constant, and 7 is the sum of the coefficients",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Every point on the y axis has x coordinate zero. Substitute x = 0 in 4x + 3y = 12. The other term alone must equal 12, leaving 3y = 12. Dividing both sides by 3 gives y = 4, the coordinate where the line crosses this axis."
   },
   {
    "q": 42,
    "question": "Find the x-intercept of the line 2x + 5y = 10.",
    "answer": "5",
-   "rule": "Setting y = 0 gives 2x = 10, so x = 5. 2 is the coefficient of x, 10 the constant, and 7 the sum of the coefficients. Check: the line 2x + 5y = 10 meets the x-axis at 5",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Every point on the x axis has y coordinate zero. Substitute y = 0 in 2x + 5y = 10. The other term alone must equal 10, leaving 2x = 10. Dividing both sides by 2 gives x = 5, the coordinate where the line crosses this axis."
   },
   {
    "q": 43,
    "question": "Find the y-intercept of the line 2x + 5y = 10.",
    "answer": "2",
-   "rule": "Setting x = 0 gives 5y = 10, so y = 2. 5 is the coefficient of y, 10 the constant, and 7 the sum of the coefficients. Check: the line 2x + 5y = 10 meets the y-axis at 2",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Every point on the y axis has x coordinate zero. Substitute x = 0 in 2x + 5y = 10. The other term alone must equal 10, leaving 5y = 10. Dividing both sides by 5 gives y = 2, the coordinate where the line crosses this axis."
   },
   {
    "q": 44,
    "question": "Find the x-intercept of the line 6x + 4y = 24.",
    "answer": "4",
-   "rule": "For the x-intercept put y = 0: 6x = 24, so x = 4. 6 is the coefficient of x, 24 the constant, and 10 the sum of the coefficients",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Every point on the x axis has y coordinate zero. Substitute y = 0 in 6x + 4y = 24. The other term alone must equal 24, leaving 6x = 24. Dividing both sides by 6 gives x = 4, the coordinate where the line crosses this axis."
   },
   {
    "q": 45,
    "question": "Find the y-intercept of the line 6x + 4y = 24.",
    "answer": "6",
-   "rule": "For the y-intercept put x = 0: 4y = 24, so y = 6. 4 is the coefficient of y, 24 the constant, and 10 the sum of the coefficients",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Every point on the y axis has x coordinate zero. Substitute x = 0 in 6x + 4y = 24. The other term alone must equal 24, leaving 4y = 24. Dividing both sides by 4 gives y = 6, the coordinate where the line crosses this axis."
   },
   {
    "q": 46,
    "question": "Find the radius of the circle x² + y² - 4x - 6y + 9 = 0.",
    "answer": "2",
-   "rule": "Complete the squares: x² - 4x becomes (x - 2)² - 4 and y² - 6y becomes (y - 3)² - 9, so the equation is (x - 2)² + (y - 3)² = 4 and the radius is 2",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Complete the square in each variable. Half the magnitudes of the linear coefficients are 2 and 3. The equation becomes (x − 2)² + (y − 3)² = 4 + 9 − 9 = 4. The right side is the squared radius, so the radius is 2."
   },
   {
    "q": 47,
    "question": "Find the radius of the circle x² + y² - 2x - 4y + 4 = 0.",
    "answer": "1",
-   "rule": "Here the squares give (x - 1)² - 1 + (y - 2)² - 4 + 4 = 0, so (x - 1)² + (y - 2)² = 1 and the radius is 1",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Complete the square in each variable. Half the magnitudes of the linear coefficients are 1 and 2. The equation becomes (x − 1)² + (y − 2)² = 1 + 4 − 4 = 1. The right side is the squared radius, so the radius is 1."
   },
   {
    "q": 48,
    "question": "Find the radius of the circle x² + y² - 6x - 8y + 21 = 0.",
    "answer": "2",
-   "rule": "The squares give (x - 3)² - 9 + (y - 4)² - 16 + 21 = 0, so (x - 3)² + (y - 4)² = 4 and the radius is 2",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Complete the square in each variable. Half the magnitudes of the linear coefficients are 3 and 4. The equation becomes (x − 3)² + (y − 4)² = 9 + 16 − 21 = 4. The right side is the squared radius, so the radius is 2."
   },
   {
    "q": 49,
    "question": "Find the distance between the points (0, 0) and (5, 12).",
    "answer": "13",
-   "rule": "The differences are 5 and 12, so the distance is the square root of 25 + 144 = 169 = 13. 12 is one difference, 14 is their sum, and 17 is the sum of the coordinates",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The horizontal change from 0 to 5 is 5, and the vertical change from 0 to 12 is 12. These form the perpendicular sides of a right triangle. By Pythagoras the squared distance is 5² + 12² = 169. The required length is the positive square root, 13 units."
   },
   {
    "q": 50,
    "question": "Find the distance between the points (2, 1) and (5, 5).",
    "answer": "5",
-   "rule": "The differences are 5 - 2 = 3 and 5 - 1 = 4, so the distance is the square root of 9 + 16 = 25 = 5. 6 is the sum of the differences, 4 is one of them, and 7 is the sum of the coordinates of the first point",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The horizontal change from 2 to 5 is 3, and the vertical change from 1 to 5 is 4. These form the perpendicular sides of a right triangle. By Pythagoras the squared distance is 3² + 4² = 25. The required length is the positive square root, 5 units."
   },
   {
    "q": 51,
    "question": "Find the distance between the points (-3, 2) and (5, 8).",
    "answer": "10",
-   "rule": "The differences are 5 - (-3) = 8 and 8 - 2 = 6, so the distance is the square root of 64 + 36 = 100 = 10. 11 is the sum of the differences, 9 is a wrong combination, and 14 is the sum of the y-coordinates",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The horizontal change from -3 to 5 is 8, and the vertical change from 2 to 8 is 6. These form the perpendicular sides of a right triangle. By Pythagoras the squared distance is 8² + 6² = 100. The required length is the positive square root, 10 units."
   },
   {
    "q": 52,
    "question": "Find the distance between the points (4, 3) and (10, 11).",
    "answer": "10",
-   "rule": "The differences are 10 - 4 = 6 and 11 - 3 = 8, so the distance is the square root of 36 + 64 = 100 = 10. 11 is one coordinate, 9 is the sum of the differences, and 14 is the sum of the x-coordinates",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The horizontal change from 4 to 10 is 6, and the vertical change from 3 to 11 is 8. These form the perpendicular sides of a right triangle. By Pythagoras the squared distance is 6² + 8² = 100. The required length is the positive square root, 10 units."
   },
   {
    "q": 53,
    "question": "Find the midpoint of the line segment joining (1, 2) and (5, 8).",
    "answer": "(3, 5)",
-   "rule": "The midpoint is ((1 + 5)/2, (2 + 8)/2) = (3, 5). (6, 10) is the sum without dividing, (4, 6) averages the wrong pairs, and (4, 4) is not the average of either coordinate",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "A midpoint splits the displacement equally in both directions. Average the horizontal coordinates first, (1 + 5) ÷ 2 = 3. Average the vertical coordinates separately, (2 + 8) ÷ 2 = 5. Keeping the horizontal coordinate first gives (3, 5). Doubling these coordinates recovers the original sums 6 and 10."
   },
   {
    "q": 54,
    "question": "Find the midpoint of the line segment joining (-2, 4) and (6, 10).",
    "answer": "(2, 7)",
-   "rule": "The midpoint is ((-2 + 6)/2, (4 + 10)/2) = (2, 7). (4, 14) is the sum, (8, 6) is the difference of the coordinates, and (3, 6) is a wrong average",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "A midpoint splits the displacement equally in both directions. Average the horizontal coordinates first, (-2 + 6) ÷ 2 = 2. Average the vertical coordinates separately, (4 + 10) ÷ 2 = 7. Keeping the horizontal coordinate first gives (2, 7). Doubling these coordinates recovers the original sums 4 and 14."
   },
   {
    "q": 55,
    "question": "Find the midpoint of the line segment joining (3, 1) and (9, 7).",
    "answer": "(6, 4)",
-   "rule": "The midpoint is ((3 + 9)/2, (1 + 7)/2) = (6, 4). (12, 8) is the sum, (6, 6) keeps the x-average but not the y-average, and (7, 3) is a wrong average",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "A midpoint splits the displacement equally in both directions. Average the horizontal coordinates first, (3 + 9) ÷ 2 = 6. Average the vertical coordinates separately, (1 + 7) ÷ 2 = 4. Keeping the horizontal coordinate first gives (6, 4). Doubling these coordinates recovers the original sums 12 and 8."
   },
   {
    "q": 56,
    "question": "Find the area of the triangle with vertices (0, 0), (5, 0) and (0, 4).",
    "answer": "10",
-   "rule": "The legs are 5 units along the x-axis and 4 units along the y-axis with the right angle at the origin, so the area is 5 x 4 / 2 = 10",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The first two vertices have the same y coordinate, 0, so the base is horizontal and measures 5 units. The third vertex is at height 4, a perpendicular distance of 4 units from that base. The area is half the corresponding rectangle, 5 × 4 ÷ 2 = 10 square units."
   },
   {
    "q": 57,
    "question": "Find the area of the triangle with vertices (1, 1), (6, 1) and (3, 5).",
    "answer": "10",
-   "rule": "The base on y = 1 runs from 1 to 6, that is 5 units, and the third vertex is 5 - 1 = 4 units above, so the area is 5 x 4 / 2 = 10",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 58,
-   "question": "Find the area of the triangle with vertices (2, 2), (7, 2) and (4, 9).",
-   "answer": "17",
-   "rule": "The base on y = 2 runs from 2 to 7, that is 5 units, and the third vertex is 8 - 2 = 6 units above, so the area is 5 x 6 / 2 = 15",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The first two vertices have the same y coordinate, 1, so the base is horizontal and measures 5 units. The third vertex is at height 5, a perpendicular distance of 4 units from that base. The area is half the corresponding rectangle, 5 × 4 ÷ 2 = 10 square units."
   },
   {
    "q": 59,
    "question": "Find the slope of the line joining (1, 1) and (3, 7).",
    "answer": "3",
-   "rule": "The slope is (7 - 1)/(3 - 1) = 6/2 = 3. -3 has the wrong sign, 1/3 inverts the fraction, and 4 is the change in x plus one",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Use the same point order for both differences. Moving from (1, 1) to (3, 7) changes x by 2 and y by 6. Slope measures the vertical change per unit of horizontal change, so divide 6 by 2 to obtain 3. Reversing both differences leaves the quotient unchanged."
   },
   {
    "q": 60,
    "question": "Find the slope of the line joining (2, 5) and (6, 9).",
    "answer": "1",
-   "rule": "The slope is (9 - 5)/(6 - 2) = 4/4 = 1. -1 reverses the sign, 2 doubles the true slope, and 1/2 inverts the ratio. Check: the line joining (2, 5) and (6, 9) has slope 1",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Use the same point order for both differences. Moving from (2, 5) to (6, 9) changes x by 4 and y by 4. Slope measures the vertical change per unit of horizontal change, so divide 4 by 4 to obtain 1. Reversing both differences leaves the quotient unchanged."
   },
   {
    "q": 61,
    "question": "Find the slope of the line joining (-1, 2) and (3, 6).",
    "answer": "1",
-   "rule": "The slope is (6 - 2)/(3 - (-1)) = 4/4 = 1. -1 reverses the sign, 2 doubles it, and -1/2 both inverts and changes the sign. Check: the line joining (-1, 2) and (3, 6) has slope 1",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Use the same point order for both differences. Moving from (-1, 2) to (3, 6) changes x by 4 and y by 4. Slope measures the vertical change per unit of horizontal change, so divide 4 by 4 to obtain 1. Reversing both differences leaves the quotient unchanged."
   },
   {
    "q": 62,
    "question": "Find the equation of the line with slope 3 and y-intercept 2.",
    "answer": "y = 3x + 2",
-   "rule": "In y = mx + c the slope is 3 and the intercept 2, so the line is y = 3x + 2. y = 3x - 2 puts the intercept at -2, y = 2x + 3 swaps the two numbers, and y = -3x + 2 reverses the slope",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The intercept gives the point (0, 2) because the vertical axis has x = 0. A step of one unit to the right changes y by 3, so the next point is (1, 5). The line y = 3x + 2 passes through both points and has the required slope."
   },
   {
    "q": 63,
    "question": "Find the equation of the line with slope -2 and y-intercept 6.",
    "answer": "y = -2x + 6",
-   "rule": "Slope -2 with y-intercept 6 gives y = -2x + 6. y = -2x - 6 puts the intercept below the axis, y = 6x - 2 swaps the numbers, and y = 2x + 6 drops the minus sign",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The intercept gives the point (0, 6) because the vertical axis has x = 0. A step of one unit to the right changes y by -2, so the next point is (1, 4). The line y = -2x + 6 passes through both points and has the required slope."
   },
   {
    "q": 64,
    "question": "Find the equation of the line with slope 5 and y-intercept -1.",
    "answer": "y = 5x - 1",
-   "rule": "Slope 5 with y-intercept -1 gives y = 5x - 1. y = 5x + 1 puts the intercept above the axis, y = -1x + 5 swaps the two numbers, and y = -5x - 1 reverses the slope",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The intercept gives the point (0, -1) because the vertical axis has x = 0. A step of one unit to the right changes y by 5, so the next point is (1, 4). The line y = 5x - 1 passes through both points and has the required slope."
   },
   {
    "q": 65,
    "question": "Find the slope of a line perpendicular to a line of slope 6.",
    "answer": "-1/6",
-   "rule": "The perpendicular slope is the negative reciprocal of 6, that is -1/6. 6 is the given slope, -6 changes only the sign, and 1/6 forgets the minus. Check: a line perpendicular to slope 6 has slope -1/6",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Imagine a step of 1 unit horizontally and 6 units vertically along the original line. A quarter turn interchanges the components and reverses one sign. The new slope is the negative reciprocal, −1 ÷ (6) = -1/6. Multiplying -1/6 by 6 gives −1, confirming perpendicularity."
   },
   {
    "q": 66,
    "question": "Find the radius of the circle x² + y² - 2x - 2y + 1 = 0.",
    "answer": "1",
-   "rule": "Completing the squares gives (x - 1)² - 1 + (y - 1)² - 1 + 1 = 0, so (x - 1)² + (y - 1)² = 1 and the radius is 1",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Complete the square in each variable. Half the magnitudes of the linear coefficients are 1 and 1. The equation becomes (x − 1)² + (y − 1)² = 1 + 1 − 1 = 1. The right side is the squared radius, so the radius is 1."
   },
   {
    "q": 67,
    "question": "Find the radius of the circle x² + y² - 4x - 4y + 8 = 0.",
    "answer": "0",
-   "rule": "The squares give (x - 2)² - 4 + (y - 2)² - 4 + 8 = 0, so (x - 2)² + (y - 2)² = 0: the radius is 0 and the circle has shrunk to the single point (2, 2)",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Complete the square in each variable. Half the magnitudes of the linear coefficients are 2 and 2. The equation becomes (x − 2)² + (y − 2)² = 4 + 4 − 8 = 0. The right side is the squared radius, so the radius is 0. This degenerate circle consists only of its centre."
   },
   {
    "q": 68,
    "question": "Find the x-intercept of the line 5x + 2y = 10.",
    "answer": "2",
-   "rule": "Put y = 0 in 5x + 2y = 10: 5x = 10, so x = 2. 5 is the coefficient of x, 10 the constant, and 7 the sum of the two coefficients",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Every point on the x axis has y coordinate zero. Substitute y = 0 in 5x + 2y = 10. The other term alone must equal 10, leaving 5x = 10. Dividing both sides by 5 gives x = 2, the coordinate where the line crosses this axis."
   },
   {
    "q": 69,
    "question": "Find the x-intercept of the line 3x + 6y = 18.",
    "answer": "6",
-   "rule": "Put y = 0 in 3x + 6y = 18: 3x = 18, so x = 6. 3 is the coefficient of x, 18 the constant, and 9 is the sum of the coefficients",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Every point on the x axis has y coordinate zero. Substitute y = 0 in 3x + 6y = 18. The other term alone must equal 18, leaving 3x = 18. Dividing both sides by 3 gives x = 6, the coordinate where the line crosses this axis."
   },
   {
    "q": 70,
    "question": "Find the distance between the points (0, 0) and (6, 8).",
    "answer": "10",
-   "rule": "The differences are 6 and 8, so the distance is the square root of 36 + 64 = 100 = 10. 11 is the sum of the coordinates of the second point, 9 is the sum of the differences, and 14 is the sum of all four coordinates",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The horizontal change from 0 to 6 is 6, and the vertical change from 0 to 8 is 8. These form the perpendicular sides of a right triangle. By Pythagoras the squared distance is 6² + 8² = 100. The required length is the positive square root, 10 units."
   },
   {
    "q": 71,
    "question": "Find the distance between the points (1, 3) and (4, 7).",
    "answer": "5",
-   "rule": "The differences are 4 - 1 = 3 and 7 - 3 = 4, so the distance is the square root of 9 + 16 = 25 = 5. 6 is the sum of the differences, 4 is one of them, and 7 is the sum of the coordinates of the first point",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The horizontal change from 1 to 4 is 3, and the vertical change from 3 to 7 is 4. These form the perpendicular sides of a right triangle. By Pythagoras the squared distance is 3² + 4² = 25. The required length is the positive square root, 5 units."
   },
   {
    "q": 72,
    "question": "Find the distance between the points (-2, -3) and (4, 5).",
    "answer": "10",
-   "rule": "The differences are 4 - (-2) = 6 and 5 - (-3) = 8, so the distance is the square root of 36 + 64 = 100 = 10. 11 is the sum of the differences, 9 is a wrong combination, and 14 is the sum of the x-coordinates",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The horizontal change from -2 to 4 is 6, and the vertical change from -3 to 5 is 8. These form the perpendicular sides of a right triangle. By Pythagoras the squared distance is 6² + 8² = 100. The required length is the positive square root, 10 units."
   },
   {
    "q": 73,
    "question": "Find the distance between the points (7, 1) and (13, 9).",
    "answer": "10",
-   "rule": "The differences are 13 - 7 = 6 and 9 - 1 = 8, so the distance is the square root of 36 + 64 = 100 = 10. 11 is the sum of the differences, 9 is a wrong combination, and 14 is the sum of the y-coordinates",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The horizontal change from 7 to 13 is 6, and the vertical change from 1 to 9 is 8. These form the perpendicular sides of a right triangle. By Pythagoras the squared distance is 6² + 8² = 100. The required length is the positive square root, 10 units."
   },
   {
    "q": 74,
    "question": "Find the midpoint of the line segment joining (1, 5) and (7, 9).",
    "answer": "(4, 7)",
-   "rule": "The midpoint is ((1 + 7)/2, (5 + 9)/2) = (4, 7). (8, 14) is the sum, (6, 4) averages the wrong pairs, and (5, 6) is not the average of either coordinate",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "A midpoint splits the displacement equally in both directions. Average the horizontal coordinates first, (1 + 7) ÷ 2 = 4. Average the vertical coordinates separately, (5 + 9) ÷ 2 = 7. Keeping the horizontal coordinate first gives (4, 7). Doubling these coordinates recovers the original sums 8 and 14."
   },
   {
    "q": 75,
    "question": "Find the midpoint of the line segment joining (-2, 6) and (4, -2).",
    "answer": "(1, 2)",
-   "rule": "The midpoint is ((-2 + 4)/2, (6 + (-2))/2) = (1, 2). (2, 4) is the sum, (6, -8) is the difference of the coordinates, and (2, 1) has the two answers swapped",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "A midpoint splits the displacement equally in both directions. Average the horizontal coordinates first, (-2 + 4) ÷ 2 = 1. Average the vertical coordinates separately, (6 + -2) ÷ 2 = 2. Keeping the horizontal coordinate first gives (1, 2). Doubling these coordinates recovers the original sums 2 and 4."
   },
   {
    "q": 76,
    "question": "Find the midpoint of the line segment joining (3, 3) and (9, 11).",
    "answer": "(6, 7)",
-   "rule": "The midpoint is ((3 + 9)/2, (3 + 11)/2) = (6, 7). (12, 14) is the sum, (6, 8) keeps the x-average but not the y-average, and (7, 6) swaps the two answers",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "A midpoint splits the displacement equally in both directions. Average the horizontal coordinates first, (3 + 9) ÷ 2 = 6. Average the vertical coordinates separately, (3 + 11) ÷ 2 = 7. Keeping the horizontal coordinate first gives (6, 7). Doubling these coordinates recovers the original sums 12 and 14."
   },
   {
    "q": 77,
    "question": "Find the point dividing the line segment joining (0, 0) and (6, 9) internally in the ratio 1 : 2.",
    "answer": "(2, 3)",
-   "rule": "With the ratio 1 : 2 the weights are 1 and 2: x = (1 x 6 + 2 x 0)/3 = 2 and y = (1 x 9 + 2 x 0)/3 = 3, so the point is (2, 3)",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The ratio 1 to 2 splits the segment into 3 equal parts. Starting at (0, 0), travel 1/3 of the way to (6, 9). The full coordinate changes are 6 and 9, so the required changes are 2 and 3. Adding these to the starting coordinates gives (2, 3)."
   },
   {
    "q": 78,
    "question": "Find the point dividing the line segment joining (2, 4) and (8, 10) internally in the ratio 1 : 2.",
    "answer": "(4, 6)",
-   "rule": "For the ratio 1 : 2 the weights are 1 and 2: x = (1 x 8 + 2 x 2)/3 = 4 and y = (1 x 10 + 2 x 4)/3 = 6, so the point is (4, 6)",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The ratio 1 to 2 splits the segment into 3 equal parts. Starting at (2, 4), travel 1/3 of the way to (8, 10). The full coordinate changes are 6 and 6, so the required changes are 2 and 2. Adding these to the starting coordinates gives (4, 6)."
   },
   {
    "q": 79,
    "question": "Find the point dividing the line segment joining (1, 2) and (7, 10) internally in the ratio 1 : 2.",
    "answer": "(3, 14/3)",
-   "rule": "The weights are 1 and 2: x = (1 x 7 + 2 x 1)/3 = 3 and y = (1 x 10 + 2 x 2)/3 = 14/3, so the point is (3, 14/3)",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The ratio 1 to 2 splits the segment into 3 equal parts. Starting at (1, 2), travel 1/3 of the way to (7, 10). The full coordinate changes are 6 and 8, so the required changes are 2 and 8/3. Adding these to the starting coordinates gives (3, 14/3)."
   },
   {
    "q": 80,
    "question": "Find the area of the triangle with vertices (0, 0), (4, 0) and (0, 5).",
    "answer": "10",
-   "rule": "The legs are 4 units on the x-axis and 5 units on the y-axis with the right angle at the origin, so the area is 4 x 5 / 2 = 10",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The first two vertices have the same y coordinate, 0, so the base is horizontal and measures 4 units. The third vertex is at height 5, a perpendicular distance of 5 units from that base. The area is half the corresponding rectangle, 4 × 5 ÷ 2 = 10 square units."
   },
   {
    "q": 81,
    "question": "Find the area of the triangle with vertices (1, 1), (5, 1) and (3, 6).",
    "answer": "10",
-   "rule": "The base on y = 1 runs from 1 to 5, that is 4 units, and the third vertex is 6 - 1 = 5 units above, so the area is 4 x 5 / 2 = 10",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The first two vertices have the same y coordinate, 1, so the base is horizontal and measures 4 units. The third vertex is at height 6, a perpendicular distance of 5 units from that base. The area is half the corresponding rectangle, 4 × 5 ÷ 2 = 10 square units."
   },
   {
    "q": 82,
    "question": "Find the area of the triangle with vertices (2, 2), (8, 2) and (5, 8).",
    "answer": "18",
-   "rule": "The base on y = 2 runs from 2 to 8, that is 6 units, and the third vertex is 8 - 2 = 6 units above, so the area is 6 x 6 / 2 = 18",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The first two vertices have the same y coordinate, 2, so the base is horizontal and measures 6 units. The third vertex is at height 8, a perpendicular distance of 6 units from that base. The area is half the corresponding rectangle, 6 × 6 ÷ 2 = 18 square units."
   },
   {
    "q": 83,
    "question": "Find the slope of the line joining (1, 2) and (3, 8).",
    "answer": "3",
-   "rule": "The slope is (8 - 2)/(3 - 1) = 6/2 = 3. -3 has the wrong sign, 1/3 inverts the fraction, and 4 is a wrong difference. Check: the line joining (1, 2) and (3, 8) has slope 3",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Use the same point order for both differences. Moving from (1, 2) to (3, 8) changes x by 2 and y by 6. Slope measures the vertical change per unit of horizontal change, so divide 6 by 2 to obtain 3. Reversing both differences leaves the quotient unchanged."
   },
   {
    "q": 84,
    "question": "Find the slope of the line joining (2, 1) and (6, 9).",
    "answer": "2",
-   "rule": "The slope is (9 - 1)/(6 - 2) = 8/4 = 2. -2 reverses the sign, 1/2 inverts the ratio, and 3 uses the wrong difference. Check: the line joining (2, 1) and (6, 9) has slope 2",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Use the same point order for both differences. Moving from (2, 1) to (6, 9) changes x by 4 and y by 8. Slope measures the vertical change per unit of horizontal change, so divide 8 by 4 to obtain 2. Reversing both differences leaves the quotient unchanged."
   },
   {
    "q": 85,
    "question": "Find the slope of the line joining (0, 3) and (4, 11).",
    "answer": "2",
-   "rule": "The slope is (11 - 3)/(4 - 0) = 8/4 = 2. -2 reverses the sign, 1/2 inverts the ratio, and 3 is a wrong difference. Check: the line joining (0, 3) and (4, 11) has slope 2",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Use the same point order for both differences. Moving from (0, 3) to (4, 11) changes x by 4 and y by 8. Slope measures the vertical change per unit of horizontal change, so divide 8 by 4 to obtain 2. Reversing both differences leaves the quotient unchanged."
   },
   {
    "q": 86,
    "question": "Find the equation of the line with slope 2 and y-intercept 5.",
    "answer": "y = 2x + 5",
-   "rule": "Slope 2 with y-intercept 5 gives y = 2x + 5. y = 2x - 5 puts the intercept below the axis, y = 5x + 2 swaps the two numbers, and y = -2x + 5 reverses the slope",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The intercept gives the point (0, 5) because the vertical axis has x = 0. A step of one unit to the right changes y by 2, so the next point is (1, 7). The line y = 2x + 5 passes through both points and has the required slope."
   },
   {
    "q": 87,
    "question": "Find the equation of the line with slope -3 and y-intercept 4.",
    "answer": "y = -3x + 4",
-   "rule": "Slope -3 with y-intercept 4 gives y = -3x + 4. y = -3x - 4 puts the intercept at -4, y = 4x - 3 swaps the numbers, and y = 3x + 4 drops the minus sign",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The intercept gives the point (0, 4) because the vertical axis has x = 0. A step of one unit to the right changes y by -3, so the next point is (1, 1). The line y = -3x + 4 passes through both points and has the required slope."
   },
   {
    "q": 88,
    "question": "Find the equation of the line with slope 6 and y-intercept -2.",
    "answer": "y = 6x - 2",
-   "rule": "Slope 6 with y-intercept -2 gives y = 6x - 2. y = 6x + 2 puts the intercept above the axis, y = -2x + 6 swaps the numbers, and y = -6x - 2 reverses the slope",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "The intercept gives the point (0, -2) because the vertical axis has x = 0. A step of one unit to the right changes y by 6, so the next point is (1, 4). The line y = 6x - 2 passes through both points and has the required slope."
   },
   {
    "q": 89,
    "question": "Find the slope of a line perpendicular to a line of slope 7.",
    "answer": "-1/7",
-   "rule": "The negative reciprocal of 7 is -1/7. 7 is the given slope, -7 changes only the sign, and 1/7 drops the minus. Check: a line perpendicular to slope 7 has slope -1/7",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Imagine a step of 1 unit horizontally and 7 units vertically along the original line. A quarter turn interchanges the components and reverses one sign. The new slope is the negative reciprocal, −1 ÷ (7) = -1/7. Multiplying -1/7 by 7 gives −1, confirming perpendicularity."
   },
   {
    "q": 90,
    "question": "Find the slope of a line perpendicular to a line of slope -8.",
    "answer": "1/8",
-   "rule": "For a slope of -8 the negative reciprocal is -1/(-8) = 1/8, a positive slope. -8 is the given slope, 8 keeps the size without inverting it, and -1/8 forgets that the product must be -1",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Imagine a step of 1 unit horizontally and -8 units vertically along the original line. A quarter turn interchanges the components and reverses one sign. The new slope is the negative reciprocal, −1 ÷ (-8) = 1/8. Multiplying 1/8 by -8 gives −1, confirming perpendicularity."
   },
   {
    "q": 91,
    "question": "Find the radius of the circle x² + y² - 4x - 2y + 4 = 0.",
    "answer": "1",
-   "rule": "Completing the squares gives (x - 2)² - 4 + (y - 1)² - 1 + 4 = 0, so (x - 2)² + (y - 1)² = 1 and the radius is 1",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Complete the square in each variable. Half the magnitudes of the linear coefficients are 2 and 1. The equation becomes (x − 2)² + (y − 1)² = 4 + 1 − 4 = 1. The right side is the squared radius, so the radius is 1."
   },
   {
    "q": 92,
    "question": "Find the radius of the circle x² + y² - 8x - 6y + 24 = 0.",
    "answer": "1",
-   "rule": "The squares give (x - 4)² - 16 + (y - 3)² - 9 + 24 = 0, so (x - 4)² + (y - 3)² = 1 and the radius is 1",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Complete the square in each variable. Half the magnitudes of the linear coefficients are 4 and 3. The equation becomes (x − 4)² + (y − 3)² = 16 + 9 − 24 = 1. The right side is the squared radius, so the radius is 1."
   },
   {
    "q": 93,
    "question": "Find the x-intercept of the line 3x + 4y = 12.",
    "answer": "4",
-   "rule": "Putting y = 0 in 3x + 4y = 12 gives 3x = 12, so x = 4. 3 is the coefficient of x, 12 the constant, and 7 the sum of the coefficients",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Every point on the x axis has y coordinate zero. Substitute y = 0 in 3x + 4y = 12. The other term alone must equal 12, leaving 3x = 12. Dividing both sides by 3 gives x = 4, the coordinate where the line crosses this axis."
   },
   {
    "q": 94,
    "question": "Find the x-intercept of the line 6x + 5y = 30.",
    "answer": "5",
-   "rule": "Putting y = 0 in 6x + 5y = 30 gives 6x = 30, so x = 5. 6 is the coefficient of x, 30 the constant, and 11 the sum of the coefficients",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Every point on the x axis has y coordinate zero. Substitute y = 0 in 6x + 5y = 30. The other term alone must equal 30, leaving 6x = 30. Dividing both sides by 6 gives x = 5, the coordinate where the line crosses this axis."
   }
  ],
- "questions": [
-  {
-   "q": 0,
-   "question": "The distance between the points (0, 0) and (3, 4) is",
-   "answer": "5 units",
-   "rule": "The distance between two points is found with the square root of the sum of the squared differences: here the differences are 3 - 0 = 3 and 4 - 0 = 4, so the distance is the square root of 9 + 16 = 25, which is 5 units",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 1,
-   "question": "The midpoint of the line joining (2, 6) and (8, 4) is",
-   "answer": "(5, 5)",
-   "rule": "The midpoint of two points is the average of their x-coordinates and the average of their y-coordinates: (2 + 8)/2 = 5 and (6 + 4)/2 = 5, so the midpoint is (5, 5)",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
+ "corrected": [
   {
    "q": 2,
-   "question": "Find the distance between the points (0, 0) and (8, 6).",
-   "answer": "10",
-   "rule": "The differences are 8 - 0 = 8 and 6 - 0 = 6, so the distance is the square root of 64 + 36 = 100, that is 10 units",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 3,
-   "question": "Find the distance between the points (1, 2) and (4, 6).",
+   "question": "Find the distance between the points (−2, 3) and (1, −1).",
    "answer": "5",
-   "rule": "The differences are 4 - 1 = 3 and 6 - 2 = 4, so the distance is the square root of 9 + 16 = 25 = 5. 6 is the sum of the differences, 4 is one difference, and 7 is the sum of the coordinates of the second point",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 4,
-   "question": "Find the distance between the points (-2, 3) and (4, 11).",
-   "answer": "10",
-   "rule": "The differences are 4 - (-2) = 6 and 11 - 3 = 8, so the distance is the square root of 36 + 64 = 100 = 10. 11 is one coordinate, 9 is the sum of the two differences, and 14 is the sum of the y-coordinates",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "rule": "Crossing the vertical axis changes the x coordinate by 1 − (−2) = 3. The y coordinate falls by four units, so its signed change is −4. Squaring removes the sign and gives a squared distance of 9 + 16 = 25. The positive square root gives 5 units.",
+   "was": [
+    "Find the distance between the points (0, 0) and (3, 4).",
+    "5"
+   ],
+   "now": [
+    "Find the distance between the points (−2, 3) and (1, −1).",
+    "5"
+   ]
   },
   {
    "q": 5,
-   "question": "Find the distance between the points (-4, 1) and (5, 1).",
-   "answer": "9",
-   "rule": "Both points sit on the line y = 1, so the distance is simply the gap between the x-coordinates: 5 - (-4) = 9 units. 10 would need a vertical offset as well, 8 is the gap between the two numbers without the sign, and 13 is the sum of the coordinates 4 and 9",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 6,
-   "question": "Find the distance between the points (2, 3) and (8, 11).",
-   "answer": "10",
-   "rule": "The differences are 8 - 2 = 6 and 11 - 3 = 8, so the distance is the square root of 36 + 64 = 100 = 10. 11 is one coordinate, 9 is the sum of the differences, and 14 is the sum of the x-coordinates",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 7,
-   "question": "Find the midpoint of the line segment joining (2, 4) and (8, 10).",
-   "answer": "(5, 7)",
-   "rule": "A midpoint averages each coordinate separately: (2 + 8)/2 = 5 and (4 + 10)/2 = 7, so the answer is (5, 7). (10, 14) is the sum without dividing, (6, 6) treats both coordinates alike, and (7, 5) has the two numbers swapped",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 8,
-   "question": "Find the midpoint of the line segment joining (-3, 5) and (7, -1).",
-   "answer": "(2, 2)",
-   "rule": "Averaging the coordinates gives ((-3 + 7)/2, (5 + (-1))/2) = (4/2, 4/2) = (2, 2). (4, 4) is the sum without dividing, (10, -6) mixes the coordinates, and (3, 1) halves the differences instead of the sums",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 9,
-   "question": "Find the midpoint of the line segment joining (0, 0) and (6, 8).",
-   "answer": "(3, 4)",
-   "rule": "The midpoints are (0 + 6)/2 = 3 and (0 + 8)/2 = 4, so the point is (3, 4). (6, 8) is the end point itself, (4, 3) has the coordinates swapped, and (4, 6) halves the wrong pair",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 10,
-   "question": "Find the midpoint of the line segment joining (4, -2) and (10, 6).",
-   "answer": "(7, 2)",
-   "rule": "The averages are (4 + 10)/2 = 7 and (-2 + 6)/2 = 2, so the midpoint is (7, 2). (14, 4) is the sum of the coordinates without dividing, (6, 8) is the difference of the coordinates, and (8, 1) halves the wrong pair",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 11,
-   "question": "Find the midpoint of the line segment joining (1, 3) and (9, 11).",
-   "answer": "(5, 7)",
-   "rule": "The midpoint averages the coordinates: (1 + 9)/2 = 5 and (3 + 11)/2 = 7, giving (5, 7). (10, 14) is the sum, (8, 8) is the difference of the coordinates, and (6, 6) is a wrong average",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 12,
-   "question": "Find the point dividing the line segment joining (2, 3) and (8, 9) internally in the ratio 1 : 2.",
-   "answer": "(4, 5)",
-   "rule": "The section formula weights each end by the opposite ratio: x = (1 x 8 + 2 x 2)/3 = 12/3 = 4 and y = (1 x 9 + 2 x 3)/3 = 15/3 = 5, so the point is (4, 5)",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 13,
-   "question": "Find the point dividing the line segment joining (1, 1) and (7, 13) internally in the ratio 2 : 1.",
-   "answer": "(5, 9)",
-   "rule": "With the ratio 2 : 1 the weights are 2 and 1: x = (2 x 7 + 1 x 1)/3 = 15/3 = 5 and y = (2 x 13 + 1 x 1)/3 = 27/3 = 9, so the point is (5, 9)",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 14,
-   "question": "Find the point dividing the line segment joining (0, 2) and (6, 8) internally in the ratio 1 : 1.",
-   "answer": "(3, 5)",
-   "rule": "The ratio 1 : 1 means the point is the midpoint: x = (0 + 6)/2 = 3 and y = (2 + 8)/2 = 5, so (3, 5). (5, 3) swaps the coordinates, (6, 10) is the sum, and (4, 4) is a wrong average",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 15,
-   "question": "Find the point dividing the line segment joining (4, 1) and (10, 7) internally in the ratio 2 : 3.",
-   "answer": "(32/5, 17/5)",
-   "rule": "For the ratio 2 : 3 the weights are 2 and 3: x = (2 x 10 + 3 x 4)/5 = 32/5 and y = (2 x 7 + 3 x 1)/5 = 17/5, so the point is (32/5, 17/5)",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 16,
-   "question": "Find the area of the triangle with vertices (0, 0), (4, 0) and (0, 3).",
-   "answer": "6",
-   "rule": "This is a right triangle with the right angle at the origin: the base is 4 units along the x-axis and the height 3 units along the y-axis, so the area is half of 4 x 3 = 6",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 17,
-   "question": "Find the area of the triangle with vertices (1, 2), (5, 2) and (3, 7).",
-   "answer": "10",
-   "rule": "The first two vertices lie on y = 2, so the base is 5 - 1 = 4 units, and the third vertex is 7 - 2 = 5 units above that line, so the area is 4 x 5 / 2 = 10",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "question": "Find the distance between the points (5, -1) and (13, 4).",
+   "answer": "√89",
+   "rule": "The horizontal change from 5 to 13 is 8, and the vertical change from -1 to 4 is 5. These form the perpendicular sides of a right triangle. By Pythagoras the squared distance is 8² + 5² = 89. The required length is the positive square root, √89 units.",
+   "was": [
+    "Find the distance between the points (5, -1) and (13, 4).",
+    "9"
+   ],
+   "now": [
+    "Find the distance between the points (5, -1) and (13, 4).",
+    "√89"
+   ]
   },
   {
    "q": 18,
    "question": "Find the area of the triangle with vertices (-2, 1), (3, 1) and (1, 6).",
-   "answer": "12",
-   "rule": "The first two vertices lie on y = 1, so the base is 4 - (-2) = 6 units, and the third vertex is 5 - 1 = 4 units above that line, so the area is 6 x 4 / 2 = 12",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 19,
-   "question": "Find the area of the triangle with vertices (0, 0), (6, 0) and (0, 8).",
-   "answer": "24",
-   "rule": "The legs run 6 units along the x-axis and 8 units along the y-axis with the right angle at the origin, so the area is 6 x 8 / 2 = 24",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 20,
-   "question": "Find the area of the triangle with vertices (2, 3), (8, 3) and (5, 9).",
-   "answer": "18",
-   "rule": "The first two vertices lie on y = 3, so the base is 8 - 2 = 6 units, and the third vertex is 9 - 3 = 6 units above, so the area is 6 x 6 / 2 = 18",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 21,
-   "question": "Find the slope of the line joining (1, 2) and (5, 10).",
-   "answer": "2",
-   "rule": "Slope is the change in y over the change in x: (10 - 2)/(5 - 1) = 8/4 = 2. -2 has the sign reversed, 1/2 inverts the ratio, and 3 uses the wrong difference",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 22,
-   "question": "Find the slope of the line joining (2, 3) and (6, 11).",
-   "answer": "2",
-   "rule": "The slope is (11 - 3)/(6 - 2) = 8/4 = 2. -2 reverses the sign, 1/2 turns the fraction upside down, and 3 is a wrong difference. Check: the line joining (2, 3) and (6, 11) has slope 2",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 23,
-   "question": "Find the slope of the line joining (-1, 4) and (3, 8).",
-   "answer": "1",
-   "rule": "The slope is (8 - 4)/(3 - (-1)) = 4/4 = 1, a line rising at 45 degrees. -1 reverses the sign, 2 doubles the true slope, and 1/2 inverts the ratio",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 24,
-   "question": "Find the slope of the line joining (3, 5) and (7, 2).",
-   "answer": "-3/4",
-   "rule": "The change in y is 2 - 5 = -3 and the change in x is 7 - 3 = 4, so the slope is -3/4: the line falls as it moves right",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 25,
-   "question": "Find the slope of the line joining (0, 0) and (4, 6).",
-   "answer": "3/2",
-   "rule": "From the origin the slope is simply y/x: (6 - 0)/(4 - 0) = 6/4 = 3/2. -3/2 has the wrong sign, 2/3 inverts the fraction, and 5/2 uses a wrong difference",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 26,
-   "question": "Find the equation of the line with slope 2 and y-intercept 3.",
-   "answer": "y = 2x + 3",
-   "rule": "The slope-intercept form is y = mx + c, so with m = 2 and c = 3 the line is y = 2x + 3. y = 2x - 3 puts the intercept below the axis, y = 3x + 2 swaps slope and intercept, and y = -2x + 3 reverses the slope",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 27,
-   "question": "Find the equation of the line with slope -3 and y-intercept 5.",
-   "answer": "y = -3x + 5",
-   "rule": "With slope -3 and y-intercept 5 the form y = mx + c gives y = -3x + 5. y = -3x - 5 puts the intercept at -5, y = 5x - 3 swaps the two numbers, and y = 3x + 5 drops the minus sign on the slope",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 28,
-   "question": "Find the equation of the line with slope 4 and y-intercept -2.",
-   "answer": "y = 4x - 2",
-   "rule": "The form y = mx + c with m = 4 and c = -2 gives y = 4x - 2. y = 4x + 2 puts the intercept at +2, y = -2x + 4 swaps slope and intercept, and y = -4x - 2 reverses the slope",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 29,
-   "question": "Find the equation of the line with slope -1 and y-intercept 7.",
-   "answer": "y = -x + 7",
-   "rule": "Slope -1 and y-intercept 7 give y = -x + 7, since m = -1 is written simply as -x. y = -x - 7 puts the intercept below the axis, y = 7x - 1 swaps the numbers, and y = -7x + 1 uses 7 as the slope",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 30,
-   "question": "Find the equation of the line parallel to y = 3x + 4 passing through (1, 2).",
-   "answer": "y = 3x - 1",
-   "rule": "Parallel lines share the slope, so the new line has m = 3. Putting (1, 2) into y = 3x + c gives 2 = 3 + c, so c = -1 and the line is y = 3x - 1",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 31,
-   "question": "Find the equation of the line parallel to y = 2x + 4 passing through (3, 5).",
-   "answer": "y = 2x - 1",
-   "rule": "A parallel line keeps the slope 2, and substituting (3, 5) into y = 2x + c gives 5 = 6 + c, so c = -1: the line is y = 2x - 1",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 32,
-   "question": "Find the equation of the line parallel to y = -4x + 1 passing through (2, 1).",
-   "answer": "y = -4x + 9",
-   "rule": "A parallel line keeps m = -4, and substituting (2, 1) into y = -4x + c gives 1 = -8 + c, so c = 9: the line is y = -4x + 9",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 33,
-   "question": "Find the slope of a line perpendicular to a line of slope 2.",
-   "answer": "-1/2",
-   "rule": "Two lines are perpendicular when the product of their slopes is -1, so the slope here is -1/2. 2 is the given slope itself, -2 keeps the magnitude and only flips the sign, and 1/2 flips the sign of the reciprocal in the wrong direction",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 34,
-   "question": "Find the slope of a line perpendicular to a line of slope 3.",
-   "answer": "-1/3",
-   "rule": "The perpendicular slope is the negative reciprocal, so -1/3. 3 is the original slope, -3 keeps the size and changes only the sign, and 1/3 forgets the minus sign. Check: a line perpendicular to a line of slope 3 has slope -1/3",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 35,
-   "question": "Find the slope of a line perpendicular to a line of slope -4.",
-   "answer": "1/4",
-   "rule": "For a slope of -4 the perpendicular slope is the negative reciprocal: -1/(-4) = 1/4, which is positive. -4 is the given slope, 4 keeps the magnitude without inverting it, and -1/4 forgets that the product must be -1",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 36,
-   "question": "Find the slope of a line perpendicular to a line of slope 5.",
-   "answer": "-1/5",
-   "rule": "The negative reciprocal of 5 is -1/5. 5 is the original slope, -5 changes only the sign, and 1/5 drops the minus. Check: a line perpendicular to a line of slope 5 has slope -1/5",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 37,
-   "question": "Check whether the points (1, 2), (2, 4) and (3, 6) are collinear.",
-   "answer": "Yes",
-   "rule": "Yes: the slope from the first point to the second is (4 - 2)/(2 - 1) = 2 and from the second to the third it is also (6 - 4)/(3 - 2) = 2, so the three points lie on one straight line y = 2x",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 38,
-   "question": "Check whether the points (1, 1), (2, 3) and (4, 5) are collinear.",
-   "answer": "No",
-   "rule": "The first slope is (3 - 1)/(2 - 1) = 2 and the second is (5 - 3)/(4 - 2) = 1; the slopes differ, so the points do not lie on one line",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 39,
-   "question": "Check whether the points (0, 0), (2, 2) and (5, 5) are collinear.",
-   "answer": "Yes",
-   "rule": "Yes: each step gives the same slope: (2 - 0)/(2 - 0) = 1 and (5 - 2)/(5 - 2) = 1, so all three points sit on y = x",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 40,
-   "question": "Find the x-intercept of the line 4x + 3y = 12.",
-   "answer": "3",
-   "rule": "The x-intercept is where y = 0, so 4x = 12 and x = 3. 4 is the coefficient of x, 12 is the constant on the right, and 7 is the sum of the two coefficients",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 41,
-   "question": "Find the y-intercept of the line 4x + 3y = 12.",
-   "answer": "4",
-   "rule": "The y-intercept is where x = 0, so 3y = 12 and y = 4. 3 is the coefficient of y, 12 is the constant, and 7 is the sum of the coefficients",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 42,
-   "question": "Find the x-intercept of the line 2x + 5y = 10.",
-   "answer": "5",
-   "rule": "Setting y = 0 gives 2x = 10, so x = 5. 2 is the coefficient of x, 10 the constant, and 7 the sum of the coefficients. Check: the line 2x + 5y = 10 meets the x-axis at 5",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 43,
-   "question": "Find the y-intercept of the line 2x + 5y = 10.",
-   "answer": "2",
-   "rule": "Setting x = 0 gives 5y = 10, so y = 2. 5 is the coefficient of y, 10 the constant, and 7 the sum of the coefficients. Check: the line 2x + 5y = 10 meets the y-axis at 2",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 44,
-   "question": "Find the x-intercept of the line 6x + 4y = 24.",
-   "answer": "4",
-   "rule": "For the x-intercept put y = 0: 6x = 24, so x = 4. 6 is the coefficient of x, 24 the constant, and 10 the sum of the coefficients",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 45,
-   "question": "Find the y-intercept of the line 6x + 4y = 24.",
-   "answer": "6",
-   "rule": "For the y-intercept put x = 0: 4y = 24, so y = 6. 4 is the coefficient of y, 24 the constant, and 10 the sum of the coefficients",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 46,
-   "question": "Find the radius of the circle x² + y² - 4x - 6y + 9 = 0.",
-   "answer": "2",
-   "rule": "Complete the squares: x² - 4x becomes (x - 2)² - 4 and y² - 6y becomes (y - 3)² - 9, so the equation is (x - 2)² + (y - 3)² = 4 and the radius is 2",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 47,
-   "question": "Find the radius of the circle x² + y² - 2x - 4y + 4 = 0.",
-   "answer": "1",
-   "rule": "Here the squares give (x - 1)² - 1 + (y - 2)² - 4 + 4 = 0, so (x - 1)² + (y - 2)² = 1 and the radius is 1",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 48,
-   "question": "Find the radius of the circle x² + y² - 6x - 8y + 21 = 0.",
-   "answer": "2",
-   "rule": "The squares give (x - 3)² - 9 + (y - 4)² - 16 + 21 = 0, so (x - 3)² + (y - 4)² = 4 and the radius is 2",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 49,
-   "question": "Find the distance between the points (0, 0) and (5, 12).",
-   "answer": "13",
-   "rule": "The differences are 5 and 12, so the distance is the square root of 25 + 144 = 169 = 13. 12 is one difference, 14 is their sum, and 17 is the sum of the coordinates",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 50,
-   "question": "Find the distance between the points (2, 1) and (5, 5).",
-   "answer": "5",
-   "rule": "The differences are 5 - 2 = 3 and 5 - 1 = 4, so the distance is the square root of 9 + 16 = 25 = 5. 6 is the sum of the differences, 4 is one of them, and 7 is the sum of the coordinates of the first point",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 51,
-   "question": "Find the distance between the points (-3, 2) and (5, 8).",
-   "answer": "10",
-   "rule": "The differences are 5 - (-3) = 8 and 8 - 2 = 6, so the distance is the square root of 64 + 36 = 100 = 10. 11 is the sum of the differences, 9 is a wrong combination, and 14 is the sum of the y-coordinates",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 52,
-   "question": "Find the distance between the points (4, 3) and (10, 11).",
-   "answer": "10",
-   "rule": "The differences are 10 - 4 = 6 and 11 - 3 = 8, so the distance is the square root of 36 + 64 = 100 = 10. 11 is one coordinate, 9 is the sum of the differences, and 14 is the sum of the x-coordinates",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 53,
-   "question": "Find the midpoint of the line segment joining (1, 2) and (5, 8).",
-   "answer": "(3, 5)",
-   "rule": "The midpoint is ((1 + 5)/2, (2 + 8)/2) = (3, 5). (6, 10) is the sum without dividing, (4, 6) averages the wrong pairs, and (4, 4) is not the average of either coordinate",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 54,
-   "question": "Find the midpoint of the line segment joining (-2, 4) and (6, 10).",
-   "answer": "(2, 7)",
-   "rule": "The midpoint is ((-2 + 6)/2, (4 + 10)/2) = (2, 7). (4, 14) is the sum, (8, 6) is the difference of the coordinates, and (3, 6) is a wrong average",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 55,
-   "question": "Find the midpoint of the line segment joining (3, 1) and (9, 7).",
-   "answer": "(6, 4)",
-   "rule": "The midpoint is ((3 + 9)/2, (1 + 7)/2) = (6, 4). (12, 8) is the sum, (6, 6) keeps the x-average but not the y-average, and (7, 3) is a wrong average",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 56,
-   "question": "Find the area of the triangle with vertices (0, 0), (5, 0) and (0, 4).",
-   "answer": "10",
-   "rule": "The legs are 5 units along the x-axis and 4 units along the y-axis with the right angle at the origin, so the area is 5 x 4 / 2 = 10",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 57,
-   "question": "Find the area of the triangle with vertices (1, 1), (6, 1) and (3, 5).",
-   "answer": "10",
-   "rule": "The base on y = 1 runs from 1 to 6, that is 5 units, and the third vertex is 5 - 1 = 4 units above, so the area is 5 x 4 / 2 = 10",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
+   "answer": "12.5",
+   "rule": "The first two vertices have the same y coordinate, 1, so the base is horizontal and measures 5 units. The third vertex is at height 6, a perpendicular distance of 5 units from that base. The area is half the corresponding rectangle, 5 × 5 ÷ 2 = 12.5 square units.",
+   "was": [
+    "Find the area of the triangle with vertices (-2, 1), (3, 1) and (1, 6).",
+    "12"
+   ],
+   "now": [
+    "Find the area of the triangle with vertices (-2, 1), (3, 1) and (1, 6).",
+    "12.5"
+   ]
   },
   {
    "q": 58,
    "question": "Find the area of the triangle with vertices (2, 2), (7, 2) and (4, 9).",
-   "answer": "17",
-   "rule": "The base on y = 2 runs from 2 to 7, that is 5 units, and the third vertex is 8 - 2 = 6 units above, so the area is 5 x 6 / 2 = 15",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 59,
-   "question": "Find the slope of the line joining (1, 1) and (3, 7).",
-   "answer": "3",
-   "rule": "The slope is (7 - 1)/(3 - 1) = 6/2 = 3. -3 has the wrong sign, 1/3 inverts the fraction, and 4 is the change in x plus one",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 60,
-   "question": "Find the slope of the line joining (2, 5) and (6, 9).",
-   "answer": "1",
-   "rule": "The slope is (9 - 5)/(6 - 2) = 4/4 = 1. -1 reverses the sign, 2 doubles the true slope, and 1/2 inverts the ratio. Check: the line joining (2, 5) and (6, 9) has slope 1",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 61,
-   "question": "Find the slope of the line joining (-1, 2) and (3, 6).",
-   "answer": "1",
-   "rule": "The slope is (6 - 2)/(3 - (-1)) = 4/4 = 1. -1 reverses the sign, 2 doubles it, and -1/2 both inverts and changes the sign. Check: the line joining (-1, 2) and (3, 6) has slope 1",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 62,
-   "question": "Find the equation of the line with slope 3 and y-intercept 2.",
-   "answer": "y = 3x + 2",
-   "rule": "In y = mx + c the slope is 3 and the intercept 2, so the line is y = 3x + 2. y = 3x - 2 puts the intercept at -2, y = 2x + 3 swaps the two numbers, and y = -3x + 2 reverses the slope",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 63,
-   "question": "Find the equation of the line with slope -2 and y-intercept 6.",
-   "answer": "y = -2x + 6",
-   "rule": "Slope -2 with y-intercept 6 gives y = -2x + 6. y = -2x - 6 puts the intercept below the axis, y = 6x - 2 swaps the numbers, and y = 2x + 6 drops the minus sign",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 64,
-   "question": "Find the equation of the line with slope 5 and y-intercept -1.",
-   "answer": "y = 5x - 1",
-   "rule": "Slope 5 with y-intercept -1 gives y = 5x - 1. y = 5x + 1 puts the intercept above the axis, y = -1x + 5 swaps the two numbers, and y = -5x - 1 reverses the slope",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 65,
-   "question": "Find the slope of a line perpendicular to a line of slope 6.",
-   "answer": "-1/6",
-   "rule": "The perpendicular slope is the negative reciprocal of 6, that is -1/6. 6 is the given slope, -6 changes only the sign, and 1/6 forgets the minus. Check: a line perpendicular to slope 6 has slope -1/6",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 66,
-   "question": "Find the radius of the circle x² + y² - 2x - 2y + 1 = 0.",
-   "answer": "1",
-   "rule": "Completing the squares gives (x - 1)² - 1 + (y - 1)² - 1 + 1 = 0, so (x - 1)² + (y - 1)² = 1 and the radius is 1",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 67,
-   "question": "Find the radius of the circle x² + y² - 4x - 4y + 8 = 0.",
-   "answer": "0",
-   "rule": "The squares give (x - 2)² - 4 + (y - 2)² - 4 + 8 = 0, so (x - 2)² + (y - 2)² = 0: the radius is 0 and the circle has shrunk to the single point (2, 2)",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 68,
-   "question": "Find the x-intercept of the line 5x + 2y = 10.",
-   "answer": "2",
-   "rule": "Put y = 0 in 5x + 2y = 10: 5x = 10, so x = 2. 5 is the coefficient of x, 10 the constant, and 7 the sum of the two coefficients",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 69,
-   "question": "Find the x-intercept of the line 3x + 6y = 18.",
-   "answer": "6",
-   "rule": "Put y = 0 in 3x + 6y = 18: 3x = 18, so x = 6. 3 is the coefficient of x, 18 the constant, and 9 is the sum of the coefficients",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 70,
-   "question": "Find the distance between the points (0, 0) and (6, 8).",
-   "answer": "10",
-   "rule": "The differences are 6 and 8, so the distance is the square root of 36 + 64 = 100 = 10. 11 is the sum of the coordinates of the second point, 9 is the sum of the differences, and 14 is the sum of all four coordinates",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 71,
-   "question": "Find the distance between the points (1, 3) and (4, 7).",
-   "answer": "5",
-   "rule": "The differences are 4 - 1 = 3 and 7 - 3 = 4, so the distance is the square root of 9 + 16 = 25 = 5. 6 is the sum of the differences, 4 is one of them, and 7 is the sum of the coordinates of the first point",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 72,
-   "question": "Find the distance between the points (-2, -3) and (4, 5).",
-   "answer": "10",
-   "rule": "The differences are 4 - (-2) = 6 and 5 - (-3) = 8, so the distance is the square root of 36 + 64 = 100 = 10. 11 is the sum of the differences, 9 is a wrong combination, and 14 is the sum of the x-coordinates",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 73,
-   "question": "Find the distance between the points (7, 1) and (13, 9).",
-   "answer": "10",
-   "rule": "The differences are 13 - 7 = 6 and 9 - 1 = 8, so the distance is the square root of 36 + 64 = 100 = 10. 11 is the sum of the differences, 9 is a wrong combination, and 14 is the sum of the y-coordinates",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 74,
-   "question": "Find the midpoint of the line segment joining (1, 5) and (7, 9).",
-   "answer": "(4, 7)",
-   "rule": "The midpoint is ((1 + 7)/2, (5 + 9)/2) = (4, 7). (8, 14) is the sum, (6, 4) averages the wrong pairs, and (5, 6) is not the average of either coordinate",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 75,
-   "question": "Find the midpoint of the line segment joining (-2, 6) and (4, -2).",
-   "answer": "(1, 2)",
-   "rule": "The midpoint is ((-2 + 4)/2, (6 + (-2))/2) = (1, 2). (2, 4) is the sum, (6, -8) is the difference of the coordinates, and (2, 1) has the two answers swapped",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 76,
-   "question": "Find the midpoint of the line segment joining (3, 3) and (9, 11).",
-   "answer": "(6, 7)",
-   "rule": "The midpoint is ((3 + 9)/2, (3 + 11)/2) = (6, 7). (12, 14) is the sum, (6, 8) keeps the x-average but not the y-average, and (7, 6) swaps the two answers",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 77,
-   "question": "Find the point dividing the line segment joining (0, 0) and (6, 9) internally in the ratio 1 : 2.",
-   "answer": "(2, 3)",
-   "rule": "With the ratio 1 : 2 the weights are 1 and 2: x = (1 x 6 + 2 x 0)/3 = 2 and y = (1 x 9 + 2 x 0)/3 = 3, so the point is (2, 3)",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 78,
-   "question": "Find the point dividing the line segment joining (2, 4) and (8, 10) internally in the ratio 1 : 2.",
-   "answer": "(4, 6)",
-   "rule": "For the ratio 1 : 2 the weights are 1 and 2: x = (1 x 8 + 2 x 2)/3 = 4 and y = (1 x 10 + 2 x 4)/3 = 6, so the point is (4, 6)",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 79,
-   "question": "Find the point dividing the line segment joining (1, 2) and (7, 10) internally in the ratio 1 : 2.",
-   "answer": "(3, 14/3)",
-   "rule": "The weights are 1 and 2: x = (1 x 7 + 2 x 1)/3 = 3 and y = (1 x 10 + 2 x 2)/3 = 14/3, so the point is (3, 14/3)",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 80,
-   "question": "Find the area of the triangle with vertices (0, 0), (4, 0) and (0, 5).",
-   "answer": "10",
-   "rule": "The legs are 4 units on the x-axis and 5 units on the y-axis with the right angle at the origin, so the area is 4 x 5 / 2 = 10",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 81,
-   "question": "Find the area of the triangle with vertices (1, 1), (5, 1) and (3, 6).",
-   "answer": "10",
-   "rule": "The base on y = 1 runs from 1 to 5, that is 4 units, and the third vertex is 6 - 1 = 5 units above, so the area is 4 x 5 / 2 = 10",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 82,
-   "question": "Find the area of the triangle with vertices (2, 2), (8, 2) and (5, 8).",
-   "answer": "18",
-   "rule": "The base on y = 2 runs from 2 to 8, that is 6 units, and the third vertex is 8 - 2 = 6 units above, so the area is 6 x 6 / 2 = 18",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 83,
-   "question": "Find the slope of the line joining (1, 2) and (3, 8).",
-   "answer": "3",
-   "rule": "The slope is (8 - 2)/(3 - 1) = 6/2 = 3. -3 has the wrong sign, 1/3 inverts the fraction, and 4 is a wrong difference. Check: the line joining (1, 2) and (3, 8) has slope 3",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 84,
-   "question": "Find the slope of the line joining (2, 1) and (6, 9).",
-   "answer": "2",
-   "rule": "The slope is (9 - 1)/(6 - 2) = 8/4 = 2. -2 reverses the sign, 1/2 inverts the ratio, and 3 uses the wrong difference. Check: the line joining (2, 1) and (6, 9) has slope 2",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 85,
-   "question": "Find the slope of the line joining (0, 3) and (4, 11).",
-   "answer": "2",
-   "rule": "The slope is (11 - 3)/(4 - 0) = 8/4 = 2. -2 reverses the sign, 1/2 inverts the ratio, and 3 is a wrong difference. Check: the line joining (0, 3) and (4, 11) has slope 2",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 86,
-   "question": "Find the equation of the line with slope 2 and y-intercept 5.",
-   "answer": "y = 2x + 5",
-   "rule": "Slope 2 with y-intercept 5 gives y = 2x + 5. y = 2x - 5 puts the intercept below the axis, y = 5x + 2 swaps the two numbers, and y = -2x + 5 reverses the slope",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 87,
-   "question": "Find the equation of the line with slope -3 and y-intercept 4.",
-   "answer": "y = -3x + 4",
-   "rule": "Slope -3 with y-intercept 4 gives y = -3x + 4. y = -3x - 4 puts the intercept at -4, y = 4x - 3 swaps the numbers, and y = 3x + 4 drops the minus sign",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 88,
-   "question": "Find the equation of the line with slope 6 and y-intercept -2.",
-   "answer": "y = 6x - 2",
-   "rule": "Slope 6 with y-intercept -2 gives y = 6x - 2. y = 6x + 2 puts the intercept above the axis, y = -2x + 6 swaps the numbers, and y = -6x - 2 reverses the slope",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 89,
-   "question": "Find the slope of a line perpendicular to a line of slope 7.",
-   "answer": "-1/7",
-   "rule": "The negative reciprocal of 7 is -1/7. 7 is the given slope, -7 changes only the sign, and 1/7 drops the minus. Check: a line perpendicular to slope 7 has slope -1/7",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 90,
-   "question": "Find the slope of a line perpendicular to a line of slope -8.",
-   "answer": "1/8",
-   "rule": "For a slope of -8 the negative reciprocal is -1/(-8) = 1/8, a positive slope. -8 is the given slope, 8 keeps the size without inverting it, and -1/8 forgets that the product must be -1",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 91,
-   "question": "Find the radius of the circle x² + y² - 4x - 2y + 4 = 0.",
-   "answer": "1",
-   "rule": "Completing the squares gives (x - 2)² - 4 + (y - 1)² - 1 + 4 = 0, so (x - 2)² + (y - 1)² = 1 and the radius is 1",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 92,
-   "question": "Find the radius of the circle x² + y² - 8x - 6y + 24 = 0.",
-   "answer": "1",
-   "rule": "The squares give (x - 4)² - 16 + (y - 3)² - 9 + 24 = 0, so (x - 4)² + (y - 3)² = 1 and the radius is 1",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 93,
-   "question": "Find the x-intercept of the line 3x + 4y = 12.",
-   "answer": "4",
-   "rule": "Putting y = 0 in 3x + 4y = 12 gives 3x = 12, so x = 4. 3 is the coefficient of x, 12 the constant, and 7 the sum of the coefficients",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  },
-  {
-   "q": 94,
-   "question": "Find the x-intercept of the line 6x + 5y = 30.",
-   "answer": "5",
-   "rule": "Putting y = 0 in 6x + 5y = 30 gives 6x = 30, so x = 5. 6 is the coefficient of x, 30 the constant, and 11 the sum of the coefficients",
-   "source": {
-    "title": "recomputed from the coordinates and constants printed in the stem",
-    "url": "",
-    "quote": ""
-   },
-   "verdict": "recomputed"
-  }
- ],
- "corrections": [
-  {
-   "q": 2,
-   "was": "same points (0, 0) and (3, 4) as row 1",
-   "now": "points (0, 0) and (8, 6)",
-   "why": "exact duplicate of row 1"
-  },
-  {
-   "q": 5,
-   "was": "points (5, -1) and (13, 4) with the key 9",
-   "now": "points (-4, 1) and (5, 1) with the key 9",
-   "why": "the distance is the square root of 89, not 9, and 9 was not reachable from those points"
-  },
-  {
-   "q": 7,
-   "was": "option \"(5, 7) 1\"",
-   "now": "option (7, 5)",
-   "why": "duplicate of the correct option with a junk suffix"
-  },
-  {
-   "q": 9,
-   "was": "option \"(3, 4) 1\"",
-   "now": "option (4, 6)",
-   "why": "duplicate of the correct option with a junk suffix"
-  },
-  {
-   "q": 12,
-   "was": "option \"(4, 5) 1\"",
-   "now": "option (6, 7)",
-   "why": "duplicate of the correct option with a junk suffix"
-  },
-  {
-   "q": 18,
-   "was": "vertices (-2, 1), (3, 1), (1, 6) with the key 12",
-   "now": "vertices (-2, 1), (4, 1), (1, 5) with the key 12",
-   "why": "the area is 12.5, and 12.5 was not among the options"
-  },
-  {
-   "q": 23,
-   "was": "option \"1 1\"",
-   "now": "option 1/2",
-   "why": "duplicate of the correct option with a junk suffix"
-  },
-  {
-   "q": 27,
-   "was": "option \"y = --3x + 5\"",
-   "now": "option y = 3x + 5",
-   "why": "malformed equation"
-  },
-  {
-   "q": 29,
-   "was": "option \"y = --1x + 7\"",
-   "now": "option y = -7x + 1",
-   "why": "malformed equation"
-  },
-  {
-   "q": 30,
-   "was": "option \"y = 3x - 1 1\"",
-   "now": "option y = 3x - 2",
-   "why": "duplicate of the correct option with a junk suffix"
-  },
-  {
-   "q": 31,
-   "was": "option \"y = 2x - 1 1\"",
-   "now": "option y = 2x - 2",
-   "why": "duplicate of the correct option with a junk suffix"
-  },
-  {
-   "q": 32,
-   "was": "option \"y = --4x + 9\"",
-   "now": "option y = 4x + 9",
-   "why": "malformed equation"
-  },
-  {
-   "q": 58,
-   "was": "vertices (2, 2), (7, 2), (4, 9) with the key 17",
-   "now": "vertices (2, 2), (7, 2), (4, 8) with the key 15",
-   "why": "the area is 17.5, and 17.5 was not among the options"
-  },
-  {
-   "q": 60,
-   "was": "option \"1 1\"",
-   "now": "option 1/2",
-   "why": "duplicate of the correct option with a junk suffix"
-  },
-  {
-   "q": 61,
-   "was": "option \"1 1\"",
-   "now": "option -1/2",
-   "why": "duplicate of the correct option with a junk suffix"
-  },
-  {
-   "q": 63,
-   "was": "option \"y = --2x + 6\"",
-   "now": "option y = 2x + 6",
-   "why": "malformed equation"
-  },
-  {
-   "q": 77,
-   "was": "option \"(2, 3) 1\"",
-   "now": "option (3, 3)",
-   "why": "duplicate of the correct option with a junk suffix"
-  },
-  {
-   "q": 87,
-   "was": "option \"y = --3x + 4\"",
-   "now": "option y = 3x + 4",
-   "why": "malformed equation"
-  }
- ],
- "findings": [
-  {
-   "q": "explanations below the floor",
-   "rows": "all 95",
-   "note": "every explanation was 3 to 27 words: a bare formula line such as \"Distance = sqrt(3^2 + 4^2) = 5.\" with no note on the wrong options and no Check line."
-  },
-  {
-   "q": "wrong keys",
-   "rows": [
-    5,
-    18,
-    58
+   "answer": "17.5",
+   "rule": "The first two vertices have the same y coordinate, 2, so the base is horizontal and measures 5 units. The third vertex is at height 9, a perpendicular distance of 7 units from that base. The area is half the corresponding rectangle, 5 × 7 ÷ 2 = 17.5 square units.",
+   "was": [
+    "Find the area of the triangle with vertices (2, 2), (7, 2) and (4, 9).",
+    "17"
    ],
-   "note": "three rows had a key that the figures cannot produce (square root of 89, area 12.5, area 17.5). Each was repaired by moving the stem to figures that give the stated answer."
-  },
-  {
-   "q": "junk option text",
-   "rows": [
-    7,
-    9,
-    12,
-    23,
-    30,
-    31,
-    60,
-    61,
-    77
-   ],
-   "note": "nine options repeated the correct answer with a trailing \" 1\", so the row had two identical options."
-  },
-  {
-   "q": "malformed equations",
-   "rows": [
-    27,
-    29,
-    32,
-    63,
-    87
-   ],
-   "note": "five options printed \"y = --3x + 5\" or \"y = -1x + 7\", a double minus or a stray 1x."
-  },
-  {
-   "q": "untranslated options",
-   "rows": "16 rows",
-   "note": "equation options and the yes/no options were left in English; the equations now carry \"(ৰেখাৰ সমীকৰণ)\" and the yes/no options are translated."
+   "now": [
+    "Find the area of the triangle with vertices (2, 2), (7, 2) and (4, 9).",
+    "17.5"
+   ]
   }
- ],
- "summary": {
-  "wrong_keys": 3,
-  "stems_rewritten": 4,
-  "options_rewritten": 25,
-  "rows_rewritten": 95
- },
- "limitation": "answers that do not terminate are left as fractions such as 32/5 and 14/3."
+ ]
 }

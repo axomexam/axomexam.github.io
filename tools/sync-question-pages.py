@@ -235,6 +235,20 @@ def citation(value, lang):
             f'<a href="{esc(value)}" rel="noopener" target="_blank">{label}</a></div>')
 
 
+def ambiguous(q, alt, text):
+    labels = [v for v, _ in q['options']]
+    other = [v for v, _ in alt['options']]
+    return (text and labels.count(text) > 1 and all(labels) and all(other)
+            and len(set(other)) == len(other))
+
+
+def display_answer(row, lang):
+    q = row[lang]
+    if lang == 'as' and ambiguous(q, row['en'], q['answer']):
+        return row['en']['answer'] + ' (' + q['answer'] + ')'
+    return q['answer']
+
+
 def card(row, lang, i, local_labels=False):
     primary, secondary = (lang, 'as' if lang == 'en' else 'en')
     q, alt = row[primary], row[secondary]
@@ -252,6 +266,8 @@ def card(row, lang, i, local_labels=False):
         parts.append('<div class="nv-fig-grid nv-fig-grid-compact">' if grid else '<div class="qs8">')
         for j, (text, svg) in enumerate(q['options']):
             letter, other = alphabet[j], alt['options'][j][0]
+            if local_labels and ambiguous(q, alt, text):
+                text = other + ' (' + text + ')'
             body = esc(text)
             if not local_labels and other and other != text:
                 body += (f' <span class="qs3" lang="en">({esc(other)})</span>' if as_page
@@ -264,10 +280,11 @@ def card(row, lang, i, local_labels=False):
                 parts.append(f'<div class="qs1" lang="{lang}">({letter}) {body}</div>')
         parts.append('</div>')
     label = alphabet[ord(q['label'])-65] + ') ' if q['label'] else ''
+    answer = display_answer(row, lang)
     ans = 'উত্তৰ' if as_page else 'Answer'
     why = 'ব্যাখ্যা' if as_page else 'Explanation'
     parts.append(f'<div class="qs6" lang="{lang}"><strong>{ans}:</strong> '
-                 f'<span>{(label+esc(q["answer"])).strip()}</span></div>')
+                 f'<span>{(label+esc(answer)).strip()}</span></div>')
     if not as_page and alt['answer'] and alt['answer'] != q['answer']:
         parts.append(f'<div class="qs9" lang="as">{label}{esc(alt["answer"])}</div>')
     parts.append(f'<div class="qs7" lang="{lang}"><strong>{why}:</strong> {esc(q["explanation"])}</div>')
@@ -336,7 +353,7 @@ def render(h, rows, lang, path):
             cards = []
             for row in rows:
                 q = row[lang]
-                answer = q['answer'] or q['label']
+                answer = display_answer(row, lang) or q['label']
                 if 'mock-test/' in path:
                     answer += ' — ' + q['explanation']
                 cards.append({'@type': 'Question', 'eduQuestionType': 'Flashcard', 'text': q['stem'],

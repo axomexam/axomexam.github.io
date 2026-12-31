@@ -9,9 +9,24 @@ git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
 for attempt in 1 2 3; do
   base=$(cat tools/question-sync-base.txt)
+  # Existing pages and assets outside the question directories are needed for
+  # sitemap reconciliation and for cache busting after an asset release.
+  assets=false
+  if ! git diff --quiet "$base" HEAD -- js css scripts/stamp-assets.js || [[ ! -f data/search-questions.json ]]; then
+    assets=true
+    if [[ "$(git config --bool core.sparseCheckout)" == true ]]; then
+      git sparse-checkout disable
+    fi
+  fi
   python3 -B tools/backfill-question-pages.py
   python3 -B tools/sync-question-pages.py --pending
-  if git diff --quiet; then
+  python3 -B tools/refresh-student-site.py "$base"
+  if "$assets"; then
+    node scripts/stamp-assets.js
+    node scripts/stamp-assets.js --check
+  fi
+  git add -f -- data/search-questions.json
+  if git diff HEAD --quiet; then
     echo "No pending question updates."
     python3 -B tools/publish-site.py
     exit 0
@@ -21,13 +36,13 @@ for attempt in 1 2 3; do
 
   while IFS= read -r -d '' path; do
     case "$path" in
-      tools/question-sync-base.txt|data/counts.json|index.html|as/index.html) ;;
-      */index.html) [[ "$path" =~ ^(as/)?(topic|exams|current-affairs|mock-test|exam-wise-mock-test)/ ]] || exit 1 ;;
+      tools/question-sync-base.txt|data/counts.json|index.html|as/index.html|sitemap.xml|sw.js) ;;
+      *.html) "$assets" || [[ "$path" =~ ^(as/)?(topic|exams|current-affairs|mock-test|exam-wise-mock-test)/.*/index.html$ ]] || exit 1 ;;
       *) echo "Unexpected file: $path" >&2; exit 1 ;;
     esac
     test -s "$path"
-    git add -u -- "$path"
   done < <(git diff --name-only -z)
+  git add -u -- '*.html' sw.js sitemap.xml data/counts.json tools/question-sync-base.txt
   git diff --cached --check
   git commit -m "Sync English and Assamese question pages from $(git rev-parse --short HEAD)"
   bash tools/safe-push.sh origin main || echo "Checking remote status"

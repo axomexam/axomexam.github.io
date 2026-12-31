@@ -25,8 +25,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The distance between two points is found with the square root of the sum of the squared differences: here the differences are 3 - 0 = 3 and 4 - 0 = 4, so the distance is the square root of 9 + 16 = 25, which is 5 units. 7 would be the sum of the differences, 25 is the square before the root is taken, and √7 has no basis. Check: the points (0, 0) and (3, 4) are 5 units apart.",
-      "as": "দুটা বিন্দুৰ দূৰত্ব পোৱা যায় পাৰ্থক্যৰ বৰ্গৰ যোগফলৰ বৰ্গমূলৰ পৰা: ইয়াত পাৰ্থক্য 3 - 0 = 3 আৰু 4 - 0 = 4, গতিকে দূৰত্ব 9 + 16 = 25 ৰ বৰ্গমূল, অৰ্থাৎ 5 একক। 7 হ'ল পাৰ্থক্যৰ যোগফল, 25 বৰ্গমূলৰ আগৰ সংখ্যা, আৰু √7 ৰ কোনো ভিত্তি নাই। পৰীক্ষা: (0, 0) আৰু (3, 4) বিন্দু 5 একক আঁতৰত।"
+      "en": "The horizontal change from 0 to 3 is 3, and the vertical change from 0 to 4 is 4. These form the perpendicular sides of a right triangle. By Pythagoras the squared distance is 3² + 4² = 25. The required length is the positive square root, 5 units.",
+      "as": "প্ৰথম বিন্দুৰ পৰা দ্বিতীয় বিন্দুলৈ অনুভূমিক দিশত 0 ৰ পৰা 3 লৈ পাৰ্থক্য 3। উলম্ব দিশত 0 ৰ পৰা 4 লৈ পাৰ্থক্য 4। এই দুটা এটা সমকোণী ত্ৰিভুজৰ লম্ব বাহু। পিথাগোৰাছৰ সূত্ৰ অনুসৰি দূৰত্বৰ বৰ্গ 3² + 4² = 25। ধনাত্মক বৰ্গমূল ল’লে দূৰত্ব 5 একক হয়।"
     }
   },
   {
@@ -55,39 +55,39 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The midpoint of two points is the average of their x-coordinates and the average of their y-coordinates: (2 + 8)/2 = 5 and (6 + 4)/2 = 5, so the midpoint is (5, 5). (10, 10) is the sum without dividing, (6, 2) mixes the coordinates and (3, 1) is half of the differences. Check: the midpoint of (2, 6) and (8, 4) is (5, 5).",
-      "as": "দুটা বিন্দুৰ মধ্যবিন্দু হ'ল x-স্থানাংকৰ গড় আৰু y-স্থানাংকৰ গড়: (2 + 8)/2 = 5 আৰু (6 + 4)/2 = 5, গতিকে মধ্যবিন্দু (5, 5)। (10, 10) হৰণ নকৰা যোগফল, (6, 2) এ স্থানাংক সলনি কৰে, আৰু (3, 1) পাৰ্থক্যৰ আধা। পৰীক্ষা: (2, 6) আৰু (8, 4) ৰ মধ্যবিন্দু (5, 5)।"
+      "en": "A midpoint splits the displacement equally in both directions. Average the horizontal coordinates first, (2 + 8) ÷ 2 = 5. Average the vertical coordinates separately, (6 + 4) ÷ 2 = 5. Keeping the horizontal coordinate first gives (5, 5). Doubling these coordinates recovers the original sums 10 and 10.",
+      "as": "মধ্যবিন্দুৱে ৰেখাখণ্ড দুটা সমান ভাগত বিভক্ত কৰে। অনুভূমিক স্থানাংক দুটাৰ গড় (2 + 8) ÷ 2 = 5। একেদৰে উলম্ব স্থানাংক দুটাৰ গড় (6 + 4) ÷ 2 = 5। প্ৰথমে অনুভূমিক স্থানাংক লিখিলে মধ্যবিন্দু (5, 5) হয়। দুয়োটা স্থানাংক দুগুণ কৰিলে আগৰ যোগফল 10 আৰু 10 ঘূৰাই পোৱা যায়।"
     }
   },
   {
     "id": "num-coordinate-geometry-001",
     "leaf": "coordinate-geometry",
     "q": {
-      "en": "Find the distance between the points (0, 0) and (8, 6).",
-      "as": "বিন্দু (0, 0) আৰু (8, 6) ৰ মাজৰ দূৰত্ব নিৰ্ণয় কৰা।"
+      "en": "Find the distance between the points (−2, 3) and (1, −1).",
+      "as": "(−2, 3) আৰু (1, −1) বিন্দু দুটাৰ মাজৰ দূৰত্ব নিৰ্ণয় কৰা।"
     },
     "options": [
-      {
-        "en": "10",
-        "as": "10"
-      },
       {
         "en": "6",
         "as": "6"
       },
       {
-        "en": "14",
-        "as": "14"
+        "en": "5",
+        "as": "5"
       },
       {
-        "en": "8",
-        "as": "8"
+        "en": "4",
+        "as": "4"
+      },
+      {
+        "en": "7",
+        "as": "7"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "The differences are 8 - 0 = 8 and 6 - 0 = 6, so the distance is the square root of 64 + 36 = 100, that is 10 units. 6 is one of the differences, 14 is their sum, and 8 is the other difference. Check: the points (0, 0) and (8, 6) are 10 units apart.",
-      "as": "পাৰ্থক্য 8 - 0 = 8 আৰু 6 - 0 = 6, গতিকে দূৰত্ব 64 + 36 = 100 ৰ বৰ্গমূল, অৰ্থাৎ 10 একক। 6 এটা পাৰ্থক্য, 14 সিহঁতৰ যোগফল, আৰু 8 আনটো পাৰ্থক্য। পৰীক্ষা: (0, 0) আৰু (8, 6) বিন্দু 10 একক আঁতৰত।"
+      "en": "Crossing the vertical axis changes the x coordinate by 1 − (−2) = 3. The y coordinate falls by four units, so its signed change is −4. Squaring removes the sign and gives a squared distance of 9 + 16 = 25. The positive square root gives 5 units.",
+      "as": "উলম্ব অক্ষ পাৰ হওঁতে x স্থানাংকৰ পৰিৱৰ্তন হয় 1 − (−2) = 3। y স্থানাংক চাৰি একক কমে বাবে ইয়াৰ পৰিৱৰ্তন −4। বৰ্গ কৰিলে ঋণাত্মক চিহ্নটো আঁতৰি যায়। গতিকে দূৰত্বৰ বৰ্গ 9 + 16 = 25। ইয়াৰ ধনাত্মক বৰ্গমূল ল’লে দুয়োটা বিন্দুৰ মাজৰ দূৰত্ব 5 একক হয়।"
     }
   },
   {
@@ -117,8 +117,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The differences are 4 - 1 = 3 and 6 - 2 = 4, so the distance is the square root of 9 + 16 = 25 = 5. 6 is the sum of the differences, 4 is one difference, and 7 is the sum of the coordinates of the second point. Check: the points (1, 2) and (4, 6) are 5 units apart.",
-      "as": "পাৰ্থক্য 4 - 1 = 3 আৰু 6 - 2 = 4, গতিকে দূৰত্ব 9 + 16 = 25 ৰ বৰ্গমূল = 5। 6 পাৰ্থক্যৰ যোগফল, 4 এটা পাৰ্থক্য, আৰু 7 দ্বিতীয় বিন্দুৰ স্থানাংকৰ যোগফল। পৰীক্ষা: (1, 2) আৰু (4, 6) বিন্দু 5 একক আঁতৰত।"
+      "en": "The horizontal change from 1 to 4 is 3, and the vertical change from 2 to 6 is 4. These form the perpendicular sides of a right triangle. By Pythagoras the squared distance is 3² + 4² = 25. The required length is the positive square root, 5 units.",
+      "as": "প্ৰথম বিন্দুৰ পৰা দ্বিতীয় বিন্দুলৈ অনুভূমিক দিশত 1 ৰ পৰা 4 লৈ পাৰ্থক্য 3। উলম্ব দিশত 2 ৰ পৰা 6 লৈ পাৰ্থক্য 4। এই দুটা এটা সমকোণী ত্ৰিভুজৰ লম্ব বাহু। পিথাগোৰাছৰ সূত্ৰ অনুসৰি দূৰত্বৰ বৰ্গ 3² + 4² = 25। ধনাত্মক বৰ্গমূল ল’লে দূৰত্ব 5 একক হয়।"
     }
   },
   {
@@ -148,16 +148,16 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The differences are 4 - (-2) = 6 and 11 - 3 = 8, so the distance is the square root of 36 + 64 = 100 = 10. 11 is one coordinate, 9 is the sum of the two differences, and 14 is the sum of the y-coordinates. Check: (-2, 3) and (4, 11) are 10 units apart.",
-      "as": "পাৰ্থক্য 4 - (-2) = 6 আৰু 11 - 3 = 8, গতিকে দূৰত্ব 36 + 64 = 100 ৰ বৰ্গমূল = 10। 11 এটা স্থানাংক, 9 দুয়ো পাৰ্থক্যৰ যোগফল, আৰু 14 y-স্থানাংকৰ যোগফল। পৰীক্ষা: (-2, 3) আৰু (4, 11) বিন্দু 10 একক আঁতৰত।"
+      "en": "The horizontal change from -2 to 4 is 6, and the vertical change from 3 to 11 is 8. These form the perpendicular sides of a right triangle. By Pythagoras the squared distance is 6² + 8² = 100. The required length is the positive square root, 10 units.",
+      "as": "প্ৰথম বিন্দুৰ পৰা দ্বিতীয় বিন্দুলৈ অনুভূমিক দিশত -2 ৰ পৰা 4 লৈ পাৰ্থক্য 6। উলম্ব দিশত 3 ৰ পৰা 11 লৈ পাৰ্থক্য 8। এই দুটা এটা সমকোণী ত্ৰিভুজৰ লম্ব বাহু। পিথাগোৰাছৰ সূত্ৰ অনুসৰি দূৰত্বৰ বৰ্গ 6² + 8² = 100। ধনাত্মক বৰ্গমূল ল’লে দূৰত্ব 10 একক হয়।"
     }
   },
   {
     "id": "num-coordinate-geometry-004",
     "leaf": "coordinate-geometry",
     "q": {
-      "en": "Find the distance between the points (-4, 1) and (5, 1).",
-      "as": "বিন্দু (-4, 1) আৰু (5, 1) ৰ মাজৰ দূৰত্ব নিৰ্ণয় কৰা।"
+      "en": "Find the distance between the points (5, -1) and (13, 4).",
+      "as": "(5, -1) আৰু (13, 4) বিন্দু দুটাৰ মাজৰ দূৰত্ব নিৰ্ণয় কৰা।"
     },
     "options": [
       {
@@ -169,8 +169,8 @@
         "as": "8"
       },
       {
-        "en": "9",
-        "as": "9"
+        "en": "√89",
+        "as": "√89"
       },
       {
         "en": "13",
@@ -179,8 +179,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Both points sit on the line y = 1, so the distance is simply the gap between the x-coordinates: 5 - (-4) = 9 units. 10 would need a vertical offset as well, 8 is the gap between the two numbers without the sign, and 13 is the sum of the coordinates 4 and 9. Check: the points (-4, 1) and (5, 1) are 9 units apart.",
-      "as": "দুয়ো বিন্দু y = 1 ৰেখাত আছে, গতিকে দূৰত্ব কেৱল x-স্থানাংকৰ ব্যৱধান: 5 - (-4) = 9 একক। 10 ৰ বাবে উলম্ব পাৰ্থক্যও লাগিলেহেঁতেন, 8 চিহ্ন বাদ দি সংখ্যা দুটাৰ ব্যৱধান, আৰু 13 হ'ল 4 আৰু 9 ৰ যোগফল। পৰীক্ষা: (-4, 1) আৰু (5, 1) বিন্দু 9 একক আঁতৰত।"
+      "en": "The horizontal change from 5 to 13 is 8, and the vertical change from -1 to 4 is 5. These form the perpendicular sides of a right triangle. By Pythagoras the squared distance is 8² + 5² = 89. The required length is the positive square root, √89 units.",
+      "as": "প্ৰথম বিন্দুৰ পৰা দ্বিতীয় বিন্দুলৈ অনুভূমিক দিশত 5 ৰ পৰা 13 লৈ পাৰ্থক্য 8। উলম্ব দিশত -1 ৰ পৰা 4 লৈ পাৰ্থক্য 5। এই দুটা এটা সমকোণী ত্ৰিভুজৰ লম্ব বাহু। পিথাগোৰাছৰ সূত্ৰ অনুসৰি দূৰত্বৰ বৰ্গ 8² + 5² = 89। ধনাত্মক বৰ্গমূল ল’লে দূৰত্ব √89 একক হয়।"
     }
   },
   {
@@ -210,8 +210,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The differences are 8 - 2 = 6 and 11 - 3 = 8, so the distance is the square root of 36 + 64 = 100 = 10. 11 is one coordinate, 9 is the sum of the differences, and 14 is the sum of the x-coordinates. Check: the points (2, 3) and (8, 11) are 10 units apart.",
-      "as": "পাৰ্থক্য 8 - 2 = 6 আৰু 11 - 3 = 8, গতিকে দূৰত্ব 36 + 64 = 100 ৰ বৰ্গমূল = 10। 11 এটা স্থানাংক, 9 পাৰ্থক্যৰ যোগফল, আৰু 14 x-স্থানাংকৰ যোগফল। পৰীক্ষা: (2, 3) আৰু (8, 11) বিন্দু 10 একক আঁতৰত।"
+      "en": "The horizontal change from 2 to 8 is 6, and the vertical change from 3 to 11 is 8. These form the perpendicular sides of a right triangle. By Pythagoras the squared distance is 6² + 8² = 100. The required length is the positive square root, 10 units.",
+      "as": "প্ৰথম বিন্দুৰ পৰা দ্বিতীয় বিন্দুলৈ অনুভূমিক দিশত 2 ৰ পৰা 8 লৈ পাৰ্থক্য 6। উলম্ব দিশত 3 ৰ পৰা 11 লৈ পাৰ্থক্য 8। এই দুটা এটা সমকোণী ত্ৰিভুজৰ লম্ব বাহু। পিথাগোৰাছৰ সূত্ৰ অনুসৰি দূৰত্বৰ বৰ্গ 6² + 8² = 100। ধনাত্মক বৰ্গমূল ল’লে দূৰত্ব 10 একক হয়।"
     }
   },
   {
@@ -219,7 +219,7 @@
     "leaf": "coordinate-geometry",
     "q": {
       "en": "Find the midpoint of the line segment joining (2, 4) and (8, 10).",
-      "as": "(2, 4) আৰু (8, 10) সংযোগী ৰেখাখণ্ডৰ মধ্যবিন্দু নিৰ্ণয় কৰা।"
+      "as": "(2, 4) আৰু (8, 10) সংযোগ কৰা ৰেখাখণ্ডৰ মধ্যবিন্দু নিৰ্ণয় কৰা।"
     },
     "options": [
       {
@@ -235,14 +235,14 @@
         "as": "(6, 6)"
       },
       {
-        "en": "(7, 5)",
-        "as": "(7, 5)"
+        "en": "(5, 9)",
+        "as": "(5, 9)"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "A midpoint averages each coordinate separately: (2 + 8)/2 = 5 and (4 + 10)/2 = 7, so the answer is (5, 7). (10, 14) is the sum without dividing, (6, 6) treats both coordinates alike, and (7, 5) has the two numbers swapped. Check: the midpoint of (2, 4) and (8, 10) is (5, 7).",
-      "as": "মধ্যবিন্দুৱে প্ৰতিটো স্থানাংক সুকীয়াকৈ গড় কৰে: (2 + 8)/2 = 5 আৰু (4 + 10)/2 = 7, গতিকে উত্তৰ (5, 7)। (10, 14) হৰণ নকৰা যোগফল, (6, 6) এ দুয়ো স্থানাংক একে ধৰে, আৰু (7, 5) ত সংখ্যা দুটা সলনি হৈছে। পৰীক্ষা: (2, 4) আৰু (8, 10) ৰ মধ্যবিন্দু (5, 7)।"
+      "en": "A midpoint splits the displacement equally in both directions. Average the horizontal coordinates first, (2 + 8) ÷ 2 = 5. Average the vertical coordinates separately, (4 + 10) ÷ 2 = 7. Keeping the horizontal coordinate first gives (5, 7). Doubling these coordinates recovers the original sums 10 and 14.",
+      "as": "মধ্যবিন্দুৱে ৰেখাখণ্ড দুটা সমান ভাগত বিভক্ত কৰে। অনুভূমিক স্থানাংক দুটাৰ গড় (2 + 8) ÷ 2 = 5। একেদৰে উলম্ব স্থানাংক দুটাৰ গড় (4 + 10) ÷ 2 = 7। প্ৰথমে অনুভূমিক স্থানাংক লিখিলে মধ্যবিন্দু (5, 7) হয়। দুয়োটা স্থানাংক দুগুণ কৰিলে আগৰ যোগফল 10 আৰু 14 ঘূৰাই পোৱা যায়।"
     }
   },
   {
@@ -272,8 +272,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Averaging the coordinates gives ((-3 + 7)/2, (5 + (-1))/2) = (4/2, 4/2) = (2, 2). (4, 4) is the sum without dividing, (10, -6) mixes the coordinates, and (3, 1) halves the differences instead of the sums. Check: the midpoint of (-3, 5) and (7, -1) is (2, 2).",
-      "as": "স্থানাংকৰ গড় ল'লে ((-3 + 7)/2, (5 + (-1))/2) = (4/2, 4/2) = (2, 2) পোৱা যায়। (4, 4) হৰণ নকৰা যোগফল, (10, -6) এ স্থানাংক সলনি কৰে, আৰু (3, 1) যোগফলৰ পৰিৱৰ্তে পাৰ্থক্যৰ আধা। পৰীক্ষা: (-3, 5) আৰু (7, -1) ৰ মধ্যবিন্দু (2, 2)।"
+      "en": "A midpoint splits the displacement equally in both directions. Average the horizontal coordinates first, (-3 + 7) ÷ 2 = 2. Average the vertical coordinates separately, (5 + -1) ÷ 2 = 2. Keeping the horizontal coordinate first gives (2, 2). Doubling these coordinates recovers the original sums 4 and 4.",
+      "as": "মধ্যবিন্দুৱে ৰেখাখণ্ড দুটা সমান ভাগত বিভক্ত কৰে। অনুভূমিক স্থানাংক দুটাৰ গড় (-3 + 7) ÷ 2 = 2। একেদৰে উলম্ব স্থানাংক দুটাৰ গড় (5 + -1) ÷ 2 = 2। প্ৰথমে অনুভূমিক স্থানাংক লিখিলে মধ্যবিন্দু (2, 2) হয়। দুয়োটা স্থানাংক দুগুণ কৰিলে আগৰ যোগফল 4 আৰু 4 ঘূৰাই পোৱা যায়।"
     }
   },
   {
@@ -281,7 +281,7 @@
     "leaf": "coordinate-geometry",
     "q": {
       "en": "Find the midpoint of the line segment joining (0, 0) and (6, 8).",
-      "as": "(0, 0) আৰু (6, 8) সংযোগী ৰেখাখণ্ডৰ মধ্যবিন্দু নিৰ্ণয় কৰা।"
+      "as": "(0, 0) আৰু (6, 8) সংযোগ কৰা ৰেখাখণ্ডৰ মধ্যবিন্দু নিৰ্ণয় কৰা।"
     },
     "options": [
       {
@@ -297,14 +297,14 @@
         "as": "(4, 3)"
       },
       {
-        "en": "(4, 6)",
-        "as": "(4, 6)"
+        "en": "(3, 6)",
+        "as": "(3, 6)"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "The midpoints are (0 + 6)/2 = 3 and (0 + 8)/2 = 4, so the point is (3, 4). (6, 8) is the end point itself, (4, 3) has the coordinates swapped, and (4, 6) halves the wrong pair. Check: the midpoint of (0, 0) and (6, 8) is (3, 4).",
-      "as": "মধ্যবিন্দু (0 + 6)/2 = 3 আৰু (0 + 8)/2 = 4, গতিকে বিন্দুটো (3, 4)। (6, 8) নিজেই শেষ বিন্দু, (4, 3) ত স্থানাংক সলনি, আৰু (4, 6) এ ভুল যোৰৰ আধা লয়। পৰীক্ষা: (0, 0) আৰু (6, 8) ৰ মধ্যবিন্দু (3, 4)।"
+      "en": "A midpoint splits the displacement equally in both directions. Average the horizontal coordinates first, (0 + 6) ÷ 2 = 3. Average the vertical coordinates separately, (0 + 8) ÷ 2 = 4. Keeping the horizontal coordinate first gives (3, 4). Doubling these coordinates recovers the original sums 6 and 8.",
+      "as": "মধ্যবিন্দুৱে ৰেখাখণ্ড দুটা সমান ভাগত বিভক্ত কৰে। অনুভূমিক স্থানাংক দুটাৰ গড় (0 + 6) ÷ 2 = 3। একেদৰে উলম্ব স্থানাংক দুটাৰ গড় (0 + 8) ÷ 2 = 4। প্ৰথমে অনুভূমিক স্থানাংক লিখিলে মধ্যবিন্দু (3, 4) হয়। দুয়োটা স্থানাংক দুগুণ কৰিলে আগৰ যোগফল 6 আৰু 8 ঘূৰাই পোৱা যায়।"
     }
   },
   {
@@ -334,8 +334,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The averages are (4 + 10)/2 = 7 and (-2 + 6)/2 = 2, so the midpoint is (7, 2). (14, 4) is the sum of the coordinates without dividing, (6, 8) is the difference of the coordinates, and (8, 1) halves the wrong pair. Check: the midpoint of (4, -2) and (10, 6) is (7, 2).",
-      "as": "গড় (4 + 10)/2 = 7 আৰু (-2 + 6)/2 = 2, গতিকে মধ্যবিন্দু (7, 2)। (14, 4) হৰণ নকৰা স্থানাংকৰ যোগফল, (6, 8) স্থানাংকৰ পাৰ্থক্য, আৰু (8, 1) এ ভুল যোৰৰ আধা লয়। পৰীক্ষা: (4, -2) আৰু (10, 6) ৰ মধ্যবিন্দু (7, 2)।"
+      "en": "A midpoint splits the displacement equally in both directions. Average the horizontal coordinates first, (4 + 10) ÷ 2 = 7. Average the vertical coordinates separately, (-2 + 6) ÷ 2 = 2. Keeping the horizontal coordinate first gives (7, 2). Doubling these coordinates recovers the original sums 14 and 4.",
+      "as": "মধ্যবিন্দুৱে ৰেখাখণ্ড দুটা সমান ভাগত বিভক্ত কৰে। অনুভূমিক স্থানাংক দুটাৰ গড় (4 + 10) ÷ 2 = 7। একেদৰে উলম্ব স্থানাংক দুটাৰ গড় (-2 + 6) ÷ 2 = 2। প্ৰথমে অনুভূমিক স্থানাংক লিখিলে মধ্যবিন্দু (7, 2) হয়। দুয়োটা স্থানাংক দুগুণ কৰিলে আগৰ যোগফল 14 আৰু 4 ঘূৰাই পোৱা যায়।"
     }
   },
   {
@@ -365,8 +365,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The midpoint averages the coordinates: (1 + 9)/2 = 5 and (3 + 11)/2 = 7, giving (5, 7). (10, 14) is the sum, (8, 8) is the difference of the coordinates, and (6, 6) is a wrong average. Check: the midpoint of (1, 3) and (9, 11) is (5, 7).",
-      "as": "মধ্যবিন্দুৱে স্থানাংকৰ গড় লয়: (1 + 9)/2 = 5 আৰু (3 + 11)/2 = 7, যাৰ পৰা (5, 7) ওলায়। (10, 14) যোগফল, (8, 8) স্থানাংকৰ পাৰ্থক্য, আৰু (6, 6) ভুল গড়। পৰীক্ষা: (1, 3) আৰু (9, 11) ৰ মধ্যবিন্দু (5, 7)।"
+      "en": "A midpoint splits the displacement equally in both directions. Average the horizontal coordinates first, (1 + 9) ÷ 2 = 5. Average the vertical coordinates separately, (3 + 11) ÷ 2 = 7. Keeping the horizontal coordinate first gives (5, 7). Doubling these coordinates recovers the original sums 10 and 14.",
+      "as": "মধ্যবিন্দুৱে ৰেখাখণ্ড দুটা সমান ভাগত বিভক্ত কৰে। অনুভূমিক স্থানাংক দুটাৰ গড় (1 + 9) ÷ 2 = 5। একেদৰে উলম্ব স্থানাংক দুটাৰ গড় (3 + 11) ÷ 2 = 7। প্ৰথমে অনুভূমিক স্থানাংক লিখিলে মধ্যবিন্দু (5, 7) হয়। দুয়োটা স্থানাংক দুগুণ কৰিলে আগৰ যোগফল 10 আৰু 14 ঘূৰাই পোৱা যায়।"
     }
   },
   {
@@ -374,7 +374,7 @@
     "leaf": "coordinate-geometry",
     "q": {
       "en": "Find the point dividing the line segment joining (2, 3) and (8, 9) internally in the ratio 1 : 2.",
-      "as": "(2, 3) আৰু (8, 9) সংযোগী ৰেখাখণ্ডক 1 : 2 অনুপাতত অন্তৰ্ভাগত বিভক্ত কৰা বিন্দু নিৰ্ণয় কৰা।"
+      "as": "(2, 3) আৰু (8, 9) সংযোগ কৰা ৰেখাখণ্ডক 1 : 2 অনুপাতত অন্তৰ্ভাগত বিভক্ত কৰা বিন্দু নিৰ্ণয় কৰা।"
     },
     "options": [
       {
@@ -390,14 +390,14 @@
         "as": "(10, 12)"
       },
       {
-        "en": "(6, 7)",
-        "as": "(6, 7)"
+        "en": "(4, 7)",
+        "as": "(4, 7)"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "The section formula weights each end by the opposite ratio: x = (1 x 8 + 2 x 2)/3 = 12/3 = 4 and y = (1 x 9 + 2 x 3)/3 = 15/3 = 5, so the point is (4, 5). (5, 4) swaps the two answers, (10, 12) is the sum of the coordinates, and (6, 7) weights the ends the wrong way round. Check: (4, 5) divides the join of (2, 3) and (8, 9) in the ratio 1 : 2.",
-      "as": "খণ্ড সূত্ৰই প্ৰতিটো মূৰক বিপৰীত অনুপাতেৰে গুণে: x = (1 x 8 + 2 x 2)/3 = 12/3 = 4 আৰু y = (1 x 9 + 2 x 3)/3 = 15/3 = 5, গতিকে বিন্দু (4, 5)। (5, 4) এ উত্তৰ দুটা সলনি কৰে, (10, 12) স্থানাংকৰ যোগফল, আৰু (6, 7) এ মূৰ দুটাক ওলোটা অনুপাতেৰে গুণে। পৰীক্ষা: (4, 5) এ (2, 3) আৰু (8, 9) ৰ সংযোগ 1 : 2 অনুপাতত বিভক্ত কৰে।"
+      "en": "The ratio 1 to 2 splits the segment into 3 equal parts. Starting at (2, 3), travel 1/3 of the way to (8, 9). The full coordinate changes are 6 and 6, so the required changes are 2 and 2. Adding these to the starting coordinates gives (4, 5).",
+      "as": "দিয়া অনুপাতত ৰেখাখণ্ডটোক মুঠ 1 + 2 = 3 টা সমান ভাগত ভাগ কৰিব লাগে। (2, 3) বিন্দুৰ পৰা (8, 9) লৈ মুঠ দূৰত্বৰ 1/3 অংশ আগবাঢ়িব লাগে। স্থানাংক দুটাৰ সম্পূৰ্ণ পৰিৱৰ্তন 6 আৰু 6। সেয়ে প্ৰয়োজনীয় পৰিৱৰ্তন 2 আৰু 2। আৰম্ভণিৰ স্থানাংকৰ লগত যোগ কৰিলে (4, 5) পোৱা যায়।"
     }
   },
   {
@@ -427,8 +427,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "With the ratio 2 : 1 the weights are 2 and 1: x = (2 x 7 + 1 x 1)/3 = 15/3 = 5 and y = (2 x 13 + 1 x 1)/3 = 27/3 = 9, so the point is (5, 9). (9, 5) swaps them, (8, 14) is the sum, and (6, 8) uses a wrong ratio. Check: (5, 9) divides the join of (1, 1) and (7, 13) in the ratio 2 : 1.",
-      "as": "2 : 1 অনুপাতত ওজন 2 আৰু 1: x = (2 x 7 + 1 x 1)/3 = 15/3 = 5 আৰু y = (2 x 13 + 1 x 1)/3 = 27/3 = 9, গতিকে বিন্দু (5, 9)। (9, 5) এ সলনি কৰে, (8, 14) যোগফল, আৰু (6, 8) এ ভুল অনুপাত ব্যৱহাৰ কৰে। পৰীক্ষা: (5, 9) এ (1, 1) আৰু (7, 13) ৰ সংযোগ 2 : 1 অনুপাতত বিভক্ত কৰে।"
+      "en": "The ratio 2 to 1 splits the segment into 3 equal parts. Starting at (1, 1), travel 2/3 of the way to (7, 13). The full coordinate changes are 6 and 12, so the required changes are 4 and 8. Adding these to the starting coordinates gives (5, 9).",
+      "as": "দিয়া অনুপাতত ৰেখাখণ্ডটোক মুঠ 2 + 1 = 3 টা সমান ভাগত ভাগ কৰিব লাগে। (1, 1) বিন্দুৰ পৰা (7, 13) লৈ মুঠ দূৰত্বৰ 2/3 অংশ আগবাঢ়িব লাগে। স্থানাংক দুটাৰ সম্পূৰ্ণ পৰিৱৰ্তন 6 আৰু 12। সেয়ে প্ৰয়োজনীয় পৰিৱৰ্তন 4 আৰু 8। আৰম্ভণিৰ স্থানাংকৰ লগত যোগ কৰিলে (5, 9) পোৱা যায়।"
     }
   },
   {
@@ -458,8 +458,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The ratio 1 : 1 means the point is the midpoint: x = (0 + 6)/2 = 3 and y = (2 + 8)/2 = 5, so (3, 5). (5, 3) swaps the coordinates, (6, 10) is the sum, and (4, 4) is a wrong average. Check: the point dividing the join of (0, 2) and (6, 8) in the ratio 1 : 1 is (3, 5).",
-      "as": "1 : 1 অনুপাত মানে বিন্দুটো মধ্যবিন্দু: x = (0 + 6)/2 = 3 আৰু y = (2 + 8)/2 = 5, গতিকে (3, 5)। (5, 3) এ স্থানাংক সলনি কৰে, (6, 10) যোগফল, আৰু (4, 4) ভুল গড়। পৰীক্ষা: (0, 2) আৰু (6, 8) ৰ সংযোগ 1 : 1 অনুপাতত বিভক্ত কৰা বিন্দু (3, 5)।"
+      "en": "The ratio 1 to 1 splits the segment into 2 equal parts. Starting at (0, 2), travel 1/2 of the way to (6, 8). The full coordinate changes are 6 and 6, so the required changes are 3 and 3. Adding these to the starting coordinates gives (3, 5).",
+      "as": "দিয়া অনুপাতত ৰেখাখণ্ডটোক মুঠ 1 + 1 = 2 টা সমান ভাগত ভাগ কৰিব লাগে। (0, 2) বিন্দুৰ পৰা (6, 8) লৈ মুঠ দূৰত্বৰ 1/2 অংশ আগবাঢ়িব লাগে। স্থানাংক দুটাৰ সম্পূৰ্ণ পৰিৱৰ্তন 6 আৰু 6। সেয়ে প্ৰয়োজনীয় পৰিৱৰ্তন 3 আৰু 3। আৰম্ভণিৰ স্থানাংকৰ লগত যোগ কৰিলে (3, 5) পোৱা যায়।"
     }
   },
   {
@@ -489,8 +489,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For the ratio 2 : 3 the weights are 2 and 3: x = (2 x 10 + 3 x 4)/5 = 32/5 and y = (2 x 7 + 3 x 1)/5 = 17/5, so the point is (32/5, 17/5). (17/5, 32/5) swaps them, (14, 8) is the sum, and (37/5, 12/5) uses the weights the other way. Check: (32/5, 17/5) divides the join of (4, 1) and (10, 7) in the ratio 2 : 3.",
-      "as": "2 : 3 অনুপাতত ওজন 2 আৰু 3: x = (2 x 10 + 3 x 4)/5 = 32/5 আৰু y = (2 x 7 + 3 x 1)/5 = 17/5, গতিকে বিন্দু (32/5, 17/5)। (17/5, 32/5) এ সলনি কৰে, (14, 8) যোগফল, আৰু (37/5, 12/5) এ ওজন ওলোটা দিশত লয়। পৰীক্ষা: (32/5, 17/5) এ (4, 1) আৰু (10, 7) ৰ সংযোগ 2 : 3 অনুপাতত বিভক্ত কৰে।"
+      "en": "The ratio 2 to 3 splits the segment into 5 equal parts. Starting at (4, 1), travel 2/5 of the way to (10, 7). The full coordinate changes are 6 and 6, so the required changes are 12/5 and 12/5. Adding these to the starting coordinates gives (32/5, 17/5).",
+      "as": "দিয়া অনুপাতত ৰেখাখণ্ডটোক মুঠ 2 + 3 = 5 টা সমান ভাগত ভাগ কৰিব লাগে। (4, 1) বিন্দুৰ পৰা (10, 7) লৈ মুঠ দূৰত্বৰ 2/5 অংশ আগবাঢ়িব লাগে। স্থানাংক দুটাৰ সম্পূৰ্ণ পৰিৱৰ্তন 6 আৰু 6। সেয়ে প্ৰয়োজনীয় পৰিৱৰ্তন 12/5 আৰু 12/5। আৰম্ভণিৰ স্থানাংকৰ লগত যোগ কৰিলে (32/5, 17/5) পোৱা যায়।"
     }
   },
   {
@@ -520,8 +520,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "This is a right triangle with the right angle at the origin: the base is 4 units along the x-axis and the height 3 units along the y-axis, so the area is half of 4 x 3 = 6. 12 is the product without the half, 8 is the perimeter of half the figure, and 4 is the base alone. Check: the triangle (0, 0), (4, 0), (0, 3) has an area of 6 square units.",
-      "as": "এইটো সমকোণী ত্ৰিভুজ, সমকোণ মূলবিন্দুত: ভূমি x-অক্ষৰ লগত 4 একক আৰু উচ্চতা y-অক্ষৰ লগত 3 একক, গতিকে কালি 4 x 3 ৰ আধা = 6। 12 আধা নোলোৱা গুণফল, 8 আধা পৰিসীমা, আৰু 4 কেৱল ভূমি। পৰীক্ষা: (0, 0), (4, 0), (0, 3) ত্ৰিভুজৰ কালি 6 বৰ্গ একক।"
+      "en": "The first two vertices have the same y coordinate, 0, so the base is horizontal and measures 4 units. The third vertex is at height 3, a perpendicular distance of 3 units from that base. The area is half the corresponding rectangle, 4 × 3 ÷ 2 = 6 square units.",
+      "as": "প্ৰথম দুটা শীৰ্ষবিন্দুৰ উলম্ব স্থানাংক একে অৰ্থাৎ 0। সেয়ে ভূমি অনুভূমিক আৰু ইয়াৰ দৈৰ্ঘ্য 4 একক। তৃতীয় শীৰ্ষবিন্দুৰ উলম্ব স্থানাংক 3 হোৱা বাবে ভূমিৰ পৰা লম্ব দূৰত্ব 3 একক। ত্ৰিভুজৰ কালি একে ভূমি আৰু উচ্চতাৰ আয়তৰ কালিৰ আধা। সেয়ে কালি 4 × 3 ÷ 2 = 6 বৰ্গ একক।"
     }
   },
   {
@@ -551,8 +551,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The first two vertices lie on y = 2, so the base is 5 - 1 = 4 units, and the third vertex is 7 - 2 = 5 units above that line, so the area is 4 x 5 / 2 = 10. 20 is the product without the half, 12 and 8 are wrong bases times the height. Check: the triangle (1, 2), (5, 2), (3, 7) has an area of 10 square units.",
-      "as": "প্ৰথম দুটা শীৰ্ষবিন্দু y = 2 ত, গতিকে ভূমি 5 - 1 = 4 একক, আৰু তৃতীয় বিন্দু সেই ৰেখাৰ পৰা 7 - 2 = 5 একক ওপৰত, গতিকে কালি 4 x 5 / 2 = 10। 20 আধা নোলোৱা গুণফল, 12 আৰু 8 ভুল ভূমি গুণ উচ্চতা। পৰীক্ষা: (1, 2), (5, 2), (3, 7) ত্ৰিভুজৰ কালি 10 বৰ্গ একক।"
+      "en": "The first two vertices have the same y coordinate, 2, so the base is horizontal and measures 4 units. The third vertex is at height 7, a perpendicular distance of 5 units from that base. The area is half the corresponding rectangle, 4 × 5 ÷ 2 = 10 square units.",
+      "as": "প্ৰথম দুটা শীৰ্ষবিন্দুৰ উলম্ব স্থানাংক একে অৰ্থাৎ 2। সেয়ে ভূমি অনুভূমিক আৰু ইয়াৰ দৈৰ্ঘ্য 4 একক। তৃতীয় শীৰ্ষবিন্দুৰ উলম্ব স্থানাংক 7 হোৱা বাবে ভূমিৰ পৰা লম্ব দূৰত্ব 5 একক। ত্ৰিভুজৰ কালি একে ভূমি আৰু উচ্চতাৰ আয়তৰ কালিৰ আধা। সেয়ে কালি 4 × 5 ÷ 2 = 10 বৰ্গ একক।"
     }
   },
   {
@@ -568,8 +568,8 @@
         "as": "24"
       },
       {
-        "en": "12",
-        "as": "12"
+        "en": "12.5",
+        "as": "12.5"
       },
       {
         "en": "14",
@@ -582,8 +582,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The first two vertices lie on y = 1, so the base is 4 - (-2) = 6 units, and the third vertex is 5 - 1 = 4 units above that line, so the area is 6 x 4 / 2 = 12. 24 is the product without the half, 14 and 10 are wrong combinations of the differences. Check: the triangle (-2, 1), (4, 1), (1, 5) has an area of 12 square units.",
-      "as": "প্ৰথম দুটা শীৰ্ষবিন্দু y = 1 ত, গতিকে ভূমি 4 - (-2) = 6 একক, আৰু তৃতীয় বিন্দু সেই ৰেখাৰ পৰা 5 - 1 = 4 একক ওপৰত, গতিকে কালি 6 x 4 / 2 = 12। 24 আধা নোলোৱা গুণফল, 14 আৰু 10 পাৰ্থক্যৰ ভুল যোগ। পৰীক্ষা: (-2, 1), (4, 1), (1, 5) ত্ৰিভুজৰ কালি 12 বৰ্গ একক।"
+      "en": "The first two vertices have the same y coordinate, 1, so the base is horizontal and measures 5 units. The third vertex is at height 6, a perpendicular distance of 5 units from that base. The area is half the corresponding rectangle, 5 × 5 ÷ 2 = 12.5 square units.",
+      "as": "প্ৰথম দুটা শীৰ্ষবিন্দুৰ উলম্ব স্থানাংক একে অৰ্থাৎ 1। সেয়ে ভূমি অনুভূমিক আৰু ইয়াৰ দৈৰ্ঘ্য 5 একক। তৃতীয় শীৰ্ষবিন্দুৰ উলম্ব স্থানাংক 6 হোৱা বাবে ভূমিৰ পৰা লম্ব দূৰত্ব 5 একক। ত্ৰিভুজৰ কালি একে ভূমি আৰু উচ্চতাৰ আয়তৰ কালিৰ আধা। সেয়ে কালি 5 × 5 ÷ 2 = 12.5 বৰ্গ একক।"
     }
   },
   {
@@ -613,8 +613,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The legs run 6 units along the x-axis and 8 units along the y-axis with the right angle at the origin, so the area is 6 x 8 / 2 = 24. 48 is the product without the half, 26 is the sum of the legs, and 22 is their sum minus two. Check: the triangle (0, 0), (6, 0), (0, 8) has an area of 24 square units.",
-      "as": "ভুজ দুডাল x-অক্ষৰ লগত 6 একক আৰু y-অক্ষৰ লগত 8 একক, সমকোণ মূলবিন্দুত, গতিকে কালি 6 x 8 / 2 = 24। 48 আধা নোলোৱা গুণফল, 26 ভুজৰ যোগফল, আৰু 22 তাৰ পৰা দুই বাদ। পৰীক্ষা: (0, 0), (6, 0), (0, 8) ত্ৰিভুজৰ কালি 24 বৰ্গ একক।"
+      "en": "The first two vertices have the same y coordinate, 0, so the base is horizontal and measures 6 units. The third vertex is at height 8, a perpendicular distance of 8 units from that base. The area is half the corresponding rectangle, 6 × 8 ÷ 2 = 24 square units.",
+      "as": "প্ৰথম দুটা শীৰ্ষবিন্দুৰ উলম্ব স্থানাংক একে অৰ্থাৎ 0। সেয়ে ভূমি অনুভূমিক আৰু ইয়াৰ দৈৰ্ঘ্য 6 একক। তৃতীয় শীৰ্ষবিন্দুৰ উলম্ব স্থানাংক 8 হোৱা বাবে ভূমিৰ পৰা লম্ব দূৰত্ব 8 একক। ত্ৰিভুজৰ কালি একে ভূমি আৰু উচ্চতাৰ আয়তৰ কালিৰ আধা। সেয়ে কালি 6 × 8 ÷ 2 = 24 বৰ্গ একক।"
     }
   },
   {
@@ -644,8 +644,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The first two vertices lie on y = 3, so the base is 8 - 2 = 6 units, and the third vertex is 9 - 3 = 6 units above, so the area is 6 x 6 / 2 = 18. 36 is the product without the half, 20 and 16 come from wrong bases. Check: the triangle (2, 3), (8, 3), (5, 9) has an area of 18 square units.",
-      "as": "প্ৰথম দুটা বিন্দু y = 3 ত, গতিকে ভূমি 8 - 2 = 6 একক, আৰু তৃতীয় বিন্দু 9 - 3 = 6 একক ওপৰত, গতিকে কালি 6 x 6 / 2 = 18। 36 আধা নোলোৱা গুণফল, 20 আৰু 16 ভুল ভূমিৰ পৰা ওলায়। পৰীক্ষা: (2, 3), (8, 3), (5, 9) ত্ৰিভুজৰ কালি 18 বৰ্গ একক।"
+      "en": "The first two vertices have the same y coordinate, 3, so the base is horizontal and measures 6 units. The third vertex is at height 9, a perpendicular distance of 6 units from that base. The area is half the corresponding rectangle, 6 × 6 ÷ 2 = 18 square units.",
+      "as": "প্ৰথম দুটা শীৰ্ষবিন্দুৰ উলম্ব স্থানাংক একে অৰ্থাৎ 3। সেয়ে ভূমি অনুভূমিক আৰু ইয়াৰ দৈৰ্ঘ্য 6 একক। তৃতীয় শীৰ্ষবিন্দুৰ উলম্ব স্থানাংক 9 হোৱা বাবে ভূমিৰ পৰা লম্ব দূৰত্ব 6 একক। ত্ৰিভুজৰ কালি একে ভূমি আৰু উচ্চতাৰ আয়তৰ কালিৰ আধা। সেয়ে কালি 6 × 6 ÷ 2 = 18 বৰ্গ একক।"
     }
   },
   {
@@ -675,8 +675,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Slope is the change in y over the change in x: (10 - 2)/(5 - 1) = 8/4 = 2. -2 has the sign reversed, 1/2 inverts the ratio, and 3 uses the wrong difference. Check: the line through (1, 2) and (5, 10) has slope 2.",
-      "as": "ঢাল হ'ল y ৰ পৰিৱৰ্তন x ৰ পৰিৱৰ্তনৰ ওপৰত: (10 - 2)/(5 - 1) = 8/4 = 2। -2 ত চিহ্ন ওলোটা, 1/2 এ অনুপাত ওলোটায়, আৰু 3 এ ভুল পাৰ্থক্য ব্যৱহাৰ কৰে। পৰীক্ষা: (1, 2) আৰু (5, 10) ৰ মাজেৰে যোৱা ৰেখাৰ ঢাল 2।"
+      "en": "Use the same point order for both differences. Moving from (1, 2) to (5, 10) changes x by 4 and y by 8. Slope measures the vertical change per unit of horizontal change, so divide 8 by 4 to obtain 2. Reversing both differences leaves the quotient unchanged.",
+      "as": "দুয়োটা অন্তৰ উলিয়াওঁতে বিন্দু দুটাৰ ক্ৰম একে ৰাখিব লাগে। (1, 2) ৰ পৰা (5, 10) লৈ গ’লে x ৰ পৰিৱৰ্তন 4 আৰু y ৰ পৰিৱৰ্তন 8 হয়। প্ৰতি একক অনুভূমিক পৰিৱৰ্তনৰ বিপৰীতে উলম্ব পৰিৱৰ্তনেই ঢাল। গতিকে ঢাল 8 ÷ 4 = 2। দুয়োটা অন্তৰৰ চিহ্ন সলালেও ভাগফল একে থাকে।"
     }
   },
   {
@@ -706,8 +706,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The slope is (11 - 3)/(6 - 2) = 8/4 = 2. -2 reverses the sign, 1/2 turns the fraction upside down, and 3 is a wrong difference. Check: the line joining (2, 3) and (6, 11) has slope 2.",
-      "as": "ঢাল (11 - 3)/(6 - 2) = 8/4 = 2। -2 এ চিহ্ন ওলোটায়, 1/2 এ ভগ্নাংশ ওলোটায়, আৰু 3 ভুল পাৰ্থক্য। পৰীক্ষা: (2, 3) আৰু (6, 11) সংযোগী ৰেখাৰ ঢাল 2। ইয়াৰ পৰা দেখা যায় ৰেখাডাল ওপৰলৈ যোৱাৰ লগে লগে সমান হাৰত উঠিছে, গতিকে ঢাল ধনাত্মক।"
+      "en": "Use the same point order for both differences. Moving from (2, 3) to (6, 11) changes x by 4 and y by 8. Slope measures the vertical change per unit of horizontal change, so divide 8 by 4 to obtain 2. Reversing both differences leaves the quotient unchanged.",
+      "as": "দুয়োটা অন্তৰ উলিয়াওঁতে বিন্দু দুটাৰ ক্ৰম একে ৰাখিব লাগে। (2, 3) ৰ পৰা (6, 11) লৈ গ’লে x ৰ পৰিৱৰ্তন 4 আৰু y ৰ পৰিৱৰ্তন 8 হয়। প্ৰতি একক অনুভূমিক পৰিৱৰ্তনৰ বিপৰীতে উলম্ব পৰিৱৰ্তনেই ঢাল। গতিকে ঢাল 8 ÷ 4 = 2। দুয়োটা অন্তৰৰ চিহ্ন সলালেও ভাগফল একে থাকে।"
     }
   },
   {
@@ -715,7 +715,7 @@
     "leaf": "coordinate-geometry",
     "q": {
       "en": "Find the slope of the line joining (-1, 4) and (3, 8).",
-      "as": "(-1, 4) আৰু (3, 8) সংযোগী ৰেখাৰ ঢাল নিৰ্ণয় কৰা।"
+      "as": "(-1, 4) আৰু (3, 8) সংযোগ কৰা ৰেখাৰ ঢাল নিৰ্ণয় কৰা।"
     },
     "options": [
       {
@@ -727,8 +727,8 @@
         "as": "2"
       },
       {
-        "en": "1/2",
-        "as": "1/2"
+        "en": "5",
+        "as": "5"
       },
       {
         "en": "1",
@@ -737,8 +737,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The slope is (8 - 4)/(3 - (-1)) = 4/4 = 1, a line rising at 45 degrees. -1 reverses the sign, 2 doubles the true slope, and 1/2 inverts the ratio. Check: the line joining (-1, 4) and (3, 8) has slope 1.",
-      "as": "ঢাল (8 - 4)/(3 - (-1)) = 4/4 = 1, ৰেখাডালে 45 ডিগ্ৰীত উঠে। -1 এ চিহ্ন ওলোটায়, 2 এ প্ৰকৃত ঢাল দুগুণ কৰে, আৰু 1/2 এ অনুপাত ওলোটায়। পৰীক্ষা: (-1, 4) আৰু (3, 8) সংযোগী ৰেখাৰ ঢাল 1।"
+      "en": "Use the same point order for both differences. Moving from (-1, 4) to (3, 8) changes x by 4 and y by 4. Slope measures the vertical change per unit of horizontal change, so divide 4 by 4 to obtain 1. Reversing both differences leaves the quotient unchanged.",
+      "as": "দুয়োটা অন্তৰ উলিয়াওঁতে বিন্দু দুটাৰ ক্ৰম একে ৰাখিব লাগে। (-1, 4) ৰ পৰা (3, 8) লৈ গ’লে x ৰ পৰিৱৰ্তন 4 আৰু y ৰ পৰিৱৰ্তন 4 হয়। প্ৰতি একক অনুভূমিক পৰিৱৰ্তনৰ বিপৰীতে উলম্ব পৰিৱৰ্তনেই ঢাল। গতিকে ঢাল 4 ÷ 4 = 1। দুয়োটা অন্তৰৰ চিহ্ন সলালেও ভাগফল একে থাকে।"
     }
   },
   {
@@ -768,8 +768,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The change in y is 2 - 5 = -3 and the change in x is 7 - 3 = 4, so the slope is -3/4: the line falls as it moves right. 3/4 drops the sign, -4/3 inverts the fraction, and 1/4 uses the wrong difference. Check: the line through (3, 5) and (7, 2) has slope -3/4.",
-      "as": "y ৰ পৰিৱৰ্তন 2 - 5 = -3 আৰু x ৰ পৰিৱৰ্তন 7 - 3 = 4, গতিকে ঢাল -3/4: ৰেখাডাল সোঁফালে গলে তললৈ নামে। 3/4 ত চিহ্ন নাই, -4/3 এ ভগ্নাংশ ওলোটায়, আৰু 1/4 এ ভুল পাৰ্থক্য লয়। পৰীক্ষা: (3, 5) আৰু (7, 2) ৰ মাজেৰে যোৱা ৰেখাৰ ঢাল -3/4।"
+      "en": "Use the same point order for both differences. Moving from (3, 5) to (7, 2) changes x by 4 and y by -3. Slope measures the vertical change per unit of horizontal change, so divide -3 by 4 to obtain -3/4. Reversing both differences leaves the quotient unchanged.",
+      "as": "দুয়োটা অন্তৰ উলিয়াওঁতে বিন্দু দুটাৰ ক্ৰম একে ৰাখিব লাগে। (3, 5) ৰ পৰা (7, 2) লৈ গ’লে x ৰ পৰিৱৰ্তন 4 আৰু y ৰ পৰিৱৰ্তন -3 হয়। প্ৰতি একক অনুভূমিক পৰিৱৰ্তনৰ বিপৰীতে উলম্ব পৰিৱৰ্তনেই ঢাল। গতিকে ঢাল -3 ÷ 4 = -3/4। দুয়োটা অন্তৰৰ চিহ্ন সলালেও ভাগফল একে থাকে।"
     }
   },
   {
@@ -799,8 +799,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "From the origin the slope is simply y/x: (6 - 0)/(4 - 0) = 6/4 = 3/2. -3/2 has the wrong sign, 2/3 inverts the fraction, and 5/2 uses a wrong difference. Check: the line from (0, 0) to (4, 6) has slope 3/2.",
-      "as": "মূলবিন্দুৰ পৰা ঢাল সৰলভাৱে y/x: (6 - 0)/(4 - 0) = 6/4 = 3/2। -3/2 ত চিহ্ন ভুল, 2/3 এ ভগ্নাংশ ওলোটায়, আৰু 5/2 এ ভুল পাৰ্থক্য লয়। পৰীক্ষা: (0, 0) ৰ পৰা (4, 6) লৈ ৰেখাৰ ঢাল 3/2।"
+      "en": "Use the same point order for both differences. Moving from (0, 0) to (4, 6) changes x by 4 and y by 6. Slope measures the vertical change per unit of horizontal change, so divide 6 by 4 to obtain 3/2. Reversing both differences leaves the quotient unchanged.",
+      "as": "দুয়োটা অন্তৰ উলিয়াওঁতে বিন্দু দুটাৰ ক্ৰম একে ৰাখিব লাগে। (0, 0) ৰ পৰা (4, 6) লৈ গ’লে x ৰ পৰিৱৰ্তন 4 আৰু y ৰ পৰিৱৰ্তন 6 হয়। প্ৰতি একক অনুভূমিক পৰিৱৰ্তনৰ বিপৰীতে উলম্ব পৰিৱৰ্তনেই ঢাল। গতিকে ঢাল 6 ÷ 4 = 3/2। দুয়োটা অন্তৰৰ চিহ্ন সলালেও ভাগফল একে থাকে।"
     }
   },
   {
@@ -813,25 +813,25 @@
     "options": [
       {
         "en": "y = 2x - 3",
-        "as": "y = 2x - 3 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = 2x - 3"
       },
       {
         "en": "y = 2x + 3",
-        "as": "y = 2x + 3 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = 2x + 3"
       },
       {
         "en": "y = 3x + 2",
-        "as": "y = 3x + 2 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = 3x + 2"
       },
       {
         "en": "y = -2x + 3",
-        "as": "y = -2x + 3 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = -2x + 3"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "The slope-intercept form is y = mx + c, so with m = 2 and c = 3 the line is y = 2x + 3. y = 2x - 3 puts the intercept below the axis, y = 3x + 2 swaps slope and intercept, and y = -2x + 3 reverses the slope. Check: slope 2 with y-intercept 3 gives the line y = 2x + 3.",
-      "as": "ঢাল-অন্তৰ্ছেদ ৰূপ y = mx + c, গতিকে m = 2 আৰু c = 3 হ'লে ৰেখা y = 2x + 3। y = 2x - 3 এ অন্তৰ্ছেদ অক্ষৰ তলত ৰাখে, y = 3x + 2 এ ঢাল আৰু অন্তৰ্ছেদ সলনি কৰে, আৰু y = -2x + 3 এ ঢালৰ চিহ্ন ওলোটায়। পৰীক্ষা: ঢাল 2 আৰু y-অন্তৰ্ছেদ 3 থকা ৰেখা y = 2x + 3।"
+      "en": "The intercept gives the point (0, 3) because the vertical axis has x = 0. A step of one unit to the right changes y by 2, so the next point is (1, 5). The line y = 2x + 3 passes through both points and has the required slope.",
+      "as": "উলম্ব অক্ষত x ৰ মান 0 হয়। সেইবাবে প্ৰদত্ত ছেদাংশৰ পৰা ৰেখাডালৰ ওপৰত (0, 3) বিন্দুটো পোৱা যায়। সোঁফালে এক একক গ’লে y ৰ মানৰ পৰিৱৰ্তন হয় 2। গতিকে পৰৱৰ্তী বিন্দুটো (1, 5)। y = 2x + 3 ৰেখাডাল দুয়োটা বিন্দুৰ মাজেৰে যায় আৰু ইয়াৰ ঢাল প্ৰদত্ত ঢালৰ সমান।"
     }
   },
   {
@@ -839,30 +839,30 @@
     "leaf": "coordinate-geometry",
     "q": {
       "en": "Find the equation of the line with slope -3 and y-intercept 5.",
-      "as": "ঢাল -3 আৰু y-অন্তৰ্ছেদ 5 থকা ৰেখাৰ সমীকৰণ নিৰ্ণয় কৰা।"
+      "as": "ঢাল -3 আৰু y-ছেদ 5 থকা ৰেখাৰ সমীকৰণ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "y = -3x - 5",
-        "as": "y = -3x - 5 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = -3x - 5"
       },
       {
         "en": "y = 5x - 3",
-        "as": "y = 5x - 3 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = 5x - 3"
       },
       {
         "en": "y = -3x + 5",
-        "as": "y = -3x + 5 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = -3x + 5"
       },
       {
         "en": "y = 3x + 5",
-        "as": "y = 3x + 5 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = 3x + 5"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "With slope -3 and y-intercept 5 the form y = mx + c gives y = -3x + 5. y = -3x - 5 puts the intercept at -5, y = 5x - 3 swaps the two numbers, and y = 3x + 5 drops the minus sign on the slope. Check: slope -3 with y-intercept 5 gives the line y = -3x + 5.",
-      "as": "ঢাল -3 আৰু y-অন্তৰ্ছেদ 5 হ'লে y = mx + c ৰ পৰা y = -3x + 5 পোৱা যায়। y = -3x - 5 এ অন্তৰ্ছেদ -5 ত ৰাখে, y = 5x - 3 এ সংখ্যা দুটা সলনি কৰে, আৰু y = 3x + 5 এ ঢালৰ ঋণাত্মক চিহ্ন হেৰুৱায়। পৰীক্ষা: ঢাল -3 আৰু y-অন্তৰ্ছেদ 5 থকা ৰেখা y = -3x + 5।"
+      "en": "The intercept gives the point (0, 5) because the vertical axis has x = 0. A step of one unit to the right changes y by -3, so the next point is (1, 2). The line y = -3x + 5 passes through both points and has the required slope.",
+      "as": "উলম্ব অক্ষত x ৰ মান 0 হয়। সেইবাবে প্ৰদত্ত ছেদাংশৰ পৰা ৰেখাডালৰ ওপৰত (0, 5) বিন্দুটো পোৱা যায়। সোঁফালে এক একক গ’লে y ৰ মানৰ পৰিৱৰ্তন হয় -3। গতিকে পৰৱৰ্তী বিন্দুটো (1, 2)। y = -3x + 5 ৰেখাডাল দুয়োটা বিন্দুৰ মাজেৰে যায় আৰু ইয়াৰ ঢাল প্ৰদত্ত ঢালৰ সমান।"
     }
   },
   {
@@ -875,25 +875,25 @@
     "options": [
       {
         "en": "y = 4x + 2",
-        "as": "y = 4x + 2 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = 4x + 2"
       },
       {
         "en": "y = -2x + 4",
-        "as": "y = -2x + 4 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = -2x + 4"
       },
       {
-        "en": "y = -4x + -2",
-        "as": "y = -4x + -2 (ৰেখাৰ সমীকৰণ)"
+        "en": "y = -4x - 2",
+        "as": "ৰেখাৰ সমীকৰণ y = -4x - 2"
       },
       {
         "en": "y = 4x - 2",
-        "as": "y = 4x - 2 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = 4x - 2"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "The form y = mx + c with m = 4 and c = -2 gives y = 4x - 2. y = 4x + 2 puts the intercept at +2, y = -2x + 4 swaps slope and intercept, and y = -4x - 2 reverses the slope. Check: slope 4 with y-intercept -2 gives the line y = 4x - 2.",
-      "as": "m = 4 আৰু c = -2 হ'লে y = mx + c ৰ পৰা y = 4x - 2 ওলায়। y = 4x + 2 এ অন্তৰ্ছেদ +2 ত ৰাখে, y = -2x + 4 এ ঢাল আৰু অন্তৰ্ছেদ সলনি কৰে, আৰু y = -4x - 2 এ ঢালৰ চিহ্ন ওলোটায়। পৰীক্ষা: ঢাল 4 আৰু y-অন্তৰ্ছেদ -2 থকা ৰেখা y = 4x - 2।"
+      "en": "The intercept gives the point (0, -2) because the vertical axis has x = 0. A step of one unit to the right changes y by 4, so the next point is (1, 2). The line y = 4x - 2 passes through both points and has the required slope.",
+      "as": "উলম্ব অক্ষত x ৰ মান 0 হয়। সেইবাবে প্ৰদত্ত ছেদাংশৰ পৰা ৰেখাডালৰ ওপৰত (0, -2) বিন্দুটো পোৱা যায়। সোঁফালে এক একক গ’লে y ৰ মানৰ পৰিৱৰ্তন হয় 4। গতিকে পৰৱৰ্তী বিন্দুটো (1, 2)। y = 4x - 2 ৰেখাডাল দুয়োটা বিন্দুৰ মাজেৰে যায় আৰু ইয়াৰ ঢাল প্ৰদত্ত ঢালৰ সমান।"
     }
   },
   {
@@ -901,92 +901,92 @@
     "leaf": "coordinate-geometry",
     "q": {
       "en": "Find the equation of the line with slope -1 and y-intercept 7.",
-      "as": "ঢাল -1 আৰু y-অন্তৰ্ছেদ 7 থকা ৰেখাৰ সমীকৰণ নিৰ্ণয় কৰা।"
+      "as": "ঢাল -1 আৰু y-ছেদ 7 থকা ৰেখাৰ সমীকৰণ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "y = -x - 7",
-        "as": "y = -x - 7 (ৰেখাৰ সমীকৰণ)"
+        "en": "y = -1x - 7",
+        "as": "ৰেখাৰ সমীকৰণ y = -1x - 7"
       },
       {
         "en": "y = 7x - 1",
-        "as": "y = 7x - 1 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = 7x - 1"
       },
       {
-        "en": "y = -x + 7",
-        "as": "y = -x + 7 (ৰেখাৰ সমীকৰণ)"
+        "en": "y = -1x + 7",
+        "as": "ৰেখাৰ সমীকৰণ y = -1x + 7"
       },
       {
-        "en": "y = -7x + 1",
-        "as": "y = -7x + 1 (ৰেখাৰ সমীকৰণ)"
+        "en": "y = 1x + 7",
+        "as": "ৰেখাৰ সমীকৰণ y = 1x + 7"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Slope -1 and y-intercept 7 give y = -x + 7, since m = -1 is written simply as -x. y = -x - 7 puts the intercept below the axis, y = 7x - 1 swaps the numbers, and y = -7x + 1 uses 7 as the slope. Check: slope -1 with y-intercept 7 gives the line y = -x + 7.",
-      "as": "ঢাল -1 আৰু y-অন্তৰ্ছেদ 7 হ'লে y = -x + 7, কাৰণ m = -1 কেৱল -x বুলি লিখা হয়। y = -x - 7 এ অন্তৰ্ছেদ অক্ষৰ তলত ৰাখে, y = 7x - 1 এ সংখ্যা সলনি কৰে, আৰু y = -7x + 1 এ 7 ক ঢাল বনায়। পৰীক্ষা: ঢাল -1 আৰু y-অন্তৰ্ছেদ 7 থকা ৰেখা y = -x + 7।"
+      "en": "The intercept gives the point (0, 7) because the vertical axis has x = 0. A step of one unit to the right changes y by -1, so the next point is (1, 6). The line y = -1x + 7 passes through both points and has the required slope.",
+      "as": "উলম্ব অক্ষত x ৰ মান 0 হয়। সেইবাবে প্ৰদত্ত ছেদাংশৰ পৰা ৰেখাডালৰ ওপৰত (0, 7) বিন্দুটো পোৱা যায়। সোঁফালে এক একক গ’লে y ৰ মানৰ পৰিৱৰ্তন হয় -1। গতিকে পৰৱৰ্তী বিন্দুটো (1, 6)। y = -1x + 7 ৰেখাডাল দুয়োটা বিন্দুৰ মাজেৰে যায় আৰু ইয়াৰ ঢাল প্ৰদত্ত ঢালৰ সমান।"
     }
   },
   {
     "id": "num-coordinate-geometry-029",
     "leaf": "coordinate-geometry",
     "q": {
-      "en": "Find the equation of the line parallel to y = 3x + 4 passing through (1, 2).",
-      "as": "(1, 2) ৰ মাজেৰে যোৱা আৰু y = 3x + 4 ৰ সমান্তৰাল ৰেখাৰ সমীকৰণ নিৰ্ণয় কৰা।"
+      "en": "Find the equation of the line parallel to y = 3x + 1 passing through (1, 2).",
+      "as": "y = 3x + 1 ৰ সমান্তৰাল আৰু (1, 2) ৰ মাজেৰে যোৱা ৰেখাৰ সমীকৰণ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "y = -3x - 1",
-        "as": "y = -3x - 1 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = -3x - 1"
       },
       {
         "en": "y = 3x - 1",
-        "as": "y = 3x - 1 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = 3x - 1"
       },
       {
         "en": "y = 3x + 1",
-        "as": "y = 3x + 1 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = 3x + 1"
       },
       {
-        "en": "y = 3x - 2",
-        "as": "y = 3x - 2 (ৰেখাৰ সমীকৰণ)"
+        "en": "y = 3x + 2",
+        "as": "ৰেখাৰ সমীকৰণ y = 3x + 2"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Parallel lines share the slope, so the new line has m = 3. Putting (1, 2) into y = 3x + c gives 2 = 3 + c, so c = -1 and the line is y = 3x - 1. y = 3x + 4 is the original line itself, y = -3x - 1 reverses the slope, and y = 3x - 2 uses a wrong intercept. Check: the line parallel to y = 3x + 4 through (1, 2) is y = 3x - 1.",
-      "as": "সমান্তৰাল ৰেখাৰ ঢাল একেই, গতিকে নতুন ৰেখাৰ m = 3। y = 3x + c ত (1, 2) বহুৱালে 2 = 3 + c, গতিকে c = -1 আৰু ৰেখা y = 3x - 1। y = 3x + 4 নিজেই মূল ৰেখা, y = -3x - 1 এ ঢালৰ চিহ্ন ওলোটায়, আৰু y = 3x - 2 এ ভুল অন্তৰ্ছেদ লয়। পৰীক্ষা: (1, 2) ৰ মাজেৰে যোৱা y = 3x + 4 ৰ সমান্তৰাল ৰেখা y = 3x - 1।"
+      "en": "Parallel lines share their slope, so keep 3 and write the new line as y = 3x + c. Using the given point (1, 2) gives 2 = 3 + c. The intercept is therefore -1, giving y = 3x - 1. Substituting x = 1 returns y = 2, as required.",
+      "as": "সমান্তৰাল ৰেখাৰ ঢাল সমান হয়। সেয়ে ঢাল 3 ৰাখি নতুন ৰেখাডালৰ সমীকৰণ y = 3x + c লিখিব পাৰি। দিয়া বিন্দু (1, 2) বহুৱালে 2 = 3 + c হয়। গতিকে ছেদাংশ -1 আৰু সমীকৰণ y = 3x - 1। ইয়াত x = 1 বহুৱালে পুনৰ y = 2 পোৱা যায়।"
     }
   },
   {
     "id": "num-coordinate-geometry-030",
     "leaf": "coordinate-geometry",
     "q": {
-      "en": "Find the equation of the line parallel to y = 2x + 4 passing through (3, 5).",
-      "as": "(3, 5) ৰ মাজেৰে যোৱা আৰু y = 2x + 4 ৰ সমান্তৰাল ৰেখাৰ সমীকৰণ নিৰ্ণয় কৰা।"
+      "en": "Find the equation of the line parallel to y = 2x + 1 passing through (3, 5).",
+      "as": "y = 2x + 1 ৰ সমান্তৰাল আৰু (3, 5) ৰ মাজেৰে যোৱা ৰেখাৰ সমীকৰণ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "y = 2x - 1",
-        "as": "y = 2x - 1 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = 2x - 1"
       },
       {
         "en": "y = -2x - 1",
-        "as": "y = -2x - 1 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = -2x - 1"
       },
       {
         "en": "y = 2x + 1",
-        "as": "y = 2x + 1 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = 2x + 1"
       },
       {
-        "en": "y = 2x - 2",
-        "as": "y = 2x - 2 (ৰেখাৰ সমীকৰণ)"
+        "en": "y = 2x + 2",
+        "as": "ৰেখাৰ সমীকৰণ y = 2x + 2"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "A parallel line keeps the slope 2, and substituting (3, 5) into y = 2x + c gives 5 = 6 + c, so c = -1: the line is y = 2x - 1. y = 2x + 4 is the given line, y = -2x - 1 flips the slope, and y = 2x - 2 uses the wrong intercept. Check: the line parallel to y = 2x + 4 through (3, 5) is y = 2x - 1.",
-      "as": "সমান্তৰাল ৰেখাৰ ঢাল 2 থাকেই, আৰু y = 2x + c ত (3, 5) বহুৱালে 5 = 6 + c, গতিকে c = -1: ৰেখা y = 2x - 1। y = 2x + 4 দিয়া ৰেখা, y = -2x - 1 এ ঢাল ওলোটায়, আৰু y = 2x - 2 এ ভুল অন্তৰ্ছেদ লয়। পৰীক্ষা: (3, 5) ৰ মাজেৰে যোৱা y = 2x + 4 ৰ সমান্তৰাল ৰেখা y = 2x - 1।"
+      "en": "Parallel lines share their slope, so keep 2 and write the new line as y = 2x + c. Using the given point (3, 5) gives 5 = 6 + c. The intercept is therefore -1, giving y = 2x - 1. Substituting x = 3 returns y = 5, as required.",
+      "as": "সমান্তৰাল ৰেখাৰ ঢাল সমান হয়। সেয়ে ঢাল 2 ৰাখি নতুন ৰেখাডালৰ সমীকৰণ y = 2x + c লিখিব পাৰি। দিয়া বিন্দু (3, 5) বহুৱালে 5 = 6 + c হয়। গতিকে ছেদাংশ -1 আৰু সমীকৰণ y = 2x - 1। ইয়াত x = 3 বহুৱালে পুনৰ y = 5 পোৱা যায়।"
     }
   },
   {
@@ -994,30 +994,30 @@
     "leaf": "coordinate-geometry",
     "q": {
       "en": "Find the equation of the line parallel to y = -4x + 1 passing through (2, 1).",
-      "as": "(2, 1) ৰ মাজেৰে যোৱা আৰু y = -4x + 1 ৰ সমান্তৰাল ৰেখাৰ সমীকৰণ নিৰ্ণয় কৰা।"
+      "as": "y = -4x + 1 ৰ সমান্তৰাল আৰু (2, 1) ৰ মাজেৰে যোৱা ৰেখাৰ সমীকৰণ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "y = 4x + 9",
-        "as": "y = 4x + 9 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = 4x + 9"
       },
       {
         "en": "y = -4x + 11",
-        "as": "y = -4x + 11 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = -4x + 11"
       },
       {
         "en": "y = -4x - 9",
-        "as": "y = -4x - 9 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = -4x - 9"
       },
       {
         "en": "y = -4x + 9",
-        "as": "y = -4x + 9 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = -4x + 9"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "A parallel line keeps m = -4, and substituting (2, 1) into y = -4x + c gives 1 = -8 + c, so c = 9: the line is y = -4x + 9. y = -4x + 11 uses the wrong intercept, y = -4x - 9 drops the sign, and y = 4x + 9 reverses the slope. Check: the line parallel to y = -4x + 1 through (2, 1) is y = -4x + 9.",
-      "as": "সমান্তৰাল ৰেখাৰ m = -4 থাকে, আৰু y = -4x + c ত (2, 1) বহুৱালে 1 = -8 + c, গতিকে c = 9: ৰেখা y = -4x + 9। y = -4x + 11 এ ভুল অন্তৰ্ছেদ লয়, y = -4x - 9 এ চিহ্ন হেৰুৱায়, আৰু y = 4x + 9 এ ঢালৰ চিহ্ন ওলোটায়। পৰীক্ষা: (2, 1) ৰ মাজেৰে যোৱা y = -4x + 1 ৰ সমান্তৰাল ৰেখা y = -4x + 9।"
+      "en": "Parallel lines share their slope, so keep -4 and write the new line as y = -4x + c. Using the given point (2, 1) gives 1 = -8 + c. The intercept is therefore 9, giving y = -4x + 9. Substituting x = 2 returns y = 1, as required.",
+      "as": "সমান্তৰাল ৰেখাৰ ঢাল সমান হয়। সেয়ে ঢাল -4 ৰাখি নতুন ৰেখাডালৰ সমীকৰণ y = -4x + c লিখিব পাৰি। দিয়া বিন্দু (2, 1) বহুৱালে 1 = -8 + c হয়। গতিকে ছেদাংশ 9 আৰু সমীকৰণ y = -4x + 9। ইয়াত x = 2 বহুৱালে পুনৰ y = 1 পোৱা যায়।"
     }
   },
   {
@@ -1047,8 +1047,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Two lines are perpendicular when the product of their slopes is -1, so the slope here is -1/2. 2 is the given slope itself, -2 keeps the magnitude and only flips the sign, and 1/2 flips the sign of the reciprocal in the wrong direction. Check: a line perpendicular to slope 2 has slope -1/2.",
-      "as": "দুডাল ৰেখা লম্ব হয় যেতিয়া সিহঁতৰ ঢালৰ গুণফল -1, গতিকে ইয়াত ঢাল -1/2। 2 দিয়া ঢালেই, -2 এ মান ৰাখি কেৱল চিহ্ন ওলোটায়, আৰু 1/2 এ বিপৰীতৰ চিহ্ন ভুল দিশত ওলোটায়। পৰীক্ষা: ঢাল 2 ৰ লম্ব ৰেখাৰ ঢাল -1/2।"
+      "en": "Imagine a step of 1 unit horizontally and 2 units vertically along the original line. A quarter turn interchanges the components and reverses one sign. The new slope is the negative reciprocal, −1 ÷ (2) = -1/2. Multiplying -1/2 by 2 gives −1, confirming perpendicularity.",
+      "as": "প্ৰথম ৰেখাডালত অনুভূমিক দিশত 1 একক আৰু উলম্ব দিশত 2 একক পৰিৱৰ্তন ধৰা হওক। সমকোণত ঘূৰালে উপাংশ দুটাৰ স্থান সলনি হয় আৰু এটাৰ চিহ্ন ওলোটা হয়। সেয়ে লম্ব ৰেখাৰ ঢাল ঋণাত্মক ব্যস্ত মান −1 ÷ (2) = -1/2। দুয়োটা ঢালৰ পূৰণফল −1 হোৱা বাবে উত্তৰটো শুদ্ধ।"
     }
   },
   {
@@ -1078,8 +1078,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The perpendicular slope is the negative reciprocal, so -1/3. 3 is the original slope, -3 keeps the size and changes only the sign, and 1/3 forgets the minus sign. Check: a line perpendicular to a line of slope 3 has slope -1/3.",
-      "as": "লম্ব ঢাল হ'ল ঋণাত্মক বিপৰীত, গতিকে -1/3। 3 মূল ঢাল, -3 এ মান ৰাখি কেৱল চিহ্ন সলনি কৰে, আৰু 1/3 এ ঋণ চিহ্ন পাহৰে। পৰীক্ষা: ঢাল 3 ৰ ৰেখাৰ লম্ব ৰেখাৰ ঢাল -1/3। গতিকে দুডাল ৰেখাৰ ঢালৰ গুণফল -1 হয়, যি লম্বৰ চৰ্ত পূৰণ কৰে।"
+      "en": "Imagine a step of 1 unit horizontally and 3 units vertically along the original line. A quarter turn interchanges the components and reverses one sign. The new slope is the negative reciprocal, −1 ÷ (3) = -1/3. Multiplying -1/3 by 3 gives −1, confirming perpendicularity.",
+      "as": "প্ৰথম ৰেখাডালত অনুভূমিক দিশত 1 একক আৰু উলম্ব দিশত 3 একক পৰিৱৰ্তন ধৰা হওক। সমকোণত ঘূৰালে উপাংশ দুটাৰ স্থান সলনি হয় আৰু এটাৰ চিহ্ন ওলোটা হয়। সেয়ে লম্ব ৰেখাৰ ঢাল ঋণাত্মক ব্যস্ত মান −1 ÷ (3) = -1/3। দুয়োটা ঢালৰ পূৰণফল −1 হোৱা বাবে উত্তৰটো শুদ্ধ।"
     }
   },
   {
@@ -1109,8 +1109,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For a slope of -4 the perpendicular slope is the negative reciprocal: -1/(-4) = 1/4, which is positive. -4 is the given slope, 4 keeps the magnitude without inverting it, and -1/4 forgets that the product must be -1. Check: a line perpendicular to slope -4 has slope 1/4.",
-      "as": "ঢাল -4 ৰ লম্ব ঢাল হ'ল ঋণাত্মক বিপৰীত: -1/(-4) = 1/4, যি ধনাত্মক। -4 দিয়া ঢাল, 4 এ মান ৰাখে কিন্তু ওলোটায় নাই, আৰু -1/4 এ পাহৰে যে গুণফল -1 হ'ব লাগে। পৰীক্ষা: ঢাল -4 ৰ লম্ব ৰেখাৰ ঢাল 1/4।"
+      "en": "Imagine a step of 1 unit horizontally and -4 units vertically along the original line. A quarter turn interchanges the components and reverses one sign. The new slope is the negative reciprocal, −1 ÷ (-4) = 1/4. Multiplying 1/4 by -4 gives −1, confirming perpendicularity.",
+      "as": "প্ৰথম ৰেখাডালত অনুভূমিক দিশত 1 একক আৰু উলম্ব দিশত -4 একক পৰিৱৰ্তন ধৰা হওক। সমকোণত ঘূৰালে উপাংশ দুটাৰ স্থান সলনি হয় আৰু এটাৰ চিহ্ন ওলোটা হয়। সেয়ে লম্ব ৰেখাৰ ঢাল ঋণাত্মক ব্যস্ত মান −1 ÷ (-4) = 1/4। দুয়োটা ঢালৰ পূৰণফল −1 হোৱা বাবে উত্তৰটো শুদ্ধ।"
     }
   },
   {
@@ -1140,8 +1140,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The negative reciprocal of 5 is -1/5. 5 is the original slope, -5 changes only the sign, and 1/5 drops the minus. Check: a line perpendicular to a line of slope 5 has slope -1/5.",
-      "as": "5 ৰ ঋণাত্মক বিপৰীত -1/5। 5 মূল ঢাল, -5 এ কেৱল চিহ্ন সলনি কৰে, আৰু 1/5 এ ঋণ চিহ্ন বাদ দিয়ে। পৰীক্ষা: ঢাল 5 ৰ ৰেখাৰ লম্ব ৰেখাৰ ঢাল -1/5। গতিকে ঢাল দুটাৰ গুণফল 5 x (-1/5) = -1, যি লম্ব ৰেখাৰ চৰ্ত।"
+      "en": "Imagine a step of 1 unit horizontally and 5 units vertically along the original line. A quarter turn interchanges the components and reverses one sign. The new slope is the negative reciprocal, −1 ÷ (5) = -1/5. Multiplying -1/5 by 5 gives −1, confirming perpendicularity.",
+      "as": "প্ৰথম ৰেখাডালত অনুভূমিক দিশত 1 একক আৰু উলম্ব দিশত 5 একক পৰিৱৰ্তন ধৰা হওক। সমকোণত ঘূৰালে উপাংশ দুটাৰ স্থান সলনি হয় আৰু এটাৰ চিহ্ন ওলোটা হয়। সেয়ে লম্ব ৰেখাৰ ঢাল ঋণাত্মক ব্যস্ত মান −1 ÷ (5) = -1/5। দুয়োটা ঢালৰ পূৰণফল −1 হোৱা বাবে উত্তৰটো শুদ্ধ।"
     }
   },
   {
@@ -1165,14 +1165,14 @@
         "as": "নিৰ্ণয় কৰিব নোৱাৰি"
       },
       {
-        "en": "Only two are collinear",
-        "as": "কেৱল দুটা সমৰেখ"
+        "en": "Two of the given points coincide",
+        "as": "দিয়া বিন্দুবোৰৰ দুটা একেটা স্থানত আছে"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Yes: the slope from the first point to the second is (4 - 2)/(2 - 1) = 2 and from the second to the third it is also (6 - 4)/(3 - 2) = 2, so the three points lie on one straight line y = 2x. A negative answer would need two different slopes, and the other choices deny that a single line exists. Check: (1, 2), (2, 4) and (3, 6) are collinear.",
-      "as": "হয়: প্ৰথমৰ পৰা দ্বিতীয় বিন্দুলৈ ঢাল (4 - 2)/(2 - 1) = 2 আৰু দ্বিতীয়ৰ পৰা তৃতীয়লৈও (6 - 4)/(3 - 2) = 2, গতিকে তিনিও বিন্দু এডাল সৰল ৰেখা y = 2x ত পৰে। ঋণাত্মক উত্তৰৰ বাবে দুটা বেলেগ ঢাল লাগিলেহেঁতেন, আৰু বাকী বিকল্পই এডাল ৰেখা নাই বুলি কয়। পৰীক্ষা: (1, 2), (2, 4) আৰু (3, 6) সমৰেখ।"
+      "en": "Use (1, 2) as the common starting point. The slope towards (2, 4) is 2/1 = 2. Towards (3, 6) it is 4/2 = 2. Two lines through the same point coincide exactly when their slopes agree. These slopes agree, so all three points lie on one line.",
+      "as": "(1, 2) বিন্দুটো উমৈহতীয়া আৰম্ভণি হিচাপে লওঁ। তাৰ পৰা (2, 4) লৈ ঢাল 2/1 = 2। আনহাতে (3, 6) লৈ ঢাল 4/2 = 2। একেটা বিন্দুৰ মাজেৰে যোৱা দুটা ৰেখাৰ ঢাল সমান হ’লে ৰেখা দুডাল মিলি যায়। ইয়াত ঢাল দুটা সমান বাবে তিনিওটা বিন্দু সমৰেখ।"
     }
   },
   {
@@ -1196,14 +1196,14 @@
         "as": "নিৰ্ণয় কৰিব নোৱাৰি"
       },
       {
-        "en": "Only two are collinear",
-        "as": "কেৱল দুটা সমৰেখ"
+        "en": "Two of the given points coincide",
+        "as": "দিয়া বিন্দুবোৰৰ দুটা একেটা স্থানত আছে"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "The first slope is (3 - 1)/(2 - 1) = 2 and the second is (5 - 3)/(4 - 2) = 1; the slopes differ, so the points do not lie on one line. Yes would need both slopes equal, and the remaining options avoid the question of the slopes altogether. Check: (1, 1), (2, 3) and (4, 5) are not collinear.",
-      "as": "প্ৰথম ঢাল (3 - 1)/(2 - 1) = 2 আৰু দ্বিতীয় (5 - 3)/(4 - 2) = 1; ঢাল বেলেগ, গতিকে বিন্দু তিনিটা এডাল ৰেখাত নপৰে। 'হয়' ৰ বাবে দুয়ো ঢাল সমান লাগিলেহেঁতেন, আৰু বাকী বিকল্পই ঢালৰ প্ৰশ্ন এৰি যায়। পৰীক্ষা: (1, 1), (2, 3) আৰু (4, 5) সমৰেখ নহয়।"
+      "en": "Use (1, 1) as the common starting point. The slope towards (2, 3) is 2/1 = 2. Towards (4, 5) it is 4/3 = 4/3. Two lines through the same point coincide exactly when their slopes agree. These slopes differ, so the third point lies off the first line.",
+      "as": "(1, 1) বিন্দুটো উমৈহতীয়া আৰম্ভণি হিচাপে লওঁ। তাৰ পৰা (2, 3) লৈ ঢাল 2/1 = 2। আনহাতে (4, 5) লৈ ঢাল 4/3 = 4/3। একেটা বিন্দুৰ মাজেৰে যোৱা দুটা ৰেখাৰ ঢাল সমান হ’লে ৰেখা দুডাল মিলি যায়। ইয়াত ঢাল দুটা বেলেগ বাবে তিনিওটা বিন্দু সমৰেখ নহয়।"
     }
   },
   {
@@ -1227,14 +1227,14 @@
         "as": "হয়"
       },
       {
-        "en": "Only two are collinear",
-        "as": "কেৱল দুটা সমৰেখ"
+        "en": "Two of the given points coincide",
+        "as": "দিয়া বিন্দুবোৰৰ দুটা একেটা স্থানত আছে"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Yes: each step gives the same slope: (2 - 0)/(2 - 0) = 1 and (5 - 2)/(5 - 2) = 1, so all three points sit on y = x. A negative answer would need a change of slope, and the other choices say the line cannot be decided. Check: (0, 0), (2, 2) and (5, 5) are collinear.",
-      "as": "হয়: প্ৰতি পদক্ষেপতে একেই ঢাল: (2 - 0)/(2 - 0) = 1 আৰু (5 - 2)/(5 - 2) = 1, গতিকে তিনিও বিন্দু y = x ত পৰে। ঋণাত্মক উত্তৰৰ বাবে ঢাল সলনি হ'ব লাগিলেহেঁতেন, আৰু বাকী বিকল্পই ৰেখা নিৰ্ণয় কৰিব নোৱাৰি বুলি কয়। পৰীক্ষা: (0, 0), (2, 2) আৰু (5, 5) সমৰেখ।"
+      "en": "Use (0, 0) as the common starting point. The slope towards (2, 2) is 2/2 = 1. Towards (5, 5) it is 5/5 = 1. Two lines through the same point coincide exactly when their slopes agree. These slopes agree, so all three points lie on one line.",
+      "as": "(0, 0) বিন্দুটো উমৈহতীয়া আৰম্ভণি হিচাপে লওঁ। তাৰ পৰা (2, 2) লৈ ঢাল 2/2 = 1। আনহাতে (5, 5) লৈ ঢাল 5/5 = 1। একেটা বিন্দুৰ মাজেৰে যোৱা দুটা ৰেখাৰ ঢাল সমান হ’লে ৰেখা দুডাল মিলি যায়। ইয়াত ঢাল দুটা সমান বাবে তিনিওটা বিন্দু সমৰেখ।"
     }
   },
   {
@@ -1264,8 +1264,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The x-intercept is where y = 0, so 4x = 12 and x = 3. 4 is the coefficient of x, 12 is the constant on the right, and 7 is the sum of the two coefficients. Check: the line 4x + 3y = 12 cuts the x-axis at 3.",
-      "as": "x-অন্তৰ্ছেদ তাত য'ত y = 0, গতিকে 4x = 12 আৰু x = 3। 4 x ৰ সহগ, 12 সোঁফালৰ ধ্ৰুৱক, আৰু 7 দুয়ো সহগৰ যোগফল। পৰীক্ষা: 4x + 3y = 12 ৰেখাই x-অক্ষ 3 ত কাটে।"
+      "en": "Every point on the x axis has y coordinate zero. Substitute y = 0 in 4x + 3y = 12. The other term alone must equal 12, leaving 4x = 12. Dividing both sides by 4 gives x = 3, the coordinate where the line crosses this axis.",
+      "as": "x অক্ষৰ ওপৰত থকা প্ৰতিটো বিন্দুৰ y স্থানাংক শূন্য হয়। সেয়ে 4x + 3y = 12 সমীকৰণত y = 0 বহুৱাব লাগে। বাকী থকা পদটোৰ মানেই 12 হ’ব। তেতিয়া 4x = 12 হয়। দুয়োফাল 4 ৰে ভাগ কৰিলে x = 3 পোৱা যায়। এই মানতেই ৰেখাডালে অক্ষটো কাটে।"
     }
   },
   {
@@ -1295,8 +1295,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The y-intercept is where x = 0, so 3y = 12 and y = 4. 3 is the coefficient of y, 12 is the constant, and 7 is the sum of the coefficients. Check: the line 4x + 3y = 12 cuts the y-axis at 4.",
-      "as": "y-অন্তৰ্ছেদ তাত য'ত x = 0, গতিকে 3y = 12 আৰু y = 4। 3 y ৰ সহগ, 12 ধ্ৰুৱক, আৰু 7 সহগৰ যোগফল। পৰীক্ষা: 4x + 3y = 12 ৰেখাই y-অক্ষ 4 ত কাটে।"
+      "en": "Every point on the y axis has x coordinate zero. Substitute x = 0 in 4x + 3y = 12. The other term alone must equal 12, leaving 3y = 12. Dividing both sides by 3 gives y = 4, the coordinate where the line crosses this axis.",
+      "as": "y অক্ষৰ ওপৰত থকা প্ৰতিটো বিন্দুৰ x স্থানাংক শূন্য হয়। সেয়ে 4x + 3y = 12 সমীকৰণত x = 0 বহুৱাব লাগে। বাকী থকা পদটোৰ মানেই 12 হ’ব। তেতিয়া 3y = 12 হয়। দুয়োফাল 3 ৰে ভাগ কৰিলে y = 4 পোৱা যায়। এই মানতেই ৰেখাডালে অক্ষটো কাটে।"
     }
   },
   {
@@ -1326,8 +1326,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Setting y = 0 gives 2x = 10, so x = 5. 2 is the coefficient of x, 10 the constant, and 7 the sum of the coefficients. Check: the line 2x + 5y = 10 meets the x-axis at 5.",
-      "as": "y = 0 বহুৱালে 2x = 10, গতিকে x = 5। 2 x ৰ সহগ, 10 ধ্ৰুৱক, আৰু 7 সহগৰ যোগফল। পৰীক্ষা: 2x + 5y = 10 ৰেখাই x-অক্ষ 5 ত লগ পায়। ইয়াত x-অন্তৰ্ছেদ 5 আৰু y-অন্তৰ্ছেদ 2, গতিকে ৰেখাডালে অক্ষ দুটাক (5, 0) আৰু (0, 2) ত কাটে।"
+      "en": "Every point on the x axis has y coordinate zero. Substitute y = 0 in 2x + 5y = 10. The other term alone must equal 10, leaving 2x = 10. Dividing both sides by 2 gives x = 5, the coordinate where the line crosses this axis.",
+      "as": "x অক্ষৰ ওপৰত থকা প্ৰতিটো বিন্দুৰ y স্থানাংক শূন্য হয়। সেয়ে 2x + 5y = 10 সমীকৰণত y = 0 বহুৱাব লাগে। বাকী থকা পদটোৰ মানেই 10 হ’ব। তেতিয়া 2x = 10 হয়। দুয়োফাল 2 ৰে ভাগ কৰিলে x = 5 পোৱা যায়। এই মানতেই ৰেখাডালে অক্ষটো কাটে।"
     }
   },
   {
@@ -1357,8 +1357,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Setting x = 0 gives 5y = 10, so y = 2. 5 is the coefficient of y, 10 the constant, and 7 the sum of the coefficients. Check: the line 2x + 5y = 10 meets the y-axis at 2.",
-      "as": "x = 0 বহুৱালে 5y = 10, গতিকে y = 2। 5 y ৰ সহগ, 10 ধ্ৰুৱক, আৰু 7 সহগৰ যোগফল। পৰীক্ষা: 2x + 5y = 10 ৰেখাই y-অক্ষ 2 ত লগ পায়। অৰ্থাৎ ৰেখাডাল y-অক্ষক মূলবিন্দুৰ পৰা 2 একক ওপৰত কাটে, যি ধ্ৰুৱক পদ 10 আৰু y ৰ সহগ 5 ৰ পৰা ওলায়।"
+      "en": "Every point on the y axis has x coordinate zero. Substitute x = 0 in 2x + 5y = 10. The other term alone must equal 10, leaving 5y = 10. Dividing both sides by 5 gives y = 2, the coordinate where the line crosses this axis.",
+      "as": "y অক্ষৰ ওপৰত থকা প্ৰতিটো বিন্দুৰ x স্থানাংক শূন্য হয়। সেয়ে 2x + 5y = 10 সমীকৰণত x = 0 বহুৱাব লাগে। বাকী থকা পদটোৰ মানেই 10 হ’ব। তেতিয়া 5y = 10 হয়। দুয়োফাল 5 ৰে ভাগ কৰিলে y = 2 পোৱা যায়। এই মানতেই ৰেখাডালে অক্ষটো কাটে।"
     }
   },
   {
@@ -1388,8 +1388,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For the x-intercept put y = 0: 6x = 24, so x = 4. 6 is the coefficient of x, 24 the constant, and 10 the sum of the coefficients. Check: the line 6x + 4y = 24 cuts the x-axis at 4.",
-      "as": "x-অন্তৰ্ছেদৰ বাবে y = 0: 6x = 24, গতিকে x = 4। 6 x ৰ সহগ, 24 ধ্ৰুৱক, আৰু 10 সহগৰ যোগফল। পৰীক্ষা: 6x + 4y = 24 ৰেখাই x-অক্ষ 4 ত কাটে। অৰ্থাৎ ৰেখাডালে x-অক্ষক মূলবিন্দুৰ পৰা 4 একক সোঁফালে কাটে, যি 24 ক 6 ৰে হৰণ কৰি পোৱা যায়।"
+      "en": "Every point on the x axis has y coordinate zero. Substitute y = 0 in 6x + 4y = 24. The other term alone must equal 24, leaving 6x = 24. Dividing both sides by 6 gives x = 4, the coordinate where the line crosses this axis.",
+      "as": "x অক্ষৰ ওপৰত থকা প্ৰতিটো বিন্দুৰ y স্থানাংক শূন্য হয়। সেয়ে 6x + 4y = 24 সমীকৰণত y = 0 বহুৱাব লাগে। বাকী থকা পদটোৰ মানেই 24 হ’ব। তেতিয়া 6x = 24 হয়। দুয়োফাল 6 ৰে ভাগ কৰিলে x = 4 পোৱা যায়। এই মানতেই ৰেখাডালে অক্ষটো কাটে।"
     }
   },
   {
@@ -1419,8 +1419,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For the y-intercept put x = 0: 4y = 24, so y = 6. 4 is the coefficient of y, 24 the constant, and 10 the sum of the coefficients. Check: the line 6x + 4y = 24 cuts the y-axis at 6.",
-      "as": "y-অন্তৰ্ছেদৰ বাবে x = 0: 4y = 24, গতিকে y = 6। 4 y ৰ সহগ, 24 ধ্ৰুৱক, আৰু 10 সহগৰ যোগফল। পৰীক্ষা: 6x + 4y = 24 ৰেখাই y-অক্ষ 6 ত কাটে। অৰ্থাৎ ৰেখাডালে y-অক্ষক মূলবিন্দুৰ পৰা 6 একক ওপৰত কাটে, যি 24 ক 4 ৰে হৰণ কৰি পোৱা যায়।"
+      "en": "Every point on the y axis has x coordinate zero. Substitute x = 0 in 6x + 4y = 24. The other term alone must equal 24, leaving 4y = 24. Dividing both sides by 4 gives y = 6, the coordinate where the line crosses this axis.",
+      "as": "y অক্ষৰ ওপৰত থকা প্ৰতিটো বিন্দুৰ x স্থানাংক শূন্য হয়। সেয়ে 6x + 4y = 24 সমীকৰণত x = 0 বহুৱাব লাগে। বাকী থকা পদটোৰ মানেই 24 হ’ব। তেতিয়া 4y = 24 হয়। দুয়োফাল 4 ৰে ভাগ কৰিলে y = 6 পোৱা যায়। এই মানতেই ৰেখাডালে অক্ষটো কাটে।"
     }
   },
   {
@@ -1450,8 +1450,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Complete the squares: x² - 4x becomes (x - 2)² - 4 and y² - 6y becomes (y - 3)² - 9, so the equation is (x - 2)² + (y - 3)² = 4 and the radius is 2. 3 is the y-coordinate of the centre, 1 is the constant term, and 5 is the x-coordinate plus the radius. Check: x² + y² - 4x - 6y + 9 = 0 is a circle of radius 2.",
-      "as": "বৰ্গ সম্পূৰ্ণ কৰক: x² - 4x ৰ পৰা (x - 2)² - 4 আৰু y² - 6y ৰ পৰা (y - 3)² - 9, গতিকে সমীকৰণ (x - 2)² + (y - 3)² = 4 আৰু ব্যাসাৰ্ধ 2। 3 কেন্দ্ৰৰ y-স্থানাংক, 1 ধ্ৰুৱক পদ, আৰু 5 x-স্থানাংক যোগ ব্যাসাৰ্ধ। পৰীক্ষা: x² + y² - 4x - 6y + 9 = 0 ৰ ব্যাসাৰ্ধ 2।"
+      "en": "Complete the square in each variable. Half the magnitudes of the linear coefficients are 2 and 3. The equation becomes (x − 2)² + (y − 3)² = 4 + 9 − 9 = 4. The right side is the squared radius, so the radius is 2.",
+      "as": "প্ৰতিটো চলকৰ বাবে পূৰ্ণবৰ্গ গঠন কৰিব লাগে। প্ৰথম ঘাতৰ সহগ দুটাৰ পৰম মানৰ আধা হ’ল 2 আৰু 3। গতিকে সমীকৰণটো (x − 2)² + (y − 3)² = 4 + 9 − 9 = 4 হয়। সোঁফালৰ মানটো ব্যাসাৰ্ধৰ বৰ্গ। সেয়ে ব্যাসাৰ্ধ 2 একক।"
     }
   },
   {
@@ -1481,8 +1481,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Here the squares give (x - 1)² - 1 + (y - 2)² - 4 + 4 = 0, so (x - 1)² + (y - 2)² = 1 and the radius is 1. 2 is the y-coordinate of the centre, 0 would be a circle collapsed to a point, and 3 is the sum of the coordinates. Check: x² + y² - 2x - 4y + 4 = 0 has radius 1.",
-      "as": "ইয়াত বৰ্গে (x - 1)² - 1 + (y - 2)² - 4 + 4 = 0 দিয়ে, গতিকে (x - 1)² + (y - 2)² = 1 আৰু ব্যাসাৰ্ধ 1। 2 কেন্দ্ৰৰ y-স্থানাংক, 0 হ'লে বৃত্ত এটা বিন্দুত গুটিয়াই যায়, আৰু 3 স্থানাংকৰ যোগফল। পৰীক্ষা: x² + y² - 2x - 4y + 4 = 0 ৰ ব্যাসাৰ্ধ 1।"
+      "en": "Complete the square in each variable. Half the magnitudes of the linear coefficients are 1 and 2. The equation becomes (x − 1)² + (y − 2)² = 1 + 4 − 4 = 1. The right side is the squared radius, so the radius is 1.",
+      "as": "প্ৰতিটো চলকৰ বাবে পূৰ্ণবৰ্গ গঠন কৰিব লাগে। প্ৰথম ঘাতৰ সহগ দুটাৰ পৰম মানৰ আধা হ’ল 1 আৰু 2। গতিকে সমীকৰণটো (x − 1)² + (y − 2)² = 1 + 4 − 4 = 1 হয়। সোঁফালৰ মানটো ব্যাসাৰ্ধৰ বৰ্গ। সেয়ে ব্যাসাৰ্ধ 1 একক।"
     }
   },
   {
@@ -1512,8 +1512,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The squares give (x - 3)² - 9 + (y - 4)² - 16 + 21 = 0, so (x - 3)² + (y - 4)² = 4 and the radius is 2. 3 is the x-coordinate of the centre, 7 is the sum of the coordinates, and 1 would need the constant term to be 24. Check: x² + y² - 6x - 8y + 21 = 0 is a circle of radius 2.",
-      "as": "বৰ্গে (x - 3)² - 9 + (y - 4)² - 16 + 21 = 0 দিয়ে, গতিকে (x - 3)² + (y - 4)² = 4 আৰু ব্যাসাৰ্ধ 2। 3 কেন্দ্ৰৰ x-স্থানাংক, 7 স্থানাংকৰ যোগফল, আৰু 1 ৰ বাবে ধ্ৰুৱক পদ 24 হ'ব লাগিলেহেঁতেন। পৰীক্ষা: x² + y² - 6x - 8y + 21 = 0 ৰ ব্যাসাৰ্ধ 2।"
+      "en": "Complete the square in each variable. Half the magnitudes of the linear coefficients are 3 and 4. The equation becomes (x − 3)² + (y − 4)² = 9 + 16 − 21 = 4. The right side is the squared radius, so the radius is 2.",
+      "as": "প্ৰতিটো চলকৰ বাবে পূৰ্ণবৰ্গ গঠন কৰিব লাগে। প্ৰথম ঘাতৰ সহগ দুটাৰ পৰম মানৰ আধা হ’ল 3 আৰু 4। গতিকে সমীকৰণটো (x − 3)² + (y − 4)² = 9 + 16 − 21 = 4 হয়। সোঁফালৰ মানটো ব্যাসাৰ্ধৰ বৰ্গ। সেয়ে ব্যাসাৰ্ধ 2 একক।"
     }
   },
   {
@@ -1543,8 +1543,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The differences are 5 and 12, so the distance is the square root of 25 + 144 = 169 = 13. 12 is one difference, 14 is their sum, and 17 is the sum of the coordinates. Check: (0, 0) and (5, 12) are 13 units apart.",
-      "as": "পাৰ্থক্য 5 আৰু 12, গতিকে দূৰত্ব 25 + 144 = 169 ৰ বৰ্গমূল = 13। 12 এটা পাৰ্থক্য, 14 সিহঁতৰ যোগফল, আৰু 17 স্থানাংকৰ যোগফল। পৰীক্ষা: (0, 0) আৰু (5, 12) বিন্দু 13 একক আঁতৰত।"
+      "en": "The horizontal change from 0 to 5 is 5, and the vertical change from 0 to 12 is 12. These form the perpendicular sides of a right triangle. By Pythagoras the squared distance is 5² + 12² = 169. The required length is the positive square root, 13 units.",
+      "as": "প্ৰথম বিন্দুৰ পৰা দ্বিতীয় বিন্দুলৈ অনুভূমিক দিশত 0 ৰ পৰা 5 লৈ পাৰ্থক্য 5। উলম্ব দিশত 0 ৰ পৰা 12 লৈ পাৰ্থক্য 12। এই দুটা এটা সমকোণী ত্ৰিভুজৰ লম্ব বাহু। পিথাগোৰাছৰ সূত্ৰ অনুসৰি দূৰত্বৰ বৰ্গ 5² + 12² = 169। ধনাত্মক বৰ্গমূল ল’লে দূৰত্ব 13 একক হয়।"
     }
   },
   {
@@ -1574,8 +1574,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The differences are 5 - 2 = 3 and 5 - 1 = 4, so the distance is the square root of 9 + 16 = 25 = 5. 6 is the sum of the differences, 4 is one of them, and 7 is the sum of the coordinates of the first point. Check: (2, 1) and (5, 5) are 5 units apart.",
-      "as": "পাৰ্থক্য 5 - 2 = 3 আৰু 5 - 1 = 4, গতিকে দূৰত্ব 9 + 16 = 25 ৰ বৰ্গমূল = 5। 6 পাৰ্থক্যৰ যোগফল, 4 তাৰ এটা, আৰু 7 প্ৰথম বিন্দুৰ স্থানাংকৰ যোগফল। পৰীক্ষা: (2, 1) আৰু (5, 5) বিন্দু 5 একক আঁতৰত।"
+      "en": "The horizontal change from 2 to 5 is 3, and the vertical change from 1 to 5 is 4. These form the perpendicular sides of a right triangle. By Pythagoras the squared distance is 3² + 4² = 25. The required length is the positive square root, 5 units.",
+      "as": "প্ৰথম বিন্দুৰ পৰা দ্বিতীয় বিন্দুলৈ অনুভূমিক দিশত 2 ৰ পৰা 5 লৈ পাৰ্থক্য 3। উলম্ব দিশত 1 ৰ পৰা 5 লৈ পাৰ্থক্য 4। এই দুটা এটা সমকোণী ত্ৰিভুজৰ লম্ব বাহু। পিথাগোৰাছৰ সূত্ৰ অনুসৰি দূৰত্বৰ বৰ্গ 3² + 4² = 25। ধনাত্মক বৰ্গমূল ল’লে দূৰত্ব 5 একক হয়।"
     }
   },
   {
@@ -1605,8 +1605,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The differences are 5 - (-3) = 8 and 8 - 2 = 6, so the distance is the square root of 64 + 36 = 100 = 10. 11 is the sum of the differences, 9 is a wrong combination, and 14 is the sum of the y-coordinates. Check: (-3, 2) and (5, 8) are 10 units apart.",
-      "as": "পাৰ্থক্য 5 - (-3) = 8 আৰু 8 - 2 = 6, গতিকে দূৰত্ব 64 + 36 = 100 ৰ বৰ্গমূল = 10। 11 পাৰ্থক্যৰ যোগফল, 9 ভুল যোগ, আৰু 14 y-স্থানাংকৰ যোগফল। পৰীক্ষা: (-3, 2) আৰু (5, 8) বিন্দু 10 একক আঁতৰত।"
+      "en": "The horizontal change from -3 to 5 is 8, and the vertical change from 2 to 8 is 6. These form the perpendicular sides of a right triangle. By Pythagoras the squared distance is 8² + 6² = 100. The required length is the positive square root, 10 units.",
+      "as": "প্ৰথম বিন্দুৰ পৰা দ্বিতীয় বিন্দুলৈ অনুভূমিক দিশত -3 ৰ পৰা 5 লৈ পাৰ্থক্য 8। উলম্ব দিশত 2 ৰ পৰা 8 লৈ পাৰ্থক্য 6। এই দুটা এটা সমকোণী ত্ৰিভুজৰ লম্ব বাহু। পিথাগোৰাছৰ সূত্ৰ অনুসৰি দূৰত্বৰ বৰ্গ 8² + 6² = 100। ধনাত্মক বৰ্গমূল ল’লে দূৰত্ব 10 একক হয়।"
     }
   },
   {
@@ -1636,8 +1636,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The differences are 10 - 4 = 6 and 11 - 3 = 8, so the distance is the square root of 36 + 64 = 100 = 10. 11 is one coordinate, 9 is the sum of the differences, and 14 is the sum of the x-coordinates. Check: (4, 3) and (10, 11) are 10 units apart.",
-      "as": "পাৰ্থক্য 10 - 4 = 6 আৰু 11 - 3 = 8, গতিকে দূৰত্ব 36 + 64 = 100 ৰ বৰ্গমূল = 10। 11 এটা স্থানাংক, 9 পাৰ্থক্যৰ যোগফল, আৰু 14 x-স্থানাংকৰ যোগফল। পৰীক্ষা: (4, 3) আৰু (10, 11) বিন্দু 10 একক আঁতৰত।"
+      "en": "The horizontal change from 4 to 10 is 6, and the vertical change from 3 to 11 is 8. These form the perpendicular sides of a right triangle. By Pythagoras the squared distance is 6² + 8² = 100. The required length is the positive square root, 10 units.",
+      "as": "প্ৰথম বিন্দুৰ পৰা দ্বিতীয় বিন্দুলৈ অনুভূমিক দিশত 4 ৰ পৰা 10 লৈ পাৰ্থক্য 6। উলম্ব দিশত 3 ৰ পৰা 11 লৈ পাৰ্থক্য 8। এই দুটা এটা সমকোণী ত্ৰিভুজৰ লম্ব বাহু। পিথাগোৰাছৰ সূত্ৰ অনুসৰি দূৰত্বৰ বৰ্গ 6² + 8² = 100। ধনাত্মক বৰ্গমূল ল’লে দূৰত্ব 10 একক হয়।"
     }
   },
   {
@@ -1667,8 +1667,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The midpoint is ((1 + 5)/2, (2 + 8)/2) = (3, 5). (6, 10) is the sum without dividing, (4, 6) averages the wrong pairs, and (4, 4) is not the average of either coordinate. Check: the midpoint of (1, 2) and (5, 8) is (3, 5).",
-      "as": "মধ্যবিন্দু ((1 + 5)/2, (2 + 8)/2) = (3, 5)। (6, 10) হৰণ নকৰা যোগফল, (4, 6) এ ভুল যোৰৰ গড় লয়, আৰু (4, 4) কোনো স্থানাংকৰ গড় নহয়। পৰীক্ষা: (1, 2) আৰু (5, 8) ৰ মধ্যবিন্দু (3, 5)।"
+      "en": "A midpoint splits the displacement equally in both directions. Average the horizontal coordinates first, (1 + 5) ÷ 2 = 3. Average the vertical coordinates separately, (2 + 8) ÷ 2 = 5. Keeping the horizontal coordinate first gives (3, 5). Doubling these coordinates recovers the original sums 6 and 10.",
+      "as": "মধ্যবিন্দুৱে ৰেখাখণ্ড দুটা সমান ভাগত বিভক্ত কৰে। অনুভূমিক স্থানাংক দুটাৰ গড় (1 + 5) ÷ 2 = 3। একেদৰে উলম্ব স্থানাংক দুটাৰ গড় (2 + 8) ÷ 2 = 5। প্ৰথমে অনুভূমিক স্থানাংক লিখিলে মধ্যবিন্দু (3, 5) হয়। দুয়োটা স্থানাংক দুগুণ কৰিলে আগৰ যোগফল 6 আৰু 10 ঘূৰাই পোৱা যায়।"
     }
   },
   {
@@ -1698,8 +1698,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The midpoint is ((-2 + 6)/2, (4 + 10)/2) = (2, 7). (4, 14) is the sum, (8, 6) is the difference of the coordinates, and (3, 6) is a wrong average. Check: the midpoint of (-2, 4) and (6, 10) is (2, 7).",
-      "as": "মধ্যবিন্দু ((-2 + 6)/2, (4 + 10)/2) = (2, 7)। (4, 14) যোগফল, (8, 6) স্থানাংকৰ পাৰ্থক্য, আৰু (3, 6) ভুল গড়। পৰীক্ষা: (-2, 4) আৰু (6, 10) ৰ মধ্যবিন্দু (2, 7)। ইয়াৰ পৰা দেখা যায় বিন্দুটো দুয়ো মূৰৰ ঠিক মাজত, x-অক্ষৰ ফালে 2 আৰু y-অক্ষৰ ফালে 7 ত।"
+      "en": "A midpoint splits the displacement equally in both directions. Average the horizontal coordinates first, (-2 + 6) ÷ 2 = 2. Average the vertical coordinates separately, (4 + 10) ÷ 2 = 7. Keeping the horizontal coordinate first gives (2, 7). Doubling these coordinates recovers the original sums 4 and 14.",
+      "as": "মধ্যবিন্দুৱে ৰেখাখণ্ড দুটা সমান ভাগত বিভক্ত কৰে। অনুভূমিক স্থানাংক দুটাৰ গড় (-2 + 6) ÷ 2 = 2। একেদৰে উলম্ব স্থানাংক দুটাৰ গড় (4 + 10) ÷ 2 = 7। প্ৰথমে অনুভূমিক স্থানাংক লিখিলে মধ্যবিন্দু (2, 7) হয়। দুয়োটা স্থানাংক দুগুণ কৰিলে আগৰ যোগফল 4 আৰু 14 ঘূৰাই পোৱা যায়।"
     }
   },
   {
@@ -1729,8 +1729,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The midpoint is ((3 + 9)/2, (1 + 7)/2) = (6, 4). (12, 8) is the sum, (6, 6) keeps the x-average but not the y-average, and (7, 3) is a wrong average. Check: the midpoint of (3, 1) and (9, 7) is (6, 4).",
-      "as": "মধ্যবিন্দু ((3 + 9)/2, (1 + 7)/2) = (6, 4)। (12, 8) যোগফল, (6, 6) এ x-গড় ৰাখে কিন্তু y-গড় নহয়, আৰু (7, 3) ভুল গড়। পৰীক্ষা: (3, 1) আৰু (9, 7) ৰ মধ্যবিন্দু (6, 4)।"
+      "en": "A midpoint splits the displacement equally in both directions. Average the horizontal coordinates first, (3 + 9) ÷ 2 = 6. Average the vertical coordinates separately, (1 + 7) ÷ 2 = 4. Keeping the horizontal coordinate first gives (6, 4). Doubling these coordinates recovers the original sums 12 and 8.",
+      "as": "মধ্যবিন্দুৱে ৰেখাখণ্ড দুটা সমান ভাগত বিভক্ত কৰে। অনুভূমিক স্থানাংক দুটাৰ গড় (3 + 9) ÷ 2 = 6। একেদৰে উলম্ব স্থানাংক দুটাৰ গড় (1 + 7) ÷ 2 = 4। প্ৰথমে অনুভূমিক স্থানাংক লিখিলে মধ্যবিন্দু (6, 4) হয়। দুয়োটা স্থানাংক দুগুণ কৰিলে আগৰ যোগফল 12 আৰু 8 ঘূৰাই পোৱা যায়।"
     }
   },
   {
@@ -1760,8 +1760,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The legs are 5 units along the x-axis and 4 units along the y-axis with the right angle at the origin, so the area is 5 x 4 / 2 = 10. 20 is the product without the half, 12 and 8 come from wrong legs. Check: the triangle (0, 0), (5, 0), (0, 4) has an area of 10 square units.",
-      "as": "ভুজ 5 একক x-অক্ষৰ লগত আৰু 4 একক y-অক্ষৰ লগত, সমকোণ মূলবিন্দুত, গতিকে কালি 5 x 4 / 2 = 10। 20 আধা নোলোৱা গুণফল, 12 আৰু 8 ভুল ভুজৰ পৰা ওলায়। পৰীক্ষা: (0, 0), (5, 0), (0, 4) ত্ৰিভুজৰ কালি 10 বৰ্গ একক।"
+      "en": "The first two vertices have the same y coordinate, 0, so the base is horizontal and measures 5 units. The third vertex is at height 4, a perpendicular distance of 4 units from that base. The area is half the corresponding rectangle, 5 × 4 ÷ 2 = 10 square units.",
+      "as": "প্ৰথম দুটা শীৰ্ষবিন্দুৰ উলম্ব স্থানাংক একে অৰ্থাৎ 0। সেয়ে ভূমি অনুভূমিক আৰু ইয়াৰ দৈৰ্ঘ্য 5 একক। তৃতীয় শীৰ্ষবিন্দুৰ উলম্ব স্থানাংক 4 হোৱা বাবে ভূমিৰ পৰা লম্ব দূৰত্ব 4 একক। ত্ৰিভুজৰ কালি একে ভূমি আৰু উচ্চতাৰ আয়তৰ কালিৰ আধা। সেয়ে কালি 5 × 4 ÷ 2 = 10 বৰ্গ একক।"
     }
   },
   {
@@ -1791,8 +1791,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The base on y = 1 runs from 1 to 6, that is 5 units, and the third vertex is 5 - 1 = 4 units above, so the area is 5 x 4 / 2 = 10. 20 is the product without the half, and 12 and 8 use wrong bases. Check: the triangle (1, 1), (6, 1), (3, 5) has an area of 10 square units.",
-      "as": "y = 1 ত ভূমি 1 ৰ পৰা 6 লৈ, অৰ্থাৎ 5 একক, আৰু তৃতীয় বিন্দু 5 - 1 = 4 একক ওপৰত, গতিকে কালি 5 x 4 / 2 = 10। 20 আধা নোলোৱা গুণফল, আৰু 12 তথা 8 এ ভুল ভূমি লয়। পৰীক্ষা: (1, 1), (6, 1), (3, 5) ত্ৰিভুজৰ কালি 10 বৰ্গ একক।"
+      "en": "The first two vertices have the same y coordinate, 1, so the base is horizontal and measures 5 units. The third vertex is at height 5, a perpendicular distance of 4 units from that base. The area is half the corresponding rectangle, 5 × 4 ÷ 2 = 10 square units.",
+      "as": "প্ৰথম দুটা শীৰ্ষবিন্দুৰ উলম্ব স্থানাংক একে অৰ্থাৎ 1। সেয়ে ভূমি অনুভূমিক আৰু ইয়াৰ দৈৰ্ঘ্য 5 একক। তৃতীয় শীৰ্ষবিন্দুৰ উলম্ব স্থানাংক 5 হোৱা বাবে ভূমিৰ পৰা লম্ব দূৰত্ব 4 একক। ত্ৰিভুজৰ কালি একে ভূমি আৰু উচ্চতাৰ আয়তৰ কালিৰ আধা। সেয়ে কালি 5 × 4 ÷ 2 = 10 বৰ্গ একক।"
     }
   },
   {
@@ -1812,8 +1812,8 @@
         "as": "19"
       },
       {
-        "en": "17",
-        "as": "17"
+        "en": "17.5",
+        "as": "17.5"
       },
       {
         "en": "15",
@@ -1822,8 +1822,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The base on y = 2 runs from 2 to 7, that is 5 units, and the third vertex is 8 - 2 = 6 units above, so the area is 5 x 6 / 2 = 15. 34 is the sum of the coordinates, 19 and 17 come from wrong heights. Check: the triangle (2, 2), (7, 2), (4, 8) has an area of 15 square units.",
-      "as": "y = 2 ত ভূমি 2 ৰ পৰা 7 লৈ, অৰ্থাৎ 5 একক, আৰু তৃতীয় বিন্দু 8 - 2 = 6 একক ওপৰত, গতিকে কালি 5 x 6 / 2 = 15। 34 স্থানাংকৰ যোগফল, 19 আৰু 17 ভুল উচ্চতাৰ পৰা ওলায়। পৰীক্ষা: (2, 2), (7, 2), (4, 8) ত্ৰিভুজৰ কালি 15 বৰ্গ একক।"
+      "en": "The first two vertices have the same y coordinate, 2, so the base is horizontal and measures 5 units. The third vertex is at height 9, a perpendicular distance of 7 units from that base. The area is half the corresponding rectangle, 5 × 7 ÷ 2 = 17.5 square units.",
+      "as": "প্ৰথম দুটা শীৰ্ষবিন্দুৰ উলম্ব স্থানাংক একে অৰ্থাৎ 2। সেয়ে ভূমি অনুভূমিক আৰু ইয়াৰ দৈৰ্ঘ্য 5 একক। তৃতীয় শীৰ্ষবিন্দুৰ উলম্ব স্থানাংক 9 হোৱা বাবে ভূমিৰ পৰা লম্ব দূৰত্ব 7 একক। ত্ৰিভুজৰ কালি একে ভূমি আৰু উচ্চতাৰ আয়তৰ কালিৰ আধা। সেয়ে কালি 5 × 7 ÷ 2 = 17.5 বৰ্গ একক।"
     }
   },
   {
@@ -1853,8 +1853,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The slope is (7 - 1)/(3 - 1) = 6/2 = 3. -3 has the wrong sign, 1/3 inverts the fraction, and 4 is the change in x plus one. Check: the line joining (1, 1) and (3, 7) has slope 3.",
-      "as": "ঢাল (7 - 1)/(3 - 1) = 6/2 = 3। -3 ত চিহ্ন ভুল, 1/3 এ ভগ্নাংশ ওলোটায়, আৰু 4 x ৰ পৰিৱৰ্তনত এক যোগ কৰা। পৰীক্ষা: (1, 1) আৰু (3, 7) সংযোগী ৰেখাৰ ঢাল 3।"
+      "en": "Use the same point order for both differences. Moving from (1, 1) to (3, 7) changes x by 2 and y by 6. Slope measures the vertical change per unit of horizontal change, so divide 6 by 2 to obtain 3. Reversing both differences leaves the quotient unchanged.",
+      "as": "দুয়োটা অন্তৰ উলিয়াওঁতে বিন্দু দুটাৰ ক্ৰম একে ৰাখিব লাগে। (1, 1) ৰ পৰা (3, 7) লৈ গ’লে x ৰ পৰিৱৰ্তন 2 আৰু y ৰ পৰিৱৰ্তন 6 হয়। প্ৰতি একক অনুভূমিক পৰিৱৰ্তনৰ বিপৰীতে উলম্ব পৰিৱৰ্তনেই ঢাল। গতিকে ঢাল 6 ÷ 2 = 3। দুয়োটা অন্তৰৰ চিহ্ন সলালেও ভাগফল একে থাকে।"
     }
   },
   {
@@ -1862,7 +1862,7 @@
     "leaf": "coordinate-geometry",
     "q": {
       "en": "Find the slope of the line joining (2, 5) and (6, 9).",
-      "as": "(2, 5) আৰু (6, 9) সংযোগী ৰেখাৰ ঢাল নিৰ্ণয় কৰা।"
+      "as": "(2, 5) আৰু (6, 9) সংযোগ কৰা ৰেখাৰ ঢাল নিৰ্ণয় কৰা।"
     },
     "options": [
       {
@@ -1878,14 +1878,14 @@
         "as": "2"
       },
       {
-        "en": "1/2",
-        "as": "1/2"
+        "en": "5",
+        "as": "5"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "The slope is (9 - 5)/(6 - 2) = 4/4 = 1. -1 reverses the sign, 2 doubles the true slope, and 1/2 inverts the ratio. Check: the line joining (2, 5) and (6, 9) has slope 1.",
-      "as": "ঢাল (9 - 5)/(6 - 2) = 4/4 = 1। -1 এ চিহ্ন ওলোটায়, 2 এ প্ৰকৃত ঢাল দুগুণ কৰে, আৰু 1/2 এ অনুপাত ওলোটায়। পৰীক্ষা: (2, 5) আৰু (6, 9) সংযোগী ৰেখাৰ ঢাল 1।"
+      "en": "Use the same point order for both differences. Moving from (2, 5) to (6, 9) changes x by 4 and y by 4. Slope measures the vertical change per unit of horizontal change, so divide 4 by 4 to obtain 1. Reversing both differences leaves the quotient unchanged.",
+      "as": "দুয়োটা অন্তৰ উলিয়াওঁতে বিন্দু দুটাৰ ক্ৰম একে ৰাখিব লাগে। (2, 5) ৰ পৰা (6, 9) লৈ গ’লে x ৰ পৰিৱৰ্তন 4 আৰু y ৰ পৰিৱৰ্তন 4 হয়। প্ৰতি একক অনুভূমিক পৰিৱৰ্তনৰ বিপৰীতে উলম্ব পৰিৱৰ্তনেই ঢাল। গতিকে ঢাল 4 ÷ 4 = 1। দুয়োটা অন্তৰৰ চিহ্ন সলালেও ভাগফল একে থাকে।"
     }
   },
   {
@@ -1893,7 +1893,7 @@
     "leaf": "coordinate-geometry",
     "q": {
       "en": "Find the slope of the line joining (-1, 2) and (3, 6).",
-      "as": "(-1, 2) আৰু (3, 6) সংযোগী ৰেখাৰ ঢাল নিৰ্ণয় কৰা।"
+      "as": "(-1, 2) আৰু (3, 6) সংযোগ কৰা ৰেখাৰ ঢাল নিৰ্ণয় কৰা।"
     },
     "options": [
       {
@@ -1909,14 +1909,14 @@
         "as": "2"
       },
       {
-        "en": "-1/2",
-        "as": "-1/2"
+        "en": "5",
+        "as": "5"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "The slope is (6 - 2)/(3 - (-1)) = 4/4 = 1. -1 reverses the sign, 2 doubles it, and -1/2 both inverts and changes the sign. Check: the line joining (-1, 2) and (3, 6) has slope 1.",
-      "as": "ঢাল (6 - 2)/(3 - (-1)) = 4/4 = 1। -1 এ চিহ্ন ওলোটায়, 2 এ দুগুণ কৰে, আৰু -1/2 এ ওলোটায় তথা চিহ্ন সলনি কৰে। পৰীক্ষা: (-1, 2) আৰু (3, 6) সংযোগী ৰেখাৰ ঢাল 1।"
+      "en": "Use the same point order for both differences. Moving from (-1, 2) to (3, 6) changes x by 4 and y by 4. Slope measures the vertical change per unit of horizontal change, so divide 4 by 4 to obtain 1. Reversing both differences leaves the quotient unchanged.",
+      "as": "দুয়োটা অন্তৰ উলিয়াওঁতে বিন্দু দুটাৰ ক্ৰম একে ৰাখিব লাগে। (-1, 2) ৰ পৰা (3, 6) লৈ গ’লে x ৰ পৰিৱৰ্তন 4 আৰু y ৰ পৰিৱৰ্তন 4 হয়। প্ৰতি একক অনুভূমিক পৰিৱৰ্তনৰ বিপৰীতে উলম্ব পৰিৱৰ্তনেই ঢাল। গতিকে ঢাল 4 ÷ 4 = 1। দুয়োটা অন্তৰৰ চিহ্ন সলালেও ভাগফল একে থাকে।"
     }
   },
   {
@@ -1929,25 +1929,25 @@
     "options": [
       {
         "en": "y = 3x - 2",
-        "as": "y = 3x - 2 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = 3x - 2"
       },
       {
         "en": "y = 3x + 2",
-        "as": "y = 3x + 2 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = 3x + 2"
       },
       {
         "en": "y = 2x + 3",
-        "as": "y = 2x + 3 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = 2x + 3"
       },
       {
         "en": "y = -3x + 2",
-        "as": "y = -3x + 2 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = -3x + 2"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "In y = mx + c the slope is 3 and the intercept 2, so the line is y = 3x + 2. y = 3x - 2 puts the intercept at -2, y = 2x + 3 swaps the two numbers, and y = -3x + 2 reverses the slope. Check: slope 3 with y-intercept 2 gives y = 3x + 2.",
-      "as": "y = mx + c ত ঢাল 3 আৰু অন্তৰ্ছেদ 2, গতিকে ৰেখা y = 3x + 2। y = 3x - 2 এ অন্তৰ্ছেদ -2 ত ৰাখে, y = 2x + 3 এ সংখ্যা দুটা সলনি কৰে, আৰু y = -3x + 2 এ ঢালৰ চিহ্ন ওলোটায়। পৰীক্ষা: ঢাল 3 আৰু y-অন্তৰ্ছেদ 2 থকা ৰেখা y = 3x + 2।"
+      "en": "The intercept gives the point (0, 2) because the vertical axis has x = 0. A step of one unit to the right changes y by 3, so the next point is (1, 5). The line y = 3x + 2 passes through both points and has the required slope.",
+      "as": "উলম্ব অক্ষত x ৰ মান 0 হয়। সেইবাবে প্ৰদত্ত ছেদাংশৰ পৰা ৰেখাডালৰ ওপৰত (0, 2) বিন্দুটো পোৱা যায়। সোঁফালে এক একক গ’লে y ৰ মানৰ পৰিৱৰ্তন হয় 3। গতিকে পৰৱৰ্তী বিন্দুটো (1, 5)। y = 3x + 2 ৰেখাডাল দুয়োটা বিন্দুৰ মাজেৰে যায় আৰু ইয়াৰ ঢাল প্ৰদত্ত ঢালৰ সমান।"
     }
   },
   {
@@ -1955,30 +1955,30 @@
     "leaf": "coordinate-geometry",
     "q": {
       "en": "Find the equation of the line with slope -2 and y-intercept 6.",
-      "as": "ঢাল -2 আৰু y-অন্তৰ্ছেদ 6 থকা ৰেখাৰ সমীকৰণ নিৰ্ণয় কৰা।"
+      "as": "ঢাল -2 আৰু y-ছেদ 6 থকা ৰেখাৰ সমীকৰণ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "y = -2x - 6",
-        "as": "y = -2x - 6 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = -2x - 6"
       },
       {
         "en": "y = 6x - 2",
-        "as": "y = 6x - 2 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = 6x - 2"
       },
       {
         "en": "y = -2x + 6",
-        "as": "y = -2x + 6 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = -2x + 6"
       },
       {
         "en": "y = 2x + 6",
-        "as": "y = 2x + 6 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = 2x + 6"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Slope -2 with y-intercept 6 gives y = -2x + 6. y = -2x - 6 puts the intercept below the axis, y = 6x - 2 swaps the numbers, and y = 2x + 6 drops the minus sign. Check: slope -2 with y-intercept 6 gives the line y = -2x + 6.",
-      "as": "ঢাল -2 আৰু y-অন্তৰ্ছেদ 6 হ'লে y = -2x + 6। y = -2x - 6 এ অন্তৰ্ছেদ অক্ষৰ তলত ৰাখে, y = 6x - 2 এ সংখ্যা সলনি কৰে, আৰু y = 2x + 6 এ ঋণ চিহ্ন বাদ দিয়ে। পৰীক্ষা: ঢাল -2 আৰু y-অন্তৰ্ছেদ 6 থকা ৰেখা y = -2x + 6।"
+      "en": "The intercept gives the point (0, 6) because the vertical axis has x = 0. A step of one unit to the right changes y by -2, so the next point is (1, 4). The line y = -2x + 6 passes through both points and has the required slope.",
+      "as": "উলম্ব অক্ষত x ৰ মান 0 হয়। সেইবাবে প্ৰদত্ত ছেদাংশৰ পৰা ৰেখাডালৰ ওপৰত (0, 6) বিন্দুটো পোৱা যায়। সোঁফালে এক একক গ’লে y ৰ মানৰ পৰিৱৰ্তন হয় -2। গতিকে পৰৱৰ্তী বিন্দুটো (1, 4)। y = -2x + 6 ৰেখাডাল দুয়োটা বিন্দুৰ মাজেৰে যায় আৰু ইয়াৰ ঢাল প্ৰদত্ত ঢালৰ সমান।"
     }
   },
   {
@@ -1991,25 +1991,25 @@
     "options": [
       {
         "en": "y = 5x + 1",
-        "as": "y = 5x + 1 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = 5x + 1"
       },
       {
         "en": "y = -1x + 5",
-        "as": "y = -1x + 5 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = -1x + 5"
       },
       {
-        "en": "y = -5x + -1",
-        "as": "y = -5x + -1 (ৰেখাৰ সমীকৰণ)"
+        "en": "y = -5x - 1",
+        "as": "ৰেখাৰ সমীকৰণ y = -5x - 1"
       },
       {
         "en": "y = 5x - 1",
-        "as": "y = 5x - 1 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = 5x - 1"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Slope 5 with y-intercept -1 gives y = 5x - 1. y = 5x + 1 puts the intercept above the axis, y = -1x + 5 swaps the two numbers, and y = -5x - 1 reverses the slope. Check: slope 5 with y-intercept -1 gives the line y = 5x - 1.",
-      "as": "ঢাল 5 আৰু y-অন্তৰ্ছেদ -1 হ'লে y = 5x - 1। y = 5x + 1 এ অন্তৰ্ছেদ অক্ষৰ ওপৰত ৰাখে, y = -1x + 5 এ সংখ্যা দুটা সলনি কৰে, আৰু y = -5x - 1 এ ঢালৰ চিহ্ন ওলোটায়। পৰীক্ষা: ঢাল 5 আৰু y-অন্তৰ্ছেদ -1 থকা ৰেখা y = 5x - 1।"
+      "en": "The intercept gives the point (0, -1) because the vertical axis has x = 0. A step of one unit to the right changes y by 5, so the next point is (1, 4). The line y = 5x - 1 passes through both points and has the required slope.",
+      "as": "উলম্ব অক্ষত x ৰ মান 0 হয়। সেইবাবে প্ৰদত্ত ছেদাংশৰ পৰা ৰেখাডালৰ ওপৰত (0, -1) বিন্দুটো পোৱা যায়। সোঁফালে এক একক গ’লে y ৰ মানৰ পৰিৱৰ্তন হয় 5। গতিকে পৰৱৰ্তী বিন্দুটো (1, 4)। y = 5x - 1 ৰেখাডাল দুয়োটা বিন্দুৰ মাজেৰে যায় আৰু ইয়াৰ ঢাল প্ৰদত্ত ঢালৰ সমান।"
     }
   },
   {
@@ -2039,8 +2039,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The perpendicular slope is the negative reciprocal of 6, that is -1/6. 6 is the given slope, -6 changes only the sign, and 1/6 forgets the minus. Check: a line perpendicular to slope 6 has slope -1/6.",
-      "as": "লম্ব ঢাল 6 ৰ ঋণাত্মক বিপৰীত, অৰ্থাৎ -1/6। 6 দিয়া ঢাল, -6 এ কেৱল চিহ্ন সলনি কৰে, আৰু 1/6 এ ঋণ চিহ্ন পাহৰে। পৰীক্ষা: ঢাল 6 ৰ লম্ব ৰেখাৰ ঢাল -1/6। গতিকে দুডাল ৰেখাৰ ঢালৰ গুণফল 6 x (-1/6) = -1 হয়, যি লম্বৰ চৰ্ত পূৰণ কৰে।"
+      "en": "Imagine a step of 1 unit horizontally and 6 units vertically along the original line. A quarter turn interchanges the components and reverses one sign. The new slope is the negative reciprocal, −1 ÷ (6) = -1/6. Multiplying -1/6 by 6 gives −1, confirming perpendicularity.",
+      "as": "প্ৰথম ৰেখাডালত অনুভূমিক দিশত 1 একক আৰু উলম্ব দিশত 6 একক পৰিৱৰ্তন ধৰা হওক। সমকোণত ঘূৰালে উপাংশ দুটাৰ স্থান সলনি হয় আৰু এটাৰ চিহ্ন ওলোটা হয়। সেয়ে লম্ব ৰেখাৰ ঢাল ঋণাত্মক ব্যস্ত মান −1 ÷ (6) = -1/6। দুয়োটা ঢালৰ পূৰণফল −1 হোৱা বাবে উত্তৰটো শুদ্ধ।"
     }
   },
   {
@@ -2070,8 +2070,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Completing the squares gives (x - 1)² - 1 + (y - 1)² - 1 + 1 = 0, so (x - 1)² + (y - 1)² = 1 and the radius is 1. 2 is the sum of the coordinates of the centre, 3 would need a constant of -1, and 4 is twice the centre. Check: x² + y² - 2x - 2y + 1 = 0 has radius 1.",
-      "as": "বৰ্গ সম্পূৰ্ণ কৰিলে (x - 1)² - 1 + (y - 1)² - 1 + 1 = 0, গতিকে (x - 1)² + (y - 1)² = 1 আৰু ব্যাসাৰ্ধ 1। 2 কেন্দ্ৰৰ স্থানাংকৰ যোগফল, 3 ৰ বাবে ধ্ৰুৱক -1 হ'ব লাগিলেহেঁতেন, আৰু 4 কেন্দ্ৰৰ দুগুণ। পৰীক্ষা: x² + y² - 2x - 2y + 1 = 0 ৰ ব্যাসাৰ্ধ 1।"
+      "en": "Complete the square in each variable. Half the magnitudes of the linear coefficients are 1 and 1. The equation becomes (x − 1)² + (y − 1)² = 1 + 1 − 1 = 1. The right side is the squared radius, so the radius is 1.",
+      "as": "প্ৰতিটো চলকৰ বাবে পূৰ্ণবৰ্গ গঠন কৰিব লাগে। প্ৰথম ঘাতৰ সহগ দুটাৰ পৰম মানৰ আধা হ’ল 1 আৰু 1। গতিকে সমীকৰণটো (x − 1)² + (y − 1)² = 1 + 1 − 1 = 1 হয়। সোঁফালৰ মানটো ব্যাসাৰ্ধৰ বৰ্গ। সেয়ে ব্যাসাৰ্ধ 1 একক।"
     }
   },
   {
@@ -2101,8 +2101,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The squares give (x - 2)² - 4 + (y - 2)² - 4 + 8 = 0, so (x - 2)² + (y - 2)² = 0: the radius is 0 and the circle has shrunk to the single point (2, 2). 1 would need a constant of 7, 2 would need 4, and 4 would need -4. Check: x² + y² - 4x - 4y + 8 = 0 represents a circle of radius 0.",
-      "as": "বৰ্গে (x - 2)² - 4 + (y - 2)² - 4 + 8 = 0 দিয়ে, গতিকে (x - 2)² + (y - 2)² = 0: ব্যাসাৰ্ধ 0 আৰু বৃত্তটো (2, 2) বিন্দুত গুটিয়াই গৈছে। 1 ৰ বাবে ধ্ৰুৱক 7 লাগিলেহেঁতেন, 2 ৰ বাবে 4, আৰু 4 ৰ বাবে -4। পৰীক্ষা: x² + y² - 4x - 4y + 8 = 0 এ ব্যাসাৰ্ধ 0 ৰ বৃত্ত বুজায়।"
+      "en": "Complete the square in each variable. Half the magnitudes of the linear coefficients are 2 and 2. The equation becomes (x − 2)² + (y − 2)² = 4 + 4 − 8 = 0. The right side is the squared radius, so the radius is 0. This degenerate circle consists only of its centre.",
+      "as": "প্ৰতিটো চলকৰ বাবে পূৰ্ণবৰ্গ গঠন কৰিব লাগে। প্ৰথম ঘাতৰ সহগ দুটাৰ পৰম মানৰ আধা হ’ল 2 আৰু 2। গতিকে সমীকৰণটো (x − 2)² + (y − 2)² = 4 + 4 − 8 = 0 হয়। সোঁফালৰ মানটো ব্যাসাৰ্ধৰ বৰ্গ। সেয়ে ব্যাসাৰ্ধ 0 একক। ইয়াত কেৱল কেন্দ্ৰবিন্দুটোৱেই সমীকৰণটো সিদ্ধ কৰে।"
     }
   },
   {
@@ -2132,8 +2132,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Put y = 0 in 5x + 2y = 10: 5x = 10, so x = 2. 5 is the coefficient of x, 10 the constant, and 7 the sum of the two coefficients. Check: the line 5x + 2y = 10 cuts the x-axis at 2.",
-      "as": "5x + 2y = 10 ত y = 0 বহুৱাওক: 5x = 10, গতিকে x = 2। 5 x ৰ সহগ, 10 ধ্ৰুৱক, আৰু 7 দুয়ো সহগৰ যোগফল। পৰীক্ষা: 5x + 2y = 10 ৰেখাই x-অক্ষ 2 ত কাটে।"
+      "en": "Every point on the x axis has y coordinate zero. Substitute y = 0 in 5x + 2y = 10. The other term alone must equal 10, leaving 5x = 10. Dividing both sides by 5 gives x = 2, the coordinate where the line crosses this axis.",
+      "as": "x অক্ষৰ ওপৰত থকা প্ৰতিটো বিন্দুৰ y স্থানাংক শূন্য হয়। সেয়ে 5x + 2y = 10 সমীকৰণত y = 0 বহুৱাব লাগে। বাকী থকা পদটোৰ মানেই 10 হ’ব। তেতিয়া 5x = 10 হয়। দুয়োফাল 5 ৰে ভাগ কৰিলে x = 2 পোৱা যায়। এই মানতেই ৰেখাডালে অক্ষটো কাটে।"
     }
   },
   {
@@ -2163,8 +2163,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Put y = 0 in 3x + 6y = 18: 3x = 18, so x = 6. 3 is the coefficient of x, 18 the constant, and 9 is the sum of the coefficients. Check: the line 3x + 6y = 18 cuts the x-axis at 6.",
-      "as": "3x + 6y = 18 ত y = 0 বহুৱাওক: 3x = 18, গতিকে x = 6। 3 x ৰ সহগ, 18 ধ্ৰুৱক, আৰু 9 সহগৰ যোগফল। পৰীক্ষা: 3x + 6y = 18 ৰেখাই x-অক্ষ 6 ত কাটে।"
+      "en": "Every point on the x axis has y coordinate zero. Substitute y = 0 in 3x + 6y = 18. The other term alone must equal 18, leaving 3x = 18. Dividing both sides by 3 gives x = 6, the coordinate where the line crosses this axis.",
+      "as": "x অক্ষৰ ওপৰত থকা প্ৰতিটো বিন্দুৰ y স্থানাংক শূন্য হয়। সেয়ে 3x + 6y = 18 সমীকৰণত y = 0 বহুৱাব লাগে। বাকী থকা পদটোৰ মানেই 18 হ’ব। তেতিয়া 3x = 18 হয়। দুয়োফাল 3 ৰে ভাগ কৰিলে x = 6 পোৱা যায়। এই মানতেই ৰেখাডালে অক্ষটো কাটে।"
     }
   },
   {
@@ -2194,8 +2194,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The differences are 6 and 8, so the distance is the square root of 36 + 64 = 100 = 10. 11 is the sum of the coordinates of the second point, 9 is the sum of the differences, and 14 is the sum of all four coordinates. Check: (0, 0) and (6, 8) are 10 units apart.",
-      "as": "পাৰ্থক্য 6 আৰু 8, গতিকে দূৰত্ব 36 + 64 = 100 ৰ বৰ্গমূল = 10। 11 দ্বিতীয় বিন্দুৰ স্থানাংকৰ যোগফল, 9 পাৰ্থক্যৰ যোগফল, আৰু 14 চাৰিও স্থানাংকৰ যোগফল। পৰীক্ষা: (0, 0) আৰু (6, 8) বিন্দু 10 একক আঁতৰত।"
+      "en": "The horizontal change from 0 to 6 is 6, and the vertical change from 0 to 8 is 8. These form the perpendicular sides of a right triangle. By Pythagoras the squared distance is 6² + 8² = 100. The required length is the positive square root, 10 units.",
+      "as": "প্ৰথম বিন্দুৰ পৰা দ্বিতীয় বিন্দুলৈ অনুভূমিক দিশত 0 ৰ পৰা 6 লৈ পাৰ্থক্য 6। উলম্ব দিশত 0 ৰ পৰা 8 লৈ পাৰ্থক্য 8। এই দুটা এটা সমকোণী ত্ৰিভুজৰ লম্ব বাহু। পিথাগোৰাছৰ সূত্ৰ অনুসৰি দূৰত্বৰ বৰ্গ 6² + 8² = 100। ধনাত্মক বৰ্গমূল ল’লে দূৰত্ব 10 একক হয়।"
     }
   },
   {
@@ -2225,8 +2225,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The differences are 4 - 1 = 3 and 7 - 3 = 4, so the distance is the square root of 9 + 16 = 25 = 5. 6 is the sum of the differences, 4 is one of them, and 7 is the sum of the coordinates of the first point. Check: (1, 3) and (4, 7) are 5 units apart.",
-      "as": "পাৰ্থক্য 4 - 1 = 3 আৰু 7 - 3 = 4, গতিকে দূৰত্ব 9 + 16 = 25 ৰ বৰ্গমূল = 5। 6 পাৰ্থক্যৰ যোগফল, 4 তাৰ এটা, আৰু 7 প্ৰথম বিন্দুৰ স্থানাংকৰ যোগফল। পৰীক্ষা: (1, 3) আৰু (4, 7) বিন্দু 5 একক আঁতৰত।"
+      "en": "The horizontal change from 1 to 4 is 3, and the vertical change from 3 to 7 is 4. These form the perpendicular sides of a right triangle. By Pythagoras the squared distance is 3² + 4² = 25. The required length is the positive square root, 5 units.",
+      "as": "প্ৰথম বিন্দুৰ পৰা দ্বিতীয় বিন্দুলৈ অনুভূমিক দিশত 1 ৰ পৰা 4 লৈ পাৰ্থক্য 3। উলম্ব দিশত 3 ৰ পৰা 7 লৈ পাৰ্থক্য 4। এই দুটা এটা সমকোণী ত্ৰিভুজৰ লম্ব বাহু। পিথাগোৰাছৰ সূত্ৰ অনুসৰি দূৰত্বৰ বৰ্গ 3² + 4² = 25। ধনাত্মক বৰ্গমূল ল’লে দূৰত্ব 5 একক হয়।"
     }
   },
   {
@@ -2256,8 +2256,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The differences are 4 - (-2) = 6 and 5 - (-3) = 8, so the distance is the square root of 36 + 64 = 100 = 10. 11 is the sum of the differences, 9 is a wrong combination, and 14 is the sum of the x-coordinates. Check: (-2, -3) and (4, 5) are 10 units apart.",
-      "as": "পাৰ্থক্য 4 - (-2) = 6 আৰু 5 - (-3) = 8, গতিকে দূৰত্ব 36 + 64 = 100 ৰ বৰ্গমূল = 10। 11 পাৰ্থক্যৰ যোগফল, 9 ভুল যোগ, আৰু 14 x-স্থানাংকৰ যোগফল। পৰীক্ষা: (-2, -3) আৰু (4, 5) বিন্দু 10 একক আঁতৰত।"
+      "en": "The horizontal change from -2 to 4 is 6, and the vertical change from -3 to 5 is 8. These form the perpendicular sides of a right triangle. By Pythagoras the squared distance is 6² + 8² = 100. The required length is the positive square root, 10 units.",
+      "as": "প্ৰথম বিন্দুৰ পৰা দ্বিতীয় বিন্দুলৈ অনুভূমিক দিশত -2 ৰ পৰা 4 লৈ পাৰ্থক্য 6। উলম্ব দিশত -3 ৰ পৰা 5 লৈ পাৰ্থক্য 8। এই দুটা এটা সমকোণী ত্ৰিভুজৰ লম্ব বাহু। পিথাগোৰাছৰ সূত্ৰ অনুসৰি দূৰত্বৰ বৰ্গ 6² + 8² = 100। ধনাত্মক বৰ্গমূল ল’লে দূৰত্ব 10 একক হয়।"
     }
   },
   {
@@ -2287,8 +2287,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The differences are 13 - 7 = 6 and 9 - 1 = 8, so the distance is the square root of 36 + 64 = 100 = 10. 11 is the sum of the differences, 9 is a wrong combination, and 14 is the sum of the y-coordinates. Check: (7, 1) and (13, 9) are 10 units apart.",
-      "as": "পাৰ্থক্য 13 - 7 = 6 আৰু 9 - 1 = 8, গতিকে দূৰত্ব 36 + 64 = 100 ৰ বৰ্গমূল = 10। 11 পাৰ্থক্যৰ যোগফল, 9 ভুল যোগ, আৰু 14 y-স্থানাংকৰ যোগফল। পৰীক্ষা: (7, 1) আৰু (13, 9) বিন্দু 10 একক আঁতৰত।"
+      "en": "The horizontal change from 7 to 13 is 6, and the vertical change from 1 to 9 is 8. These form the perpendicular sides of a right triangle. By Pythagoras the squared distance is 6² + 8² = 100. The required length is the positive square root, 10 units.",
+      "as": "প্ৰথম বিন্দুৰ পৰা দ্বিতীয় বিন্দুলৈ অনুভূমিক দিশত 7 ৰ পৰা 13 লৈ পাৰ্থক্য 6। উলম্ব দিশত 1 ৰ পৰা 9 লৈ পাৰ্থক্য 8। এই দুটা এটা সমকোণী ত্ৰিভুজৰ লম্ব বাহু। পিথাগোৰাছৰ সূত্ৰ অনুসৰি দূৰত্বৰ বৰ্গ 6² + 8² = 100। ধনাত্মক বৰ্গমূল ল’লে দূৰত্ব 10 একক হয়।"
     }
   },
   {
@@ -2318,8 +2318,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The midpoint is ((1 + 7)/2, (5 + 9)/2) = (4, 7). (8, 14) is the sum, (6, 4) averages the wrong pairs, and (5, 6) is not the average of either coordinate. Check: the midpoint of (1, 5) and (7, 9) is (4, 7).",
-      "as": "মধ্যবিন্দু ((1 + 7)/2, (5 + 9)/2) = (4, 7)। (8, 14) যোগফল, (6, 4) এ ভুল যোৰৰ গড় লয়, আৰু (5, 6) কোনো স্থানাংকৰ গড় নহয়। পৰীক্ষা: (1, 5) আৰু (7, 9) ৰ মধ্যবিন্দু (4, 7)।"
+      "en": "A midpoint splits the displacement equally in both directions. Average the horizontal coordinates first, (1 + 7) ÷ 2 = 4. Average the vertical coordinates separately, (5 + 9) ÷ 2 = 7. Keeping the horizontal coordinate first gives (4, 7). Doubling these coordinates recovers the original sums 8 and 14.",
+      "as": "মধ্যবিন্দুৱে ৰেখাখণ্ড দুটা সমান ভাগত বিভক্ত কৰে। অনুভূমিক স্থানাংক দুটাৰ গড় (1 + 7) ÷ 2 = 4। একেদৰে উলম্ব স্থানাংক দুটাৰ গড় (5 + 9) ÷ 2 = 7। প্ৰথমে অনুভূমিক স্থানাংক লিখিলে মধ্যবিন্দু (4, 7) হয়। দুয়োটা স্থানাংক দুগুণ কৰিলে আগৰ যোগফল 8 আৰু 14 ঘূৰাই পোৱা যায়।"
     }
   },
   {
@@ -2349,8 +2349,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The midpoint is ((-2 + 4)/2, (6 + (-2))/2) = (1, 2). (2, 4) is the sum, (6, -8) is the difference of the coordinates, and (2, 1) has the two answers swapped. Check: the midpoint of (-2, 6) and (4, -2) is (1, 2).",
-      "as": "মধ্যবিন্দু ((-2 + 4)/2, (6 + (-2))/2) = (1, 2)। (2, 4) যোগফল, (6, -8) স্থানাংকৰ পাৰ্থক্য, আৰু (2, 1) ত উত্তৰ দুটা সলনি হৈছে। পৰীক্ষা: (-2, 6) আৰু (4, -2) ৰ মধ্যবিন্দু (1, 2)।"
+      "en": "A midpoint splits the displacement equally in both directions. Average the horizontal coordinates first, (-2 + 4) ÷ 2 = 1. Average the vertical coordinates separately, (6 + -2) ÷ 2 = 2. Keeping the horizontal coordinate first gives (1, 2). Doubling these coordinates recovers the original sums 2 and 4.",
+      "as": "মধ্যবিন্দুৱে ৰেখাখণ্ড দুটা সমান ভাগত বিভক্ত কৰে। অনুভূমিক স্থানাংক দুটাৰ গড় (-2 + 4) ÷ 2 = 1। একেদৰে উলম্ব স্থানাংক দুটাৰ গড় (6 + -2) ÷ 2 = 2। প্ৰথমে অনুভূমিক স্থানাংক লিখিলে মধ্যবিন্দু (1, 2) হয়। দুয়োটা স্থানাংক দুগুণ কৰিলে আগৰ যোগফল 2 আৰু 4 ঘূৰাই পোৱা যায়।"
     }
   },
   {
@@ -2380,8 +2380,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The midpoint is ((3 + 9)/2, (3 + 11)/2) = (6, 7). (12, 14) is the sum, (6, 8) keeps the x-average but not the y-average, and (7, 6) swaps the two answers. Check: the midpoint of (3, 3) and (9, 11) is (6, 7).",
-      "as": "মধ্যবিন্দু ((3 + 9)/2, (3 + 11)/2) = (6, 7)। (12, 14) যোগফল, (6, 8) এ x-গড় ৰাখে কিন্তু y-গড় নহয়, আৰু (7, 6) ত উত্তৰ দুটা সলনি হৈছে। পৰীক্ষা: (3, 3) আৰু (9, 11) ৰ মধ্যবিন্দু (6, 7)।"
+      "en": "A midpoint splits the displacement equally in both directions. Average the horizontal coordinates first, (3 + 9) ÷ 2 = 6. Average the vertical coordinates separately, (3 + 11) ÷ 2 = 7. Keeping the horizontal coordinate first gives (6, 7). Doubling these coordinates recovers the original sums 12 and 14.",
+      "as": "মধ্যবিন্দুৱে ৰেখাখণ্ড দুটা সমান ভাগত বিভক্ত কৰে। অনুভূমিক স্থানাংক দুটাৰ গড় (3 + 9) ÷ 2 = 6। একেদৰে উলম্ব স্থানাংক দুটাৰ গড় (3 + 11) ÷ 2 = 7। প্ৰথমে অনুভূমিক স্থানাংক লিখিলে মধ্যবিন্দু (6, 7) হয়। দুয়োটা স্থানাংক দুগুণ কৰিলে আগৰ যোগফল 12 আৰু 14 ঘূৰাই পোৱা যায়।"
     }
   },
   {
@@ -2389,7 +2389,7 @@
     "leaf": "coordinate-geometry",
     "q": {
       "en": "Find the point dividing the line segment joining (0, 0) and (6, 9) internally in the ratio 1 : 2.",
-      "as": "(0, 0) আৰু (6, 9) সংযোগী ৰেখাখণ্ডক 1 : 2 অনুপাতত অন্তৰ্ভাগত বিভক্ত কৰা বিন্দু নিৰ্ণয় কৰা।"
+      "as": "(0, 0) আৰু (6, 9) সংযোগ কৰা ৰেখাখণ্ডক 1 : 2 অনুপাতত অন্তৰ্ভাগত বিভক্ত কৰা বিন্দু নিৰ্ণয় কৰা।"
     },
     "options": [
       {
@@ -2405,14 +2405,14 @@
         "as": "(2, 3)"
       },
       {
-        "en": "(3, 3)",
-        "as": "(3, 3)"
+        "en": "(2, 5)",
+        "as": "(2, 5)"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "With the ratio 1 : 2 the weights are 1 and 2: x = (1 x 6 + 2 x 0)/3 = 2 and y = (1 x 9 + 2 x 0)/3 = 3, so the point is (2, 3). (3, 2) swaps the answers, (6, 9) is the far end itself, and (3, 3) weights the ends the wrong way. Check: (2, 3) divides the join of (0, 0) and (6, 9) in the ratio 1 : 2.",
-      "as": "1 : 2 অনুপাতত ওজন 1 আৰু 2: x = (1 x 6 + 2 x 0)/3 = 2 আৰু y = (1 x 9 + 2 x 0)/3 = 3, গতিকে বিন্দু (2, 3)। (3, 2) এ উত্তৰ সলনি কৰে, (6, 9) নিজেই দূৰৰ মূৰ, আৰু (3, 3) এ ওজন ওলোটা দিশত লয়। পৰীক্ষা: (2, 3) এ (0, 0) আৰু (6, 9) ৰ সংযোগ 1 : 2 অনুপাতত বিভক্ত কৰে।"
+      "en": "The ratio 1 to 2 splits the segment into 3 equal parts. Starting at (0, 0), travel 1/3 of the way to (6, 9). The full coordinate changes are 6 and 9, so the required changes are 2 and 3. Adding these to the starting coordinates gives (2, 3).",
+      "as": "দিয়া অনুপাতত ৰেখাখণ্ডটোক মুঠ 1 + 2 = 3 টা সমান ভাগত ভাগ কৰিব লাগে। (0, 0) বিন্দুৰ পৰা (6, 9) লৈ মুঠ দূৰত্বৰ 1/3 অংশ আগবাঢ়িব লাগে। স্থানাংক দুটাৰ সম্পূৰ্ণ পৰিৱৰ্তন 6 আৰু 9। সেয়ে প্ৰয়োজনীয় পৰিৱৰ্তন 2 আৰু 3। আৰম্ভণিৰ স্থানাংকৰ লগত যোগ কৰিলে (2, 3) পোৱা যায়।"
     }
   },
   {
@@ -2442,8 +2442,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For the ratio 1 : 2 the weights are 1 and 2: x = (1 x 8 + 2 x 2)/3 = 4 and y = (1 x 10 + 2 x 4)/3 = 6, so the point is (4, 6). (6, 4) swaps them, (10, 14) is the sum, and (5, 5) is a plain midpoint. Check: (4, 6) divides the join of (2, 4) and (8, 10) in the ratio 1 : 2.",
-      "as": "1 : 2 অনুপাতত ওজন 1 আৰু 2: x = (1 x 8 + 2 x 2)/3 = 4 আৰু y = (1 x 10 + 2 x 4)/3 = 6, গতিকে বিন্দু (4, 6)। (6, 4) এ সলনি কৰে, (10, 14) যোগফল, আৰু (5, 5) সাধাৰণ মধ্যবিন্দু। পৰীক্ষা: (4, 6) এ (2, 4) আৰু (8, 10) ৰ সংযোগ 1 : 2 অনুপাতত বিভক্ত কৰে।"
+      "en": "The ratio 1 to 2 splits the segment into 3 equal parts. Starting at (2, 4), travel 1/3 of the way to (8, 10). The full coordinate changes are 6 and 6, so the required changes are 2 and 2. Adding these to the starting coordinates gives (4, 6).",
+      "as": "দিয়া অনুপাতত ৰেখাখণ্ডটোক মুঠ 1 + 2 = 3 টা সমান ভাগত ভাগ কৰিব লাগে। (2, 4) বিন্দুৰ পৰা (8, 10) লৈ মুঠ দূৰত্বৰ 1/3 অংশ আগবাঢ়িব লাগে। স্থানাংক দুটাৰ সম্পূৰ্ণ পৰিৱৰ্তন 6 আৰু 6। সেয়ে প্ৰয়োজনীয় পৰিৱৰ্তন 2 আৰু 2। আৰম্ভণিৰ স্থানাংকৰ লগত যোগ কৰিলে (4, 6) পোৱা যায়।"
     }
   },
   {
@@ -2473,8 +2473,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The weights are 1 and 2: x = (1 x 7 + 2 x 1)/3 = 3 and y = (1 x 10 + 2 x 2)/3 = 14/3, so the point is (3, 14/3). (14/3, 3) swaps them, (8, 12) is the sum, and (4, 11/3) uses the weights the other way round. Check: (3, 14/3) divides the join of (1, 2) and (7, 10) in the ratio 1 : 2.",
-      "as": "ওজন 1 আৰু 2: x = (1 x 7 + 2 x 1)/3 = 3 আৰু y = (1 x 10 + 2 x 2)/3 = 14/3, গতিকে বিন্দু (3, 14/3)। (14/3, 3) এ সলনি কৰে, (8, 12) যোগফল, আৰু (4, 11/3) এ ওজন ওলোটা দিশত লয়। পৰীক্ষা: (3, 14/3) এ (1, 2) আৰু (7, 10) ৰ সংযোগ 1 : 2 অনুপাতত বিভক্ত কৰে।"
+      "en": "The ratio 1 to 2 splits the segment into 3 equal parts. Starting at (1, 2), travel 1/3 of the way to (7, 10). The full coordinate changes are 6 and 8, so the required changes are 2 and 8/3. Adding these to the starting coordinates gives (3, 14/3).",
+      "as": "দিয়া অনুপাতত ৰেখাখণ্ডটোক মুঠ 1 + 2 = 3 টা সমান ভাগত ভাগ কৰিব লাগে। (1, 2) বিন্দুৰ পৰা (7, 10) লৈ মুঠ দূৰত্বৰ 1/3 অংশ আগবাঢ়িব লাগে। স্থানাংক দুটাৰ সম্পূৰ্ণ পৰিৱৰ্তন 6 আৰু 8। সেয়ে প্ৰয়োজনীয় পৰিৱৰ্তন 2 আৰু 8/3। আৰম্ভণিৰ স্থানাংকৰ লগত যোগ কৰিলে (3, 14/3) পোৱা যায়।"
     }
   },
   {
@@ -2504,8 +2504,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The legs are 4 units on the x-axis and 5 units on the y-axis with the right angle at the origin, so the area is 4 x 5 / 2 = 10. 20 is the product without the half, and 12 and 8 come from wrong legs. Check: the triangle (0, 0), (4, 0), (0, 5) has an area of 10 square units.",
-      "as": "ভুজ 4 একক x-অক্ষত আৰু 5 একক y-অক্ষত, সমকোণ মূলবিন্দুত, গতিকে কালি 4 x 5 / 2 = 10। 20 আধা নোলোৱা গুণফল, আৰু 12 তথা 8 ভুল ভুজৰ পৰা ওলায়। পৰীক্ষা: (0, 0), (4, 0), (0, 5) ত্ৰিভুজৰ কালি 10 বৰ্গ একক।"
+      "en": "The first two vertices have the same y coordinate, 0, so the base is horizontal and measures 4 units. The third vertex is at height 5, a perpendicular distance of 5 units from that base. The area is half the corresponding rectangle, 4 × 5 ÷ 2 = 10 square units.",
+      "as": "প্ৰথম দুটা শীৰ্ষবিন্দুৰ উলম্ব স্থানাংক একে অৰ্থাৎ 0। সেয়ে ভূমি অনুভূমিক আৰু ইয়াৰ দৈৰ্ঘ্য 4 একক। তৃতীয় শীৰ্ষবিন্দুৰ উলম্ব স্থানাংক 5 হোৱা বাবে ভূমিৰ পৰা লম্ব দূৰত্ব 5 একক। ত্ৰিভুজৰ কালি একে ভূমি আৰু উচ্চতাৰ আয়তৰ কালিৰ আধা। সেয়ে কালি 4 × 5 ÷ 2 = 10 বৰ্গ একক।"
     }
   },
   {
@@ -2535,8 +2535,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The base on y = 1 runs from 1 to 5, that is 4 units, and the third vertex is 6 - 1 = 5 units above, so the area is 4 x 5 / 2 = 10. 20 is the product without the half, and 12 and 8 use wrong bases. Check: the triangle (1, 1), (5, 1), (3, 6) has an area of 10 square units.",
-      "as": "y = 1 ত ভূমি 1 ৰ পৰা 5 লৈ, অৰ্থাৎ 4 একক, আৰু তৃতীয় বিন্দু 6 - 1 = 5 একক ওপৰত, গতিকে কালি 4 x 5 / 2 = 10। 20 আধা নোলোৱা গুণফল, আৰু 12 তথা 8 এ ভুল ভূমি লয়। পৰীক্ষা: (1, 1), (5, 1), (3, 6) ত্ৰিভুজৰ কালি 10 বৰ্গ একক।"
+      "en": "The first two vertices have the same y coordinate, 1, so the base is horizontal and measures 4 units. The third vertex is at height 6, a perpendicular distance of 5 units from that base. The area is half the corresponding rectangle, 4 × 5 ÷ 2 = 10 square units.",
+      "as": "প্ৰথম দুটা শীৰ্ষবিন্দুৰ উলম্ব স্থানাংক একে অৰ্থাৎ 1। সেয়ে ভূমি অনুভূমিক আৰু ইয়াৰ দৈৰ্ঘ্য 4 একক। তৃতীয় শীৰ্ষবিন্দুৰ উলম্ব স্থানাংক 6 হোৱা বাবে ভূমিৰ পৰা লম্ব দূৰত্ব 5 একক। ত্ৰিভুজৰ কালি একে ভূমি আৰু উচ্চতাৰ আয়তৰ কালিৰ আধা। সেয়ে কালি 4 × 5 ÷ 2 = 10 বৰ্গ একক।"
     }
   },
   {
@@ -2566,8 +2566,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The base on y = 2 runs from 2 to 8, that is 6 units, and the third vertex is 8 - 2 = 6 units above, so the area is 6 x 6 / 2 = 18. 36 is the product without the half, and 20 and 16 come from wrong heights. Check: the triangle (2, 2), (8, 2), (5, 8) has an area of 18 square units.",
-      "as": "y = 2 ত ভূমি 2 ৰ পৰা 8 লৈ, অৰ্থাৎ 6 একক, আৰু তৃতীয় বিন্দু 8 - 2 = 6 একক ওপৰত, গতিকে কালি 6 x 6 / 2 = 18। 36 আধা নোলোৱা গুণফল, আৰু 20 তথা 16 ভুল উচ্চতাৰ পৰা ওলায়। পৰীক্ষা: (2, 2), (8, 2), (5, 8) ত্ৰিভুজৰ কালি 18 বৰ্গ একক।"
+      "en": "The first two vertices have the same y coordinate, 2, so the base is horizontal and measures 6 units. The third vertex is at height 8, a perpendicular distance of 6 units from that base. The area is half the corresponding rectangle, 6 × 6 ÷ 2 = 18 square units.",
+      "as": "প্ৰথম দুটা শীৰ্ষবিন্দুৰ উলম্ব স্থানাংক একে অৰ্থাৎ 2। সেয়ে ভূমি অনুভূমিক আৰু ইয়াৰ দৈৰ্ঘ্য 6 একক। তৃতীয় শীৰ্ষবিন্দুৰ উলম্ব স্থানাংক 8 হোৱা বাবে ভূমিৰ পৰা লম্ব দূৰত্ব 6 একক। ত্ৰিভুজৰ কালি একে ভূমি আৰু উচ্চতাৰ আয়তৰ কালিৰ আধা। সেয়ে কালি 6 × 6 ÷ 2 = 18 বৰ্গ একক।"
     }
   },
   {
@@ -2597,8 +2597,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The slope is (8 - 2)/(3 - 1) = 6/2 = 3. -3 has the wrong sign, 1/3 inverts the fraction, and 4 is a wrong difference. Check: the line joining (1, 2) and (3, 8) has slope 3.",
-      "as": "ঢাল (8 - 2)/(3 - 1) = 6/2 = 3। -3 ত চিহ্ন ভুল, 1/3 এ ভগ্নাংশ ওলোটায়, আৰু 4 ভুল পাৰ্থক্য। পৰীক্ষা: (1, 2) আৰু (3, 8) সংযোগী ৰেখাৰ ঢাল 3। ইয়াৰ পৰা দেখা যায় ৰেখাডাল সোঁফালে যোৱাৰ লগে লগে তিনিগুণ হাৰত উঠিছে, গতিকে ঢাল ধনাত্মক।"
+      "en": "Use the same point order for both differences. Moving from (1, 2) to (3, 8) changes x by 2 and y by 6. Slope measures the vertical change per unit of horizontal change, so divide 6 by 2 to obtain 3. Reversing both differences leaves the quotient unchanged.",
+      "as": "দুয়োটা অন্তৰ উলিয়াওঁতে বিন্দু দুটাৰ ক্ৰম একে ৰাখিব লাগে। (1, 2) ৰ পৰা (3, 8) লৈ গ’লে x ৰ পৰিৱৰ্তন 2 আৰু y ৰ পৰিৱৰ্তন 6 হয়। প্ৰতি একক অনুভূমিক পৰিৱৰ্তনৰ বিপৰীতে উলম্ব পৰিৱৰ্তনেই ঢাল। গতিকে ঢাল 6 ÷ 2 = 3। দুয়োটা অন্তৰৰ চিহ্ন সলালেও ভাগফল একে থাকে।"
     }
   },
   {
@@ -2628,8 +2628,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The slope is (9 - 1)/(6 - 2) = 8/4 = 2. -2 reverses the sign, 1/2 inverts the ratio, and 3 uses the wrong difference. Check: the line joining (2, 1) and (6, 9) has slope 2.",
-      "as": "ঢাল (9 - 1)/(6 - 2) = 8/4 = 2। -2 এ চিহ্ন ওলোটায়, 1/2 এ অনুপাত ওলোটায়, আৰু 3 এ ভুল পাৰ্থক্য লয়। পৰীক্ষা: (2, 1) আৰু (6, 9) সংযোগী ৰেখাৰ ঢাল 2। প্ৰতি দুটা একক x ৰ বাবে y  চাৰি একক বাঢ়ে, অৰ্থাৎ ঢাল 2, যি ধনাত্মক আৰু একে থাকে।"
+      "en": "Use the same point order for both differences. Moving from (2, 1) to (6, 9) changes x by 4 and y by 8. Slope measures the vertical change per unit of horizontal change, so divide 8 by 4 to obtain 2. Reversing both differences leaves the quotient unchanged.",
+      "as": "দুয়োটা অন্তৰ উলিয়াওঁতে বিন্দু দুটাৰ ক্ৰম একে ৰাখিব লাগে। (2, 1) ৰ পৰা (6, 9) লৈ গ’লে x ৰ পৰিৱৰ্তন 4 আৰু y ৰ পৰিৱৰ্তন 8 হয়। প্ৰতি একক অনুভূমিক পৰিৱৰ্তনৰ বিপৰীতে উলম্ব পৰিৱৰ্তনেই ঢাল। গতিকে ঢাল 8 ÷ 4 = 2। দুয়োটা অন্তৰৰ চিহ্ন সলালেও ভাগফল একে থাকে।"
     }
   },
   {
@@ -2659,8 +2659,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The slope is (11 - 3)/(4 - 0) = 8/4 = 2. -2 reverses the sign, 1/2 inverts the ratio, and 3 is a wrong difference. Check: the line joining (0, 3) and (4, 11) has slope 2.",
-      "as": "ঢাল (11 - 3)/(4 - 0) = 8/4 = 2। -2 এ চিহ্ন ওলোটায়, 1/2 এ অনুপাত ওলোটায়, আৰু 3 ভুল পাৰ্থক্য। পৰীক্ষা: (0, 3) আৰু (4, 11) সংযোগী ৰেখাৰ ঢাল 2। ৰেখাডাল (0, 3) ৰ পৰা আৰম্ভ হৈ (4, 11) লৈ যায়, গতিকে প্ৰতি চাৰি এককত আঠ একক ওপৰলৈ উঠে।"
+      "en": "Use the same point order for both differences. Moving from (0, 3) to (4, 11) changes x by 4 and y by 8. Slope measures the vertical change per unit of horizontal change, so divide 8 by 4 to obtain 2. Reversing both differences leaves the quotient unchanged.",
+      "as": "দুয়োটা অন্তৰ উলিয়াওঁতে বিন্দু দুটাৰ ক্ৰম একে ৰাখিব লাগে। (0, 3) ৰ পৰা (4, 11) লৈ গ’লে x ৰ পৰিৱৰ্তন 4 আৰু y ৰ পৰিৱৰ্তন 8 হয়। প্ৰতি একক অনুভূমিক পৰিৱৰ্তনৰ বিপৰীতে উলম্ব পৰিৱৰ্তনেই ঢাল। গতিকে ঢাল 8 ÷ 4 = 2। দুয়োটা অন্তৰৰ চিহ্ন সলালেও ভাগফল একে থাকে।"
     }
   },
   {
@@ -2673,25 +2673,25 @@
     "options": [
       {
         "en": "y = 2x - 5",
-        "as": "y = 2x - 5 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = 2x - 5"
       },
       {
         "en": "y = 2x + 5",
-        "as": "y = 2x + 5 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = 2x + 5"
       },
       {
         "en": "y = 5x + 2",
-        "as": "y = 5x + 2 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = 5x + 2"
       },
       {
         "en": "y = -2x + 5",
-        "as": "y = -2x + 5 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = -2x + 5"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Slope 2 with y-intercept 5 gives y = 2x + 5. y = 2x - 5 puts the intercept below the axis, y = 5x + 2 swaps the two numbers, and y = -2x + 5 reverses the slope. Check: slope 2 with y-intercept 5 gives y = 2x + 5.",
-      "as": "ঢাল 2 আৰু y-অন্তৰ্ছেদ 5 হ'লে y = 2x + 5। y = 2x - 5 এ অন্তৰ্ছেদ অক্ষৰ তলত ৰাখে, y = 5x + 2 এ সংখ্যা সলনি কৰে, আৰু y = -2x + 5 এ ঢালৰ চিহ্ন ওলোটায়। পৰীক্ষা: ঢাল 2 আৰু y-অন্তৰ্ছেদ 5 থকা ৰেখা y = 2x + 5।"
+      "en": "The intercept gives the point (0, 5) because the vertical axis has x = 0. A step of one unit to the right changes y by 2, so the next point is (1, 7). The line y = 2x + 5 passes through both points and has the required slope.",
+      "as": "উলম্ব অক্ষত x ৰ মান 0 হয়। সেইবাবে প্ৰদত্ত ছেদাংশৰ পৰা ৰেখাডালৰ ওপৰত (0, 5) বিন্দুটো পোৱা যায়। সোঁফালে এক একক গ’লে y ৰ মানৰ পৰিৱৰ্তন হয় 2। গতিকে পৰৱৰ্তী বিন্দুটো (1, 7)। y = 2x + 5 ৰেখাডাল দুয়োটা বিন্দুৰ মাজেৰে যায় আৰু ইয়াৰ ঢাল প্ৰদত্ত ঢালৰ সমান।"
     }
   },
   {
@@ -2699,30 +2699,30 @@
     "leaf": "coordinate-geometry",
     "q": {
       "en": "Find the equation of the line with slope -3 and y-intercept 4.",
-      "as": "ঢাল -3 আৰু y-অন্তৰ্ছেদ 4 থকা ৰেখাৰ সমীকৰণ নিৰ্ণয় কৰা।"
+      "as": "ঢাল -3 আৰু y-ছেদ 4 থকা ৰেখাৰ সমীকৰণ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "y = -3x - 4",
-        "as": "y = -3x - 4 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = -3x - 4"
       },
       {
         "en": "y = 4x - 3",
-        "as": "y = 4x - 3 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = 4x - 3"
       },
       {
         "en": "y = -3x + 4",
-        "as": "y = -3x + 4 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = -3x + 4"
       },
       {
         "en": "y = 3x + 4",
-        "as": "y = 3x + 4 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = 3x + 4"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Slope -3 with y-intercept 4 gives y = -3x + 4. y = -3x - 4 puts the intercept at -4, y = 4x - 3 swaps the numbers, and y = 3x + 4 drops the minus sign. Check: slope -3 with y-intercept 4 gives the line y = -3x + 4.",
-      "as": "ঢাল -3 আৰু y-অন্তৰ্ছেদ 4 হ'লে y = -3x + 4। y = -3x - 4 এ অন্তৰ্ছেদ -4 ত ৰাখে, y = 4x - 3 এ সংখ্যা সলনি কৰে, আৰু y = 3x + 4 এ ঋণ চিহ্ন বাদ দিয়ে। পৰীক্ষা: ঢাল -3 আৰু y-অন্তৰ্ছেদ 4 থকা ৰেখা y = -3x + 4।"
+      "en": "The intercept gives the point (0, 4) because the vertical axis has x = 0. A step of one unit to the right changes y by -3, so the next point is (1, 1). The line y = -3x + 4 passes through both points and has the required slope.",
+      "as": "উলম্ব অক্ষত x ৰ মান 0 হয়। সেইবাবে প্ৰদত্ত ছেদাংশৰ পৰা ৰেখাডালৰ ওপৰত (0, 4) বিন্দুটো পোৱা যায়। সোঁফালে এক একক গ’লে y ৰ মানৰ পৰিৱৰ্তন হয় -3। গতিকে পৰৱৰ্তী বিন্দুটো (1, 1)। y = -3x + 4 ৰেখাডাল দুয়োটা বিন্দুৰ মাজেৰে যায় আৰু ইয়াৰ ঢাল প্ৰদত্ত ঢালৰ সমান।"
     }
   },
   {
@@ -2730,30 +2730,30 @@
     "leaf": "coordinate-geometry",
     "q": {
       "en": "Find the equation of the line with slope 6 and y-intercept -2.",
-      "as": "ঢাল 6 আৰু y-অন্তৰ্ছেদ -2 থকা ৰেখাৰ সমীকৰণ নিৰ্ণয় কৰা।"
+      "as": "ঢাল 6 আৰু y-ছেদ -2 থকা ৰেখাৰ সমীকৰণ নিৰ্ণয় কৰা।"
     },
     "options": [
       {
         "en": "y = 6x + 2",
-        "as": "y = 6x + 2 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = 6x + 2"
       },
       {
         "en": "y = -2x + 6",
-        "as": "y = -2x + 6 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = -2x + 6"
       },
       {
         "en": "y = -6x - 2",
-        "as": "y = -6x - 2 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = -6x - 2"
       },
       {
         "en": "y = 6x - 2",
-        "as": "y = 6x - 2 (ৰেখাৰ সমীকৰণ)"
+        "as": "ৰেখাৰ সমীকৰণ y = 6x - 2"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Slope 6 with y-intercept -2 gives y = 6x - 2. y = 6x + 2 puts the intercept above the axis, y = -2x + 6 swaps the numbers, and y = -6x - 2 reverses the slope. Check: slope 6 with y-intercept -2 gives the line y = 6x - 2.",
-      "as": "ঢাল 6 আৰু y-অন্তৰ্ছেদ -2 হ'লে y = 6x - 2। y = 6x + 2 এ অন্তৰ্ছেদ অক্ষৰ ওপৰত ৰাখে, y = -2x + 6 এ সংখ্যা সলনি কৰে, আৰু y = -6x - 2 এ ঢালৰ চিহ্ন ওলোটায়। পৰীক্ষা: ঢাল 6 আৰু y-অন্তৰ্ছেদ -2 থকা ৰেখা y = 6x - 2।"
+      "en": "The intercept gives the point (0, -2) because the vertical axis has x = 0. A step of one unit to the right changes y by 6, so the next point is (1, 4). The line y = 6x - 2 passes through both points and has the required slope.",
+      "as": "উলম্ব অক্ষত x ৰ মান 0 হয়। সেইবাবে প্ৰদত্ত ছেদাংশৰ পৰা ৰেখাডালৰ ওপৰত (0, -2) বিন্দুটো পোৱা যায়। সোঁফালে এক একক গ’লে y ৰ মানৰ পৰিৱৰ্তন হয় 6। গতিকে পৰৱৰ্তী বিন্দুটো (1, 4)। y = 6x - 2 ৰেখাডাল দুয়োটা বিন্দুৰ মাজেৰে যায় আৰু ইয়াৰ ঢাল প্ৰদত্ত ঢালৰ সমান।"
     }
   },
   {
@@ -2783,8 +2783,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The negative reciprocal of 7 is -1/7. 7 is the given slope, -7 changes only the sign, and 1/7 drops the minus. Check: a line perpendicular to slope 7 has slope -1/7. A steeper line therefore turns into a shallower one at right angles, and the sign always flips.",
-      "as": "7 ৰ ঋণাত্মক বিপৰীত -1/7। 7 দিয়া ঢাল, -7 এ কেৱল চিহ্ন সলনি কৰে, আৰু 1/7 এ ঋণ চিহ্ন বাদ দিয়ে। পৰীক্ষা: ঢাল 7 ৰ লম্ব ৰেখাৰ ঢাল -1/7। গতিকে ঢাল দুটাৰ গুণফল 7 x (-1/7) = -1, যি লম্ব ৰেখাৰ চৰ্ত পূৰণ কৰে।"
+      "en": "Imagine a step of 1 unit horizontally and 7 units vertically along the original line. A quarter turn interchanges the components and reverses one sign. The new slope is the negative reciprocal, −1 ÷ (7) = -1/7. Multiplying -1/7 by 7 gives −1, confirming perpendicularity.",
+      "as": "প্ৰথম ৰেখাডালত অনুভূমিক দিশত 1 একক আৰু উলম্ব দিশত 7 একক পৰিৱৰ্তন ধৰা হওক। সমকোণত ঘূৰালে উপাংশ দুটাৰ স্থান সলনি হয় আৰু এটাৰ চিহ্ন ওলোটা হয়। সেয়ে লম্ব ৰেখাৰ ঢাল ঋণাত্মক ব্যস্ত মান −1 ÷ (7) = -1/7। দুয়োটা ঢালৰ পূৰণফল −1 হোৱা বাবে উত্তৰটো শুদ্ধ।"
     }
   },
   {
@@ -2814,8 +2814,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For a slope of -8 the negative reciprocal is -1/(-8) = 1/8, a positive slope. -8 is the given slope, 8 keeps the size without inverting it, and -1/8 forgets that the product must be -1. Check: a line perpendicular to slope -8 has slope 1/8.",
-      "as": "ঢাল -8 ৰ ঋণাত্মক বিপৰীত -1/(-8) = 1/8, ধনাত্মক ঢাল। -8 দিয়া ঢাল, 8 এ মান ৰাখে কিন্তু ওলোটায় নাই, আৰু -1/8 এ পাহৰে যে গুণফল -1 হ'ব লাগে। পৰীক্ষা: ঢাল -8 ৰ লম্ব ৰেখাৰ ঢাল 1/8।"
+      "en": "Imagine a step of 1 unit horizontally and -8 units vertically along the original line. A quarter turn interchanges the components and reverses one sign. The new slope is the negative reciprocal, −1 ÷ (-8) = 1/8. Multiplying 1/8 by -8 gives −1, confirming perpendicularity.",
+      "as": "প্ৰথম ৰেখাডালত অনুভূমিক দিশত 1 একক আৰু উলম্ব দিশত -8 একক পৰিৱৰ্তন ধৰা হওক। সমকোণত ঘূৰালে উপাংশ দুটাৰ স্থান সলনি হয় আৰু এটাৰ চিহ্ন ওলোটা হয়। সেয়ে লম্ব ৰেখাৰ ঢাল ঋণাত্মক ব্যস্ত মান −1 ÷ (-8) = 1/8। দুয়োটা ঢালৰ পূৰণফল −1 হোৱা বাবে উত্তৰটো শুদ্ধ।"
     }
   },
   {
@@ -2845,8 +2845,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Completing the squares gives (x - 2)² - 4 + (y - 1)² - 1 + 4 = 0, so (x - 2)² + (y - 1)² = 1 and the radius is 1. 2 is the x-coordinate of the centre, 3 is the sum of the coordinates, and 4 is the constant term. Check: x² + y² - 4x - 2y + 4 = 0 is a circle of radius 1.",
-      "as": "বৰ্গ সম্পূৰ্ণ কৰিলে (x - 2)² - 4 + (y - 1)² - 1 + 4 = 0, গতিকে (x - 2)² + (y - 1)² = 1 আৰু ব্যাসাৰ্ধ 1। 2 কেন্দ্ৰৰ x-স্থানাংক, 3 স্থানাংকৰ যোগফল, আৰু 4 ধ্ৰুৱক পদ। পৰীক্ষা: x² + y² - 4x - 2y + 4 = 0 ৰ ব্যাসাৰ্ধ 1।"
+      "en": "Complete the square in each variable. Half the magnitudes of the linear coefficients are 2 and 1. The equation becomes (x − 2)² + (y − 1)² = 4 + 1 − 4 = 1. The right side is the squared radius, so the radius is 1.",
+      "as": "প্ৰতিটো চলকৰ বাবে পূৰ্ণবৰ্গ গঠন কৰিব লাগে। প্ৰথম ঘাতৰ সহগ দুটাৰ পৰম মানৰ আধা হ’ল 2 আৰু 1। গতিকে সমীকৰণটো (x − 2)² + (y − 1)² = 4 + 1 − 4 = 1 হয়। সোঁফালৰ মানটো ব্যাসাৰ্ধৰ বৰ্গ। সেয়ে ব্যাসাৰ্ধ 1 একক।"
     }
   },
   {
@@ -2876,8 +2876,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The squares give (x - 4)² - 16 + (y - 3)² - 9 + 24 = 0, so (x - 4)² + (y - 3)² = 1 and the radius is 1. 2 would need a constant of 21, 3 is the y-coordinate of the centre, and 7 is the sum of the coordinates. Check: x² + y² - 8x - 6y + 24 = 0 has radius 1.",
-      "as": "বৰ্গে (x - 4)² - 16 + (y - 3)² - 9 + 24 = 0 দিয়ে, গতিকে (x - 4)² + (y - 3)² = 1 আৰু ব্যাসাৰ্ধ 1। 2 ৰ বাবে ধ্ৰুৱক 21 লাগিলেহেঁতেন, 3 কেন্দ্ৰৰ y-স্থানাংক, আৰু 7 স্থানাংকৰ যোগফল। পৰীক্ষা: x² + y² - 8x - 6y + 24 = 0 ৰ ব্যাসাৰ্ধ 1।"
+      "en": "Complete the square in each variable. Half the magnitudes of the linear coefficients are 4 and 3. The equation becomes (x − 4)² + (y − 3)² = 16 + 9 − 24 = 1. The right side is the squared radius, so the radius is 1.",
+      "as": "প্ৰতিটো চলকৰ বাবে পূৰ্ণবৰ্গ গঠন কৰিব লাগে। প্ৰথম ঘাতৰ সহগ দুটাৰ পৰম মানৰ আধা হ’ল 4 আৰু 3। গতিকে সমীকৰণটো (x − 4)² + (y − 3)² = 16 + 9 − 24 = 1 হয়। সোঁফালৰ মানটো ব্যাসাৰ্ধৰ বৰ্গ। সেয়ে ব্যাসাৰ্ধ 1 একক।"
     }
   },
   {
@@ -2907,8 +2907,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Putting y = 0 in 3x + 4y = 12 gives 3x = 12, so x = 4. 3 is the coefficient of x, 12 the constant, and 7 the sum of the coefficients. Check: the line 3x + 4y = 12 cuts the x-axis at 4.",
-      "as": "3x + 4y = 12 ত y = 0 বহুৱালে 3x = 12, গতিকে x = 4। 3 x ৰ সহগ, 12 ধ্ৰুৱক, আৰু 7 সহগৰ যোগফল। পৰীক্ষা: 3x + 4y = 12 ৰেখাই x-অক্ষ 4 ত কাটে।"
+      "en": "Every point on the x axis has y coordinate zero. Substitute y = 0 in 3x + 4y = 12. The other term alone must equal 12, leaving 3x = 12. Dividing both sides by 3 gives x = 4, the coordinate where the line crosses this axis.",
+      "as": "x অক্ষৰ ওপৰত থকা প্ৰতিটো বিন্দুৰ y স্থানাংক শূন্য হয়। সেয়ে 3x + 4y = 12 সমীকৰণত y = 0 বহুৱাব লাগে। বাকী থকা পদটোৰ মানেই 12 হ’ব। তেতিয়া 3x = 12 হয়। দুয়োফাল 3 ৰে ভাগ কৰিলে x = 4 পোৱা যায়। এই মানতেই ৰেখাডালে অক্ষটো কাটে।"
     }
   },
   {
@@ -2938,8 +2938,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Putting y = 0 in 6x + 5y = 30 gives 6x = 30, so x = 5. 6 is the coefficient of x, 30 the constant, and 11 the sum of the coefficients. Check: the line 6x + 5y = 30 cuts the x-axis at 5.",
-      "as": "6x + 5y = 30 ত y = 0 বহুৱালে 6x = 30, গতিকে x = 5। 6 x ৰ সহগ, 30 ধ্ৰুৱক, আৰু 11 সহগৰ যোগফল। পৰীক্ষা: 6x + 5y = 30 ৰেখাই x-অক্ষ 5 ত কাটে।"
+      "en": "Every point on the x axis has y coordinate zero. Substitute y = 0 in 6x + 5y = 30. The other term alone must equal 30, leaving 6x = 30. Dividing both sides by 6 gives x = 5, the coordinate where the line crosses this axis.",
+      "as": "x অক্ষৰ ওপৰত থকা প্ৰতিটো বিন্দুৰ y স্থানাংক শূন্য হয়। সেয়ে 6x + 5y = 30 সমীকৰণত y = 0 বহুৱাব লাগে। বাকী থকা পদটোৰ মানেই 30 হ’ব। তেতিয়া 6x = 30 হয়। দুয়োফাল 6 ৰে ভাগ কৰিলে x = 5 পোৱা যায়। এই মানতেই ৰেখাডালে অক্ষটো কাটে।"
     }
   }
 ]
