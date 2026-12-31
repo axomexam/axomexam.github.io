@@ -534,108 +534,108 @@ wrong fact as a wrong answer.
 
 | Q# | Question | Was | Now |
 |---|---|---|---|
-| 0 | The difference between compound interest and simple… |  | The quantity asked for is the gap, compound interest 2100 minus simple interest 2000, so the answer is 100, which is option A. Th… |
-| 1 | At what rate per annum will ₹5,000 amount to ₹6,050… |  | The quantity asked for is the rate, (6050/5000)^(1/2) − 1 = 10%, so the answer is 10, which is option A. The other options are ot… |
-| 2 | Find the compound amount on 10000 at 10% per annum … |  | The quantity asked for is the amount 10000 × (1 + 10/100)^2 = 12100, so the answer is 12100, which is option B. The other options… |
-| 3 | Find the compound amount on 15000 at 8% per annum f… |  | The quantity asked for is the amount 15000 × (1 + 8/100)^2 = 17496, so the answer is 17496, which is option C. The other options … |
-| 4 | Find the compound amount on 20000 at 12% per annum … |  | The quantity asked for is the amount 20000 × (1 + 12/100)^2 = 25088, so the answer is 25088, which is option D. The other options… |
-| 5 | Find the compound amount on 25000 at 6% per annum f… |  | The quantity asked for is the amount 25000 × (1 + 6/100)^3 = 29775.4, so the answer is 29775.4, which is option C. The other opti… |
-| 6 | Find the compound amount on 40000 at 5% per annum f… |  | The quantity asked for is the amount 40000 × (1 + 5/100)^2 = 44100, so the answer is 44100, which is option B. The other options … |
-| 7 | Find the compound amount on 50000 at 10% per annum … |  | The quantity asked for is the amount 50000 × (1 + 10/100)^3 = 66550, so the answer is 66550, which is option A. The other options… |
-| 8 | Find the compound amount on 64000 at 15% per annum … |  | The quantity asked for is the amount 64000 × (1 + 15/100)^2 = 84640, so the answer is 84640, which is option D. The other options… |
-| 9 | Find the compound amount on 80000 at 12% per annum … |  | The quantity asked for is the amount 80000 × (1 + 12/100)^2 = 100352, so the answer is 100352, which is option B. The other optio… |
-| 10 | Find the compound amount on 12000 at 20% per annum … |  | The quantity asked for is the amount 12000 × (1 + 20/100)^2 = 17280, so the answer is 17280, which is option C. The other options… |
-| 11 | Find the compound amount on 18000 at 25% per annum … |  | The quantity asked for is the amount 18000 × (1 + 25/100)^2 = 28125, so the answer is 28125, which is option D. The other options… |
-| 12 | Find the compound interest on 12000 at 10% per annu… |  | The quantity asked for is the interest, amount 14520 minus principal 12000, so the answer is 2520, which is option A. The other o… |
-| 13 | Find the compound interest on 18000 at 8% per annum… |  | The quantity asked for is the interest, amount 20995.2 minus principal 18000, so the answer is 2995.2, which is option A. The oth… |
-| 14 | Find the compound interest on 25000 at 12% per annu… |  | The quantity asked for is the interest, amount 31360 minus principal 25000, so the answer is 6360, which is option B. The other o… |
-| 15 | Find the compound interest on 30000 at 5% per annum… |  | The quantity asked for is the interest, amount 34728.75 minus principal 30000, so the answer is 4728.75, which is option C. The o… |
-| 16 | Find the compound interest on 45000 at 10% per annu… |  | The quantity asked for is the interest, amount 54450 minus principal 45000, so the answer is 9450, which is option D. The other o… |
-| 17 | Find the compound interest on 60000 at 6% per annum… |  | The quantity asked for is the interest, amount 67416 minus principal 60000, so the answer is 7416, which is option C. The other o… |
-| 18 | Find the compound interest on 72000 at 15% per annu… |  | The quantity asked for is the interest, amount 95220 minus principal 72000, so the answer is 23220, which is option B. The other … |
-| 19 | Find the compound interest on 90000 at 8% per annum… |  | The quantity asked for is the interest, amount 113374.08 minus principal 90000, so the answer is 23374.08, which is option A. The… |
-| 20 | The compound amount after 2 years at 10% per annum … |  | The quantity asked for is the principal, 12100 / (1 + 10/100)^2, so the answer is 10000, which is option D. The other options are… |
-| 21 | The compound amount after 2 years at 8% per annum i… |  | The quantity asked for is the principal, 17496 / (1 + 8/100)^2, so the answer is 15000, which is option B. The other options are … |
-| 22 | The compound amount after 2 years at 12% per annum … |  | The quantity asked for is the principal, 25088 / (1 + 12/100)^2, so the answer is 20000, which is option C. The other options are… |
-| 23 | The compound amount after 3 years at 5% per annum i… |  | The quantity asked for is the principal, 33750 / (1 + 5/100)^3, so the answer is 29154.52, which is option D. The other options a… |
-| 24 | The compound amount after 2 years at 10% per annum … |  | The quantity asked for is the principal, 60500 / (1 + 10/100)^2, so the answer is 50000, which is option A. The other options are… |
-| 25 | The compound amount after 2 years at 8% per annum i… |  | The quantity asked for is the principal, 81000 / (1 + 8/100)^2, so the answer is 69444.44, which is option A. The other options a… |
-| 26 | A sum of 10000 amounts to 12100 in 2 years at compo… |  | The quantity asked for is the rate, (12100/10000)^(1/2) − 1 = 10%, so the answer is 10, which is option B. The other options are … |
-| 27 | A sum of 15000 amounts to 18150 in 2 years at compo… |  | The quantity asked for is the rate, (18150/15000)^(1/2) − 1 = 10%, so the answer is 10, which is option C. The other options are … |
-| 28 | A sum of 20000 amounts to 25920 in 2 years at compo… |  | The quantity asked for is the rate, (25920/20000)^(1/2) − 1 = 13.84%, so the answer is 13.84, which is option D. The other option… |
-| 29 | A sum of 25000 amounts to 30250 in 2 years at compo… |  | The quantity asked for is the rate, (30250/25000)^(1/2) − 1 = 10%, so the answer is 10, which is option C. The other options are … |
-| 30 | A sum of 8000 amounts to 10368 in 2 years at compou… |  | The quantity asked for is the rate, (10368/8000)^(1/2) − 1 = 13.84%, so the answer is 13.84, which is option B. The other options… |
-| 31 | Find the difference between compound interest and s… |  | The quantity asked for is the gap, compound interest 6300 minus simple interest 6000, so the answer is 300, which is option A. Th… |
-| 32 | Find the difference between compound interest and s… |  | The quantity asked for is the gap, compound interest 2050 minus simple interest 2000, so the answer is 50, which is option D. The… |
-| 33 | Find the difference between compound interest and s… |  | The quantity asked for is the gap, compound interest 2496 minus simple interest 2400, so the answer is 96, which is option B. The… |
-| 34 | Find the difference between compound interest and s… |  | The quantity asked for is the gap, compound interest 6360 minus simple interest 6000, so the answer is 360, which is option C. Th… |
-| 35 | Find the difference between compound interest and s… |  | The quantity asked for is the gap, compound interest 4944 minus simple interest 4800, so the answer is 144, which is option D. Th… |
-| 36 | Find the difference between compound interest and s… |  | The quantity asked for is the gap, compound interest 16125 minus simple interest 15000, so the answer is 1125, which is option A.… |
-| 37 | Find the difference between compound interest and s… |  | The quantity asked for is the gap, compound interest 3310 minus simple interest 3000, so the answer is 310, which is option A. Th… |
-| 38 | Find the difference between compound interest and s… |  | The quantity asked for is the gap, compound interest 3152.5 minus simple interest 3000, so the answer is 152.5, which is option B… |
-| 39 | Find the difference between compound interest and s… |  | The quantity asked for is the gap, compound interest 3895.68 minus simple interest 3600, so the answer is 295.68, which is option… |
-| 40 | Find the difference between compound interest and s… |  | The quantity asked for is the gap, compound interest 10123.2 minus simple interest 9000, so the answer is 1123.2, which is option… |
-| 41 | Find the compound amount on 20000 at 10% per annum … |  | The quantity asked for is the amount, 20000 × (1 + 10/200)^(1 × 2), so the answer is 22050, which is option C. The other options … |
-| 42 | Find the compound amount on 40000 at 8% per annum c… |  | The quantity asked for is the amount, 40000 × (1 + 8/200)^(1 × 2), so the answer is 43264, which is option B. The other options a… |
-| 43 | Find the compound amount on 50000 at 12% per annum … |  | The quantity asked for is the amount, 50000 × (1 + 12/200)^(1 × 2), so the answer is 56180, which is option A. The other options … |
-| 44 | Find the compound amount on 16000 at 10% per annum … |  | The quantity asked for is the amount, 16000 × (1 + 10/200)^(2 × 2), so the answer is 19448.1, which is option D. The other option… |
-| 45 | Find the compound amount on 25000 at 8% per annum c… |  | The quantity asked for is the amount, 25000 × (1 + 8/200)^(2 × 2), so the answer is 29246.46, which is option B. The other option… |
-| 46 | Find the compound amount on 64000 at 5% per annum c… |  | The quantity asked for is the amount, 64000 × (1 + 5/200)^(1 × 2), so the answer is 67240, which is option C. The other options a… |
-| 47 | Find the compound amount on 16000 at 12% per annum … |  | The quantity asked for is the amount, 16000 × (1 + 12/400)^(1 × 4), so the answer is 18008.14, which is option D. The other optio… |
-| 48 | Find the compound amount on 25000 at 8% per annum c… |  | The quantity asked for is the amount, 25000 × (1 + 8/400)^(1 × 4), so the answer is 27060.8, which is option A. The other options… |
-| 49 | Find the compound amount on 40000 at 10% per annum … |  | The quantity asked for is the amount, 40000 × (1 + 10/400)^(1 × 4), so the answer is 44152.52, which is option A. The other optio… |
-| 50 | Find the compound amount on 50000 at 6% per annum c… |  | The quantity asked for is the amount, 50000 × (1 + 6/400)^(1 × 4), so the answer is 53068.18, which is option B. The other option… |
-| 51 | Find the compound amount on 10000 if the rate is 10… |  | The quantity asked for is the amount, 10000 × (1 + 10/100) × (1 + 20/100), so the answer is 13200, which is option C. The other o… |
-| 52 | Find the compound amount on 20000 if the rate is 5%… |  | The quantity asked for is the amount, 20000 × (1 + 5/100) × (1 + 10/100), so the answer is 23100, which is option D. The other op… |
-| 53 | Find the compound amount on 15000 if the rate is 8%… |  | The quantity asked for is the amount, 15000 × (1 + 8/100) × (1 + 12/100), so the answer is 18144, which is option C. The other op… |
-| 54 | Find the compound amount on 25000 if the rate is 6%… |  | The quantity asked for is the amount, 25000 × (1 + 6/100) × (1 + 8/100), so the answer is 28620, which is option B. The other opt… |
-| 55 | Find the compound amount on 40000 if the rate is 12… |  | The quantity asked for is the amount, 40000 × (1 + 12/100) × (1 + 5/100), so the answer is 47040, which is option A. The other op… |
-| 56 | Find the effective annual rate of interest if the n… |  | The quantity asked for is the effective rate, (1 + 10/200)² − 1 = 10.25%, so the answer is 10.25, which is option D. The other op… |
-| 57 | Find the effective annual rate of interest if the n… |  | The quantity asked for is the effective rate, (1 + 12/200)² − 1 = 12.36%, so the answer is 12.36, which is option B. The other op… |
-| 58 | Find the effective annual rate of interest if the n… |  | The quantity asked for is the effective rate, (1 + 8/200)² − 1 = 8.16%, so the answer is 8.16, which is option C. The other optio… |
-| 59 | Find the effective annual rate of interest if the n… |  | The quantity asked for is the effective rate, (1 + 15/200)² − 1 = 15.56%, so the answer is 15.56, which is option D. The other op… |
-| 60 | Find the effective annual rate of interest if the n… |  | The quantity asked for is the effective rate, (1 + 20/200)² − 1 = 21%, so the answer is 21, which is option A. The other options … |
-| 61 | Find the effective annual rate of interest if the n… |  | The quantity asked for is the effective rate, (1 + 5/200)² − 1 = 5.06%, so the answer is 5.06, which is option A. The other optio… |
-| 62 | A machine worth 80000 depreciates at 10% per annum.… |  | The quantity asked for is the value after 2 years, 80000 × (1 − 10/100)^2, so the answer is 64800, which is option B. The other o… |
-| 63 | A machine worth 125000 depreciates at 20% per annum… |  | The quantity asked for is the value after 2 years, 125000 × (1 − 20/100)^2, so the answer is 80000, which is option C. The other … |
-| 64 | A machine worth 64000 depreciates at 25% per annum.… |  | The quantity asked for is the value after 2 years, 64000 × (1 − 25/100)^2, so the answer is 36000, which is option D. The other o… |
-| 65 | A machine worth 50000 depreciates at 8% per annum. … |  | The quantity asked for is the value after 2 years, 50000 × (1 − 8/100)^2, so the answer is 42320, which is option C. The other op… |
-| 66 | Find the compound interest on 30000 at 10% per annu… |  | The quantity asked for is the interest, amount 36300 minus principal 30000, so the answer is 6300, which is option B. The other o… |
-| 67 | Find the compound interest on 45000 at 8% per annum… |  | The quantity asked for is the interest, amount 52488 minus principal 45000, so the answer is 7488, which is option A. The other o… |
-| 68 | Find the compound interest on 60000 at 12% per annu… |  | The quantity asked for is the interest, amount 75264 minus principal 60000, so the answer is 15264, which is option D. The other … |
-| 69 | Find the compound interest on 75000 at 5% per annum… |  | The quantity asked for is the interest, amount 82687.5 minus principal 75000, so the answer is 7687.5, which is option B. The oth… |
-| 70 | Find the compound interest on 90000 at 15% per annu… |  | The quantity asked for is the interest, amount 119025 minus principal 90000, so the answer is 29025, which is option C. The other… |
-| 71 | Find the compound amount on 30000 at 10% per annum … |  | The quantity asked for is the amount 30000 × (1 + 10/100)^2 = 36300, so the answer is 36300, which is option D. The other options… |
-| 72 | Find the compound amount on 45000 at 8% per annum f… |  | The quantity asked for is the amount 45000 × (1 + 8/100)^2 = 52488, so the answer is 52488, which is option A. The other options … |
-| 73 | Find the compound amount on 60000 at 12% per annum … |  | The quantity asked for is the amount 60000 × (1 + 12/100)^2 = 75264, so the answer is 75264, which is option A. The other options… |
-| 74 | Find the compound amount on 75000 at 6% per annum f… |  | The quantity asked for is the amount 75000 × (1 + 6/100)^2 = 84270, so the answer is 84270, which is option B. The other options … |
-| 75 | Find the compound interest on 16000 at 10% per annu… |  | The quantity asked for is the interest, amount 19360 minus principal 16000, so the answer is 3360, which is option C. The other o… |
-| 76 | Find the compound interest on 24000 at 8% per annum… |  | The quantity asked for is the interest, amount 27993.6 minus principal 24000, so the answer is 3993.6, which is option D. The oth… |
-| 77 | Find the compound interest on 36000 at 12% per annu… |  | The quantity asked for is the interest, amount 45158.4 minus principal 36000, so the answer is 9158.4, which is option C. The oth… |
-| 78 | Find the compound interest on 48000 at 5% per annum… |  | The quantity asked for is the interest, amount 55566 minus principal 48000, so the answer is 7566, which is option B. The other o… |
-| 79 | The compound amount after 2 years at 10% per annum … |  | The quantity asked for is the principal, 14641 / (1 + 10/100)^2, so the answer is 12100, which is option A. The other options are… |
-| 80 | The compound amount after 2 years at 8% per annum i… |  | The quantity asked for is the principal, 20736 / (1 + 8/100)^2, so the answer is 17777.78, which is option D. The other options a… |
-| 81 | The compound amount after 2 years at 10% per annum … |  | The quantity asked for is the principal, 33880 / (1 + 10/100)^2, so the answer is 28000, which is option B. The other options are… |
-| 82 | A sum of 10000 amounts to 11025 in 2 years at compo… |  | The quantity asked for is the rate, (11025/10000)^(1/2) − 1 = 5%, so the answer is 5, which is option C. The other options are ot… |
-| 83 | A sum of 16000 amounts to 17640 in 2 years at compo… |  | The quantity asked for is the rate, (17640/16000)^(1/2) − 1 = 5%, so the answer is 5, which is option D. The other options are ot… |
-| 84 | A sum of 40000 amounts to 44944 in 2 years at compo… |  | The quantity asked for is the rate, (44944/40000)^(1/2) − 1 = 6%, so the answer is 6, which is option A. The other options are ot… |
-| 85 | Find the difference between compound interest and s… |  | The quantity asked for is the gap, compound interest 2520 minus simple interest 2400, so the answer is 120, which is option A. Th… |
-| 86 | Find the difference between compound interest and s… |  | The quantity asked for is the gap, compound interest 2995.2 minus simple interest 2880, so the answer is 115.2, which is option B… |
-| 87 | Find the difference between compound interest and s… |  | The quantity asked for is the gap, compound interest 3690 minus simple interest 3600, so the answer is 90, which is option C. The… |
-| 88 | Find the difference between compound interest and s… |  | The quantity asked for is the gap, compound interest 6620 minus simple interest 6000, so the answer is 620, which is option D. Th… |
-| 89 | Find the difference between compound interest and s… |  | The quantity asked for is the gap, compound interest 4728.75 minus simple interest 4500, so the answer is 228.75, which is option… |
-| 90 | Find the compound amount on 10000 at 10% per annum … |  | The quantity asked for is the amount, 10000 × (1 + 10/200)^(2 × 2), so the answer is 12155.06, which is option B. The other optio… |
-| 91 | Find the compound amount on 32000 at 8% per annum c… |  | The quantity asked for is the amount, 32000 × (1 + 8/200)^(1 × 2), so the answer is 34611.2, which is option A. The other options… |
-| 92 | Find the compound amount on 64000 at 10% per annum … |  | The quantity asked for is the amount, 64000 × (1 + 10/400)^(1 × 4), so the answer is 70644.02, which is option D. The other optio… |
-| 93 | Find the compound amount on 81000 at 8% per annum c… |  | The quantity asked for is the amount, 81000 × (1 + 8/400)^(1 × 4), so the answer is 87677, which is option B. The other options a… |
-| 94 | Find the compound amount on 12000 if the rate is 10… |  | The quantity asked for is the amount, 12000 × (1 + 10/100) × (1 + 15/100), so the answer is 15180, which is option C. The other o… |
-| 95 | Find the compound amount on 20000 if the rate is 8%… |  | The quantity asked for is the amount, 20000 × (1 + 8/100) × (1 + 10/100), so the answer is 23760, which is option D. The other op… |
-| 96 | Find the effective annual rate of interest if the n… |  | The quantity asked for is the effective rate, (1 + 6/200)² − 1 = 6.09%, so the answer is 6.09, which is option A. The other optio… |
-| 97 | Find the effective annual rate of interest if the n… |  | The quantity asked for is the effective rate, (1 + 25/200)² − 1 = 26.56%, so the answer is 26.56, which is option A. The other op… |
-| 98 | A machine worth 100000 depreciates at 10% per annum… |  | The quantity asked for is the value after 2 years, 100000 × (1 − 10/100)^2, so the answer is 81000, which is option B. The other … |
-| 99 | A machine worth 80000 depreciates at 20% per annum.… |  | The quantity asked for is the value after 2 years, 80000 × (1 − 20/100)^2, so the answer is 51200, which is option C. The other o… |
-| 100 | Find the compound interest on 15000 at 10% per annu… |  | The quantity asked for is the interest, amount 18150 minus principal 15000, so the answer is 3150, which is option D. The other o… |
-| 101 | Find the compound interest on 24000 at 12% per annu… |  | The quantity asked for is the interest, amount 30105.6 minus principal 24000, so the answer is 6105.6, which is option C. The oth… |
+| 0 | The difference between compound interest and simple… |  | Compound interest is 2100 and simple interest is 2000, so 2100 − 2000 = 100, option A. The other options are other quantities of … |
+| 1 | At what rate per annum will ₹5,000 amount to ₹6,050… |  | The growth factor is the square root of the ratio, so (6050/5000)^(1/2) − 1 = 0.1, that is 10 per cent, option A. The other optio… |
+| 2 | Find the compound amount on 10000 at 10% per annum … |  | Each year the sum grows by 10 per cent, so 10000 × (1 + 10/100)^2 = 12100, option B. The other options are other quantities of th… |
+| 3 | Find the compound amount on 15000 at 8% per annum f… |  | Each year the sum grows by 8 per cent, so 15000 × (1 + 8/100)^2 = 17496, option C. The other options are other quantities of this… |
+| 4 | Find the compound amount on 20000 at 12% per annum … |  | Each year the sum grows by 12 per cent, so 20000 × (1 + 12/100)^2 = 25088, option D. The other options are other quantities of th… |
+| 5 | Find the compound amount on 25000 at 6% per annum f… |  | Each year the sum grows by 6 per cent, so 25000 × (1 + 6/100)^3 = 29775.4, option C. The other options are other quantities of th… |
+| 6 | Find the compound amount on 40000 at 5% per annum f… |  | Each year the sum grows by 5 per cent, so 40000 × (1 + 5/100)^2 = 44100, option B. The other options are other quantities of this… |
+| 7 | Find the compound amount on 50000 at 10% per annum … |  | Each year the sum grows by 10 per cent, so 50000 × (1 + 10/100)^3 = 66550, option A. The other options are other quantities of th… |
+| 8 | Find the compound amount on 64000 at 15% per annum … |  | Each year the sum grows by 15 per cent, so 64000 × (1 + 15/100)^2 = 84640, option D. The other options are other quantities of th… |
+| 9 | Find the compound amount on 80000 at 12% per annum … |  | Each year the sum grows by 12 per cent, so 80000 × (1 + 12/100)^2 = 100352, option B. The other options are other quantities of t… |
+| 10 | Find the compound amount on 12000 at 20% per annum … |  | Each year the sum grows by 20 per cent, so 12000 × (1 + 20/100)^2 = 17280, option C. The other options are other quantities of th… |
+| 11 | Find the compound amount on 18000 at 25% per annum … |  | Each year the sum grows by 25 per cent, so 18000 × (1 + 25/100)^2 = 28125, option D. The other options are other quantities of th… |
+| 12 | Find the compound interest on 12000 at 10% per annu… |  | The amount is 12000 × (1 + 10/100)^2 = 14520, and the interest is what is left after the principal, so 14520 − 12000 = 2520, opti… |
+| 13 | Find the compound interest on 18000 at 8% per annum… |  | The amount is 18000 × (1 + 8/100)^2 = 20995.2, and the interest is what is left after the principal, so 20995.2 − 18000 = 2995.2,… |
+| 14 | Find the compound interest on 25000 at 12% per annu… |  | The amount is 25000 × (1 + 12/100)^2 = 31360, and the interest is what is left after the principal, so 31360 − 25000 = 6360, opti… |
+| 15 | Find the compound interest on 30000 at 5% per annum… |  | The amount is 30000 × (1 + 5/100)^3 = 34728.75, and the interest is what is left after the principal, so 34728.75 − 30000 = 4728.… |
+| 16 | Find the compound interest on 45000 at 10% per annu… |  | The amount is 45000 × (1 + 10/100)^2 = 54450, and the interest is what is left after the principal, so 54450 − 45000 = 9450, opti… |
+| 17 | Find the compound interest on 60000 at 6% per annum… |  | The amount is 60000 × (1 + 6/100)^2 = 67416, and the interest is what is left after the principal, so 67416 − 60000 = 7416, optio… |
+| 18 | Find the compound interest on 72000 at 15% per annu… |  | The amount is 72000 × (1 + 15/100)^2 = 95220, and the interest is what is left after the principal, so 95220 − 72000 = 23220, opt… |
+| 19 | Find the compound interest on 90000 at 8% per annum… |  | The amount is 90000 × (1 + 8/100)^3 = 113374.08, and the interest is what is left after the principal, so 113374.08 − 90000 = 233… |
+| 20 | The compound amount after 2 years at 10% per annum … |  | Dividing the amount by the growth factor undoes the interest, so 12100 / (1 + 10/100)^2 = 10000, option D. The other options are … |
+| 21 | The compound amount after 2 years at 8% per annum i… |  | Dividing the amount by the growth factor undoes the interest, so 17496 / (1 + 8/100)^2 = 15000, option B. The other options are o… |
+| 22 | The compound amount after 2 years at 12% per annum … |  | Dividing the amount by the growth factor undoes the interest, so 25088 / (1 + 12/100)^2 = 20000, option C. The other options are … |
+| 23 | The compound amount after 3 years at 5% per annum i… |  | Dividing the amount by the growth factor undoes the interest, so 33750 / (1 + 5/100)^3 = 29154.52, option D. The other options ar… |
+| 24 | The compound amount after 2 years at 10% per annum … |  | Dividing the amount by the growth factor undoes the interest, so 60500 / (1 + 10/100)^2 = 50000, option A. The other options are … |
+| 25 | The compound amount after 2 years at 8% per annum i… |  | Dividing the amount by the growth factor undoes the interest, so 81000 / (1 + 8/100)^2 = 69444.44, option A. The other options ar… |
+| 26 | A sum of 10000 amounts to 12100 in 2 years at compo… |  | The growth factor is the square root of the ratio, so (12100/10000)^(1/2) − 1 = 0.1, that is 10 per cent, option B. The other opt… |
+| 27 | A sum of 15000 amounts to 18150 in 2 years at compo… |  | The growth factor is the square root of the ratio, so (18150/15000)^(1/2) − 1 = 0.1, that is 10 per cent, option C. The other opt… |
+| 28 | A sum of 20000 amounts to 25920 in 2 years at compo… |  | The growth factor is the square root of the ratio, so (25920/20000)^(1/2) − 1 = 0.1384, that is 13.84 per cent, option D. The oth… |
+| 29 | A sum of 25000 amounts to 30250 in 2 years at compo… |  | The growth factor is the square root of the ratio, so (30250/25000)^(1/2) − 1 = 0.1, that is 10 per cent, option C. The other opt… |
+| 30 | A sum of 8000 amounts to 10368 in 2 years at compou… |  | The growth factor is the square root of the ratio, so (10368/8000)^(1/2) − 1 = 0.1384, that is 13.84 per cent, option B. The othe… |
+| 31 | Find the difference between compound interest and s… |  | Compound interest is 6300 and simple interest is 6000, so 6300 − 6000 = 300, option A. The other options are other quantities of … |
+| 32 | Find the difference between compound interest and s… |  | Compound interest is 2050 and simple interest is 2000, so 2050 − 2000 = 50, option D. The other options are other quantities of t… |
+| 33 | Find the difference between compound interest and s… |  | Compound interest is 2496 and simple interest is 2400, so 2496 − 2400 = 96, option B. The other options are other quantities of t… |
+| 34 | Find the difference between compound interest and s… |  | Compound interest is 6360 and simple interest is 6000, so 6360 − 6000 = 360, option C. The other options are other quantities of … |
+| 35 | Find the difference between compound interest and s… |  | Compound interest is 4944 and simple interest is 4800, so 4944 − 4800 = 144, option D. The other options are other quantities of … |
+| 36 | Find the difference between compound interest and s… |  | Compound interest is 16125 and simple interest is 15000, so 16125 − 15000 = 1125, option A. The other options are other quantitie… |
+| 37 | Find the difference between compound interest and s… |  | Compound interest is 3310 and simple interest is 3000, so 3310 − 3000 = 310, option A. The other options are other quantities of … |
+| 38 | Find the difference between compound interest and s… |  | Compound interest is 3152.5 and simple interest is 3000, so 3152.5 − 3000 = 152.5, option B. The other options are other quantiti… |
+| 39 | Find the difference between compound interest and s… |  | Compound interest is 3895.68 and simple interest is 3600, so 3895.68 − 3600 = 295.68, option C. The other options are other quant… |
+| 40 | Find the difference between compound interest and s… |  | Compound interest is 10123.2 and simple interest is 9000, so 10123.2 − 9000 = 1123.2, option D. The other options are other quant… |
+| 41 | Find the compound amount on 20000 at 10% per annum … |  | The rate is split over 2 periods a year and the years are doubled, so 20000 × (1 + 10/200)^(1 × 2) = 22050, option C. The other o… |
+| 42 | Find the compound amount on 40000 at 8% per annum c… |  | The rate is split over 2 periods a year and the years are doubled, so 40000 × (1 + 8/200)^(1 × 2) = 43264, option B. The other op… |
+| 43 | Find the compound amount on 50000 at 12% per annum … |  | The rate is split over 2 periods a year and the years are doubled, so 50000 × (1 + 12/200)^(1 × 2) = 56180, option A. The other o… |
+| 44 | Find the compound amount on 16000 at 10% per annum … |  | The rate is split over 2 periods a year and the years are doubled, so 16000 × (1 + 10/200)^(2 × 2) = 19448.1, option D. The other… |
+| 45 | Find the compound amount on 25000 at 8% per annum c… |  | The rate is split over 2 periods a year and the years are doubled, so 25000 × (1 + 8/200)^(2 × 2) = 29246.46, option B. The other… |
+| 46 | Find the compound amount on 64000 at 5% per annum c… |  | The rate is split over 2 periods a year and the years are doubled, so 64000 × (1 + 5/200)^(1 × 2) = 67240, option C. The other op… |
+| 47 | Find the compound amount on 16000 at 12% per annum … |  | The rate is split over 4 periods a year and the years are doubled, so 16000 × (1 + 12/400)^(1 × 4) = 18008.14, option D. The othe… |
+| 48 | Find the compound amount on 25000 at 8% per annum c… |  | The rate is split over 4 periods a year and the years are doubled, so 25000 × (1 + 8/400)^(1 × 4) = 27060.8, option A. The other … |
+| 49 | Find the compound amount on 40000 at 10% per annum … |  | The rate is split over 4 periods a year and the years are doubled, so 40000 × (1 + 10/400)^(1 × 4) = 44152.52, option A. The othe… |
+| 50 | Find the compound amount on 50000 at 6% per annum c… |  | The rate is split over 4 periods a year and the years are doubled, so 50000 × (1 + 6/400)^(1 × 4) = 53068.18, option B. The other… |
+| 51 | Find the compound amount on 10000 if the rate is 10… |  | Each year grows the sum by its own rate, so 10000 × (1 + 10/100) × (1 + 20/100) = 13200, option C. The other options are other qu… |
+| 52 | Find the compound amount on 20000 if the rate is 5%… |  | Each year grows the sum by its own rate, so 20000 × (1 + 5/100) × (1 + 10/100) = 23100, option D. The other options are other qua… |
+| 53 | Find the compound amount on 15000 if the rate is 8%… |  | Each year grows the sum by its own rate, so 15000 × (1 + 8/100) × (1 + 12/100) = 18144, option C. The other options are other qua… |
+| 54 | Find the compound amount on 25000 if the rate is 6%… |  | Each year grows the sum by its own rate, so 25000 × (1 + 6/100) × (1 + 8/100) = 28620, option B. The other options are other quan… |
+| 55 | Find the compound amount on 40000 if the rate is 12… |  | Each year grows the sum by its own rate, so 40000 × (1 + 12/100) × (1 + 5/100) = 47040, option A. The other options are other qua… |
+| 56 | Find the effective annual rate of interest if the n… |  | Half the nominal rate is charged each half year, so (1 + 10/200)^2 − 1 = 0.1025, that is 10.25 per cent a year, option D. The oth… |
+| 57 | Find the effective annual rate of interest if the n… |  | Half the nominal rate is charged each half year, so (1 + 12/200)^2 − 1 = 0.1236, that is 12.36 per cent a year, option B. The oth… |
+| 58 | Find the effective annual rate of interest if the n… |  | Half the nominal rate is charged each half year, so (1 + 8/200)^2 − 1 = 0.0816, that is 8.16 per cent a year, option C. The other… |
+| 59 | Find the effective annual rate of interest if the n… |  | Half the nominal rate is charged each half year, so (1 + 15/200)^2 − 1 = 0.1556, that is 15.56 per cent a year, option D. The oth… |
+| 60 | Find the effective annual rate of interest if the n… |  | Half the nominal rate is charged each half year, so (1 + 20/200)^2 − 1 = 0.21, that is 21 per cent a year, option A. The other op… |
+| 61 | Find the effective annual rate of interest if the n… |  | Half the nominal rate is charged each half year, so (1 + 5/200)^2 − 1 = 0.0506, that is 5.06 per cent a year, option A. The other… |
+| 62 | A machine worth 80000 depreciates at 10% per annum.… |  | The value falls by 10 per cent a year, so 80000 × (1 − 10/100)^2 = 64800, option B. The other options are other quantities of thi… |
+| 63 | A machine worth 125000 depreciates at 20% per annum… |  | The value falls by 20 per cent a year, so 125000 × (1 − 20/100)^2 = 80000, option C. The other options are other quantities of th… |
+| 64 | A machine worth 64000 depreciates at 25% per annum.… |  | The value falls by 25 per cent a year, so 64000 × (1 − 25/100)^2 = 36000, option D. The other options are other quantities of thi… |
+| 65 | A machine worth 50000 depreciates at 8% per annum. … |  | The value falls by 8 per cent a year, so 50000 × (1 − 8/100)^2 = 42320, option C. The other options are other quantities of this … |
+| 66 | Find the compound interest on 30000 at 10% per annu… |  | The amount is 30000 × (1 + 10/100)^2 = 36300, and the interest is what is left after the principal, so 36300 − 30000 = 6300, opti… |
+| 67 | Find the compound interest on 45000 at 8% per annum… |  | The amount is 45000 × (1 + 8/100)^2 = 52488, and the interest is what is left after the principal, so 52488 − 45000 = 7488, optio… |
+| 68 | Find the compound interest on 60000 at 12% per annu… |  | The amount is 60000 × (1 + 12/100)^2 = 75264, and the interest is what is left after the principal, so 75264 − 60000 = 15264, opt… |
+| 69 | Find the compound interest on 75000 at 5% per annum… |  | The amount is 75000 × (1 + 5/100)^2 = 82687.5, and the interest is what is left after the principal, so 82687.5 − 75000 = 7687.5,… |
+| 70 | Find the compound interest on 90000 at 15% per annu… |  | The amount is 90000 × (1 + 15/100)^2 = 119025, and the interest is what is left after the principal, so 119025 − 90000 = 29025, o… |
+| 71 | Find the compound amount on 30000 at 10% per annum … |  | Each year the sum grows by 10 per cent, so 30000 × (1 + 10/100)^2 = 36300, option D. The other options are other quantities of th… |
+| 72 | Find the compound amount on 45000 at 8% per annum f… |  | Each year the sum grows by 8 per cent, so 45000 × (1 + 8/100)^2 = 52488, option A. The other options are other quantities of this… |
+| 73 | Find the compound amount on 60000 at 12% per annum … |  | Each year the sum grows by 12 per cent, so 60000 × (1 + 12/100)^2 = 75264, option A. The other options are other quantities of th… |
+| 74 | Find the compound amount on 75000 at 6% per annum f… |  | Each year the sum grows by 6 per cent, so 75000 × (1 + 6/100)^2 = 84270, option B. The other options are other quantities of this… |
+| 75 | Find the compound interest on 16000 at 10% per annu… |  | The amount is 16000 × (1 + 10/100)^2 = 19360, and the interest is what is left after the principal, so 19360 − 16000 = 3360, opti… |
+| 76 | Find the compound interest on 24000 at 8% per annum… |  | The amount is 24000 × (1 + 8/100)^2 = 27993.6, and the interest is what is left after the principal, so 27993.6 − 24000 = 3993.6,… |
+| 77 | Find the compound interest on 36000 at 12% per annu… |  | The amount is 36000 × (1 + 12/100)^2 = 45158.4, and the interest is what is left after the principal, so 45158.4 − 36000 = 9158.4… |
+| 78 | Find the compound interest on 48000 at 5% per annum… |  | The amount is 48000 × (1 + 5/100)^3 = 55566, and the interest is what is left after the principal, so 55566 − 48000 = 7566, optio… |
+| 79 | The compound amount after 2 years at 10% per annum … |  | Dividing the amount by the growth factor undoes the interest, so 14641 / (1 + 10/100)^2 = 12100, option A. The other options are … |
+| 80 | The compound amount after 2 years at 8% per annum i… |  | Dividing the amount by the growth factor undoes the interest, so 20736 / (1 + 8/100)^2 = 17777.78, option D. The other options ar… |
+| 81 | The compound amount after 2 years at 10% per annum … |  | Dividing the amount by the growth factor undoes the interest, so 33880 / (1 + 10/100)^2 = 28000, option B. The other options are … |
+| 82 | A sum of 10000 amounts to 11025 in 2 years at compo… |  | The growth factor is the square root of the ratio, so (11025/10000)^(1/2) − 1 = 0.05, that is 5 per cent, option C. The other opt… |
+| 83 | A sum of 16000 amounts to 17640 in 2 years at compo… |  | The growth factor is the square root of the ratio, so (17640/16000)^(1/2) − 1 = 0.05, that is 5 per cent, option D. The other opt… |
+| 84 | A sum of 40000 amounts to 44944 in 2 years at compo… |  | The growth factor is the square root of the ratio, so (44944/40000)^(1/2) − 1 = 0.06, that is 6 per cent, option A. The other opt… |
+| 85 | Find the difference between compound interest and s… |  | Compound interest is 2520 and simple interest is 2400, so 2520 − 2400 = 120, option A. The other options are other quantities of … |
+| 86 | Find the difference between compound interest and s… |  | Compound interest is 2995.2 and simple interest is 2880, so 2995.2 − 2880 = 115.2, option B. The other options are other quantiti… |
+| 87 | Find the difference between compound interest and s… |  | Compound interest is 3690 and simple interest is 3600, so 3690 − 3600 = 90, option C. The other options are other quantities of t… |
+| 88 | Find the difference between compound interest and s… |  | Compound interest is 6620 and simple interest is 6000, so 6620 − 6000 = 620, option D. The other options are other quantities of … |
+| 89 | Find the difference between compound interest and s… |  | Compound interest is 4728.75 and simple interest is 4500, so 4728.75 − 4500 = 228.75, option C. The other options are other quant… |
+| 90 | Find the compound amount on 10000 at 10% per annum … |  | The rate is split over 2 periods a year and the years are doubled, so 10000 × (1 + 10/200)^(2 × 2) = 12155.06, option B. The othe… |
+| 91 | Find the compound amount on 32000 at 8% per annum c… |  | The rate is split over 2 periods a year and the years are doubled, so 32000 × (1 + 8/200)^(1 × 2) = 34611.2, option A. The other … |
+| 92 | Find the compound amount on 64000 at 10% per annum … |  | The rate is split over 4 periods a year and the years are doubled, so 64000 × (1 + 10/400)^(1 × 4) = 70644.02, option D. The othe… |
+| 93 | Find the compound amount on 81000 at 8% per annum c… |  | The rate is split over 4 periods a year and the years are doubled, so 81000 × (1 + 8/400)^(1 × 4) = 87677, option B. The other op… |
+| 94 | Find the compound amount on 12000 if the rate is 10… |  | Each year grows the sum by its own rate, so 12000 × (1 + 10/100) × (1 + 15/100) = 15180, option C. The other options are other qu… |
+| 95 | Find the compound amount on 20000 if the rate is 8%… |  | Each year grows the sum by its own rate, so 20000 × (1 + 8/100) × (1 + 10/100) = 23760, option D. The other options are other qua… |
+| 96 | Find the effective annual rate of interest if the n… |  | Half the nominal rate is charged each half year, so (1 + 6/200)^2 − 1 = 0.0609, that is 6.09 per cent a year, option A. The other… |
+| 97 | Find the effective annual rate of interest if the n… |  | Half the nominal rate is charged each half year, so (1 + 25/200)^2 − 1 = 0.2656, that is 26.56 per cent a year, option A. The oth… |
+| 98 | A machine worth 100000 depreciates at 10% per annum… |  | The value falls by 10 per cent a year, so 100000 × (1 − 10/100)^2 = 81000, option B. The other options are other quantities of th… |
+| 99 | A machine worth 80000 depreciates at 20% per annum.… |  | The value falls by 20 per cent a year, so 80000 × (1 − 20/100)^2 = 51200, option C. The other options are other quantities of thi… |
+| 100 | Find the compound interest on 15000 at 10% per annu… |  | The amount is 15000 × (1 + 10/100)^2 = 18150, and the interest is what is left after the principal, so 18150 − 15000 = 3150, opti… |
+| 101 | Find the compound interest on 24000 at 12% per annu… |  | The amount is 24000 × (1 + 12/100)^2 = 30105.6, and the interest is what is left after the principal, so 30105.6 − 24000 = 6105.6… |
 
 ## Verification
 

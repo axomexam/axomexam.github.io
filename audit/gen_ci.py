@@ -131,6 +131,121 @@ def cands(stem):
     return out
 
 
+def head_line(q, value, K):
+    """one worked line, written so the arithmetic can be re-evaluated by audit/numtrace.py"""
+    stem = q['q']['en']
+    s = stem.lower()
+    if 'depreciates' in s:
+        p = float(re.search(r'worth ([\d,]+)', stem).group(1).replace(',', ''))
+        r = float(re.search(r'at ([\d.]+)%', stem).group(1))
+        n = int(re.search(r'after (\d+) year', stem).group(1))
+        return ('The value falls by %s per cent a year, so %s × (1 − %s/100)^%d = %s, option %s.'
+                % (fmt(r), fmt(p), fmt(r), n, fmt(value), K))
+    if 'effective annual rate' in s:
+        r = float(re.search(r'nominal rate is ([\d.]+)%', stem).group(1))
+        return ('Half the nominal rate is charged each half year, so (1 + %s/200)^2 − 1 = %s, that is %s per cent a '
+                'year, option %s.' % (fmt(r), round(value / 100, 4), fmt(value), K))
+    if 'for the first year and' in s:
+        p = float(re.search(r'on ([\d,]+)', stem).group(1).replace(',', ''))
+        r1 = float(re.search(r'rate is ([\d.]+)% for the first', stem).group(1))
+        r2 = float(re.search(r'([\d.]+)% for the second', stem).group(1))
+        return ('Each year grows the sum by its own rate, so %s × (1 + %s/100) × (1 + %s/100) = %s, option %s.'
+                % (fmt(p), fmt(r1), fmt(r2), fmt(value), K))
+    if 'difference between compound interest and simple interest' in s:
+        p = float(re.search(r'on (?:₹)?([\d,]+)', stem).group(1).replace(',', ''))
+        r = float(re.search(r'at ([\d.]+)%', stem).group(1))
+        n = int(re.search(r'for (\d+) year', stem).group(1))
+        ci_v = p * (1 + r / 100) ** n - p
+        si_v = p * r * n / 100
+        return ('Compound interest is %s and simple interest is %s, so %s − %s = %s, option %s.'
+                % (fmt(ci_v), fmt(si_v), fmt(ci_v), fmt(si_v), fmt(value), K))
+    if 'compounded half-yearly' in s or 'compounded quarterly' in s:
+        p = float(re.search(r'on ([\d,]+)', stem).group(1).replace(',', ''))
+        r = float(re.search(r'at ([\d.]+)%', stem).group(1))
+        n = int(re.search(r'for (\d+) year', stem).group(1))
+        times = 2 if 'half-yearly' in s else 4
+        return ('The rate is split over %d periods a year and the years are doubled, so %s × (1 + %s/%d)^(%d × %d) = '
+                '%s, option %s.' % (times, fmt(p), fmt(r), 100 * times, n, times, fmt(value), K))
+    if 'find the principal' in s:
+        n = int(float(re.search(r'after (\d+) year', s).group(1)))
+        r = float(re.search(r'at ([\d.]+)%', s).group(1))
+        a = float(re.search(r'is ([\d,]+(?:\.\d+)?)', s).group(1).replace(',', ''))
+        return ('Dividing the amount by the growth factor undoes the interest, so %s / (1 + %s/100)^%d = %s, option %s.'
+                % (fmt(a), fmt(r), n, fmt(value), K))
+    if 'find the rate percent' in s or ('will' in s and 'amount to' in s):
+        p = float(re.search(r'(?:of|will) (?:₹)?([\d,]+)', stem).group(1).replace(',', ''))
+        a = float(re.search(r'to (?:₹)?([\d,]+)', stem).group(1).replace(',', ''))
+        n = int(re.search(r'in (\d+) year', stem).group(1))
+        word = {2: 'square', 3: 'cube'}.get(n, '%dth' % n)
+        return ('The growth factor is the %s root of the ratio, so (%s/%s)^(1/%d) − 1 = %s, that is %s per cent, '
+                'option %s.' % (word, fmt(a), fmt(p), n, round(value / 100, 4), fmt(value), K))
+    p = float(re.search(r'on ([\d,]+)', stem).group(1).replace(',', ''))
+    r = float(re.search(r'at ([\d.]+)%', stem).group(1))
+    n = int(re.search(r'for (\d+) year', stem).group(1))
+    a = p * (1 + r / 100) ** n
+    if 'compound amount' in s:
+        return ('Each year the sum grows by %s per cent, so %s × (1 + %s/100)^%d = %s, option %s.'
+                % (fmt(r), fmt(p), fmt(r), n, fmt(value), K))
+    return ('The amount is %s × (1 + %s/100)^%d = %s, and the interest is what is left after the principal, so '
+            '%s − %s = %s, option %s.' % (fmt(p), fmt(r), n, fmt(a), fmt(a), fmt(p), fmt(value), K))
+
+
+def head_line_as(q, value, K):
+    """the same line in Assamese, with the same figures"""
+    en = head_line(q, value, K)
+    stem = q['q']['en']
+    s = stem.lower()
+    if 'depreciates' in s:
+        return ('মূল্য বছৰি %s শতাংশ হ্ৰাস পায়, গতিকে %s × (1 − %s/100)^%d = %s, বিকল্প %s.'
+                % (fmt(float(re.search(r'at ([\d.]+)%', stem).group(1))),
+                   fmt(float(re.search(r'worth ([\d,]+)', stem).group(1).replace(',', ''))),
+                   fmt(float(re.search(r'at ([\d.]+)%', stem).group(1))),
+                   int(re.search(r'after (\d+) year', stem).group(1)), fmt(value), K))
+    if 'effective annual rate' in s:
+        r = fmt(float(re.search(r'nominal rate is ([\d.]+)%', stem).group(1)))
+        return ('আধা বছৰত নামমাত্ৰ হাৰৰ আধা লগা যায়, গতিকে (1 + %s/200)^2 − 1 = %s, অৰ্থাৎ বছৰি %s শতাংশ, বিকল্প %s.'
+                % (r, round(value / 100, 4), fmt(value), K))
+    if 'for the first year and' in s:
+        return ('প্ৰতিটো বছৰে নিজৰ হাৰেৰে ধন বঢ়ায়, গতিকে %s × (1 + %s/100) × (1 + %s/100) = %s, বিকল্প %s.'
+                % (fmt(float(re.search(r'on ([\d,]+)', stem).group(1).replace(',', ''))),
+                   fmt(float(re.search(r'rate is ([\d.]+)% for the first', stem).group(1))),
+                   fmt(float(re.search(r'([\d.]+)% for the second', stem).group(1))), fmt(value), K))
+    if 'difference between compound interest and simple interest' in s:
+        p = float(re.search(r'on (?:₹)?([\d,]+)', stem).group(1).replace(',', ''))
+        r = float(re.search(r'at ([\d.]+)%', stem).group(1))
+        n = int(re.search(r'for (\d+) year', stem).group(1))
+        ci_v = p * (1 + r / 100) ** n - p
+        si_v = p * r * n / 100
+        return ('চক্ৰবৃদ্ধি সুত %s আৰু সৰল সুত %s, গতিকে %s − %s = %s, বিকল্প %s.'
+                % (fmt(ci_v), fmt(si_v), fmt(ci_v), fmt(si_v), fmt(value), K))
+    if 'compounded half-yearly' in s or 'compounded quarterly' in s:
+        times = 2 if 'half-yearly' in s else 4
+        return ('হাৰ বছৰত %d ভাগত ভাগ হয় আৰু বছৰ দুগুণ হয়, গতিকে %s × (1 + %s/%d)^(%d × %d) = %s, বিকল্প %s.'
+                % (times, fmt(float(re.search(r'on ([\d,]+)', stem).group(1).replace(',', ''))),
+                   fmt(float(re.search(r'at ([\d.]+)%', stem).group(1))), 100 * times,
+                   int(re.search(r'for (\d+) year', stem).group(1)), times, fmt(value), K))
+    if 'find the principal' in s:
+        return ('মুঠক বৃদ্ধিৰ গুণকৰে হৰণ কৰিলে সুত আঁতৰি যায়, গতিকে %s / (1 + %s/100)^%d = %s, বিকল্প %s.'
+                % (fmt(float(re.search(r'is ([\d,]+(?:\.\d+)?)', s).group(1).replace(',', ''))),
+                   fmt(float(re.search(r'at ([\d.]+)%', s).group(1))),
+                   int(float(re.search(r'after (\d+) year', s).group(1))), fmt(value), K))
+    if 'find the rate percent' in s or ('will' in s and 'amount to' in s):
+        return ('বৃদ্ধিৰ গুণক অনুপাতৰ %d সংখ্যক মূল, গতিকে (%s/%s)^(1/%d) − 1 = %s, অৰ্থাৎ %s শতাংশ, বিকল্প %s.'
+                % (int(re.search(r'in (\d+) year', stem).group(1)),
+                   fmt(float(re.search(r'to (?:₹)?([\d,]+)', stem).group(1).replace(',', ''))),
+                   fmt(float(re.search(r'(?:of|will) (?:₹)?([\d,]+)', stem).group(1).replace(',', ''))),
+                   int(re.search(r'in (\d+) year', stem).group(1)), round(value / 100, 4), fmt(value), K))
+    p = float(re.search(r'on ([\d,]+)', stem).group(1).replace(',', ''))
+    r = float(re.search(r'at ([\d.]+)%', stem).group(1))
+    n = int(re.search(r'for (\d+) year', stem).group(1))
+    a = p * (1 + r / 100) ** n
+    if 'compound amount' in s:
+        return ('প্ৰতি বছৰে ধন %s শতাংশেৰে বাঢ়ে, গতিকে %s × (1 + %s/100)^%d = %s, বিকল্প %s.'
+                % (fmt(r), fmt(p), fmt(r), n, fmt(value), K))
+    return ('মুঠ %s × (1 + %s/100)^%d = %s, আৰু সুত হ’ল মূলধন বাদ দিয়াৰ পিছত ৰোৱা ধন, গতিকে %s − %s = %s, বিকল্প %s.'
+            % (fmt(p), fmt(r), n, fmt(a), fmt(a), fmt(p), fmt(value), K))
+
+
 def main():
     qs = json.load(open(P, encoding='utf8'))
     qs = qs['questions'] if isinstance(qs, dict) else qs
@@ -139,9 +254,8 @@ def main():
         cs = cands(stem)
         value, head_name_en, head_name_as = cs[0]
         K = LETTER[q['correct']]
-        head_en = ('The quantity asked for is %s, so the answer is %s, which is option %s.'
-                   % (head_name_en, fmt(value), K))
-        head_as = ('শুধা ৰাশিটো %s, গতিকে উত্তৰ %s, যি বিকল্প %s।' % (head_name_as, fmt(value), K))
+        head_en = head_line(q, value, K)
+        head_as = head_line_as(q, value, K)
         parts_en, parts_as = [], []
         for j, o in enumerate(q['options']):
             if j == q['correct']:
