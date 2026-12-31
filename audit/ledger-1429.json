@@ -1,0 +1,47 @@
+{
+ "batch": 1429,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/rrb-ntpc/general-awareness/general-science/biology/question-001.json"
+ ],
+ "rows": 310,
+ "why": "first audit. Eight rows were defective before prose could start: two had a question and option set that came from different rows, one had two correct answers among the options, and five carried negative stems.",
+ "rows_rewritten": 310,
+ "stems_rewritten": 8,
+ "keys_changed": 0,
+ "method": "Each row checked on the one organ, process, scientist, vitamin or classification it names. Where two rows share a fact the pair was split so each states a different thing.",
+ "stem_repairs": {
+  "note": "row 4 asked for an organelle with functions as options; row 298 asked what ornithology studies with branch names as options; row 245 (unicellular eukaryote) had Amoeba and Yeast both correct; rows 32, 43, 153, 233, 247 had negative stems; row 141 printed 'flower' through 'flowering'",
+  "rows": [
+   4,
+   32,
+   43,
+   141,
+   153,
+   233,
+   245,
+   247,
+   298
+  ]
+ },
+ "key_changes": {
+  "note": "none",
+  "rows": []
+ },
+ "option_repairs": {
+  "count": 2,
+  "note": "DAP and DNA carried the bare acronym as Assamese text"
+ },
+ "gates": {
+  "audit_file": "clean 310 / failing 0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=79 B=78 C=75 D=78, PASS",
+  "no_removal": "PASS 310 to 310",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS 0 reused cells",
+  "skeleton": "PASS"
+ },
+ "cross_file_repairs": {},
+ "notes": "rows 227/233 both concern solar energy and rows 32/55 both concern a lysosome's membrane and position; each explanation names the neighbouring fact so the pairs read as deliberate."
+}
