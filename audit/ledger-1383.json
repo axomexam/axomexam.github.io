@@ -1,0 +1,46 @@
+{
+ "batch": 1383,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/numerical-aptitude/data-combinatorics/permutation-combination/question-001.json"
+ ],
+ "rows": 95,
+ "why": "first audit of this file. Every explanation was 6 to 31 words, a bare formula line with no note on the wrong options and no Check line. Row 63 repeated row 1 word for word (the word APPLE, same options, same answer).",
+ "rows_rewritten": 95,
+ "stems_rewritten": 1,
+ "options_rewritten": 1,
+ "keys_changed": 0,
+ "method": "all 95 keys recomputed before any text was written: nCr, nPr, n!/(repeats!), (n-1)! for a circle, nC2 for handshakes, nC3 minus nCk for the at-least-one-woman rows, n(n-3)/2 for diagonals and k^n for distributions. All 95 were correct. Each explanation now names the formula in words, shows the arithmetic and says what each wrong option represents.",
+ "duplicate_repair": {
+  "note": "row 63 was the same question as row 1",
+  "rows": [
+   63
+  ],
+  "was": "APPLE",
+  "now": "HAPPY"
+ },
+ "gates": {
+  "audit_file": "PASS 95 clean, 0 failing, 0 advisory",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A24 B24 C24 D23",
+  "no_removal": "PASS 95->95 rows, 380->380 options",
+  "verified_coverage": "PASS 95/95",
+  "digits945": "PASS",
+  "scan_quality": "PASS 95 rows, 0 reused cells",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 36,
+  "en_median": 44,
+  "as_min": 35,
+  "as_median": 41
+ },
+ "verified": {
+  "rows": 95,
+  "page_confirmed": 0,
+  "row_only": 95,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "limitation": "counts follow the standard formulas; no row needed a rounding note."
+}
