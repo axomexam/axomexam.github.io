@@ -1,0 +1,46 @@
+{
+ "batch": 1380,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/numerical-aptitude/arithmetic/problems-on-trains/question-001.json"
+ ],
+ "rows": 94,
+ "why": "first audit of this file: every explanation was 8 to 11 words, a bare formula line with no distance statement, no reason for rejecting the other options and no Check line. Two blocks of four rows were scaled clones that shared one option set and one answer.",
+ "rows_rewritten": 94,
+ "stems_rewritten": 4,
+ "keys_changed": 0,
+ "method": "all 94 keys recomputed from the row figures before any text was written; every explanation now states the km/h to m/s conversion, the distance that must be covered (train plus platform, both lengths, or the difference of speeds), the division, and what speed each wrong option would need.",
+ "duplicate_repairs": {
+  "note": "63-66 all answered 12.0 and 67-70 all answered 20.0 with the same option sets; 64, 66, 68 and 70 were repointed to a platform case, an opposite-direction case, a bridge case and an overtaking case.",
+  "rows": [
+   64,
+   66,
+   68,
+   70
+  ]
+ },
+ "gates": {
+  "audit_file": "PASS 94 clean, 0 failing, 0 advisory",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A25 B24 C23 D22, longest run 2",
+  "no_removal": "PASS 94->94 rows, 376->376 options",
+  "verified_coverage": "PASS 94/94",
+  "digits945": "PASS",
+  "scan_quality": "PASS 94 rows, 0 reused cells",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 46,
+  "en_median": 60,
+  "as_min": 41,
+  "as_median": 51
+ },
+ "verified": {
+  "rows": 94,
+  "page_confirmed": 0,
+  "row_only": 94,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "limitation": "answers are rounded to two decimals where the division does not terminate."
+}
