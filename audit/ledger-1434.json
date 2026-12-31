@@ -1,0 +1,53 @@
+{
+ "batch": 1434,
+ "date": "2026-12-31",
+ "files": [
+  "data/exams/rrb-ntpc/general-awareness/current-affairs/sports/question-001.json"
+ ],
+ "rows": 161,
+ "rows_below_35_before": 152,
+ "rows_below_35_after": 0,
+ "method": "The 2025-26 sports record: cricket world cups and leagues, the Milan-Cortina Winter Games, the Glasgow Commonwealth Games, the Nagoya Asian Games, tennis, chess, hockey, football, athletics and the federation championships of the year.",
+ "key_check": "No row was confirmed against an outside page in this pass; every row is recorded unconfirmed in the verified sheet with a note and no quote.",
+ "fixes": {
+  "detail": "see the corrections list in the verified sheet and the option table in report-batch-1434.md",
+  "stems": [
+   23,
+   27,
+   4,
+   83
+  ],
+  "keys": [
+   8,
+   93,
+   95,
+   99,
+   130
+  ],
+  "options_rebuilt": [
+   47,
+   61,
+   93,
+   95
+  ]
+ },
+ "verified": {
+  "rows": 161,
+  "page_confirmed": 0,
+  "row_only": 0,
+  "unverified_owner": 161,
+  "unverified_rows": "all rows, listed as unconfirmed in the verified sheet"
+ },
+ "gates": {
+  "audit_file": "PASS 160 clean 0 failing",
+  "advice": "PASS 160 clean 0 failing",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS",
+  "coverage": "PASS 1370 files audited, 10 pending"
+ },
+ "notes": "Eleven rows carried a real defect, not just thin text: four stems printed their own answer (4, 23, 27, 83), five keys pointed at the wrong option (8, 93, 95, 99, 130) and four option sets were rebuilt because every option was a year or a city while the stem asked for something else (47, 61, 93, 95)."
+}
