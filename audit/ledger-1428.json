@@ -1,0 +1,40 @@
+{
+ "batch": 1428,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/rrb-ntpc/general-awareness/general-science/physics/question-001.json"
+ ],
+ "rows": 305,
+ "why": "first audit. Two rows were defective before prose could start: one stem printed its own answer and one carried a claim the standard treatment does not support.",
+ "rows_rewritten": 305,
+ "stems_rewritten": 2,
+ "keys_changed": 0,
+ "method": "Each row checked on the one law, unit, value or device it asks for. Numerical rows carry the working and name where the wrong options come from.",
+ "stem_repairs": {
+  "note": "row 95 claimed the stethoscope works on persistence of hearing, which actually explains the 0.1 s echo rule; row 298 printed its own answer",
+  "rows": [
+   95,
+   298
+  ]
+ },
+ "key_changes": {
+  "note": "none",
+  "rows": []
+ },
+ "option_repairs": {
+  "count": 146,
+  "note": "option cells carrying dimensions, formulae, symbol expressions or numeric values with units now carry an Assamese gloss; the gate reports only the first untranslated option per row, so a direct scan of every cell was needed"
+ },
+ "gates": {
+  "audit_file": "clean 305 / failing 0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=77 B=76 C=76 D=76, PASS",
+  "no_removal": "PASS 305 to 305",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS 0 reused cells",
+  "skeleton": "PASS"
+ },
+ "cross_file_repairs": {},
+ "notes": "rows 256 and 257 both turn on Pascal's law (hydraulic lift, hydraulic brakes) and rows 250/251 are the compiler-style pair of this file only in name; the explanations name the neighbour so the pairs read as deliberate."
+}
