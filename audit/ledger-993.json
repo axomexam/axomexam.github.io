@@ -52,5 +52,31 @@
  "notes": [
   "No key was changed: all 185 answers match their fetched sentence or the stated rule."
  ],
- "final_state": "150 rows, every answer traced, every sentence rebuilt."
+ "final_state": "150 rows, every answer traced, every sentence rebuilt.",
+ "follow_up_993b": {
+  "date": "2026-12-30",
+  "why": "150 of 150 explanations were the \"the row asks ... the row describes a process\" template; the gates passed on length alone.",
+  "work": "all 150 rewritten in three stages of 50.",
+  "keys": "150 keys re-checked; three corrected: row 98 and row 113 (UNESCO listing is the Bihu dance, not Sattriya) and row 120 (Kherai is the Bodo festival, as row 46 already said).",
+  "gates": {
+   "audit_file": "clean 149, failing 0, 1 advisory (row 68)",
+   "advice": "clean 149, failing 0",
+   "crosscheck": "A0 C0 E0 F0 G0",
+   "answer_positions": "PASS",
+   "no_removal": "PASS 150 to 150",
+   "script_check": "PASS",
+   "verified_coverage": "PASS 150 of 150",
+   "scan_quality": "PASS"
+  },
+  "open_question": "row 53 asks which Dhuliya artist passed away recently; the death record is not in the corpus and the key could not be verified. Needs an owner check.",
+  "defects_found_and_fixed": [
+   "row 68 omits \"Dhemaji\" while the stem asks about the Dhemaji area, which trips en_off_topic; rewritten.",
+   "stage 2 was committed with clean 149 / failing 1 before the gate output was read; fixed and amended."
+  ],
+  "artifacts": [
+   "audit/verified-assam-police-combo-assam-history-geography-polity-economy-assam-art-culture-folk-dances-question-001.json",
+   "audit/deep-scan-993b.md",
+   "audit/report-batch-993b.md"
+  ]
+ }
 }
