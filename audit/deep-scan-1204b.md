@@ -1,4 +1,4 @@
-# Deep scan - Ecology and environment,每 row on its own term (batch 1204b), 36 questions
+# Deep scan - Ecology and environment, every row on its own term (batch 1204b), 36 questions
 
 | # | stem | key | fact the answer rests on | rejected options | verdict |
 |---|---|---|---|---|---|
