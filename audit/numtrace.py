@@ -10,11 +10,13 @@ unparsed rather than failed, so the coverage of the check stays visible.
 import json
 import re
 import sys
+from fractions import Fraction as Fr
 
 NUM = r'[0-9]+(?:\.[0-9]+)?'
 SUPS = '⁰¹²³⁴⁵⁶⁷⁸⁹'
 LEFT = r'[0-9][0-9\s.,()+\-*/×÷−–^' + SUPS + r']*'
-PAIR = re.compile(r'(?<![0-9/,.' + SUPS + r'])' + LEFT + r'\s*=\s*(' + NUM + ')')
+RHS = r'(?:\d+/\d+|' + NUM + r')'
+PAIR = re.compile(r'(?<![0-9/,' + SUPS + r'])' + LEFT + r'\s*=\s*(' + RHS + ')')
 FACT = re.compile(r'(\d+)\s*=\s*([0-9' + SUPS + r'× ]+)')
 SUP = str.maketrans(SUPS, '0123456789')
 
@@ -76,17 +78,19 @@ def check_file(path):
             if re.search(r'\.\s', left):
                 unparsed += 1
                 continue
-            stated = float(m.group(1))
+            stated = Fr(m.group(1))
             try:
-                value = eval(to_python(left), {'__builtins__': {}}, {})
+                exact = re.sub(r'(\d+)/(\d+)', r'FR(\1,\2)', to_python(left))
+                value = eval(exact, {'__builtins__': {}},
+                             {'FR': lambda a, b: Fr(int(a), int(b))})
             except Exception:
                 unparsed += 1
                 continue
-            if not isinstance(value, (int, float)):
+            if not isinstance(value, (int, float, Fr)):
                 unparsed += 1
                 continue
             pairs += 1
-            if abs(float(value) - stated) > 0.02:
+            if abs(float(value) - float(stated)) > 0.02:
                 bad.append((i, '%s = %s' % (left, m.group(1)), float(value)))
     print('%-58s rows %3d  sums %3d  factors %3d  unparsed %3d  wrong %d'
           % (path.split('/')[-3], len(qs), pairs, facts, unparsed, len(bad)))

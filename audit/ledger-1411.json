@@ -1,0 +1,44 @@
+{
+ "batch": 1411,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/numerical-aptitude/arithmetic/simplification-bodmas/question-001.json"
+ ],
+ "rows": 103,
+ "why": "first audit. All 103 keys held when recomputed in exact fractions, but eight rows carried a float turned into a seventeen-digit fraction as an option, and every explanation was a single line of answer.",
+ "rows_rewritten": 103,
+ "options_rewritten": 8,
+ "keys_changed": 0,
+ "stems_rewritten": 0,
+ "method": "audit/simp.py evaluates each stem with Fraction arithmetic: BODMAS chains, reciprocal multiplication, mixed numbers, root sums, (a+b)^2-(a-b)^2 = 4ab, cube differences, continued fractions inside out, decimal roots, LCM sums, percentages. audit/gen_simp.py writes the working in both languages and names each wrong option by the quantity it equals.",
+ "option_repairs": {
+  "note": "rows 81-88 had a float-fraction option such as 1385722962267845/18014398509481984; replaced by 1 over the LCM of the denominators",
+  "rows": [
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88
+  ]
+ },
+ "key_changes": {
+  "note": "none",
+  "rows": []
+ },
+ "gates": {
+  "audit_file": "clean 103 / failing 0, advice clean",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=26 B=26 C=26 D=25, PASS",
+  "no_removal": "PASS 103 to 103",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS 0 reused cells",
+  "numtrace": "PASS 71 sums, 0 unparsed, 0 wrong",
+  "skeleton": "PASS",
+  "hand_check": "10 random rows recomputed by hand, all correct"
+ },
+ "checker_repair": "numtrace now reads a fraction right-hand side (a/b) and evaluates the left side in exact fractions; before this it read 4/3 as 4 and flagged correct rows."
+}
