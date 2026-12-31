@@ -41,5 +41,14 @@
  "final_state": "36 rows, both languages complete, keys unchanged.",
  "repairs": {
   "sources": "audit/verified-dhs-dme-technical-technical-science-biology-ecology-environment-question-001.json"
+ },
+ "follow_up": {
+  "date": "2026-12-30",
+  "why": "rows 12-35 were thin and five failed the gate; the file had been closed with half the rows in house shape.",
+  "did": "rewrote rows 12-35 to the house shape; no key or stem changed.",
+  "gates": "clean 36, crosscheck A0 C0 E0 F0 G0, positions PASS, no_removal PASS 36 to 36, digits PASS, script_check PASS, skeleton PASS",
+  "artifacts": [
+   "audit/verified-dhs-dme-technical-ecology-environment-question-001.json"
+  ]
  }
 }
