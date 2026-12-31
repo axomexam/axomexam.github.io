@@ -3,7 +3,7 @@
 import importlib.util as u
 import json
 
-FILES = ('audit/qe1-1387.py',)
+FILES = ('audit/qe1-1387.py', 'audit/qe2-1387.py')
 P = 'data/exams/dhs-dme-technical/numerical-aptitude/algebra-geometry/quadratic-linear-equations/question-001.json'
 
 
