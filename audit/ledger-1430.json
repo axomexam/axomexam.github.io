@@ -1,0 +1,41 @@
+{
+ "batch": 1430,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/rrb-ntpc/general-awareness/general-science/chemistry/question-001.json"
+ ],
+ "rows": 320,
+ "why": "first audit. No key was wrong and no stem printed its answer; the defects sat in the option cells, 145 of which carried a bare element symbol, molecular formula or functional group as their Assamese text.",
+ "rows_rewritten": 320,
+ "stems_rewritten": 0,
+ "keys_changed": 0,
+ "method": "Every row checked on the one law, formula, process or compound name it asks for. Ordinary-name rows were checked against the chemical name, and history-of-chemistry rows against the person.",
+ "stem_repairs": {
+  "note": "none",
+  "rows": []
+ },
+ "key_changes": {
+  "note": "none",
+  "rows": []
+ },
+ "option_repairs": {
+  "count": 145,
+  "note": "element symbols, molecular formulas, functional groups and PVC now carry an Assamese label naming the kind of symbol; bare numbers were left as data"
+ },
+ "gates": {
+  "audit_file": "clean 320 / failing 0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=81 B=80 C=80 D=79, PASS",
+  "no_removal": "PASS 320 to 320",
+  "digits945": "PASS",
+  "script_check": "PASS 0 Devanagari letters",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS 0 reused cells",
+  "skeleton": "PASS"
+ },
+ "cross_file_repairs": {
+  "note": "Devanagari drift fixed in 8 cells across chemistry, physics and biology; new gate added",
+  "files": 3
+ },
+ "notes": "rows 183/184/185 all key CaCO3 and rows 166/179 both key a catalyst; each explanation names the neighbour so the series reads as deliberate."
+}
