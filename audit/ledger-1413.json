@@ -1,0 +1,59 @@
+{
+ "batch": 1413,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/logical-reasoning/non-verbal-reasoning/general-non-verbal-reasoning/question-001.json"
+ ],
+ "rows": 105,
+ "why": "first audit. Four keys pointed at the wrong figure, two odd-one-out rows had no visible rule, and every explanation was one sentence.",
+ "rows_rewritten": 105,
+ "options_rewritten": 6,
+ "keys_changed": 4,
+ "stems_rewritten": 0,
+ "method": "Each figure row was settled from the geometry it draws: the transform chain of every option (rotate, scale(-1 1), scale(1 -1)) settles rotation, water and mirror rows; polygon side counts settle the odd-one-out rows; the circle marker and the #a5b4fc shading settle the two belong rows; the line coordinates settle the counting rows by counting every square and rectangle the lines complete; the die rule settles the dice rows.",
+ "key_changes": {
+  "note": "rows 17-20: the odd one is the figure without the small inner circle, and the key pointed at a figure that has one",
+  "rows": [
+   17,
+   18,
+   19,
+   20
+  ]
+ },
+ "option_repairs": {
+  "note": "rows 14 and 15: the three non-key figures now carry consecutive side counts (6, 7, 8 and 7, 8, 9) so the rule is visible against 5 and 6",
+  "rows": [
+   14,
+   15
+  ]
+ },
+ "data_repairs": {
+  "note": "104 options carried an empty fig placeholder, which made all four options the same picture for the duplicate check",
+  "rows": "all text-option rows"
+ },
+ "counting_verified": {
+  "rows": [
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   76,
+   77
+  ],
+  "note": "squares 5, 9, 14, 36, 8, 18, 11, 20 and rectangles 9, 36, 18, 20 all reproduced from the line coordinates"
+ },
+ "gates": {
+  "audit_file": "clean 105 / failing 0, advice clean",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=23 B=25 C=27 D=30, PASS",
+  "no_removal": "PASS 105 to 105",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS 0 reused cells",
+  "skeleton": "PASS",
+  "hand_check": "the eight counting rows, sixteen dice rows, four odd-one-out runs and twenty-three factual rows checked by rule"
+ },
+ "cross_file_repairs": {}
+}
