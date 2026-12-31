@@ -55,5 +55,29 @@
   "A stem that names the place or the thing it asks about leaks the answer — the Guwahati auction centre and the law of supply both had to be reworded.",
   "Acronyms of government schemes may stay in English, but they need an Assamese gloss or the language gate rightly flags them."
  ],
- "final_state": "334 rows, every key confirmed by reading, every sentence built on a stated fact and at least 35 words in both languages, no answer printed in a stem"
+ "final_state": "334 rows, every key confirmed by reading, every sentence built on a stated fact and at least 35 words in both languages, no answer printed in a stem",
+ "follow_up_911c": {
+  "date": "2026-12-30",
+  "why": "165 of 165 explanations were the \"the row asks ... the row describes a process\" template; gates passed on length alone.",
+  "work": "all 165 rewritten in four stages (45/45/45/30).",
+  "keys": "165 keys re-checked; none changed.",
+  "gates": {
+   "audit_file": "clean 165, failing 0",
+   "advice": "clean 165, failing 0",
+   "crosscheck": "A0 C0 E0 F0 G0",
+   "answer_positions": "PASS",
+   "no_removal": "PASS 165 to 165",
+   "script_check": "PASS",
+   "verified_coverage": "PASS 165 of 165",
+   "scan_quality": "PASS"
+  },
+  "defects_found_and_fixed": [
+   "no key errors found; 21 rows tripped as_stub_of_en across the four stages and each got one concrete Assamese sentence."
+  ],
+  "artifacts": [
+   "audit/verified-adre-grade-4-social-studies-economy-environment-indian-assam-economy-question-001.json",
+   "audit/deep-scan-911c.md",
+   "audit/report-batch-911c.md"
+  ]
+ }
 }
