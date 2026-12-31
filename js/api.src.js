@@ -351,14 +351,29 @@ const API = (() => {
     try { return await fetchJSON(url); } catch (e) { return {}; }
   }
 
-  /* ---- One sub-category question bank ----
-     Every *.json file inside the sub-category folder is either ONE question
-     object with bilingual text + 4 options, or an ARRAY of such question
-     objects (the "practice" layout). Files are discovered from the public
-     GitHub Contents API so newly uploaded questions appear automatically.
-     When that API is unavailable (offline / local preview), the folder's
-     index.json manifest lists the files to load. An index.json manifest is
-     never treated as a question. */
+  // Match the files rendered into the HTML. Empty manifests represent hubs
+  // or upcoming topics. A failed chunk must never be cached as a complete set.
+  async function readQuestionBank(relDir) {
+    const url = name => CONFIG.USE_REMOTE ? rawUrl(relDir + "/" + name) : "/" + relDir + "/" + name;
+    const manifest = await fetchJSON(url("index.json"));
+    const names = manifest && manifest.files;
+    if (!Array.isArray(names) || names.some(name =>
+      typeof name !== "string" || !/^[\w-]+\.json$/i.test(name) || /^index\.json$/i.test(name)
+    ) || new Set(names).size !== names.length) throw new Error("Bad manifest " + relDir);
+    const chunks = await Promise.all(names.slice().sort((a, b) =>
+      a.localeCompare(b, "en", { numeric: true, sensitivity: "base" })
+    ).map(async name => {
+      const data = await fetchJSON(url(name));
+      const rows = Array.isArray(data) ? data : [data];
+      if (!rows.length || rows.some(row => !row || typeof row !== "object" ||
+          Array.isArray(row) || !(row.q || row.question || row.question_en || row.english))) {
+        throw new Error("Bad questions in " + relDir + "/" + name);
+      }
+      return rows.map(row => row.file ? row : { ...row, file: name });
+    }));
+    return chunks.flat();
+  }
+
   async function listExamQuestions(examId, sectionId, subId, childId) {
     const cfg = CONFIG.EXAMS || {};
     const dir = cfg.DIR || "data/exams";
@@ -373,75 +388,7 @@ const API = (() => {
     const cacheKey = relDir;
     if (examQuestionCache[cacheKey]) return examQuestionCache[cacheKey];
 
-    const relUrl = (name) => (CONFIG.USE_REMOTE ? rawUrl(`${relDir}/${name}`) : `/${relDir}/${name}`);
-    const isManifest = (name) => /^index\.json$/i.test(name);
-
-    let files = [];
-
-    /* Discover question files from the GitHub Contents API */
-    const loadFromApi = async () => {
-      try {
-        const owner = cfg.OWNER || "axomexam";
-        const repo = cfg.REPO || "axomexam.github.io";
-        const branch = cfg.BRANCH || "main";
-        const items = await fetchJSON(
-          `${API_BASE}/repos/${owner}/${repo}/contents/${relDir}?ref=${branch}`
-        );
-        return (Array.isArray(items) ? items : [])
-          .filter((i) => i.type === "file" && /\.json$/i.test(i.name) && !isManifest(i.name))
-          .map((i) => ({ name: i.name, url: i.download_url || relUrl(i.name) }));
-      } catch (e) {
-        return [];
-      }
-    };
-
-    /* The folder's index.json manifest (works offline / local preview) */
-    const loadFromManifest = async () => {
-      try {
-        const man = await fetchJSON(relUrl("index.json"));
-        const list = (man && Array.isArray(man.files)) ? man.files : [];
-        return list
-          .filter((n) => typeof n === "string" && /\.json$/i.test(n) && !isManifest(n))
-          .map((name) => ({ name, url: relUrl(name) }));
-      } catch (e) {
-        return [];
-      }
-    };
-
-    /* Prefer the folder's index.json manifest: it is a same-origin fetch and
-       lists every question file, so one topic costs a single request. The
-       GitHub Contents API is only the discovery path when the site is built to
-       read straight from GitHub (USE_REMOTE) or when no manifest is present —
-       it is rate limited to 60 requests an hour for anonymous callers. */
-    if (CONFIG.USE_REMOTE) {
-      files = await loadFromApi();
-      if (!files.length) files = await loadFromManifest();
-    } else {
-      files = await loadFromManifest();
-      if (!files.length) files = await loadFromApi();
-    }
-
-    files.sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true, sensitivity: "base" }));
-
-    const records = await Promise.all(files.map(async (f) => {
-      try {
-        const data = await fetchJSON(f.url);
-        if (Array.isArray(data)) {
-          return data.map((item) => {
-            if (item && typeof item === "object" && !Array.isArray(item)) {
-              if (!item.file) item.file = f.name;
-              return item;
-            }
-            return null;
-          });
-        }
-        if (data && typeof data === "object" && !data.file) data.file = f.name;
-        return data;
-      } catch (e) {
-        return null;
-      }
-    }));
-    const result = records.filter(Boolean).flat().filter(Boolean);
+    const result = await readQuestionBank(relDir);
     examQuestionCache[cacheKey] = result;
     return result;
   }
@@ -469,11 +416,7 @@ const API = (() => {
 
   /* ---- Free Current Affairs ----
      data/current-affairs/index.json lists the sub-categories. Each
-     sub-category folder holds ONE JSON FILE PER QUESTION (bilingual Q&A with
-     an intro), auto-discovered from the public GitHub Contents API so newly
-     uploaded questions appear automatically. The folder's index.json carries
-     the topic intro + upload metadata and lists the files for the offline /
-     local-preview fallback. */
+     sub-category manifest lists the same question chunks as the HTML renderer. */
   async function listCurrentAffairs() {
     const cfg = CONFIG.CURRENT_AFFAIRS || {};
     const rel = cfg.INDEX || "data/current-affairs/index.json";
@@ -506,63 +449,7 @@ const API = (() => {
     const cacheKey = relDir;
     if (examQuestionCache[cacheKey]) return examQuestionCache[cacheKey];
 
-    const relUrl = (name) => (CONFIG.USE_REMOTE ? rawUrl(`${relDir}/${name}`) : `/${relDir}/${name}`);
-    const isManifest = (name) => /^index\.json$/i.test(name);
-
-    let files = [];
-
-    const loadFromApi = async () => {
-      try {
-        const owner = cfg.OWNER || "axomexam";
-        const repo = cfg.REPO || "axomexam.github.io";
-        const branch = cfg.BRANCH || "main";
-        const items = await fetchJSON(
-          `${API_BASE}/repos/${owner}/${repo}/contents/${relDir}?ref=${branch}`
-        );
-        return (Array.isArray(items) ? items : [])
-          .filter((i) => i.type === "file" && /\.json$/i.test(i.name) && !isManifest(i.name))
-          .map((i) => ({ name: i.name, url: i.download_url || relUrl(i.name) }));
-      } catch (e) {
-        return [];
-      }
-    };
-
-    const loadFromManifest = async () => {
-      try {
-        const man = await fetchJSON(relUrl("index.json"));
-        const list = (man && Array.isArray(man.files)) ? man.files : [];
-        return list
-          .filter((n) => typeof n === "string" && /\.json$/i.test(n) && !isManifest(n))
-          .map((name) => ({ name, url: relUrl(name) }));
-      } catch (e) {
-        return [];
-      }
-    };
-
-    files = await loadFromApi();
-    if (!files.length) files = await loadFromManifest();
-
-    files.sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true, sensitivity: "base" }));
-
-    const records = await Promise.all(files.map(async (f) => {
-      try {
-        const data = await fetchJSON(f.url);
-        if (Array.isArray(data)) {
-          return data.map((item) => {
-            if (item && typeof item === "object" && !Array.isArray(item)) {
-              if (!item.file) item.file = f.name;
-              return item;
-            }
-            return null;
-          });
-        }
-        if (data && typeof data === "object" && !data.file) data.file = f.name;
-        return data;
-      } catch (e) {
-        return null;
-      }
-    }));
-    const result = records.filter(Boolean).flat().filter(Boolean);
+    const result = await readQuestionBank(relDir);
     examQuestionCache[cacheKey] = result;
     return result;
   }
