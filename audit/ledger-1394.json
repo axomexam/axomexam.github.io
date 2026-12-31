@@ -1,0 +1,39 @@
+{
+ "batch": 1394,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/numerical-aptitude/arithmetic/time-speed-distance/question-001.json"
+ ],
+ "rows": 98,
+ "why": "first audit of this file. Every row was solved from its own arithmetic first, and 91 of 98 keys were right. The seven late-and-early rows were keyed at half the true distance: d/30 - d/40 = 2 gives 240, but the key was 120, and rows 86 and 87 had no option carrying 120 or 200 at all. 180 options carried a .0 decimal, so '240' and '120.0' sat in the same row and the four choices did not read as one set. All 98 explanations were a single line restating the answer, 5 to 26 words, with no method named and no Check line.",
+ "rows_rewritten": 98,
+ "options_rewritten": 180,
+ "keys_changed": 7,
+ "stems_rewritten": 0,
+ "method": "distance = speed x time, the harmonic mean for equal distances out and back, relative speed as a difference when chasing and a sum when closing, meeting time as distance over the sum, overtaking time as lap length over the speed difference, and d/v1 - d/v2 for the late-and-early rows.",
+ "key_repairs": {
+  "note": "the late-and-early rows keyed half the distance, and two option sets had to be rebuilt to carry the answer",
+  "rows": [
+   40,
+   41,
+   42,
+   43,
+   86,
+   87,
+   88
+  ]
+ },
+ "stem_repairs": {
+  "note": "none: every stem stated its own numbers",
+  "rows": []
+ },
+ "gates": {
+  "audit_file": "clean 98 / failing 0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=25 B=25 C=24 D=24, PASS",
+  "no_removal": "PASS 98 to 98 and 392 to 392",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS, 0 reused cells"
+ }
+}
