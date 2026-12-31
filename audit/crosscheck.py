@@ -99,6 +99,16 @@ def check_file(path):
         # A paragraph-ordering row hands over the very sentences it asks the reader to rank ("arrange the sentences in
         # the correct order", "which sentence comes first"), so the answer is one of the sentences printed in the stem
         # by construction. That is the task, not a leak.
+        # A blood-relation row states its facts with the same handful of kinship words it must answer with
+        # ("B is the sister of C" can only be answered Sister or Brother), and a coded row has to define the very
+        # relation it asks for ("'A - B' means A is the mother of B"). Printing the word is the chain, not the answer:
+        # knowing that a symbol means "mother of" still leaves the reader to walk the chain.
+        kinship = bool(re.search(r'\b(mother|father|sister|brother|son|daughter|wife|husband|uncle|aunt|'
+                                 r'nephew|niece|cousin|grandfather|grandmother|grandson|granddaughter|'
+                                 r'related to|brother-in-law|sister-in-law|daughter-in-law)\b', s, re.I))
+        decoding = kinship and bool(re.search(r'\bmeans\b|\bis the (?:son|daughter|mother|father|sister|brother|'
+                                             r'wife|husband) of\b|\bof my\b|\bmy (?:father|mother|brother|'
+                                             r'sister|uncle|aunt)\b', s, re.I))
         ordering = bool(re.search(r'arrange the sentences in the correct order|which sentence comes|'
                                   r'immediately after this sentence|which pair of sentences', s, re.I))
         # A "which is greater: X or Y" row prints both candidates in the stem, so whichever one wins is already
@@ -118,7 +128,7 @@ def check_file(path):
         nsh = re.sub(r'\s+', ' ', re.sub(r'[^a-z0-9 -]', ' ', str(s).lower())).strip()
         token = re.search(r'(?<![\d\w-])' + re.escape(na) + r'(?![\d\w-])', nsh) if na else None
         if len(na) > 3 and token and not (selection or comparison or formation or improvement or ordering
-                                     or comprehension or pair):
+                                     or comprehension or pair or decoding):
             out.append(('A', i, f'answer text is printed in the stem: {a}'))
         # Only a four-digit year in the answer is compared: "500 and 1000 rupee notes" is a correct answer to a stem
         # that mentions 2016, and the digits there are a denomination, not a year.

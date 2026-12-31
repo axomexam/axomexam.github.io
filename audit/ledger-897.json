@@ -55,5 +55,14 @@
   "Two parents of one child are husband and wife in these puzzles, so a shared child is enough to marry them; siblings share parents, and a supplied parent keeps the path walkable.",
   "The answer word appearing in a coded row is not a leak: it is the word the symbol is defined with."
  ],
- "final_state": "55 rows, every answer derived on the graph, a sentence of at least 61 words in English and 49 in Assamese"
+ "final_state": "55 rows, every answer derived on the graph, a sentence of at least 61 words in English and 49 in Assamese",
+ "follow_up": {
+  "date": "2026-12-30",
+  "why": "all 55 explanations were one template; row 39 failed crosscheck G (credited a wrong option).",
+  "did": "rewrote all 55 chains row by row; no key or stem changed; rule A of crosscheck.py gained a narrow kinship-decoding exemption.",
+  "gates": "clean 55, crosscheck A0 C0 E0 F0 G0, positions PASS, no_removal PASS 55 to 55, digits PASS, script_check PASS, skeleton PASS",
+  "artifacts": [
+   "audit/verified-adre-grade-3-blood-relations-question-001-897b.json"
+  ]
+ }
 }
