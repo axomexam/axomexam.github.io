@@ -1,0 +1,52 @@
+{
+ "batch": 1408,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/numerical-aptitude/arithmetic/lcm-hcf/question-001.json"
+ ],
+ "rows": 102,
+ "why": "first audit. All 102 keys were right when recomputed, but six rows were degenerate (answer always 1, with 0 offered as a divisor), the factorisation text ran into the product and printed a false equality, and every explanation was thin.",
+ "rows_rewritten": 102,
+ "options_rewritten": 24,
+ "keys_changed": 0,
+ "stems_rewritten": 6,
+ "method": "audit/lcm.py recomputes each row by prime factorisation, by LCM of numerators over HCF of denominators for fractions, by scaling decimals, by HCF x LCM / given number, by LCM + remainder, by HCF of the numbers after the remainder is removed, by tiles (length / side) x (breadth / side), and by 2^(primes - 1) for the pair count. audit/gen_lcm.py writes the working in both languages and names each wrong option by the quantity it equals.",
+ "stem_repairs": {
+  "note": "rows 54-59 given remainders that leave a real HCF",
+  "rows": [
+   54,
+   55,
+   56,
+   57,
+   58,
+   59
+  ]
+ },
+ "option_repairs": {
+  "note": "the six rows above lost the invalid 0 option",
+  "rows": [
+   54,
+   55,
+   56,
+   57,
+   58,
+   59
+  ]
+ },
+ "key_changes": {
+  "note": "none",
+  "rows": []
+ },
+ "gates": {
+  "audit_file": "clean 102 / failing 0, advice clean",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=25 B=26 C=26 D=25, PASS",
+  "no_removal": "PASS 102 to 102",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS 0 reused cells",
+  "numtrace": "PASS 86 sums and 78 factorisations re-evaluated, 0 wrong",
+  "skeleton": "PASS biggest skeleton 3%",
+  "hand_check": "10 random rows recomputed by hand, all correct"
+ }
+}

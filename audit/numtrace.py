@@ -1,24 +1,29 @@
 """Check the arithmetic a file's explanations actually state.
 
-Every "expression = value" pair in the English text is evaluated, and the stated value must
-match. This catches prose that names the right answer but shows working that does not add up,
-which the word-count and duplicate-cell gates cannot see. Expressions that cannot be parsed
-(unbalanced brackets, root-three rows, algebra) are counted separately as unparsed rather than
-reported as failures, so the coverage of the check stays visible.
+Two shapes are checked:
+  * "expression = number" - the expression is evaluated and must give the number;
+  * "number = prime factors" - 24 = 2^3 x 3 must multiply back to 24.
+
+Expressions that cannot be parsed (algebra, root three, unbalanced brackets) are counted as
+unparsed rather than failed, so the coverage of the check stays visible.
 """
 import json
 import re
 import sys
 
 NUM = r'[0-9]+(?:\.[0-9]+)?'
-LEFT = r'[0-9][0-9\s.,()+\-*/×÷−–^²]*'
-PAIR = re.compile(LEFT + r'\s*=\s*(' + NUM + ')')
+SUPS = '⁰¹²³⁴⁵⁶⁷⁸⁹'
+LEFT = r'[0-9][0-9\s.,()+\-*/×÷−–^' + SUPS + r']*'
+PAIR = re.compile(r'(?<![0-9/,.' + SUPS + r'])' + LEFT + r'\s*=\s*(' + NUM + ')')
+FACT = re.compile(r'(\d+)\s*=\s*([0-9' + SUPS + r'× ]+)')
+SUP = str.maketrans(SUPS, '0123456789')
 
 
 def to_python(expr):
     e = (expr.replace('×', '*').replace('÷', '/').replace('−', '-').replace('–', '-')
          .replace('^', '**'))
-    e = re.sub(r'([0-9.])\s*²', r'\1**2', e)
+    for sup, dig in zip(SUPS[2:], range(2, 10)):
+        e = re.sub(r'([0-9.])\s*' + sup, r'\1**%d' % dig, e)
     e = re.sub(r'([0-9]),([0-9]{3})', r'\1\2', e)
     e = e.replace(' ', '')
     if e.count('(') != e.count(')'):
@@ -28,17 +33,37 @@ def to_python(expr):
     return e
 
 
-def check_file(path, verbose=False):
+def check_file(path):
     qs = json.load(open(path, encoding='utf8'))
     qs = qs['questions'] if isinstance(qs, dict) else qs
-    pairs = ok = unparsed = 0
+    pairs = unparsed = facts = 0
     bad = []
     for i, q in enumerate(qs):
         text = q['explanation']['en']
-        for frac, dec in (('½', '0.5'), ('¼', '0.25'), ('¾', '0.75'), ('⅓', '0.3333'), ('⅔', '0.6667')):
+        for frac, dec in (('½', '0.5'), ('¼', '0.25'), ('¾', '0.75')):
             text = text.replace(frac, dec)
+        for m in FACT.finditer(text):
+            rhs = m.group(2).strip()
+            if not re.search('[' + SUPS + ']', rhs) or '×' not in rhs:
+                continue
+            expr = rhs.replace('×', '*').replace(' ', '')
+            expr = re.sub(r'([0-9])([' + SUPS + '])',
+                          lambda mm: mm.group(1) + '**' + mm.group(2).translate(SUP), expr)
+            try:
+                value = eval(expr, {'__builtins__': {}}, {})
+            except Exception:
+                unparsed += 1
+                continue
+            facts += 1
+            if int(m.group(1)) != int(value):
+                bad.append((i, m.group(0).strip(), value))
         for m in PAIR.finditer(text):
-            if '√' in text[max(0, m.start() - 3):m.end() + 4]:
+            window = text[max(0, m.start() - 3):m.end() + 4]
+            if '√' in window:
+                unparsed += 1
+                continue
+            rest = text[m.end():m.end() + 3]
+            if re.match(r'\s*[' + SUPS + r']', rest) or re.match(r'\s*×', rest):
                 unparsed += 1
                 continue
             left = m.group(0)[:m.group(0).rindex('=')].strip()
@@ -48,21 +73,21 @@ def check_file(path, verbose=False):
             except Exception:
                 unparsed += 1
                 continue
+            if not isinstance(value, (int, float)):
+                unparsed += 1
+                continue
             pairs += 1
             if abs(float(value) - stated) > 0.02:
-                bad.append((i, left, stated, float(value)))
-            else:
-                ok += 1
-    print('%-64s rows %3d  sums checked %3d  unparsed %3d  wrong %d'
-          % (path.split('/')[-3], len(qs), pairs, unparsed, len(bad)))
-    for b in bad[:10]:
-        print('   row %d: "%s = %s" but it is %s' % b)
+                bad.append((i, '%s = %s' % (left, m.group(1)), float(value)))
+    print('%-58s rows %3d  sums %3d  factors %3d  unparsed %3d  wrong %d'
+          % (path.split('/')[-3], len(qs), pairs, facts, unparsed, len(bad)))
+    for b in bad[:8]:
+        print('   row %d: "%s" but it is %s' % b)
     return bad
 
 
 if __name__ == '__main__':
-    files = sys.argv[1:]
     worst = 0
-    for f in files:
+    for f in sys.argv[1:]:
         worst += len(check_file(f))
     print('RESULT: %s - %d wrong sums' % ('PASS' if worst == 0 else 'FAIL', worst))
