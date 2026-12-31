@@ -1,0 +1,54 @@
+{
+ "batch": 1410,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/numerical-aptitude/arithmetic/number-system/question-001.json"
+ ],
+ "rows": 103,
+ "why": "first audit. All 103 keys held when recomputed, but seven rows printed the answer in the stem as the base of the power, three rows offered options that cannot be a remainder at all, and every explanation was one line.",
+ "rows_rewritten": 103,
+ "options_rewritten": 40,
+ "keys_changed": 0,
+ "stems_rewritten": 10,
+ "method": "audit/num.py recomputes each row: LCM adjustments for add and subtract rows, the largest n-digit number meeting a divisibility condition, modular power cycles, unit-digit cycles, divisor counts from the exponents, divisor sums from geometric series, Legendre for trailing zeros and the highest power of a prime in a factorial, the alternating-sum test for 11, n(n+1)/2, and inclusion-exclusion. audit/gen_num.py writes the working in both languages and names each wrong option by the quantity it equals: another member of the digit cycle, the LCM itself, the selling price before the profit, and so on.",
+ "stem_repairs": {
+  "note": "rows 30, 34, 39, 42, 44, 45, 46 changed so the answer is not a number printed in the stem",
+  "rows": [
+   30,
+   34,
+   39,
+   42,
+   44,
+   45,
+   46
+  ]
+ },
+ "option_repairs": {
+  "note": "rows 32, 34, 37 had options at or above the modulus",
+  "rows": [
+   32,
+   34,
+   37
+  ]
+ },
+ "key_changes": {
+  "note": "none",
+  "rows": []
+ },
+ "gates": {
+  "audit_file": "clean 103 / failing 0, advice clean",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=25 B=29 C=24 D=25, PASS",
+  "no_removal": "PASS 103 to 103",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS 0 reused cells",
+  "numtrace": "PASS 85 sums and 20 factorisations, 0 wrong",
+  "skeleton": "PASS biggest skeleton 3%",
+  "hand_check": "10 random rows recomputed by hand, all correct"
+ },
+ "cross_file_repairs": {
+  "percentage": "rows 66, 67, 71 said 64000 x 1.12 x 1.12 = 81000, which is false; the growth factor for 12.5 percent is 1.125 and the generator was rounding to two decimals. Fixed in audit/gen_pct.py (exact decimals) and regenerated.",
+  "profit-loss-discount": "rows 60-64 rewritten with the discount and profit reasoning in both languages; that file is still 103 of 115 rows thin and stays pending."
+ }
+}

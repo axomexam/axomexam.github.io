@@ -17,9 +17,11 @@ def fmt(v):
     v = Fr(v)
     if v.denominator == 1:
         return str(v.numerator)
-    d = float(v)
-    s = '%.2f' % d
-    return s.rstrip('0').rstrip('.') if '.' in s else s
+    from decimal import Decimal, getcontext
+    getcontext().prec = 18
+    d = (Decimal(v.numerator) / Decimal(v.denominator)).normalize()
+    text = format(d, 'f')
+    return text.rstrip('0').rstrip('.') if '.' in text else text
 
 
 def solve(s):
@@ -138,9 +140,10 @@ def text_of(kind, a, ans):
         return ("Taking B's income as 100, A's is %s, so the gap %s is measured against A's %s: %s/%s x 100 = %s%%."
                 % (100 + a[0], a[0], 100 + a[0], a[0], 100 + a[0], fmt(ans)))
     if kind == 'consume':
-        return ('Expenditure is price x quantity, so after a %s%% rise the price is %s and the quantity must fall to '
-                '100/%s of its old value, a cut of %s/%s x 100 = %s%%.' % (a[0], 100 + a[0], 100 + a[0], a[0],
-                                                                         100 + a[0], fmt(ans)))
+        new = fmt(100 + a[0])
+        return ('Expenditure is price times quantity, so after a %s%% rise the price becomes %s and the quantity must '
+                'fall to 100/%s of its old value, a cut of %s/%s × 100 = %s%%.'
+                % (fmt(a[0]), new, new, fmt(a[0]), new, fmt(ans)))
     if kind == 'pop':
         return ('Growth compounds, so after two years the population is %s x %s x %s = %s, one factor for each year. '
                 'The second year grows on the larger base, which is why the final figure exceeds twice the first '

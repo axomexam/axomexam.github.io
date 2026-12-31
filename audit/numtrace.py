@@ -33,13 +33,19 @@ def to_python(expr):
     return e
 
 
+def normalise(text):
+    # older rows write multiplication as a bare x, which the parser would treat as a word break
+    text = re.sub(r'(?<=[\d)])\s+x\s+(?=[\d(])', ' × ', text)
+    return re.sub(r'(?<=\d),(?=\d{3}(?!\d))', '', text)
+
+
 def check_file(path):
     qs = json.load(open(path, encoding='utf8'))
     qs = qs['questions'] if isinstance(qs, dict) else qs
     pairs = unparsed = facts = 0
     bad = []
     for i, q in enumerate(qs):
-        text = q['explanation']['en']
+        text = normalise(q['explanation']['en'])
         for frac, dec in (('½', '0.5'), ('¼', '0.25'), ('¾', '0.75')):
             text = text.replace(frac, dec)
         for m in FACT.finditer(text):
@@ -67,6 +73,9 @@ def check_file(path):
                 unparsed += 1
                 continue
             left = m.group(0)[:m.group(0).rindex('=')].strip()
+            if re.search(r'\.\s', left):
+                unparsed += 1
+                continue
             stated = float(m.group(1))
             try:
                 value = eval(to_python(left), {'__builtins__': {}}, {})
