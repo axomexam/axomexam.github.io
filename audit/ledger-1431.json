@@ -1,0 +1,38 @@
+{
+ "batch": 1431,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/technical-science/biology/animal-zoology/question-001.json"
+ ],
+ "rows": 34,
+ "why": "first audit. One explanation credited a wrong option; every key was correct.",
+ "rows_rewritten": 34,
+ "stems_rewritten": 0,
+ "keys_changed": 0,
+ "method": "Each row checked on the animal, classification group or organ system it names.",
+ "stem_repairs": {
+  "note": "none",
+  "rows": []
+ },
+ "key_changes": {
+  "note": "none",
+  "rows": []
+ },
+ "option_repairs": {
+  "count": 0,
+  "note": "none needed"
+ },
+ "gates": {
+  "audit_file": "clean 34 / failing 0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS 34 to 34",
+  "digits945": "PASS",
+  "script_check": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS",
+  "skeleton": "PASS"
+ },
+ "cross_file_repairs": {},
+ "notes": "rows 3/6, 9/12/14, 16/32 and 17/20 repeat the same answer with different distractors."
+}
