@@ -1,0 +1,40 @@
+{
+ "batch": 1436,
+ "date": "2026-12-31",
+ "files": [
+  "data/exams/rrb-ntpc/general-awareness/current-affairs/science-tech-environment/question-001.json"
+ ],
+ "rows": 186,
+ "rows_below_35_before": 185,
+ "rows_below_35_after": 0,
+ "method": "The space, defence, energy, computing and life-science record: ISRO missions and launchers, the missile and submarine fleet, nuclear power, renewables, AI and networks, and the biology, health and environment questions.",
+ "key_check": "No row was confirmed against an outside page in this pass; every row is recorded unconfirmed in the verified sheet with a note and no quote.",
+ "fixes": {
+  "detail": "see report-batch-1436.md",
+  "stems": [
+   82,
+   172
+  ],
+  "keys": [],
+  "options_rebuilt": []
+ },
+ "verified": {
+  "rows": 186,
+  "page_confirmed": 0,
+  "row_only": 0,
+  "unverified_owner": 186,
+  "unverified_rows": "all rows, listed as unconfirmed in the verified sheet"
+ },
+ "gates": {
+  "audit_file": "PASS 186 clean 0 failing",
+  "advice": "PASS 186 clean 0 failing",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS",
+  "coverage": "PASS 1372 files audited, 8 pending"
+ },
+ "notes": "Two stems printed their own answer and were reworded: row 82 asked about a hydrogen fuel cell and keyed hydrogen, row 172 asked about the pulse polio programme and keyed polio."
+}
