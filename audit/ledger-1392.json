@@ -1,0 +1,41 @@
+{
+ "batch": 1392,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/numerical-aptitude/algebra-geometry/elementary-algebra/question-001.json"
+ ],
+ "rows": 98,
+ "why": "first audit of this file. Every row was solved by applying its identity to the numbers in the stem before any text was written, and 93 keys were right. Five keys sat on x + 1 instead of x: 2^(x+1) = 16 gives x + 1 = 4 and x = 3, but the key was 4, and the same slip ran through rows 43 to 46. Two rows repeated another row exactly (row 2 was the same x + 1/x = 3 as row 0, row 54 the same a + b = 10, ab = 21 as row 1). Four options were written as a division by one, (√6 - √5)/1 and 1/(1), and row 95 had √10 - √9 = 1, so its answer could be read straight off the stem. All 98 explanations were 6 to 29 words of English and 5 to 24 of Assamese with no identity named and no Check line.",
+ "rows_rewritten": 98,
+ "options_rewritten": 14,
+ "keys_changed": 5,
+ "stems_rewritten": 3,
+ "method": "apply the identity: (a+b)^2 - 2ab for a squared sum, (a+b+c)^2 - 2(ab+bc+ca) for three squares, (a+b+c)((a+b+c)^2 - 3(ab+bc+ca)) for the cube identity, the remainder theorem at the zero of the divisor, the conjugate for a surd denominator, equal bases for an exponent, and the difference of squares or cubes before evaluating.",
+ "key_repairs": {
+  "note": "the key pointed at the exponent x + 1 rather than at x",
+  "rows": [
+   42,
+   43,
+   44,
+   45,
+   46
+  ]
+ },
+ "stem_repairs": {
+  "note": "repeated another row exactly, or had an answer readable off the stem",
+  "rows": [
+   2,
+   54,
+   95
+  ]
+ },
+ "gates": {
+  "audit_file": "clean 98 / failing 0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=25 B=24 C=26 D=23, PASS",
+  "no_removal": "PASS 98 to 98 and 392 to 392",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS, 0 reused cells"
+ }
+}

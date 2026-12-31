@@ -25,8 +25,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Squaring both sides: (x + 1/x)² = x² + 2 + 1/x² = 9, so x² + 1/x² = 9 - 2 = 7.",
-      "as": "দুয়োপক্ষে বৰ্গ কৰক: (x + 1/x)² = x² + 2 + 1/x² = 9, সেয়ে x² + 1/x² = 9 - 2 = 7।"
+      "en": "Square the given equation: (x + 1/x)² = 3², which expands to x² + 2 + 1/x² = 9. The cross term is always 2, so x² + 1/x² = 9 - 2 = 7. The sign of the given sum decides whether the 2 is added or subtracted, and squaring alone stops one step too early. The other options fail the same test: 9 is squaring without subtracting 2; 11 is adding 2 instead of subtracting; 6 is subtracting the given value itself. Check: the identity gives 7 and no other option satisfies it.",
+      "as": "দিয়া সমীকৰণটোৰ বৰ্গ কৰো: (x + 1/x)² = 3², যিটো মুকলি কৰিলে x² + 2 + 1/x² = 9 হয়। মাজৰ পদটো সদায় 2, গতিকে x² + 1/x² = 9 - 2 = 7। দিয়া যোগফলৰ চিনেই ঠিক কৰে 2 যোগ নে বিয়োগ, আৰু মাত্ৰ বৰ্গ কৰিলে এখোজ আগতেই ৰৈ যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 9 হৈছে squaring without subtracting 2; 11 হৈছে adding 2 instead of subtracting; 6 হৈছে subtracting the given value itself। পৰীক্ষা: অভেদটোৱে 7 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -55,22 +55,18 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "a² + b² = (a + b)² - 2ab = 100 - 42 = 58.",
-      "as": "a² + b² = (a + b)² - 2ab = 100 - 42 = 58।"
+      "en": "Start from (a + b)² = a² + 2ab + b². With a + b = 10 the left side is 100, and 2ab is 2 x 21 = 42, so a² + b² = 100 - 42 = 58. Subtracting 2ab is what removes the cross term; subtracting ab once leaves half of it behind. The other options fail the same test: 79 is off by 21 from the value the identity gives; 100 is the square of the sum, with nothing taken off; 42 is off by 16 from the value the identity gives. Check: the identity gives 58 and no other option satisfies it.",
+      "as": "(a + b)² = a² + 2ab + b² ৰ পৰা আৰম্ভ কৰো। a + b = 10 হ'লে বাওঁপক্ষ 100, আৰু 2ab = 2 x 21 = 42, গতিকে a² + b² = 100 - 42 = 58। 2ab বিয়োগ কৰিলেই মাজৰ পদ আঁতৰে; ab এবাৰহে বিয়োগ কৰিলে তাৰ আধা থাকি যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 79 হৈছে অভেদে দিয়া মানৰ পৰা 21 ব্যৱধানত; 100 হৈছে the square of the sum, with nothing taken off; 42 হৈছে অভেদে দিয়া মানৰ পৰা 16 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 58 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
     "id": "num-elementary-algebra-001",
     "leaf": "elementary-algebra",
     "q": {
-      "en": "If x + 1/x = 3, find the value of x² + 1/x².",
-      "as": "যদি x + 1/x = 3, তেন্তে x² + 1/x² ৰ মান নিৰ্ণয় কৰা।"
+      "en": "If x - 1/x = 3, the value of x² + 1/x² is",
+      "as": "যদি x - 1/x = 3, তেন্তে x² + 1/x² ৰ মান"
     },
     "options": [
-      {
-        "en": "9",
-        "as": "9"
-      },
       {
         "en": "7",
         "as": "7"
@@ -80,14 +76,18 @@
         "as": "11"
       },
       {
+        "en": "9",
+        "as": "9"
+      },
+      {
         "en": "5",
         "as": "5"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Square both sides: (x + 1/x)² = x² + 2 + 1/x². So x² + 1/x² = 3² - 2 = 7.",
-      "as": "দুয়োপক্ষৰ বৰ্গ ল'লে x² + 1/x² = 3² - 2 = 7।"
+      "en": "Square the given equation: (x - 1/x)² = 3², which expands to x² - 2 + 1/x² = 9. The cross term is always 2, so x² + 1/x² = 9 + 2 = 11. The sign of the given sum decides whether the 2 is added or subtracted, and squaring alone stops one step too early. The other options fail the same test: 7 is subtracting 2 instead of adding it; 9 is squaring without the 2; 5 is off by 6 from the value the identity gives. Check: the identity gives 11 and no other option satisfies it.",
+      "as": "দিয়া সমীকৰণটোৰ বৰ্গ কৰো: (x - 1/x)² = 3², যিটো মুকলি কৰিলে x² - 2 + 1/x² = 9 হয়। মাজৰ পদটো সদায় 2, গতিকে x² + 1/x² = 9 + 2 = 11। দিয়া যোগফলৰ চিনেই ঠিক কৰে 2 যোগ নে বিয়োগ, আৰু মাত্ৰ বৰ্গ কৰিলে এখোজ আগতেই ৰৈ যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 7 হৈছে subtracting 2 instead of adding it; 9 হৈছে squaring without the 2; 5 হৈছে অভেদে দিয়া মানৰ পৰা 6 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 11 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -117,8 +117,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Square both sides: (x + 1/x)² = x² + 2 + 1/x². So x² + 1/x² = 4² - 2 = 14.",
-      "as": "দুয়োপক্ষৰ বৰ্গ ল'লে x² + 1/x² = 4² - 2 = 14।"
+      "en": "Square the given equation: (x + 1/x)² = 4², which expands to x² + 2 + 1/x² = 16. The cross term is always 2, so x² + 1/x² = 16 - 2 = 14. The sign of the given sum decides whether the 2 is added or subtracted, and squaring alone stops one step too early. The other options fail the same test: 16 is squaring without subtracting 2; 18 is adding 2 instead of subtracting; 12 is subtracting the given value itself. Check: the identity gives 14 and no other option satisfies it.",
+      "as": "দিয়া সমীকৰণটোৰ বৰ্গ কৰো: (x + 1/x)² = 4², যিটো মুকলি কৰিলে x² + 2 + 1/x² = 16 হয়। মাজৰ পদটো সদায় 2, গতিকে x² + 1/x² = 16 - 2 = 14। দিয়া যোগফলৰ চিনেই ঠিক কৰে 2 যোগ নে বিয়োগ, আৰু মাত্ৰ বৰ্গ কৰিলে এখোজ আগতেই ৰৈ যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 16 হৈছে squaring without subtracting 2; 18 হৈছে adding 2 instead of subtracting; 12 হৈছে subtracting the given value itself। পৰীক্ষা: অভেদটোৱে 14 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -148,8 +148,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Square both sides: (x + 1/x)² = x² + 2 + 1/x². So x² + 1/x² = 5² - 2 = 23.",
-      "as": "দুয়োপক্ষৰ বৰ্গ ল'লে x² + 1/x² = 5² - 2 = 23।"
+      "en": "Square the given equation: (x + 1/x)² = 5², which expands to x² + 2 + 1/x² = 25. The cross term is always 2, so x² + 1/x² = 25 - 2 = 23. The sign of the given sum decides whether the 2 is added or subtracted, and squaring alone stops one step too early. The other options fail the same test: 25 is squaring without subtracting 2; 27 is adding 2 instead of subtracting; 21 is off by 2 from the value the identity gives. Check: the identity gives 23 and no other option satisfies it.",
+      "as": "দিয়া সমীকৰণটোৰ বৰ্গ কৰো: (x + 1/x)² = 5², যিটো মুকলি কৰিলে x² + 2 + 1/x² = 25 হয়। মাজৰ পদটো সদায় 2, গতিকে x² + 1/x² = 25 - 2 = 23। দিয়া যোগফলৰ চিনেই ঠিক কৰে 2 যোগ নে বিয়োগ, আৰু মাত্ৰ বৰ্গ কৰিলে এখোজ আগতেই ৰৈ যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 25 হৈছে squaring without subtracting 2; 27 হৈছে adding 2 instead of subtracting; 21 হৈছে অভেদে দিয়া মানৰ পৰা 2 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 23 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -179,8 +179,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Square both sides: (x + 1/x)² = x² + 2 + 1/x². So x² + 1/x² = 6² - 2 = 34.",
-      "as": "দুয়োপক্ষৰ বৰ্গ ল'লে x² + 1/x² = 6² - 2 = 34।"
+      "en": "Square the given equation: (x + 1/x)² = 6², which expands to x² + 2 + 1/x² = 36. The cross term is always 2, so x² + 1/x² = 36 - 2 = 34. The sign of the given sum decides whether the 2 is added or subtracted, and squaring alone stops one step too early. The other options fail the same test: 36 is squaring without subtracting 2; 38 is adding 2 instead of subtracting; 32 is off by 2 from the value the identity gives. Check: the identity gives 34 and no other option satisfies it.",
+      "as": "দিয়া সমীকৰণটোৰ বৰ্গ কৰো: (x + 1/x)² = 6², যিটো মুকলি কৰিলে x² + 2 + 1/x² = 36 হয়। মাজৰ পদটো সদায় 2, গতিকে x² + 1/x² = 36 - 2 = 34। দিয়া যোগফলৰ চিনেই ঠিক কৰে 2 যোগ নে বিয়োগ, আৰু মাত্ৰ বৰ্গ কৰিলে এখোজ আগতেই ৰৈ যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 36 হৈছে squaring without subtracting 2; 38 হৈছে adding 2 instead of subtracting; 32 হৈছে অভেদে দিয়া মানৰ পৰা 2 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 34 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -210,8 +210,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Square both sides: (x + 1/x)² = x² + 2 + 1/x². So x² + 1/x² = 7² - 2 = 47.",
-      "as": "দুয়োপক্ষৰ বৰ্গ ল'লে x² + 1/x² = 7² - 2 = 47।"
+      "en": "Square the given equation: (x + 1/x)² = 7², which expands to x² + 2 + 1/x² = 49. The cross term is always 2, so x² + 1/x² = 49 - 2 = 47. The sign of the given sum decides whether the 2 is added or subtracted, and squaring alone stops one step too early. The other options fail the same test: 49 is squaring without subtracting 2; 51 is adding 2 instead of subtracting; 45 is off by 2 from the value the identity gives. Check: the identity gives 47 and no other option satisfies it.",
+      "as": "দিয়া সমীকৰণটোৰ বৰ্গ কৰো: (x + 1/x)² = 7², যিটো মুকলি কৰিলে x² + 2 + 1/x² = 49 হয়। মাজৰ পদটো সদায় 2, গতিকে x² + 1/x² = 49 - 2 = 47। দিয়া যোগফলৰ চিনেই ঠিক কৰে 2 যোগ নে বিয়োগ, আৰু মাত্ৰ বৰ্গ কৰিলে এখোজ আগতেই ৰৈ যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 49 হৈছে squaring without subtracting 2; 51 হৈছে adding 2 instead of subtracting; 45 হৈছে অভেদে দিয়া মানৰ পৰা 2 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 47 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -241,8 +241,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Square both sides: (x + 1/x)² = x² + 2 + 1/x². So x² + 1/x² = 8² - 2 = 62.",
-      "as": "দুয়োপক্ষৰ বৰ্গ ল'লে x² + 1/x² = 8² - 2 = 62।"
+      "en": "Square the given equation: (x + 1/x)² = 8², which expands to x² + 2 + 1/x² = 64. The cross term is always 2, so x² + 1/x² = 64 - 2 = 62. The sign of the given sum decides whether the 2 is added or subtracted, and squaring alone stops one step too early. The other options fail the same test: 64 is squaring without subtracting 2; 66 is adding 2 instead of subtracting; 60 is off by 2 from the value the identity gives. Check: the identity gives 62 and no other option satisfies it.",
+      "as": "দিয়া সমীকৰণটোৰ বৰ্গ কৰো: (x + 1/x)² = 8², যিটো মুকলি কৰিলে x² + 2 + 1/x² = 64 হয়। মাজৰ পদটো সদায় 2, গতিকে x² + 1/x² = 64 - 2 = 62। দিয়া যোগফলৰ চিনেই ঠিক কৰে 2 যোগ নে বিয়োগ, আৰু মাত্ৰ বৰ্গ কৰিলে এখোজ আগতেই ৰৈ যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 64 হৈছে squaring without subtracting 2; 66 হৈছে adding 2 instead of subtracting; 60 হৈছে অভেদে দিয়া মানৰ পৰা 2 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 62 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -272,8 +272,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Square both sides: (x + 1/x)² = x² + 2 + 1/x². So x² + 1/x² = 9² - 2 = 79.",
-      "as": "দুয়োপক্ষৰ বৰ্গ ল'লে x² + 1/x² = 9² - 2 = 79।"
+      "en": "Square the given equation: (x + 1/x)² = 9², which expands to x² + 2 + 1/x² = 81. The cross term is always 2, so x² + 1/x² = 81 - 2 = 79. The sign of the given sum decides whether the 2 is added or subtracted, and squaring alone stops one step too early. The other options fail the same test: 81 is squaring without subtracting 2; 83 is adding 2 instead of subtracting; 77 is off by 2 from the value the identity gives. Check: the identity gives 79 and no other option satisfies it.",
+      "as": "দিয়া সমীকৰণটোৰ বৰ্গ কৰো: (x + 1/x)² = 9², যিটো মুকলি কৰিলে x² + 2 + 1/x² = 81 হয়। মাজৰ পদটো সদায় 2, গতিকে x² + 1/x² = 81 - 2 = 79। দিয়া যোগফলৰ চিনেই ঠিক কৰে 2 যোগ নে বিয়োগ, আৰু মাত্ৰ বৰ্গ কৰিলে এখোজ আগতেই ৰৈ যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 81 হৈছে squaring without subtracting 2; 83 হৈছে adding 2 instead of subtracting; 77 হৈছে অভেদে দিয়া মানৰ পৰা 2 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 79 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -303,8 +303,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Square both sides: (x + 1/x)² = x² + 2 + 1/x². So x² + 1/x² = 10² - 2 = 98.",
-      "as": "দুয়োপক্ষৰ বৰ্গ ল'লে x² + 1/x² = 10² - 2 = 98।"
+      "en": "Square the given equation: (x + 1/x)² = 10², which expands to x² + 2 + 1/x² = 100. The cross term is always 2, so x² + 1/x² = 100 - 2 = 98. The sign of the given sum decides whether the 2 is added or subtracted, and squaring alone stops one step too early. The other options fail the same test: 100 is squaring without subtracting 2; 102 is adding 2 instead of subtracting; 96 is off by 2 from the value the identity gives. Check: the identity gives 98 and no other option satisfies it.",
+      "as": "দিয়া সমীকৰণটোৰ বৰ্গ কৰো: (x + 1/x)² = 10², যিটো মুকলি কৰিলে x² + 2 + 1/x² = 100 হয়। মাজৰ পদটো সদায় 2, গতিকে x² + 1/x² = 100 - 2 = 98। দিয়া যোগফলৰ চিনেই ঠিক কৰে 2 যোগ নে বিয়োগ, আৰু মাত্ৰ বৰ্গ কৰিলে এখোজ আগতেই ৰৈ যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 100 হৈছে squaring without subtracting 2; 102 হৈছে adding 2 instead of subtracting; 96 হৈছে অভেদে দিয়া মানৰ পৰা 2 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 98 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -334,8 +334,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "(a+b+c)² = a²+b²+c² + 2(ab+bc+ca). Hence a²+b²+c² = 10² - 2×30 = 40.",
-      "as": "(a+b+c)² = a²+b²+c² + 2(ab+bc+ca), সেয়ে a²+b²+c² = 40।"
+      "en": "Start from (a + b + c)² = a² + b² + c² + 2(ab + bc + ca). With the sum 10 the left side is 100, and twice the pairwise sum is 2 x 30 = 60, so a² + b² + c² = 100 - 60 = 40. The pairwise sum enters twice, which is the step most rows get wrong. The other options fail the same test: 100 is the square of the sum, with nothing taken off; 70 is the sum of the pairwise products taken off once; 160 is off by 120 from the value the identity gives. Check: the identity gives 40 and no other option satisfies it.",
+      "as": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca) ৰ পৰা আৰম্ভ কৰো। যোগফল 10 হ'লে বাওঁপক্ষ 100, আৰু যোৰে যোৰে পূৰণফলৰ দুগুণ 2 x 30 = 60, গতিকে a² + b² + c² = 100 - 60 = 40। যোৰে যোৰে যোগফল দুবাৰ আহে, সেই খোজটোৱেই বেছিভাগ শাৰীত ভুল হয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 100 হৈছে the square of the sum, with nothing taken off; 70 হৈছে the sum of the pairwise products taken off once; 160 হৈছে অভেদে দিয়া মানৰ পৰা 120 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 40 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -365,8 +365,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "(a+b+c)² = a²+b²+c² + 2(ab+bc+ca). Hence a²+b²+c² = 12² - 2×40 = 64.",
-      "as": "(a+b+c)² = a²+b²+c² + 2(ab+bc+ca), সেয়ে a²+b²+c² = 64।"
+      "en": "Start from (a + b + c)² = a² + b² + c² + 2(ab + bc + ca). With the sum 12 the left side is 144, and twice the pairwise sum is 2 x 40 = 80, so a² + b² + c² = 144 - 80 = 64. The pairwise sum enters twice, which is the step most rows get wrong. The other options fail the same test: 144 is the square of the sum, with nothing taken off; 104 is the sum of the pairwise products taken off once; 224 is off by 160 from the value the identity gives. Check: the identity gives 64 and no other option satisfies it.",
+      "as": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca) ৰ পৰা আৰম্ভ কৰো। যোগফল 12 হ'লে বাওঁপক্ষ 144, আৰু যোৰে যোৰে পূৰণফলৰ দুগুণ 2 x 40 = 80, গতিকে a² + b² + c² = 144 - 80 = 64। যোৰে যোৰে যোগফল দুবাৰ আহে, সেই খোজটোৱেই বেছিভাগ শাৰীত ভুল হয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 144 হৈছে the square of the sum, with nothing taken off; 104 হৈছে the sum of the pairwise products taken off once; 224 হৈছে অভেদে দিয়া মানৰ পৰা 160 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 64 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -396,8 +396,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "(a+b+c)² = a²+b²+c² + 2(ab+bc+ca). Hence a²+b²+c² = 15² - 2×60 = 105.",
-      "as": "(a+b+c)² = a²+b²+c² + 2(ab+bc+ca), সেয়ে a²+b²+c² = 105।"
+      "en": "Start from (a + b + c)² = a² + b² + c² + 2(ab + bc + ca). With the sum 15 the left side is 225, and twice the pairwise sum is 2 x 60 = 120, so a² + b² + c² = 225 - 120 = 105. The pairwise sum enters twice, which is the step most rows get wrong. The other options fail the same test: 225 is the square of the sum, with nothing taken off; 165 is the sum of the pairwise products taken off once; 345 is off by 240 from the value the identity gives. Check: the identity gives 105 and no other option satisfies it.",
+      "as": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca) ৰ পৰা আৰম্ভ কৰো। যোগফল 15 হ'লে বাওঁপক্ষ 225, আৰু যোৰে যোৰে পূৰণফলৰ দুগুণ 2 x 60 = 120, গতিকে a² + b² + c² = 225 - 120 = 105। যোৰে যোৰে যোগফল দুবাৰ আহে, সেই খোজটোৱেই বেছিভাগ শাৰীত ভুল হয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 225 হৈছে the square of the sum, with nothing taken off; 165 হৈছে the sum of the pairwise products taken off once; 345 হৈছে অভেদে দিয়া মানৰ পৰা 240 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 105 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -427,8 +427,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "(a+b+c)² = a²+b²+c² + 2(ab+bc+ca). Hence a²+b²+c² = 9² - 2×20 = 41.",
-      "as": "(a+b+c)² = a²+b²+c² + 2(ab+bc+ca), সেয়ে a²+b²+c² = 41।"
+      "en": "Start from (a + b + c)² = a² + b² + c² + 2(ab + bc + ca). With the sum 9 the left side is 81, and twice the pairwise sum is 2 x 20 = 40, so a² + b² + c² = 81 - 40 = 41. The pairwise sum enters twice, which is the step most rows get wrong. The other options fail the same test: 81 is the square of the sum, with nothing taken off; 61 is the sum of the pairwise products taken off once; 121 is off by 80 from the value the identity gives. Check: the identity gives 41 and no other option satisfies it.",
+      "as": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca) ৰ পৰা আৰম্ভ কৰো। যোগফল 9 হ'লে বাওঁপক্ষ 81, আৰু যোৰে যোৰে পূৰণফলৰ দুগুণ 2 x 20 = 40, গতিকে a² + b² + c² = 81 - 40 = 41। যোৰে যোৰে যোগফল দুবাৰ আহে, সেই খোজটোৱেই বেছিভাগ শাৰীত ভুল হয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 81 হৈছে the square of the sum, with nothing taken off; 61 হৈছে the sum of the pairwise products taken off once; 121 হৈছে অভেদে দিয়া মানৰ পৰা 80 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 41 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -458,8 +458,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "(a+b+c)² = a²+b²+c² + 2(ab+bc+ca). Hence a²+b²+c² = 14² - 2×50 = 96.",
-      "as": "(a+b+c)² = a²+b²+c² + 2(ab+bc+ca), সেয়ে a²+b²+c² = 96।"
+      "en": "Start from (a + b + c)² = a² + b² + c² + 2(ab + bc + ca). With the sum 14 the left side is 196, and twice the pairwise sum is 2 x 50 = 100, so a² + b² + c² = 196 - 100 = 96. The pairwise sum enters twice, which is the step most rows get wrong. The other options fail the same test: 196 is the square of the sum, with nothing taken off; 146 is the sum of the pairwise products taken off once; 296 is off by 200 from the value the identity gives. Check: the identity gives 96 and no other option satisfies it.",
+      "as": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca) ৰ পৰা আৰম্ভ কৰো। যোগফল 14 হ'লে বাওঁপক্ষ 196, আৰু যোৰে যোৰে পূৰণফলৰ দুগুণ 2 x 50 = 100, গতিকে a² + b² + c² = 196 - 100 = 96। যোৰে যোৰে যোগফল দুবাৰ আহে, সেই খোজটোৱেই বেছিভাগ শাৰীত ভুল হয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 196 হৈছে the square of the sum, with nothing taken off; 146 হৈছে the sum of the pairwise products taken off once; 296 হৈছে অভেদে দিয়া মানৰ পৰা 200 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 96 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -489,8 +489,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "(a+b+c)² = a²+b²+c² + 2(ab+bc+ca). Hence a²+b²+c² = 11² - 2×35 = 51.",
-      "as": "(a+b+c)² = a²+b²+c² + 2(ab+bc+ca), সেয়ে a²+b²+c² = 51।"
+      "en": "Start from (a + b + c)² = a² + b² + c² + 2(ab + bc + ca). With the sum 11 the left side is 121, and twice the pairwise sum is 2 x 35 = 70, so a² + b² + c² = 121 - 70 = 51. The pairwise sum enters twice, which is the step most rows get wrong. The other options fail the same test: 121 is the square of the sum, with nothing taken off; 86 is the sum of the pairwise products taken off once; 191 is off by 140 from the value the identity gives. Check: the identity gives 51 and no other option satisfies it.",
+      "as": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca) ৰ পৰা আৰম্ভ কৰো। যোগফল 11 হ'লে বাওঁপক্ষ 121, আৰু যোৰে যোৰে পূৰণফলৰ দুগুণ 2 x 35 = 70, গতিকে a² + b² + c² = 121 - 70 = 51। যোৰে যোৰে যোগফল দুবাৰ আহে, সেই খোজটোৱেই বেছিভাগ শাৰীত ভুল হয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 121 হৈছে the square of the sum, with nothing taken off; 86 হৈছে the sum of the pairwise products taken off once; 191 হৈছে অভেদে দিয়া মানৰ পৰা 140 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 51 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -520,8 +520,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "a³+b³+c³-3abc = (a+b+c)(a²+b²+c²-ab-bc-ca). Since a²+b²+c² = 6²-2×11, the value is 6×(6²-3×11) = 18.",
-      "as": "সূত্ৰমতে মান = 6×(6²-3×11) = 18।"
+      "en": "Use a³ + b³ + c³ - 3abc = (a + b + c)(a² + b² + c² - ab - bc - ca). The first bracket is 6, and the second is 36 - 22 - 11 = 3, so the value is 6 x 3 = 18. The second bracket is the square of the sum, less twice the pairwise sum, less the pairwise sum again. The other options fail the same test: 150 is off by 132 from the value the identity gives; 216 is the cube of the sum, with nothing taken off; 9 is off by 9 from the value the identity gives. Check: the identity gives 18 and no other option satisfies it.",
+      "as": "a³ + b³ + c³ - 3abc = (a + b + c)(a² + b² + c² - ab - bc - ca) ব্যৱহাৰ কৰো। প্ৰথম বন্ধনী 6, দ্বিতীয় বন্ধনী 36 - 22 - 11 = 3, গতিকে মান 6 x 3 = 18। দ্বিতীয় বন্ধনী হৈছে যোগফলৰ বৰ্গ, তাৰ পৰা যোৰে যোৰে যোগফলৰ দুগুণ, তাৰ পিছত যোৰে যোৰে যোগফল আকৌ এবাৰ। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 150 হৈছে অভেদে দিয়া মানৰ পৰা 132 ব্যৱধানত; 216 হৈছে the cube of the sum, with nothing taken off; 9 হৈছে অভেদে দিয়া মানৰ পৰা 9 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 18 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -551,8 +551,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "a³+b³+c³-3abc = (a+b+c)(a²+b²+c²-ab-bc-ca). Since a²+b²+c² = 8²-2×19, the value is 8×(8²-3×19) = 56.",
-      "as": "সূত্ৰমতে মান = 8×(8²-3×19) = 56।"
+      "en": "Use a³ + b³ + c³ - 3abc = (a + b + c)(a² + b² + c² - ab - bc - ca). The first bracket is 8, and the second is 64 - 38 - 19 = 7, so the value is 8 x 7 = 56. The second bracket is the square of the sum, less twice the pairwise sum, less the pairwise sum again. The other options fail the same test: 360 is off by 304 from the value the identity gives; 512 is the cube of the sum, with nothing taken off; 28 is off by 28 from the value the identity gives. Check: the identity gives 56 and no other option satisfies it.",
+      "as": "a³ + b³ + c³ - 3abc = (a + b + c)(a² + b² + c² - ab - bc - ca) ব্যৱহাৰ কৰো। প্ৰথম বন্ধনী 8, দ্বিতীয় বন্ধনী 64 - 38 - 19 = 7, গতিকে মান 8 x 7 = 56। দ্বিতীয় বন্ধনী হৈছে যোগফলৰ বৰ্গ, তাৰ পৰা যোৰে যোৰে যোগফলৰ দুগুণ, তাৰ পিছত যোৰে যোৰে যোগফল আকৌ এবাৰ। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 360 হৈছে অভেদে দিয়া মানৰ পৰা 304 ব্যৱধানত; 512 হৈছে the cube of the sum, with nothing taken off; 28 হৈছে অভেদে দিয়া মানৰ পৰা 28 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 56 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -582,8 +582,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "a³+b³+c³-3abc = (a+b+c)(a²+b²+c²-ab-bc-ca). Since a²+b²+c² = 10²-2×31, the value is 10×(10²-3×31) = 70.",
-      "as": "সূত্ৰমতে মান = 10×(10²-3×31) = 70।"
+      "en": "Use a³ + b³ + c³ - 3abc = (a + b + c)(a² + b² + c² - ab - bc - ca). The first bracket is 10, and the second is 100 - 62 - 31 = 7, so the value is 10 x 7 = 70. The second bracket is the square of the sum, less twice the pairwise sum, less the pairwise sum again. The other options fail the same test: 690 is off by 620 from the value the identity gives; 1000 is the cube of the sum, with nothing taken off; 35 is off by 35 from the value the identity gives. Check: the identity gives 70 and no other option satisfies it.",
+      "as": "a³ + b³ + c³ - 3abc = (a + b + c)(a² + b² + c² - ab - bc - ca) ব্যৱহাৰ কৰো। প্ৰথম বন্ধনী 10, দ্বিতীয় বন্ধনী 100 - 62 - 31 = 7, গতিকে মান 10 x 7 = 70। দ্বিতীয় বন্ধনী হৈছে যোগফলৰ বৰ্গ, তাৰ পৰা যোৰে যোৰে যোগফলৰ দুগুণ, তাৰ পিছত যোৰে যোৰে যোগফল আকৌ এবাৰ। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 690 হৈছে অভেদে দিয়া মানৰ পৰা 620 ব্যৱধানত; 1000 হৈছে the cube of the sum, with nothing taken off; 35 হৈছে অভেদে দিয়া মানৰ পৰা 35 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 70 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -613,8 +613,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "a³+b³+c³-3abc = (a+b+c)(a²+b²+c²-ab-bc-ca). Since a²+b²+c² = 7²-2×14, the value is 7×(7²-3×14) = 49.",
-      "as": "সূত্ৰমতে মান = 7×(7²-3×14) = 49।"
+      "en": "Use a³ + b³ + c³ - 3abc = (a + b + c)(a² + b² + c² - ab - bc - ca). The first bracket is 7, and the second is 49 - 28 - 14 = 7, so the value is 7 x 7 = 49. The second bracket is the square of the sum, less twice the pairwise sum, less the pairwise sum again. The other options fail the same test: 245 is off by 196 from the value the identity gives; 343 is the cube of the sum, with nothing taken off; 24 is off by 25 from the value the identity gives. Check: the identity gives 49 and no other option satisfies it.",
+      "as": "a³ + b³ + c³ - 3abc = (a + b + c)(a² + b² + c² - ab - bc - ca) ব্যৱহাৰ কৰো। প্ৰথম বন্ধনী 7, দ্বিতীয় বন্ধনী 49 - 28 - 14 = 7, গতিকে মান 7 x 7 = 49। দ্বিতীয় বন্ধনী হৈছে যোগফলৰ বৰ্গ, তাৰ পৰা যোৰে যোৰে যোগফলৰ দুগুণ, তাৰ পিছত যোৰে যোৰে যোগফল আকৌ এবাৰ। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 245 হৈছে অভেদে দিয়া মানৰ পৰা 196 ব্যৱধানত; 343 হৈছে the cube of the sum, with nothing taken off; 24 হৈছে অভেদে দিয়া মানৰ পৰা 25 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 49 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -644,8 +644,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "a³+b³+c³-3abc = (a+b+c)(a²+b²+c²-ab-bc-ca). Since a²+b²+c² = 9²-2×26, the value is 9×(9²-3×26) = 27.",
-      "as": "সূত্ৰমতে মান = 9×(9²-3×26) = 27।"
+      "en": "Use a³ + b³ + c³ - 3abc = (a + b + c)(a² + b² + c² - ab - bc - ca). The first bracket is 9, and the second is 81 - 52 - 26 = 3, so the value is 9 x 3 = 27. The second bracket is the square of the sum, less twice the pairwise sum, less the pairwise sum again. The other options fail the same test: 495 is off by 468 from the value the identity gives; 729 is the cube of the sum, with nothing taken off; 13 is off by 14 from the value the identity gives. Check: the identity gives 27 and no other option satisfies it.",
+      "as": "a³ + b³ + c³ - 3abc = (a + b + c)(a² + b² + c² - ab - bc - ca) ব্যৱহাৰ কৰো। প্ৰথম বন্ধনী 9, দ্বিতীয় বন্ধনী 81 - 52 - 26 = 3, গতিকে মান 9 x 3 = 27। দ্বিতীয় বন্ধনী হৈছে যোগফলৰ বৰ্গ, তাৰ পৰা যোৰে যোৰে যোগফলৰ দুগুণ, তাৰ পিছত যোৰে যোৰে যোগফল আকৌ এবাৰ। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 495 হৈছে অভেদে দিয়া মানৰ পৰা 468 ব্যৱধানত; 729 হৈছে the cube of the sum, with nothing taken off; 13 হৈছে অভেদে দিয়া মানৰ পৰা 14 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 27 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -675,8 +675,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "(x+a)(x+b) = x² + (a+b)x + ab, so the coefficient of x is 5+7 = 12.",
-      "as": "(x+a)(x+b) = x² + (a+b)x + ab, সেয়ে x ৰ সহগ 12।"
+      "en": "Expanding (x + 5)(x + 7) gives x² + 5x + 7x + 35, so the x-term collects 5 + 7 = 12 and the coefficient of x is 12. The coefficient is the sum of the two constants, while their product is the constant term and never the x-coefficient. The other options fail the same test: 35 is the constant term, which is the product; -2 is off by 14 from the value the identity gives; 13 is the coefficient plus one. Check: the identity gives 12 and no other option satisfies it.",
+      "as": "(x + 5)(x + 7) মুকলি কৰিলে x² + 5x + 7x + 35 পোৱা যায়, গতিকে x ৰ পদ 5 + 7 = 12, আৰু x ৰ সহগ 12। সহগটো দুয়ো ধ্ৰুৱকৰ যোগফল, আনহাতে পূৰণফলটো ধ্ৰুৱক পদ, x ৰ সহগ কেতিয়াও নহয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 35 হৈছে the constant term, which is the product; -2 হৈছে অভেদে দিয়া মানৰ পৰা 14 ব্যৱধানত; 13 হৈছে the coefficient plus one। পৰীক্ষা: অভেদটোৱে 12 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -706,8 +706,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "(x+a)(x+b) = x² + (a+b)x + ab, so the coefficient of x is 8+3 = 11.",
-      "as": "(x+a)(x+b) = x² + (a+b)x + ab, সেয়ে x ৰ সহগ 11।"
+      "en": "Expanding (x + 8)(x + 3) gives x² + 8x + 3x + 24, so the x-term collects 8 + 3 = 11 and the coefficient of x is 11. The coefficient is the sum of the two constants, while their product is the constant term and never the x-coefficient. The other options fail the same test: 24 is the constant term, which is the product; 5 is the difference of the two numbers; 12 is the coefficient plus one. Check: the identity gives 11 and no other option satisfies it.",
+      "as": "(x + 8)(x + 3) মুকলি কৰিলে x² + 8x + 3x + 24 পোৱা যায়, গতিকে x ৰ পদ 8 + 3 = 11, আৰু x ৰ সহগ 11। সহগটো দুয়ো ধ্ৰুৱকৰ যোগফল, আনহাতে পূৰণফলটো ধ্ৰুৱক পদ, x ৰ সহগ কেতিয়াও নহয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 24 হৈছে the constant term, which is the product; 5 হৈছে the difference of the two numbers; 12 হৈছে the coefficient plus one। পৰীক্ষা: অভেদটোৱে 11 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -737,8 +737,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "(x+a)(x+b) = x² + (a+b)x + ab, so the coefficient of x is 9+4 = 13.",
-      "as": "(x+a)(x+b) = x² + (a+b)x + ab, সেয়ে x ৰ সহগ 13।"
+      "en": "Expanding (x + 9)(x + 4) gives x² + 9x + 4x + 36, so the x-term collects 9 + 4 = 13 and the coefficient of x is 13. The coefficient is the sum of the two constants, while their product is the constant term and never the x-coefficient. The other options fail the same test: 36 is the constant term, which is the product; 5 is the difference of the two numbers; 14 is the coefficient plus one. Check: the identity gives 13 and no other option satisfies it.",
+      "as": "(x + 9)(x + 4) মুকলি কৰিলে x² + 9x + 4x + 36 পোৱা যায়, গতিকে x ৰ পদ 9 + 4 = 13, আৰু x ৰ সহগ 13। সহগটো দুয়ো ধ্ৰুৱকৰ যোগফল, আনহাতে পূৰণফলটো ধ্ৰুৱক পদ, x ৰ সহগ কেতিয়াও নহয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 36 হৈছে the constant term, which is the product; 5 হৈছে the difference of the two numbers; 14 হৈছে the coefficient plus one। পৰীক্ষা: অভেদটোৱে 13 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -768,8 +768,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "(x+a)(x+b) = x² + (a+b)x + ab, so the coefficient of x is 6+11 = 17.",
-      "as": "(x+a)(x+b) = x² + (a+b)x + ab, সেয়ে x ৰ সহগ 17।"
+      "en": "Expanding (x + 6)(x + 11) gives x² + 6x + 11x + 66, so the x-term collects 6 + 11 = 17 and the coefficient of x is 17. The coefficient is the sum of the two constants, while their product is the constant term and never the x-coefficient. The other options fail the same test: 66 is the constant term, which is the product; -5 is off by 22 from the value the identity gives; 18 is the coefficient plus one. Check: the identity gives 17 and no other option satisfies it.",
+      "as": "(x + 6)(x + 11) মুকলি কৰিলে x² + 6x + 11x + 66 পোৱা যায়, গতিকে x ৰ পদ 6 + 11 = 17, আৰু x ৰ সহগ 17। সহগটো দুয়ো ধ্ৰুৱকৰ যোগফল, আনহাতে পূৰণফলটো ধ্ৰুৱক পদ, x ৰ সহগ কেতিয়াও নহয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 66 হৈছে the constant term, which is the product; -5 হৈছে অভেদে দিয়া মানৰ পৰা 22 ব্যৱধানত; 18 হৈছে the coefficient plus one। পৰীক্ষা: অভেদটোৱে 17 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -799,8 +799,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "(x+a)(x+b) = x² + (a+b)x + ab, so the coefficient of x is 12+5 = 17.",
-      "as": "(x+a)(x+b) = x² + (a+b)x + ab, সেয়ে x ৰ সহগ 17।"
+      "en": "Expanding (x + 12)(x + 5) gives x² + 12x + 5x + 60, so the x-term collects 12 + 5 = 17 and the coefficient of x is 17. The coefficient is the sum of the two constants, while their product is the constant term and never the x-coefficient. The other options fail the same test: 60 is the constant term, which is the product; 7 is the difference of the two numbers; 18 is the coefficient plus one. Check: the identity gives 17 and no other option satisfies it.",
+      "as": "(x + 12)(x + 5) মুকলি কৰিলে x² + 12x + 5x + 60 পোৱা যায়, গতিকে x ৰ পদ 12 + 5 = 17, আৰু x ৰ সহগ 17। সহগটো দুয়ো ধ্ৰুৱকৰ যোগফল, আনহাতে পূৰণফলটো ধ্ৰুৱক পদ, x ৰ সহগ কেতিয়াও নহয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 60 হৈছে the constant term, which is the product; 7 হৈছে the difference of the two numbers; 18 হৈছে the coefficient plus one। পৰীক্ষা: অভেদটোৱে 17 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -830,8 +830,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "(x+a)(x+b) = x² + (a+b)x + ab, so the coefficient of x is 7+13 = 20.",
-      "as": "(x+a)(x+b) = x² + (a+b)x + ab, সেয়ে x ৰ সহগ 20।"
+      "en": "Expanding (x + 7)(x + 13) gives x² + 7x + 13x + 91, so the x-term collects 7 + 13 = 20 and the coefficient of x is 20. The coefficient is the sum of the two constants, while their product is the constant term and never the x-coefficient. The other options fail the same test: 91 is the constant term, which is the product; -6 is off by 26 from the value the identity gives; 21 is the coefficient plus one. Check: the identity gives 20 and no other option satisfies it.",
+      "as": "(x + 7)(x + 13) মুকলি কৰিলে x² + 7x + 13x + 91 পোৱা যায়, গতিকে x ৰ পদ 7 + 13 = 20, আৰু x ৰ সহগ 20। সহগটো দুয়ো ধ্ৰুৱকৰ যোগফল, আনহাতে পূৰণফলটো ধ্ৰুৱক পদ, x ৰ সহগ কেতিয়াও নহয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 91 হৈছে the constant term, which is the product; -6 হৈছে অভেদে দিয়া মানৰ পৰা 26 ব্যৱধানত; 21 হৈছে the coefficient plus one। পৰীক্ষা: অভেদটোৱে 20 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -861,8 +861,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "By the remainder theorem, substitute x = 2: 2³ + 1(2)² + -3(2) + 2 = 8.",
-      "as": "ভাগশেষ উপপাদ্য অনুসৰি x = 2 বহুৱাওঁলে 8 পোৱা যায়।"
+      "en": "The remainder theorem says the remainder of a polynomial divided by (x - 2) is the polynomial evaluated at x = 2. Putting x = 2 into x³ + x² - 3x + 2 gives 8, so the remainder is 8. Long division gives the same figure, because the remainder is exactly the value the polynomial takes at the zero of the divisor. The other options fail the same test: 10 is off by 2 from the value the identity gives; 6 is off by 2 from the value the identity gives; 16 is off by 8 from the value the identity gives. Check: the identity gives 8 and no other option satisfies it.",
+      "as": "ভাগশেষ উপপাদ্য অনুসৰি (x - 2) ৰে হৰণ কৰিলে ভাগশেষ হৈছে বহুপদটো x = 2 ত মান। x³ + x² - 3x + 2 ত x = 2 স্থাপন কৰিলে 8 পোৱা যায়, গতিকে ভাগশেষ 8। দীঘল হৰণেও একেই সংখ্যা দিয়ে, কাৰণ ভাগশেষ হৈছে হৰণকৰ শূন্যত বহুপদটোৰ মান। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 10 হৈছে অভেদে দিয়া মানৰ পৰা 2 ব্যৱধানত; 6 হৈছে অভেদে দিয়া মানৰ পৰা 2 ব্যৱধানত; 16 হৈছে অভেদে দিয়া মানৰ পৰা 8 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 8 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -892,8 +892,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "By the remainder theorem, substitute x = 3: 3³ + 2(3)² + 1(3) + -4 = 44.",
-      "as": "ভাগশেষ উপপাদ্য অনুসৰি x = 3 বহুৱাওঁলে 44 পোৱা যায়।"
+      "en": "The remainder theorem says the remainder of a polynomial divided by (x - 3) is the polynomial evaluated at x = 3. Putting x = 3 into x³ + 2x² + 1x - 4 gives 44, so the remainder is 44. Long division gives the same figure, because the remainder is exactly the value the polynomial takes at the zero of the divisor. The other options fail the same test: 47 is off by 3 from the value the identity gives; 41 is off by 3 from the value the identity gives; 27 is off by 17 from the value the identity gives. Check: the identity gives 44 and no other option satisfies it.",
+      "as": "ভাগশেষ উপপাদ্য অনুসৰি (x - 3) ৰে হৰণ কৰিলে ভাগশেষ হৈছে বহুপদটো x = 3 ত মান। x³ + 2x² + 1x - 4 ত x = 3 স্থাপন কৰিলে 44 পোৱা যায়, গতিকে ভাগশেষ 44। দীঘল হৰণেও একেই সংখ্যা দিয়ে, কাৰণ ভাগশেষ হৈছে হৰণকৰ শূন্যত বহুপদটোৰ মান। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 47 হৈছে অভেদে দিয়া মানৰ পৰা 3 ব্যৱধানত; 41 হৈছে অভেদে দিয়া মানৰ পৰা 3 ব্যৱধানত; 27 হৈছে অভেদে দিয়া মানৰ পৰা 17 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 44 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -923,8 +923,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "By the remainder theorem, substitute x = 4: 4³ + 1(4)² + 2(4) + -5 = 83.",
-      "as": "ভাগশেষ উপপাদ্য অনুসৰি x = 4 বহুৱাওঁলে 83 পোৱা যায়।"
+      "en": "The remainder theorem says the remainder of a polynomial divided by (x - 4) is the polynomial evaluated at x = 4. Putting x = 4 into x³ + x² + 2x - 5 gives 83, so the remainder is 83. Long division gives the same figure, because the remainder is exactly the value the polynomial takes at the zero of the divisor. The other options fail the same test: 87 is off by 4 from the value the identity gives; 79 is off by 4 from the value the identity gives; 64 is off by 19 from the value the identity gives. Check: the identity gives 83 and no other option satisfies it.",
+      "as": "ভাগশেষ উপপাদ্য অনুসৰি (x - 4) ৰে হৰণ কৰিলে ভাগশেষ হৈছে বহুপদটো x = 4 ত মান। x³ + x² + 2x - 5 ত x = 4 স্থাপন কৰিলে 83 পোৱা যায়, গতিকে ভাগশেষ 83। দীঘল হৰণেও একেই সংখ্যা দিয়ে, কাৰণ ভাগশেষ হৈছে হৰণকৰ শূন্যত বহুপদটোৰ মান। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 87 হৈছে অভেদে দিয়া মানৰ পৰা 4 ব্যৱধানত; 79 হৈছে অভেদে দিয়া মানৰ পৰা 4 ব্যৱধানত; 64 হৈছে অভেদে দিয়া মানৰ পৰা 19 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 83 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -954,8 +954,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "By the remainder theorem, substitute x = 2: 2³ + -2(2)² + 3(2) + 1 = 7.",
-      "as": "ভাগশেষ উপপাদ্য অনুসৰি x = 2 বহুৱাওঁলে 7 পোৱা যায়।"
+      "en": "The remainder theorem says the remainder of a polynomial divided by (x - 2) is the polynomial evaluated at x = 2. Putting x = 2 into x³ - 2x² + 3x + 1 gives 7, so the remainder is 7. Long division gives the same figure, because the remainder is exactly the value the polynomial takes at the zero of the divisor. The other options fail the same test: 9 is off by 2 from the value the identity gives; 5 is off by 2 from the value the identity gives; 8 is off by 1 from the value the identity gives. Check: the identity gives 7 and no other option satisfies it.",
+      "as": "ভাগশেষ উপপাদ্য অনুসৰি (x - 2) ৰে হৰণ কৰিলে ভাগশেষ হৈছে বহুপদটো x = 2 ত মান। x³ - 2x² + 3x + 1 ত x = 2 স্থাপন কৰিলে 7 পোৱা যায়, গতিকে ভাগশেষ 7। দীঘল হৰণেও একেই সংখ্যা দিয়ে, কাৰণ ভাগশেষ হৈছে হৰণকৰ শূন্যত বহুপদটোৰ মান। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 9 হৈছে অভেদে দিয়া মানৰ পৰা 2 ব্যৱধানত; 5 হৈছে অভেদে দিয়া মানৰ পৰা 2 ব্যৱধানত; 8 হৈছে অভেদে দিয়া মানৰ পৰা 1 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 7 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -985,8 +985,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "By the remainder theorem, substitute x = 1: 1³ + 3(1)² + -2(1) + 4 = 6.",
-      "as": "ভাগশেষ উপপাদ্য অনুসৰি x = 1 বহুৱাওঁলে 6 পোৱা যায়।"
+      "en": "The remainder theorem says the remainder of a polynomial divided by (x - 1) is the polynomial evaluated at x = 1. Putting x = 1 into x³ + 3x² - 2x + 4 gives 6, so the remainder is 6. Long division gives the same figure, because the remainder is exactly the value the polynomial takes at the zero of the divisor. The other options fail the same test: 7 is off by 1 from the value the identity gives; 5 is off by 1 from the value the identity gives; 1 is off by 5 from the value the identity gives. Check: the identity gives 6 and no other option satisfies it.",
+      "as": "ভাগশেষ উপপাদ্য অনুসৰি (x - 1) ৰে হৰণ কৰিলে ভাগশেষ হৈছে বহুপদটো x = 1 ত মান। x³ + 3x² - 2x + 4 ত x = 1 স্থাপন কৰিলে 6 পোৱা যায়, গতিকে ভাগশেষ 6। দীঘল হৰণেও একেই সংখ্যা দিয়ে, কাৰণ ভাগশেষ হৈছে হৰণকৰ শূন্যত বহুপদটোৰ মান। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 7 হৈছে অভেদে দিয়া মানৰ পৰা 1 ব্যৱধানত; 5 হৈছে অভেদে দিয়া মানৰ পৰা 1 ব্যৱধানত; 1 হৈছে অভেদে দিয়া মানৰ পৰা 5 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 6 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -1016,8 +1016,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Multiply numerator and denominator by (√5 - √3): the denominator becomes 5 - 3 = 2, so the result is (√5 - √3)/2.",
-      "as": "লব আৰু হৰক (√5 - √3) ৰে পূৰণ কৰিলে 5-3 = 2 পোৱা যায়।"
+      "en": "Multiplying above and below by the conjugate (√5 - √3) turns the denominator into the difference of two squares, (5) - (3) = 2. The numerator becomes (√5 - √3), so the fraction is (√5 - √3) over 2. The conjugate carries a minus sign; a plus sign leaves the surd in the denominator. The other options fail the same test: (√5 + √3)/2 is the conjugate sign, leaving the surd in the denominator; (√5 - √3)/8 is the sum of the radicands in the denominator instead of their difference; 1/(2) is not a rationalised form of this fraction. Check: (√5 - √3)(√5 + √3) = 5 - 3 = 2, so the rationalised fraction is (√5 - √3) over 2.",
+      "as": "ওপৰ-তল দুয়োটাকে পৰিপূৰক (√5 - √3) ৰে পূৰণ কৰিলে হৰটো দুটা বৰ্গৰ বিয়োগফল হয়, (5) - (3) = 2। লৱ হয় (√5 - √3), গতিকে ভগ্নাংশটো 2 ৰ ওপৰত (√5 - √3)। পৰিপূৰকত বিয়োগ চিন থাকে; যোগ চিন দিলে কৰণিত কৰণী থাকিয়েই যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: (√5 + √3)/2 হৈছে পৰিপূৰকৰ চিন ভুল হৈ কৰণিত কৰণী ৰৈ যোৱা; (√5 - √3)/8 হৈছে কৰণিত বৰ্গমূল দুটাৰ বিয়োগ নহৈ যোগ; 1/(2) হৈছে এই ভগ্নাংশৰ কৰণী-মুক্ত ৰূপ নহয়। পৰীক্ষা: (√5 - √3)(√5 + √3) = 5 - 3 = 2, গতিকে কৰণী-মুক্ত ভগ্নাংশ 2 ৰ ওপৰত (√5 - √3)।"
     }
   },
   {
@@ -1047,8 +1047,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Multiply numerator and denominator by (√7 - √2): the denominator becomes 7 - 2 = 5, so the result is (√7 - √2)/5.",
-      "as": "লব আৰু হৰক (√7 - √2) ৰে পূৰণ কৰিলে 7-2 = 5 পোৱা যায়।"
+      "en": "Multiplying above and below by the conjugate (√7 - √2) turns the denominator into the difference of two squares, (7) - (2) = 5. The numerator becomes (√7 - √2), so the fraction is (√7 - √2) over 5. The conjugate carries a minus sign; a plus sign leaves the surd in the denominator. The other options fail the same test: (√7 + √2)/5 is the conjugate sign, leaving the surd in the denominator; (√7 - √2)/9 is the sum of the radicands in the denominator instead of their difference; 1/(5) is not a rationalised form of this fraction. Check: (√7 - √2)(√7 + √2) = 7 - 2 = 5, so the rationalised fraction is (√7 - √2) over 5.",
+      "as": "ওপৰ-তল দুয়োটাকে পৰিপূৰক (√7 - √2) ৰে পূৰণ কৰিলে হৰটো দুটা বৰ্গৰ বিয়োগফল হয়, (7) - (2) = 5। লৱ হয় (√7 - √2), গতিকে ভগ্নাংশটো 5 ৰ ওপৰত (√7 - √2)। পৰিপূৰকত বিয়োগ চিন থাকে; যোগ চিন দিলে কৰণিত কৰণী থাকিয়েই যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: (√7 + √2)/5 হৈছে পৰিপূৰকৰ চিন ভুল হৈ কৰণিত কৰণী ৰৈ যোৱা; (√7 - √2)/9 হৈছে কৰণিত বৰ্গমূল দুটাৰ বিয়োগ নহৈ যোগ; 1/(5) হৈছে এই ভগ্নাংশৰ কৰণী-মুক্ত ৰূপ নহয়। পৰীক্ষা: (√7 - √2)(√7 + √2) = 7 - 2 = 5, গতিকে কৰণী-মুক্ত ভগ্নাংশ 5 ৰ ওপৰত (√7 - √2)।"
     }
   },
   {
@@ -1060,26 +1060,26 @@
     },
     "options": [
       {
-        "en": "(√6 + √5)/1",
-        "as": "(√6 + √5)/1"
+        "en": "(√6 + √5)",
+        "as": "(√6 + √5)"
       },
       {
         "en": "(√6 - √5)/11",
         "as": "(√6 - √5)/11"
       },
       {
-        "en": "(√6 - √5)/1",
-        "as": "(√6 - √5)/1"
+        "en": "(√6 - √5)",
+        "as": "(√6 - √5)"
       },
       {
-        "en": "1/(1)",
-        "as": "1/(1)"
+        "en": "1/11",
+        "as": "1/11"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Multiply numerator and denominator by (√6 - √5): the denominator becomes 6 - 5 = 1, so the result is (√6 - √5)/1.",
-      "as": "লব আৰু হৰক (√6 - √5) ৰে পূৰণ কৰিলে 6-5 = 1 পোৱা যায়।"
+      "en": "Multiplying above and below by the conjugate (√6 - √5) turns the denominator into the difference of two squares, (6) - (5) = 1. The numerator becomes (√6 - √5), so the fraction is (√6 - √5) over 1. The conjugate carries a minus sign; a plus sign leaves the surd in the denominator. The other options fail the same test: (√6 + √5) is the conjugate sign, leaving the surd in the denominator; (√6 - √5)/11 is the sum of the radicands in the denominator instead of their difference; 1/11 is not a rationalised form of this fraction. Check: (√6 - √5)(√6 + √5) = 6 - 5 = 1, so the rationalised fraction is (√6 - √5) over 1.",
+      "as": "ওপৰ-তল দুয়োটাকে পৰিপূৰক (√6 - √5) ৰে পূৰণ কৰিলে হৰটো দুটা বৰ্গৰ বিয়োগফল হয়, (6) - (5) = 1। লৱ হয় (√6 - √5), গতিকে ভগ্নাংশটো 1 ৰ ওপৰত (√6 - √5)। পৰিপূৰকত বিয়োগ চিন থাকে; যোগ চিন দিলে কৰণিত কৰণী থাকিয়েই যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: (√6 + √5) হৈছে পৰিপূৰকৰ চিন ভুল হৈ কৰণিত কৰণী ৰৈ যোৱা; (√6 - √5)/11 হৈছে কৰণিত বৰ্গমূল দুটাৰ বিয়োগ নহৈ যোগ; 1/11 হৈছে এই ভগ্নাংশৰ কৰণী-মুক্ত ৰূপ নহয়। পৰীক্ষা: (√6 - √5)(√6 + √5) = 6 - 5 = 1, গতিকে কৰণী-মুক্ত ভগ্নাংশ 1 ৰ ওপৰত (√6 - √5)।"
     }
   },
   {
@@ -1109,8 +1109,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Multiply numerator and denominator by (√8 - √3): the denominator becomes 8 - 3 = 5, so the result is (√8 - √3)/5.",
-      "as": "লব আৰু হৰক (√8 - √3) ৰে পূৰণ কৰিলে 8-3 = 5 পোৱা যায়।"
+      "en": "Multiplying above and below by the conjugate (√8 - √3) turns the denominator into the difference of two squares, (8) - (3) = 5. The numerator becomes (√8 - √3), so the fraction is (√8 - √3) over 5. The conjugate carries a minus sign; a plus sign leaves the surd in the denominator. The other options fail the same test: (√8 + √3)/5 is the conjugate sign, leaving the surd in the denominator; (√8 - √3)/11 is the sum of the radicands in the denominator instead of their difference; 1/(5) is not a rationalised form of this fraction. Check: (√8 - √3)(√8 + √3) = 8 - 3 = 5, so the rationalised fraction is (√8 - √3) over 5.",
+      "as": "ওপৰ-তল দুয়োটাকে পৰিপূৰক (√8 - √3) ৰে পূৰণ কৰিলে হৰটো দুটা বৰ্গৰ বিয়োগফল হয়, (8) - (3) = 5। লৱ হয় (√8 - √3), গতিকে ভগ্নাংশটো 5 ৰ ওপৰত (√8 - √3)। পৰিপূৰকত বিয়োগ চিন থাকে; যোগ চিন দিলে কৰণিত কৰণী থাকিয়েই যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: (√8 + √3)/5 হৈছে পৰিপূৰকৰ চিন ভুল হৈ কৰণিত কৰণী ৰৈ যোৱা; (√8 - √3)/11 হৈছে কৰণিত বৰ্গমূল দুটাৰ বিয়োগ নহৈ যোগ; 1/(5) হৈছে এই ভগ্নাংশৰ কৰণী-মুক্ত ৰূপ নহয়। পৰীক্ষা: (√8 - √3)(√8 + √3) = 8 - 3 = 5, গতিকে কৰণী-মুক্ত ভগ্নাংশ 5 ৰ ওপৰত (√8 - √3)।"
     }
   },
   {
@@ -1140,8 +1140,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Multiply numerator and denominator by (√10 - √7): the denominator becomes 10 - 7 = 3, so the result is (√10 - √7)/3.",
-      "as": "লব আৰু হৰক (√10 - √7) ৰে পূৰণ কৰিলে 10-7 = 3 পোৱা যায়।"
+      "en": "Multiplying above and below by the conjugate (√10 - √7) turns the denominator into the difference of two squares, (10) - (7) = 3. The numerator becomes (√10 - √7), so the fraction is (√10 - √7) over 3. The conjugate carries a minus sign; a plus sign leaves the surd in the denominator. The other options fail the same test: (√10 + √7)/3 is the conjugate sign, leaving the surd in the denominator; (√10 - √7)/17 is the sum of the radicands in the denominator instead of their difference; 1/(3) is not a rationalised form of this fraction. Check: (√10 - √7)(√10 + √7) = 10 - 7 = 3, so the rationalised fraction is (√10 - √7) over 3.",
+      "as": "ওপৰ-তল দুয়োটাকে পৰিপূৰক (√10 - √7) ৰে পূৰণ কৰিলে হৰটো দুটা বৰ্গৰ বিয়োগফল হয়, (10) - (7) = 3। লৱ হয় (√10 - √7), গতিকে ভগ্নাংশটো 3 ৰ ওপৰত (√10 - √7)। পৰিপূৰকত বিয়োগ চিন থাকে; যোগ চিন দিলে কৰণিত কৰণী থাকিয়েই যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: (√10 + √7)/3 হৈছে পৰিপূৰকৰ চিন ভুল হৈ কৰণিত কৰণী ৰৈ যোৱা; (√10 - √7)/17 হৈছে কৰণিত বৰ্গমূল দুটাৰ বিয়োগ নহৈ যোগ; 1/(3) হৈছে এই ভগ্নাংশৰ কৰণী-মুক্ত ৰূপ নহয়। পৰীক্ষা: (√10 - √7)(√10 + √7) = 10 - 7 = 3, গতিকে কৰণী-মুক্ত ভগ্নাংশ 3 ৰ ওপৰত (√10 - √7)।"
     }
   },
   {
@@ -1171,8 +1171,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Write 32 as a power of 2: 2^5 = 32, so x = 5.",
-      "as": "32 ক 2 ৰ ঘাত হিচাপে লিখিলে x = 5।"
+      "en": "Write 32 as a power of 2: 32 = 2^5. The bases are equal, so the exponents must be equal and x = 5. Reading the exponent off the same base is the whole method; comparing 32 with the base instead gives nothing. The other options fail the same test: 6 is the exponent one higher; 4 is the exponent one lower; 16 is off by 11 from the value the identity gives. Check: the identity gives 5 and no other option satisfies it.",
+      "as": "32 ক 2 ৰ ঘাত হিচাপে লিখো: 32 = 2^5। ভিত্তি একেই, গতিকে ঘাতো একেই হ'ব লাগে, x = 5। একেই ভিত্তিৰ ঘাত পঢ়াই গোটেই পদ্ধতি; 32 ক ভিত্তিৰ লগত ৰিজাব নোৱাৰি। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 6 হৈছে the exponent one higher; 4 হৈছে the exponent one lower; 16 হৈছে অভেদে দিয়া মানৰ পৰা 11 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 5 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -1202,8 +1202,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Write 81 as a power of 3: 3^4 = 81, so x = 4.",
-      "as": "81 ক 3 ৰ ঘাত হিচাপে লিখিলে x = 4।"
+      "en": "Write 81 as a power of 3: 81 = 3^4. The bases are equal, so the exponents must be equal and x = 4. Reading the exponent off the same base is the whole method; comparing 81 with the base instead gives nothing. The other options fail the same test: 5 is the exponent one higher; 3 is the exponent one lower; 27 is off by 23 from the value the identity gives. Check: the identity gives 4 and no other option satisfies it.",
+      "as": "81 ক 3 ৰ ঘাত হিচাপে লিখো: 81 = 3^4। ভিত্তি একেই, গতিকে ঘাতো একেই হ'ব লাগে, x = 4। একেই ভিত্তিৰ ঘাত পঢ়াই গোটেই পদ্ধতি; 81 ক ভিত্তিৰ লগত ৰিজাব নোৱাৰি। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 5 হৈছে the exponent one higher; 3 হৈছে the exponent one lower; 27 হৈছে অভেদে দিয়া মানৰ পৰা 23 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 4 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -1233,8 +1233,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Write 125 as a power of 5: 5^3 = 125, so x = 3.",
-      "as": "125 ক 5 ৰ ঘাত হিচাপে লিখিলে x = 3।"
+      "en": "Write 125 as a power of 5: 125 = 5^3. The bases are equal, so the exponents must be equal and x = 3. Reading the exponent off the same base is the whole method; comparing 125 with the base instead gives nothing. The other options fail the same test: 4 is the exponent one higher; 2 is the exponent one lower; 25 is off by 22 from the value the identity gives. Check: the identity gives 3 and no other option satisfies it.",
+      "as": "125 ক 5 ৰ ঘাত হিচাপে লিখো: 125 = 5^3। ভিত্তি একেই, গতিকে ঘাতো একেই হ'ব লাগে, x = 3। একেই ভিত্তিৰ ঘাত পঢ়াই গোটেই পদ্ধতি; 125 ক ভিত্তিৰ লগত ৰিজাব নোৱাৰি। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 4 হৈছে the exponent one higher; 2 হৈছে the exponent one lower; 25 হৈছে অভেদে দিয়া মানৰ পৰা 22 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 3 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -1264,8 +1264,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Write 128 as a power of 2: 2^7 = 128, so x = 7.",
-      "as": "128 ক 2 ৰ ঘাত হিচাপে লিখিলে x = 7।"
+      "en": "Write 128 as a power of 2: 128 = 2^7. The bases are equal, so the exponents must be equal and x = 7. Reading the exponent off the same base is the whole method; comparing 128 with the base instead gives nothing. The other options fail the same test: 8 is the exponent one higher; 6 is the exponent one lower; 64 is off by 57 from the value the identity gives. Check: the identity gives 7 and no other option satisfies it.",
+      "as": "128 ক 2 ৰ ঘাত হিচাপে লিখো: 128 = 2^7। ভিত্তি একেই, গতিকে ঘাতো একেই হ'ব লাগে, x = 7। একেই ভিত্তিৰ ঘাত পঢ়াই গোটেই পদ্ধতি; 128 ক ভিত্তিৰ লগত ৰিজাব নোৱাৰি। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 8 হৈছে the exponent one higher; 6 হৈছে the exponent one lower; 64 হৈছে অভেদে দিয়া মানৰ পৰা 57 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 7 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -1295,8 +1295,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Write 343 as a power of 7: 7^3 = 343, so x = 3.",
-      "as": "343 ক 7 ৰ ঘাত হিচাপে লিখিলে x = 3।"
+      "en": "Write 343 as a power of 7: 343 = 7^3. The bases are equal, so the exponents must be equal and x = 3. Reading the exponent off the same base is the whole method; comparing 343 with the base instead gives nothing. The other options fail the same test: 4 is the exponent one higher; 2 is the exponent one lower; 49 is off by 46 from the value the identity gives. Check: the identity gives 3 and no other option satisfies it.",
+      "as": "343 ক 7 ৰ ঘাত হিচাপে লিখো: 343 = 7^3। ভিত্তি একেই, গতিকে ঘাতো একেই হ'ব লাগে, x = 3। একেই ভিত্তিৰ ঘাত পঢ়াই গোটেই পদ্ধতি; 343 ক ভিত্তিৰ লগত ৰিজাব নোৱাৰি। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 4 হৈছে the exponent one higher; 2 হৈছে the exponent one lower; 49 হৈছে অভেদে দিয়া মানৰ পৰা 46 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 3 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -1324,10 +1324,10 @@
         "as": "8"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "16 = 2^5, so x + 1 = 5 and x = 4.",
-      "as": "16 = 2^5, সেয়ে x = 4।"
+      "en": "Write 16 as a power of 2: 16 = 2^4. The bases are equal, so x + 1 = 4 and x = 3. The exponent on the left is x + 1, not x, and forgetting that one is what puts the key on 4. The other options fail the same test: 5 is off by 2 from the value the identity gives; 4 is the exponent itself, which is x + 1; 8 is off by 5 from the value the identity gives. Check: the identity gives 3 and no other option satisfies it.",
+      "as": "16 ক 2 ৰ ঘাত হিচাপে লিখো: 16 = 2^4। ভিত্তি একেই, গতিকে x + 1 = 4 আৰু x = 3। বাওঁফালৰ ঘাত x + 1, x নহয়, আৰু সেই একেই পাহৰি যোৱাটোৱে 4 ধৰা ভুলৰ কাৰণ। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 5 হৈছে অভেদে দিয়া মানৰ পৰা 2 ব্যৱধানত; 4 হৈছে the exponent itself, which is x + 1; 8 হৈছে অভেদে দিয়া মানৰ পৰা 5 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 3 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -1355,10 +1355,10 @@
         "as": "6"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "27 = 3^4, so x + 1 = 4 and x = 3.",
-      "as": "27 = 3^4, সেয়ে x = 3।"
+      "en": "Write 27 as a power of 3: 27 = 3^3. The bases are equal, so x + 1 = 3 and x = 2. The exponent on the left is x + 1, not x, and forgetting that one is what puts the key on 3. The other options fail the same test: 3 is the exponent itself, which is x + 1; 4 is off by 2 from the value the identity gives; 6 is the base times the exponent. Check: the identity gives 2 and no other option satisfies it.",
+      "as": "27 ক 3 ৰ ঘাত হিচাপে লিখো: 27 = 3^3। ভিত্তি একেই, গতিকে x + 1 = 3 আৰু x = 2। বাওঁফালৰ ঘাত x + 1, x নহয়, আৰু সেই একেই পাহৰি যোৱাটোৱে 3 ধৰা ভুলৰ কাৰণ। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 3 হৈছে the exponent itself, which is x + 1; 4 হৈছে অভেদে দিয়া মানৰ পৰা 2 ব্যৱধানত; 6 হৈছে the base times the exponent। পৰীক্ষা: অভেদটোৱে 2 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -1386,10 +1386,10 @@
         "as": "2"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "25 = 5^3, so x + 1 = 3 and x = 2.",
-      "as": "25 = 5^3, সেয়ে x = 2।"
+      "en": "Write 25 as a power of 5: 25 = 5^2. The bases are equal, so x + 1 = 2 and x = 1. The exponent on the left is x + 1, not x, and forgetting that one is what puts the key on 2. The other options fail the same test: 3 is off by 2 from the value the identity gives; 4 is off by 3 from the value the identity gives; 2 is the exponent itself, which is x + 1. Check: the identity gives 1 and no other option satisfies it.",
+      "as": "25 ক 5 ৰ ঘাত হিচাপে লিখো: 25 = 5^2। ভিত্তি একেই, গতিকে x + 1 = 2 আৰু x = 1। বাওঁফালৰ ঘাত x + 1, x নহয়, আৰু সেই একেই পাহৰি যোৱাটোৱে 2 ধৰা ভুলৰ কাৰণ। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 3 হৈছে অভেদে দিয়া মানৰ পৰা 2 ব্যৱধানত; 4 হৈছে অভেদে দিয়া মানৰ পৰা 3 ব্যৱধানত; 2 হৈছে the exponent itself, which is x + 1। পৰীক্ষা: অভেদটোৱে 1 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -1417,10 +1417,10 @@
         "as": "12"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "64 = 2^7, so x + 1 = 7 and x = 6.",
-      "as": "64 = 2^7, সেয়ে x = 6।"
+      "en": "Write 64 as a power of 2: 64 = 2^6. The bases are equal, so x + 1 = 6 and x = 5. The exponent on the left is x + 1, not x, and forgetting that one is what puts the key on 6. The other options fail the same test: 7 is off by 2 from the value the identity gives; 6 is the exponent itself, which is x + 1; 12 is off by 7 from the value the identity gives. Check: the identity gives 5 and no other option satisfies it.",
+      "as": "64 ক 2 ৰ ঘাত হিচাপে লিখো: 64 = 2^6। ভিত্তি একেই, গতিকে x + 1 = 6 আৰু x = 5। বাওঁফালৰ ঘাত x + 1, x নহয়, আৰু সেই একেই পাহৰি যোৱাটোৱে 6 ধৰা ভুলৰ কাৰণ। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 7 হৈছে অভেদে দিয়া মানৰ পৰা 2 ব্যৱধানত; 6 হৈছে the exponent itself, which is x + 1; 12 হৈছে অভেদে দিয়া মানৰ পৰা 7 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 5 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -1448,10 +1448,10 @@
         "as": "4"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "16 = 4^3, so x + 1 = 3 and x = 2.",
-      "as": "16 = 4^3, সেয়ে x = 2।"
+      "en": "Write 16 as a power of 4: 16 = 4^2. The bases are equal, so x + 1 = 2 and x = 1. The exponent on the left is x + 1, not x, and forgetting that one is what puts the key on 2. The other options fail the same test: 3 is off by 2 from the value the identity gives; 2 is the exponent itself, which is x + 1; 4 is the base times the exponent. Check: the identity gives 1 and no other option satisfies it.",
+      "as": "16 ক 4 ৰ ঘাত হিচাপে লিখো: 16 = 4^2। ভিত্তি একেই, গতিকে x + 1 = 2 আৰু x = 1। বাওঁফালৰ ঘাত x + 1, x নহয়, আৰু সেই একেই পাহৰি যোৱাটোৱে 2 ধৰা ভুলৰ কাৰণ। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 3 হৈছে অভেদে দিয়া মানৰ পৰা 2 ব্যৱধানত; 2 হৈছে the exponent itself, which is x + 1; 4 হৈছে the base times the exponent। পৰীক্ষা: অভেদটোৱে 1 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -1481,8 +1481,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "x² - 9 = (x - 3)(x + 3), so the expression equals x + 3. At x = 7 it is 10.",
-      "as": "x² - 9 = (x - 3)(x + 3), সেয়ে মান 10।"
+      "en": "The numerator is a difference of squares, x² - 9 = (x - 3)(x + 3), so the factor (x - 3) cancels and the expression is x + 3. At x = 7 that is 7 + 3 = 10. The cancellation is only legal because x = 7 is not 3, the value that makes the divisor zero. The other options fail the same test: 4 is off by 6 from the value the identity gives; 21 is off by 11 from the value the identity gives; 13 is off by 3 from the value the identity gives. Check: the identity gives 10 and no other option satisfies it.",
+      "as": "লৱটো বৰ্গৰ অন্তৰ, x² - 9 = (x - 3)(x + 3), গতিকে (x - 3) উকলি যায় আৰু ৰাশিটো x + 3 হয়। x = 7 ত তাৰ মান 7 + 3 = 10। উকটো বৈধ কেৱল কাৰণ x = 7, অৰ্থাৎ 3 নহয়, যি হৰণকৰ শূন্য কৰে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 4 হৈছে অভেদে দিয়া মানৰ পৰা 6 ব্যৱধানত; 21 হৈছে অভেদে দিয়া মানৰ পৰা 11 ব্যৱধানত; 13 হৈছে অভেদে দিয়া মানৰ পৰা 3 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 10 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -1512,8 +1512,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "x² - 25 = (x - 5)(x + 5), so the expression equals x + 5. At x = 9 it is 14.",
-      "as": "x² - 25 = (x - 5)(x + 5), সেয়ে মান 14।"
+      "en": "The numerator is a difference of squares, x² - 25 = (x - 5)(x + 5), so the factor (x - 5) cancels and the expression is x + 5. At x = 9 that is 9 + 5 = 14. The cancellation is only legal because x = 9 is not 5, the value that makes the divisor zero. The other options fail the same test: 4 is off by 10 from the value the identity gives; 45 is off by 31 from the value the identity gives; 19 is off by 5 from the value the identity gives. Check: the identity gives 14 and no other option satisfies it.",
+      "as": "লৱটো বৰ্গৰ অন্তৰ, x² - 25 = (x - 5)(x + 5), গতিকে (x - 5) উকলি যায় আৰু ৰাশিটো x + 5 হয়। x = 9 ত তাৰ মান 9 + 5 = 14। উকটো বৈধ কেৱল কাৰণ x = 9, অৰ্থাৎ 5 নহয়, যি হৰণকৰ শূন্য কৰে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 4 হৈছে অভেদে দিয়া মানৰ পৰা 10 ব্যৱধানত; 45 হৈছে অভেদে দিয়া মানৰ পৰা 31 ব্যৱধানত; 19 হৈছে অভেদে দিয়া মানৰ পৰা 5 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 14 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -1543,8 +1543,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "x² - 16 = (x - 4)(x + 4), so the expression equals x + 4. At x = 11 it is 15.",
-      "as": "x² - 16 = (x - 4)(x + 4), সেয়ে মান 15।"
+      "en": "The numerator is a difference of squares, x² - 16 = (x - 4)(x + 4), so the factor (x - 4) cancels and the expression is x + 4. At x = 11 that is 11 + 4 = 15. The cancellation is only legal because x = 11 is not 4, the value that makes the divisor zero. The other options fail the same test: 7 is off by 8 from the value the identity gives; 44 is off by 29 from the value the identity gives; 19 is off by 4 from the value the identity gives. Check: the identity gives 15 and no other option satisfies it.",
+      "as": "লৱটো বৰ্গৰ অন্তৰ, x² - 16 = (x - 4)(x + 4), গতিকে (x - 4) উকলি যায় আৰু ৰাশিটো x + 4 হয়। x = 11 ত তাৰ মান 11 + 4 = 15। উকটো বৈধ কেৱল কাৰণ x = 11, অৰ্থাৎ 4 নহয়, যি হৰণকৰ শূন্য কৰে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 7 হৈছে অভেদে দিয়া মানৰ পৰা 8 ব্যৱধানত; 44 হৈছে অভেদে দিয়া মানৰ পৰা 29 ব্যৱধানত; 19 হৈছে অভেদে দিয়া মানৰ পৰা 4 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 15 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -1574,8 +1574,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "x² - 36 = (x - 6)(x + 6), so the expression equals x + 6. At x = 13 it is 19.",
-      "as": "x² - 36 = (x - 6)(x + 6), সেয়ে মান 19।"
+      "en": "The numerator is a difference of squares, x² - 36 = (x - 6)(x + 6), so the factor (x - 6) cancels and the expression is x + 6. At x = 13 that is 13 + 6 = 19. The cancellation is only legal because x = 13 is not 6, the value that makes the divisor zero. The other options fail the same test: 7 is off by 12 from the value the identity gives; 78 is off by 59 from the value the identity gives; 25 is off by 6 from the value the identity gives. Check: the identity gives 19 and no other option satisfies it.",
+      "as": "লৱটো বৰ্গৰ অন্তৰ, x² - 36 = (x - 6)(x + 6), গতিকে (x - 6) উকলি যায় আৰু ৰাশিটো x + 6 হয়। x = 13 ত তাৰ মান 13 + 6 = 19। উকটো বৈধ কেৱল কাৰণ x = 13, অৰ্থাৎ 6 নহয়, যি হৰণকৰ শূন্য কৰে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 7 হৈছে অভেদে দিয়া মানৰ পৰা 12 ব্যৱধানত; 78 হৈছে অভেদে দিয়া মানৰ পৰা 59 ব্যৱধানত; 25 হৈছে অভেদে দিয়া মানৰ পৰা 6 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 19 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -1605,8 +1605,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "x³ - 8 = (x - 2)(x² + 2x + 4), so the value is 5² + 2×5 + 4 = 39.",
-      "as": "সূত্ৰমতে মান = 39।"
+      "en": "The numerator is a difference of cubes, x³ - 8 = (x - 2)(x² + 2x + 4), so the divisor cancels and the expression is x² + 2x + 4. At x = 5 that is 25 + 10 + 4 = 39. Cancelling only the cube terms and leaving the middle term out is the mistake this row invites. The other options fail the same test: 19 is off by 20 from the value the identity gives; 125 is off by 86 from the value the identity gives; 41 is off by 2 from the value the identity gives. Check: the identity gives 39 and no other option satisfies it.",
+      "as": "লৱটো ঘনৰ অন্তৰ, x³ - 8 = (x - 2)(x² + 2x + 4), গতিকে হৰণকটো উকলি যায় আৰু ৰাশিটো x² + 2x + 4 হয়। x = 5 ত তাৰ মান 25 + 10 + 4 = 39। মাত্ৰ ঘন পদ দুটা উকলাই মাজৰ পদটো এৰি দিয়াটোৱে ইয়াৰ সাধাৰণ ভুল। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 19 হৈছে অভেদে দিয়া মানৰ পৰা 20 ব্যৱধানত; 125 হৈছে অভেদে দিয়া মানৰ পৰা 86 ব্যৱধানত; 41 হৈছে অভেদে দিয়া মানৰ পৰা 2 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 39 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -1636,8 +1636,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "x³ - 27 = (x - 3)(x² + 3x + 9), so the value is 6² + 3×6 + 9 = 63.",
-      "as": "সূত্ৰমতে মান = 63।"
+      "en": "The numerator is a difference of cubes, x³ - 27 = (x - 3)(x² + 3x + 9), so the divisor cancels and the expression is x² + 3x + 9. At x = 6 that is 36 + 18 + 9 = 63. Cancelling only the cube terms and leaving the middle term out is the mistake this row invites. The other options fail the same test: 27 is off by 36 from the value the identity gives; 216 is off by 153 from the value the identity gives; 66 is off by 3 from the value the identity gives. Check: the identity gives 63 and no other option satisfies it.",
+      "as": "লৱটো ঘনৰ অন্তৰ, x³ - 27 = (x - 3)(x² + 3x + 9), গতিকে হৰণকটো উকলি যায় আৰু ৰাশিটো x² + 3x + 9 হয়। x = 6 ত তাৰ মান 36 + 18 + 9 = 63। মাত্ৰ ঘন পদ দুটা উকলাই মাজৰ পদটো এৰি দিয়াটোৱে ইয়াৰ সাধাৰণ ভুল। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 27 হৈছে অভেদে দিয়া মানৰ পৰা 36 ব্যৱধানত; 216 হৈছে অভেদে দিয়া মানৰ পৰা 153 ব্যৱধানত; 66 হৈছে অভেদে দিয়া মানৰ পৰা 3 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 63 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -1667,39 +1667,39 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "x³ - 64 = (x - 4)(x² + 4x + 16), so the value is 7² + 4×7 + 16 = 93.",
-      "as": "সূত্ৰমতে মান = 93।"
+      "en": "The numerator is a difference of cubes, x³ - 64 = (x - 4)(x² + 4x + 16), so the divisor cancels and the expression is x² + 4x + 16. At x = 7 that is 49 + 28 + 16 = 93. Cancelling only the cube terms and leaving the middle term out is the mistake this row invites. The other options fail the same test: 37 is off by 56 from the value the identity gives; 343 is off by 250 from the value the identity gives; 97 is off by 4 from the value the identity gives. Check: the identity gives 93 and no other option satisfies it.",
+      "as": "লৱটো ঘনৰ অন্তৰ, x³ - 64 = (x - 4)(x² + 4x + 16), গতিকে হৰণকটো উকলি যায় আৰু ৰাশিটো x² + 4x + 16 হয়। x = 7 ত তাৰ মান 49 + 28 + 16 = 93। মাত্ৰ ঘন পদ দুটা উকলাই মাজৰ পদটো এৰি দিয়াটোৱে ইয়াৰ সাধাৰণ ভুল। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 37 হৈছে অভেদে দিয়া মানৰ পৰা 56 ব্যৱধানত; 343 হৈছে অভেদে দিয়া মানৰ পৰা 250 ব্যৱধানত; 97 হৈছে অভেদে দিয়া মানৰ পৰা 4 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 93 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
     "id": "num-elementary-algebra-053",
     "leaf": "elementary-algebra",
     "q": {
-      "en": "If a + b = 10 and ab = 21, find a² + b².",
-      "as": "যদি a + b = 10 আৰু ab = 21, তেন্তে a² + b² নিৰ্ণয় কৰা।"
+      "en": "If a + b = 7 and ab = 12, find a² + b².",
+      "as": "যদি a + b = 7 আৰু ab = 12, তেন্তে a² + b² উলিয়াওক।"
     },
     "options": [
       {
-        "en": "100",
-        "as": "100"
+        "en": "49",
+        "as": "49"
       },
       {
-        "en": "58",
-        "as": "58"
+        "en": "25",
+        "as": "25"
       },
       {
-        "en": "79",
-        "as": "79"
+        "en": "73",
+        "as": "73"
       },
       {
-        "en": "142",
-        "as": "142"
+        "en": "145",
+        "as": "145"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "(a+b)² = a² + 2ab + b², so a² + b² = 10² - 2×21 = 58.",
-      "as": "(a+b)² = a² + 2ab + b², সেয়ে a² + b² = 58।"
+      "en": "Start from (a + b)² = a² + 2ab + b². With a + b = 7 the left side is 49, and 2ab is 2 x 12 = 24, so a² + b² = 49 - 24 = 25. Subtracting 2ab is what removes the cross term; subtracting ab once leaves half of it behind. The other options fail the same test: 49 is the square of the sum, with nothing taken off; 73 is off by 48 from the value the identity gives; 145 is off by 120 from the value the identity gives. Check: the identity gives 25 and no other option satisfies it.",
+      "as": "(a + b)² = a² + 2ab + b² ৰ পৰা আৰম্ভ কৰো। a + b = 7 হ'লে বাওঁপক্ষ 49, আৰু 2ab = 2 x 12 = 24, গতিকে a² + b² = 49 - 24 = 25। 2ab বিয়োগ কৰিলেই মাজৰ পদ আঁতৰে; ab এবাৰহে বিয়োগ কৰিলে তাৰ আধা থাকি যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 49 হৈছে the square of the sum, with nothing taken off; 73 হৈছে অভেদে দিয়া মানৰ পৰা 48 ব্যৱধানত; 145 হৈছে অভেদে দিয়া মানৰ পৰা 120 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 25 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -1729,8 +1729,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "(a+b)² = a² + 2ab + b², so a² + b² = 12² - 2×32 = 80.",
-      "as": "(a+b)² = a² + 2ab + b², সেয়ে a² + b² = 80।"
+      "en": "Start from (a + b)² = a² + 2ab + b². With a + b = 12 the left side is 144, and 2ab is 2 x 32 = 64, so a² + b² = 144 - 64 = 80. Subtracting 2ab is what removes the cross term; subtracting ab once leaves half of it behind. The other options fail the same test: 144 is the square of the sum, with nothing taken off; 112 is off by 32 from the value the identity gives; 208 is off by 128 from the value the identity gives. Check: the identity gives 80 and no other option satisfies it.",
+      "as": "(a + b)² = a² + 2ab + b² ৰ পৰা আৰম্ভ কৰো। a + b = 12 হ'লে বাওঁপক্ষ 144, আৰু 2ab = 2 x 32 = 64, গতিকে a² + b² = 144 - 64 = 80। 2ab বিয়োগ কৰিলেই মাজৰ পদ আঁতৰে; ab এবাৰহে বিয়োগ কৰিলে তাৰ আধা থাকি যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 144 হৈছে the square of the sum, with nothing taken off; 112 হৈছে অভেদে দিয়া মানৰ পৰা 32 ব্যৱধানত; 208 হৈছে অভেদে দিয়া মানৰ পৰা 128 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 80 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -1760,8 +1760,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "(a+b)² = a² + 2ab + b², so a² + b² = 15² - 2×50 = 125.",
-      "as": "(a+b)² = a² + 2ab + b², সেয়ে a² + b² = 125।"
+      "en": "Start from (a + b)² = a² + 2ab + b². With a + b = 15 the left side is 225, and 2ab is 2 x 50 = 100, so a² + b² = 225 - 100 = 125. Subtracting 2ab is what removes the cross term; subtracting ab once leaves half of it behind. The other options fail the same test: 225 is the square of the sum, with nothing taken off; 175 is off by 50 from the value the identity gives; 325 is off by 200 from the value the identity gives. Check: the identity gives 125 and no other option satisfies it.",
+      "as": "(a + b)² = a² + 2ab + b² ৰ পৰা আৰম্ভ কৰো। a + b = 15 হ'লে বাওঁপক্ষ 225, আৰু 2ab = 2 x 50 = 100, গতিকে a² + b² = 225 - 100 = 125। 2ab বিয়োগ কৰিলেই মাজৰ পদ আঁতৰে; ab এবাৰহে বিয়োগ কৰিলে তাৰ আধা থাকি যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 225 হৈছে the square of the sum, with nothing taken off; 175 হৈছে অভেদে দিয়া মানৰ পৰা 50 ব্যৱধানত; 325 হৈছে অভেদে দিয়া মানৰ পৰা 200 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 125 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -1791,8 +1791,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "(a+b)² = a² + 2ab + b², so a² + b² = 9² - 2×18 = 45.",
-      "as": "(a+b)² = a² + 2ab + b², সেয়ে a² + b² = 45।"
+      "en": "Start from (a + b)² = a² + 2ab + b². With a + b = 9 the left side is 81, and 2ab is 2 x 18 = 36, so a² + b² = 81 - 36 = 45. Subtracting 2ab is what removes the cross term; subtracting ab once leaves half of it behind. The other options fail the same test: 81 is the square of the sum, with nothing taken off; 63 is off by 18 from the value the identity gives; 117 is off by 72 from the value the identity gives. Check: the identity gives 45 and no other option satisfies it.",
+      "as": "(a + b)² = a² + 2ab + b² ৰ পৰা আৰম্ভ কৰো। a + b = 9 হ'লে বাওঁপক্ষ 81, আৰু 2ab = 2 x 18 = 36, গতিকে a² + b² = 81 - 36 = 45। 2ab বিয়োগ কৰিলেই মাজৰ পদ আঁতৰে; ab এবাৰহে বিয়োগ কৰিলে তাৰ আধা থাকি যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 81 হৈছে the square of the sum, with nothing taken off; 63 হৈছে অভেদে দিয়া মানৰ পৰা 18 ব্যৱধানত; 117 হৈছে অভেদে দিয়া মানৰ পৰা 72 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 45 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -1822,8 +1822,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "(a+b)² = a² + 2ab + b², so a² + b² = 13² - 2×40 = 89.",
-      "as": "(a+b)² = a² + 2ab + b², সেয়ে a² + b² = 89।"
+      "en": "Start from (a + b)² = a² + 2ab + b². With a + b = 13 the left side is 169, and 2ab is 2 x 40 = 80, so a² + b² = 169 - 80 = 89. Subtracting 2ab is what removes the cross term; subtracting ab once leaves half of it behind. The other options fail the same test: 169 is the square of the sum, with nothing taken off; 129 is off by 40 from the value the identity gives; 249 is off by 160 from the value the identity gives. Check: the identity gives 89 and no other option satisfies it.",
+      "as": "(a + b)² = a² + 2ab + b² ৰ পৰা আৰম্ভ কৰো। a + b = 13 হ'লে বাওঁপক্ষ 169, আৰু 2ab = 2 x 40 = 80, গতিকে a² + b² = 169 - 80 = 89। 2ab বিয়োগ কৰিলেই মাজৰ পদ আঁতৰে; ab এবাৰহে বিয়োগ কৰিলে তাৰ আধা থাকি যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 169 হৈছে the square of the sum, with nothing taken off; 129 হৈছে অভেদে দিয়া মানৰ পৰা 40 ব্যৱধানত; 249 হৈছে অভেদে দিয়া মানৰ পৰা 160 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 89 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -1853,8 +1853,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "(a+b)² = a² + 2ab + b², so a² + b² = 11² - 2×24 = 73.",
-      "as": "(a+b)² = a² + 2ab + b², সেয়ে a² + b² = 73।"
+      "en": "Start from (a + b)² = a² + 2ab + b². With a + b = 11 the left side is 121, and 2ab is 2 x 24 = 48, so a² + b² = 121 - 48 = 73. Subtracting 2ab is what removes the cross term; subtracting ab once leaves half of it behind. The other options fail the same test: 121 is the square of the sum, with nothing taken off; 97 is off by 24 from the value the identity gives; 169 is off by 96 from the value the identity gives. Check: the identity gives 73 and no other option satisfies it.",
+      "as": "(a + b)² = a² + 2ab + b² ৰ পৰা আৰম্ভ কৰো। a + b = 11 হ'লে বাওঁপক্ষ 121, আৰু 2ab = 2 x 24 = 48, গতিকে a² + b² = 121 - 48 = 73। 2ab বিয়োগ কৰিলেই মাজৰ পদ আঁতৰে; ab এবাৰহে বিয়োগ কৰিলে তাৰ আধা থাকি যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 121 হৈছে the square of the sum, with nothing taken off; 97 হৈছে অভেদে দিয়া মানৰ পৰা 24 ব্যৱধানত; 169 হৈছে অভেদে দিয়া মানৰ পৰা 96 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 73 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -1884,8 +1884,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "x² + 1/x² = 11² - 2 = 119.",
-      "as": "x² + 1/x² = 119।"
+      "en": "Square the given equation: (x + 1/x)² = 11², which expands to x² + 2 + 1/x² = 121. The cross term is always 2, so x² + 1/x² = 121 - 2 = 119. The sign of the given sum decides whether the 2 is added or subtracted, and squaring alone stops one step too early. The other options fail the same test: 121 is squaring without subtracting 2; 123 is adding 2 instead of subtracting; 117 is off by 2 from the value the identity gives. Check: the identity gives 119 and no other option satisfies it.",
+      "as": "দিয়া সমীকৰণটোৰ বৰ্গ কৰো: (x + 1/x)² = 11², যিটো মুকলি কৰিলে x² + 2 + 1/x² = 121 হয়। মাজৰ পদটো সদায় 2, গতিকে x² + 1/x² = 121 - 2 = 119। দিয়া যোগফলৰ চিনেই ঠিক কৰে 2 যোগ নে বিয়োগ, আৰু মাত্ৰ বৰ্গ কৰিলে এখোজ আগতেই ৰৈ যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 121 হৈছে squaring without subtracting 2; 123 হৈছে adding 2 instead of subtracting; 117 হৈছে অভেদে দিয়া মানৰ পৰা 2 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 119 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -1915,8 +1915,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "x² + 1/x² = 12² - 2 = 142.",
-      "as": "x² + 1/x² = 142।"
+      "en": "Square the given equation: (x + 1/x)² = 12², which expands to x² + 2 + 1/x² = 144. The cross term is always 2, so x² + 1/x² = 144 - 2 = 142. The sign of the given sum decides whether the 2 is added or subtracted, and squaring alone stops one step too early. The other options fail the same test: 144 is squaring without subtracting 2; 146 is adding 2 instead of subtracting; 140 is off by 2 from the value the identity gives. Check: the identity gives 142 and no other option satisfies it.",
+      "as": "দিয়া সমীকৰণটোৰ বৰ্গ কৰো: (x + 1/x)² = 12², যিটো মুকলি কৰিলে x² + 2 + 1/x² = 144 হয়। মাজৰ পদটো সদায় 2, গতিকে x² + 1/x² = 144 - 2 = 142। দিয়া যোগফলৰ চিনেই ঠিক কৰে 2 যোগ নে বিয়োগ, আৰু মাত্ৰ বৰ্গ কৰিলে এখোজ আগতেই ৰৈ যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 144 হৈছে squaring without subtracting 2; 146 হৈছে adding 2 instead of subtracting; 140 হৈছে অভেদে দিয়া মানৰ পৰা 2 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 142 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -1946,8 +1946,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "x² + 1/x² = 13² - 2 = 167.",
-      "as": "x² + 1/x² = 167।"
+      "en": "Square the given equation: (x + 1/x)² = 13², which expands to x² + 2 + 1/x² = 169. The cross term is always 2, so x² + 1/x² = 169 - 2 = 167. The sign of the given sum decides whether the 2 is added or subtracted, and squaring alone stops one step too early. The other options fail the same test: 169 is squaring without subtracting 2; 171 is adding 2 instead of subtracting; 165 is off by 2 from the value the identity gives. Check: the identity gives 167 and no other option satisfies it.",
+      "as": "দিয়া সমীকৰণটোৰ বৰ্গ কৰো: (x + 1/x)² = 13², যিটো মুকলি কৰিলে x² + 2 + 1/x² = 169 হয়। মাজৰ পদটো সদায় 2, গতিকে x² + 1/x² = 169 - 2 = 167। দিয়া যোগফলৰ চিনেই ঠিক কৰে 2 যোগ নে বিয়োগ, আৰু মাত্ৰ বৰ্গ কৰিলে এখোজ আগতেই ৰৈ যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 169 হৈছে squaring without subtracting 2; 171 হৈছে adding 2 instead of subtracting; 165 হৈছে অভেদে দিয়া মানৰ পৰা 2 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 167 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -1977,8 +1977,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "a²+b²+c² = 13² - 2×42 = 85.",
-      "as": "a²+b²+c² = 85।"
+      "en": "Start from (a + b + c)² = a² + b² + c² + 2(ab + bc + ca). With the sum 13 the left side is 169, and twice the pairwise sum is 2 x 42 = 84, so a² + b² + c² = 169 - 84 = 85. The pairwise sum enters twice, which is the step most rows get wrong. The other options fail the same test: 169 is the square of the sum, with nothing taken off; 127 is the sum of the pairwise products taken off once; 253 is off by 168 from the value the identity gives. Check: the identity gives 85 and no other option satisfies it.",
+      "as": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca) ৰ পৰা আৰম্ভ কৰো। যোগফল 13 হ'লে বাওঁপক্ষ 169, আৰু যোৰে যোৰে পূৰণফলৰ দুগুণ 2 x 42 = 84, গতিকে a² + b² + c² = 169 - 84 = 85। যোৰে যোৰে যোগফল দুবাৰ আহে, সেই খোজটোৱেই বেছিভাগ শাৰীত ভুল হয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 169 হৈছে the square of the sum, with nothing taken off; 127 হৈছে the sum of the pairwise products taken off once; 253 হৈছে অভেদে দিয়া মানৰ পৰা 168 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 85 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2008,8 +2008,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "a²+b²+c² = 16² - 2×70 = 116.",
-      "as": "a²+b²+c² = 116।"
+      "en": "Start from (a + b + c)² = a² + b² + c² + 2(ab + bc + ca). With the sum 16 the left side is 256, and twice the pairwise sum is 2 x 70 = 140, so a² + b² + c² = 256 - 140 = 116. The pairwise sum enters twice, which is the step most rows get wrong. The other options fail the same test: 256 is the square of the sum, with nothing taken off; 186 is the sum of the pairwise products taken off once; 396 is off by 280 from the value the identity gives. Check: the identity gives 116 and no other option satisfies it.",
+      "as": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca) ৰ পৰা আৰম্ভ কৰো। যোগফল 16 হ'লে বাওঁপক্ষ 256, আৰু যোৰে যোৰে পূৰণফলৰ দুগুণ 2 x 70 = 140, গতিকে a² + b² + c² = 256 - 140 = 116। যোৰে যোৰে যোগফল দুবাৰ আহে, সেই খোজটোৱেই বেছিভাগ শাৰীত ভুল হয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 256 হৈছে the square of the sum, with nothing taken off; 186 হৈছে the sum of the pairwise products taken off once; 396 হৈছে অভেদে দিয়া মানৰ পৰা 280 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 116 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2039,8 +2039,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "a²+b²+c² = 18² - 2×90 = 144.",
-      "as": "a²+b²+c² = 144।"
+      "en": "Start from (a + b + c)² = a² + b² + c² + 2(ab + bc + ca). With the sum 18 the left side is 324, and twice the pairwise sum is 2 x 90 = 180, so a² + b² + c² = 324 - 180 = 144. The pairwise sum enters twice, which is the step most rows get wrong. The other options fail the same test: 324 is the square of the sum, with nothing taken off; 234 is the sum of the pairwise products taken off once; 504 is off by 360 from the value the identity gives. Check: the identity gives 144 and no other option satisfies it.",
+      "as": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca) ৰ পৰা আৰম্ভ কৰো। যোগফল 18 হ'লে বাওঁপক্ষ 324, আৰু যোৰে যোৰে পূৰণফলৰ দুগুণ 2 x 90 = 180, গতিকে a² + b² + c² = 324 - 180 = 144। যোৰে যোৰে যোগফল দুবাৰ আহে, সেই খোজটোৱেই বেছিভাগ শাৰীত ভুল হয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 324 হৈছে the square of the sum, with nothing taken off; 234 হৈছে the sum of the pairwise products taken off once; 504 হৈছে অভেদে দিয়া মানৰ পৰা 360 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 144 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2070,8 +2070,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Evaluate the bracket first: 11² − 3×30 = 121 − 90 = 31. Then multiply: 11 × 31 = 341.",
-      "as": "প্ৰথমে বন্ধনীৰ মান উলিওৱা: 11² − 3×30 = 121 − 90 = 31। তাৰপিছত পূৰণ কৰা: 11 × 31 = 341।"
+      "en": "Use a³ + b³ + c³ - 3abc = (a + b + c)(a² + b² + c² - ab - bc - ca). The first bracket is 11, and the second is 121 - 60 - 30 = 31, so the value is 11 x 31 = 341. The second bracket is the square of the sum, less twice the pairwise sum, less the pairwise sum again. The other options fail the same test: 1001 is off by 660 from the value the identity gives; 1331 is the cube of the sum, with nothing taken off; 170 is off by 171 from the value the identity gives. Check: the identity gives 341 and no other option satisfies it.",
+      "as": "a³ + b³ + c³ - 3abc = (a + b + c)(a² + b² + c² - ab - bc - ca) ব্যৱহাৰ কৰো। প্ৰথম বন্ধনী 11, দ্বিতীয় বন্ধনী 121 - 60 - 30 = 31, গতিকে মান 11 x 31 = 341। দ্বিতীয় বন্ধনী হৈছে যোগফলৰ বৰ্গ, তাৰ পৰা যোৰে যোৰে যোগফলৰ দুগুণ, তাৰ পিছত যোৰে যোৰে যোগফল আকৌ এবাৰ। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1001 হৈছে অভেদে দিয়া মানৰ পৰা 660 ব্যৱধানত; 1331 হৈছে the cube of the sum, with nothing taken off; 170 হৈছে অভেদে দিয়া মানৰ পৰা 171 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 341 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2101,8 +2101,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Evaluate the bracket first: 12² − 3×35 = 144 − 105 = 39. Then multiply: 12 × 39 = 468.",
-      "as": "প্ৰথমে বন্ধনীৰ মান উলিওৱা: 12² − 3×35 = 144 − 105 = 39। তাৰপিছত পূৰণ কৰা: 12 × 39 = 468।"
+      "en": "Use a³ + b³ + c³ - 3abc = (a + b + c)(a² + b² + c² - ab - bc - ca). The first bracket is 12, and the second is 144 - 70 - 35 = 39, so the value is 12 x 39 = 468. The second bracket is the square of the sum, less twice the pairwise sum, less the pairwise sum again. The other options fail the same test: 1308 is off by 840 from the value the identity gives; 1728 is the cube of the sum, with nothing taken off; 234 is off by 234 from the value the identity gives. Check: the identity gives 468 and no other option satisfies it.",
+      "as": "a³ + b³ + c³ - 3abc = (a + b + c)(a² + b² + c² - ab - bc - ca) ব্যৱহাৰ কৰো। প্ৰথম বন্ধনী 12, দ্বিতীয় বন্ধনী 144 - 70 - 35 = 39, গতিকে মান 12 x 39 = 468। দ্বিতীয় বন্ধনী হৈছে যোগফলৰ বৰ্গ, তাৰ পৰা যোৰে যোৰে যোগফলৰ দুগুণ, তাৰ পিছত যোৰে যোৰে যোগফল আকৌ এবাৰ। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1308 হৈছে অভেদে দিয়া মানৰ পৰা 840 ব্যৱধানত; 1728 হৈছে the cube of the sum, with nothing taken off; 234 হৈছে অভেদে দিয়া মানৰ পৰা 234 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 468 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2132,8 +2132,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Coefficient of x = 15 + 4 = 19.",
-      "as": "x ৰ সহগ = 19।"
+      "en": "Expanding (x + 15)(x + 4) gives x² + 15x + 4x + 60, so the x-term collects 15 + 4 = 19 and the coefficient of x is 19. The coefficient is the sum of the two constants, while their product is the constant term and never the x-coefficient. The other options fail the same test: 60 is the constant term, which is the product; 11 is the difference of the two numbers; 20 is the coefficient plus one. Check: the identity gives 19 and no other option satisfies it.",
+      "as": "(x + 15)(x + 4) মুকলি কৰিলে x² + 15x + 4x + 60 পোৱা যায়, গতিকে x ৰ পদ 15 + 4 = 19, আৰু x ৰ সহগ 19। সহগটো দুয়ো ধ্ৰুৱকৰ যোগফল, আনহাতে পূৰণফলটো ধ্ৰুৱক পদ, x ৰ সহগ কেতিয়াও নহয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 60 হৈছে the constant term, which is the product; 11 হৈছে the difference of the two numbers; 20 হৈছে the coefficient plus one। পৰীক্ষা: অভেদটোৱে 19 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2163,8 +2163,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Coefficient of x = 10 + 9 = 19.",
-      "as": "x ৰ সহগ = 19।"
+      "en": "Expanding (x + 10)(x + 9) gives x² + 10x + 9x + 90, so the x-term collects 10 + 9 = 19 and the coefficient of x is 19. The coefficient is the sum of the two constants, while their product is the constant term and never the x-coefficient. The other options fail the same test: 90 is the constant term, which is the product; 1 is the difference of the two numbers; 20 is the coefficient plus one. Check: the identity gives 19 and no other option satisfies it.",
+      "as": "(x + 10)(x + 9) মুকলি কৰিলে x² + 10x + 9x + 90 পোৱা যায়, গতিকে x ৰ পদ 10 + 9 = 19, আৰু x ৰ সহগ 19। সহগটো দুয়ো ধ্ৰুৱকৰ যোগফল, আনহাতে পূৰণফলটো ধ্ৰুৱক পদ, x ৰ সহগ কেতিয়াও নহয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 90 হৈছে the constant term, which is the product; 1 হৈছে the difference of the two numbers; 20 হৈছে the coefficient plus one। পৰীক্ষা: অভেদটোৱে 19 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2194,8 +2194,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Coefficient of x = 14 + 3 = 17.",
-      "as": "x ৰ সহগ = 17।"
+      "en": "Expanding (x + 14)(x + 3) gives x² + 14x + 3x + 42, so the x-term collects 14 + 3 = 17 and the coefficient of x is 17. The coefficient is the sum of the two constants, while their product is the constant term and never the x-coefficient. The other options fail the same test: 42 is the constant term, which is the product; 11 is the difference of the two numbers; 18 is the coefficient plus one. Check: the identity gives 17 and no other option satisfies it.",
+      "as": "(x + 14)(x + 3) মুকলি কৰিলে x² + 14x + 3x + 42 পোৱা যায়, গতিকে x ৰ পদ 14 + 3 = 17, আৰু x ৰ সহগ 17। সহগটো দুয়ো ধ্ৰুৱকৰ যোগফল, আনহাতে পূৰণফলটো ধ্ৰুৱক পদ, x ৰ সহগ কেতিয়াও নহয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 42 হৈছে the constant term, which is the product; 11 হৈছে the difference of the two numbers; 18 হৈছে the coefficient plus one। পৰীক্ষা: অভেদটোৱে 17 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2225,8 +2225,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Coefficient of x = 11 + 8 = 19.",
-      "as": "x ৰ সহগ = 19।"
+      "en": "Expanding (x + 11)(x + 8) gives x² + 11x + 8x + 88, so the x-term collects 11 + 8 = 19 and the coefficient of x is 19. The coefficient is the sum of the two constants, while their product is the constant term and never the x-coefficient. The other options fail the same test: 88 is the constant term, which is the product; 3 is the difference of the two numbers; 20 is the coefficient plus one. Check: the identity gives 19 and no other option satisfies it.",
+      "as": "(x + 11)(x + 8) মুকলি কৰিলে x² + 11x + 8x + 88 পোৱা যায়, গতিকে x ৰ পদ 11 + 8 = 19, আৰু x ৰ সহগ 19। সহগটো দুয়ো ধ্ৰুৱকৰ যোগফল, আনহাতে পূৰণফলটো ধ্ৰুৱক পদ, x ৰ সহগ কেতিয়াও নহয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 88 হৈছে the constant term, which is the product; 3 হৈছে the difference of the two numbers; 20 হৈছে the coefficient plus one। পৰীক্ষা: অভেদটোৱে 19 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2256,8 +2256,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Substituting x = 3 gives 36.",
-      "as": "x = 3 বহুৱাওঁলে 36 পোৱা যায়।"
+      "en": "The remainder theorem says the remainder of a polynomial divided by (x - 3) is the polynomial evaluated at x = 3. Putting x = 3 into x³ + 2x² - 5x + 6 gives 36, so the remainder is 36. Long division gives the same figure, because the remainder is exactly the value the polynomial takes at the zero of the divisor. The other options fail the same test: 39 is off by 3 from the value the identity gives; 33 is off by 3 from the value the identity gives; 27 is off by 9 from the value the identity gives. Check: the identity gives 36 and no other option satisfies it.",
+      "as": "ভাগশেষ উপপাদ্য অনুসৰি (x - 3) ৰে হৰণ কৰিলে ভাগশেষ হৈছে বহুপদটো x = 3 ত মান। x³ + 2x² - 5x + 6 ত x = 3 স্থাপন কৰিলে 36 পোৱা যায়, গতিকে ভাগশেষ 36। দীঘল হৰণেও একেই সংখ্যা দিয়ে, কাৰণ ভাগশেষ হৈছে হৰণকৰ শূন্যত বহুপদটোৰ মান। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 39 হৈছে অভেদে দিয়া মানৰ পৰা 3 ব্যৱধানত; 33 হৈছে অভেদে দিয়া মানৰ পৰা 3 ব্যৱধানত; 27 হৈছে অভেদে দিয়া মানৰ পৰা 9 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 36 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2287,8 +2287,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Substituting x = 2 gives 7.",
-      "as": "x = 2 বহুৱাওঁলে 7 পোৱা যায়।"
+      "en": "The remainder theorem says the remainder of a polynomial divided by (x - 2) is the polynomial evaluated at x = 2. Putting x = 2 into x³ + x² - 4x + 3 gives 7, so the remainder is 7. Long division gives the same figure, because the remainder is exactly the value the polynomial takes at the zero of the divisor. The other options fail the same test: 9 is off by 2 from the value the identity gives; 5 is off by 2 from the value the identity gives; 8 is off by 1 from the value the identity gives. Check: the identity gives 7 and no other option satisfies it.",
+      "as": "ভাগশেষ উপপাদ্য অনুসৰি (x - 2) ৰে হৰণ কৰিলে ভাগশেষ হৈছে বহুপদটো x = 2 ত মান। x³ + x² - 4x + 3 ত x = 2 স্থাপন কৰিলে 7 পোৱা যায়, গতিকে ভাগশেষ 7। দীঘল হৰণেও একেই সংখ্যা দিয়ে, কাৰণ ভাগশেষ হৈছে হৰণকৰ শূন্যত বহুপদটোৰ মান। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 9 হৈছে অভেদে দিয়া মানৰ পৰা 2 ব্যৱধানত; 5 হৈছে অভেদে দিয়া মানৰ পৰা 2 ব্যৱধানত; 8 হৈছে অভেদে দিয়া মানৰ পৰা 1 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 7 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2318,8 +2318,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Substituting x = 1 gives 0.",
-      "as": "x = 1 বহুৱাওঁলে 0 পোৱা যায়।"
+      "en": "The remainder theorem says the remainder of a polynomial divided by (x - 1) is the polynomial evaluated at x = 1. Putting x = 1 into x³ + 3x² + 2x - 6 gives 0, so the remainder is 0. Long division gives the same figure, because the remainder is exactly the value the polynomial takes at the zero of the divisor. The other options fail the same test: 1 is off by 1 from the value the identity gives; -1 is off by 1 from the value the identity gives; 2 is off by 2 from the value the identity gives. Check: the identity gives 0 and no other option satisfies it.",
+      "as": "ভাগশেষ উপপাদ্য অনুসৰি (x - 1) ৰে হৰণ কৰিলে ভাগশেষ হৈছে বহুপদটো x = 1 ত মান। x³ + 3x² + 2x - 6 ত x = 1 স্থাপন কৰিলে 0 পোৱা যায়, গতিকে ভাগশেষ 0। দীঘল হৰণেও একেই সংখ্যা দিয়ে, কাৰণ ভাগশেষ হৈছে হৰণকৰ শূন্যত বহুপদটোৰ মান। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1 হৈছে অভেদে দিয়া মানৰ পৰা 1 ব্যৱধানত; -1 হৈছে অভেদে দিয়া মানৰ পৰা 1 ব্যৱধানত; 2 হৈছে অভেদে দিয়া মানৰ পৰা 2 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 0 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2349,8 +2349,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Multiply above and below by the conjugate √11 − √2: the denominator becomes (√11)² − (√2)² = 11 − 2 = 9, so the result is (√11 − √2)/9.",
-      "as": "ওপৰ-তল দুয়োটাকে সংযুক্ত √11 − √2 ৰে পূৰণ কৰা: হৰ হয় 11 − 2 = 9; ফলাফল (√11 − √2)/9।"
+      "en": "Multiplying above and below by the conjugate (√11 - √2) turns the denominator into the difference of two squares, (11) - (2) = 9. The numerator becomes (√11 - √2), so the fraction is (√11 - √2) over 9. The conjugate carries a minus sign; a plus sign leaves the surd in the denominator. The other options fail the same test: (√11 + √2)/9 is the conjugate sign, leaving the surd in the denominator; (√11 - √2)/13 is the sum of the radicands in the denominator instead of their difference; 1/(9) is not a rationalised form of this fraction. Check: (√11 - √2)(√11 + √2) = 11 - 2 = 9, so the rationalised fraction is (√11 - √2) over 9.",
+      "as": "ওপৰ-তল দুয়োটাকে পৰিপূৰক (√11 - √2) ৰে পূৰণ কৰিলে হৰটো দুটা বৰ্গৰ বিয়োগফল হয়, (11) - (2) = 9। লৱ হয় (√11 - √2), গতিকে ভগ্নাংশটো 9 ৰ ওপৰত (√11 - √2)। পৰিপূৰকত বিয়োগ চিন থাকে; যোগ চিন দিলে কৰণিত কৰণী থাকিয়েই যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: (√11 + √2)/9 হৈছে পৰিপূৰকৰ চিন ভুল হৈ কৰণিত কৰণী ৰৈ যোৱা; (√11 - √2)/13 হৈছে কৰণিত বৰ্গমূল দুটাৰ বিয়োগ নহৈ যোগ; 1/(9) হৈছে এই ভগ্নাংশৰ কৰণী-মুক্ত ৰূপ নহয়। পৰীক্ষা: (√11 - √2)(√11 + √2) = 11 - 2 = 9, গতিকে কৰণী-মুক্ত ভগ্নাংশ 9 ৰ ওপৰত (√11 - √2)।"
     }
   },
   {
@@ -2380,8 +2380,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Multiply above and below by the conjugate √9 − √4: the denominator becomes (√9)² − (√4)² = 9 − 4 = 5, so the result is (√9 − √4)/5.",
-      "as": "ওপৰ-তল দুয়োটাকে সংযুক্ত √9 − √4 ৰে পূৰণ কৰা: হৰ হয় 9 − 4 = 5; ফলাফল (√9 − √4)/5।"
+      "en": "Multiplying above and below by the conjugate (√9 - √4) turns the denominator into the difference of two squares, (9) - (4) = 5. The numerator becomes (√9 - √4), so the fraction is (√9 - √4) over 5. The conjugate carries a minus sign; a plus sign leaves the surd in the denominator. The other options fail the same test: (√9 + √4)/5 is the conjugate sign, leaving the surd in the denominator; (√9 - √4)/13 is the sum of the radicands in the denominator instead of their difference; 1/(5) is not a rationalised form of this fraction. Check: (√9 - √4)(√9 + √4) = 9 - 4 = 5, so the rationalised fraction is (√9 - √4) over 5.",
+      "as": "ওপৰ-তল দুয়োটাকে পৰিপূৰক (√9 - √4) ৰে পূৰণ কৰিলে হৰটো দুটা বৰ্গৰ বিয়োগফল হয়, (9) - (4) = 5। লৱ হয় (√9 - √4), গতিকে ভগ্নাংশটো 5 ৰ ওপৰত (√9 - √4)। পৰিপূৰকত বিয়োগ চিন থাকে; যোগ চিন দিলে কৰণিত কৰণী থাকিয়েই যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: (√9 + √4)/5 হৈছে পৰিপূৰকৰ চিন ভুল হৈ কৰণিত কৰণী ৰৈ যোৱা; (√9 - √4)/13 হৈছে কৰণিত বৰ্গমূল দুটাৰ বিয়োগ নহৈ যোগ; 1/(5) হৈছে এই ভগ্নাংশৰ কৰণী-মুক্ত ৰূপ নহয়। পৰীক্ষা: (√9 - √4)(√9 + √4) = 9 - 4 = 5, গতিকে কৰণী-মুক্ত ভগ্নাংশ 5 ৰ ওপৰত (√9 - √4)।"
     }
   },
   {
@@ -2411,8 +2411,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Multiply above and below by the conjugate √12 − √5: the denominator becomes (√12)² − (√5)² = 12 − 5 = 7, so the result is (√12 − √5)/7.",
-      "as": "ওপৰ-তল দুয়োটাকে সংযুক্ত √12 − √5 ৰে পূৰণ কৰা: হৰ হয় 12 − 5 = 7; ফলাফল (√12 − √5)/7।"
+      "en": "Multiplying above and below by the conjugate (√12 - √5) turns the denominator into the difference of two squares, (12) - (5) = 7. The numerator becomes (√12 - √5), so the fraction is (√12 - √5) over 7. The conjugate carries a minus sign; a plus sign leaves the surd in the denominator. The other options fail the same test: (√12 + √5)/7 is the conjugate sign, leaving the surd in the denominator; (√12 - √5)/17 is the sum of the radicands in the denominator instead of their difference; 1/(7) is not a rationalised form of this fraction. Check: (√12 - √5)(√12 + √5) = 12 - 5 = 7, so the rationalised fraction is (√12 - √5) over 7.",
+      "as": "ওপৰ-তল দুয়োটাকে পৰিপূৰক (√12 - √5) ৰে পূৰণ কৰিলে হৰটো দুটা বৰ্গৰ বিয়োগফল হয়, (12) - (5) = 7। লৱ হয় (√12 - √5), গতিকে ভগ্নাংশটো 7 ৰ ওপৰত (√12 - √5)। পৰিপূৰকত বিয়োগ চিন থাকে; যোগ চিন দিলে কৰণিত কৰণী থাকিয়েই যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: (√12 + √5)/7 হৈছে পৰিপূৰকৰ চিন ভুল হৈ কৰণিত কৰণী ৰৈ যোৱা; (√12 - √5)/17 হৈছে কৰণিত বৰ্গমূল দুটাৰ বিয়োগ নহৈ যোগ; 1/(7) হৈছে এই ভগ্নাংশৰ কৰণী-মুক্ত ৰূপ নহয়। পৰীক্ষা: (√12 - √5)(√12 + √5) = 12 - 5 = 7, গতিকে কৰণী-মুক্ত ভগ্নাংশ 7 ৰ ওপৰত (√12 - √5)।"
     }
   },
   {
@@ -2442,8 +2442,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "243 = 3^5, so x = 5.",
-      "as": "x = 5।"
+      "en": "Write 243 as a power of 3: 243 = 3^5. The bases are equal, so the exponents must be equal and x = 5. Reading the exponent off the same base is the whole method; comparing 243 with the base instead gives nothing. The other options fail the same test: 6 is the exponent one higher; 4 is the exponent one lower; 81 is off by 76 from the value the identity gives. Check: the identity gives 5 and no other option satisfies it.",
+      "as": "243 ক 3 ৰ ঘাত হিচাপে লিখো: 243 = 3^5। ভিত্তি একেই, গতিকে ঘাতো একেই হ'ব লাগে, x = 5। একেই ভিত্তিৰ ঘাত পঢ়াই গোটেই পদ্ধতি; 243 ক ভিত্তিৰ লগত ৰিজাব নোৱাৰি। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 6 হৈছে the exponent one higher; 4 হৈছে the exponent one lower; 81 হৈছে অভেদে দিয়া মানৰ পৰা 76 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 5 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2473,8 +2473,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "256 = 2^8, so x = 8.",
-      "as": "x = 8।"
+      "en": "Write 256 as a power of 2: 256 = 2^8. The bases are equal, so the exponents must be equal and x = 8. Reading the exponent off the same base is the whole method; comparing 256 with the base instead gives nothing. The other options fail the same test: 9 is the exponent one higher; 7 is the exponent one lower; 128 is off by 120 from the value the identity gives. Check: the identity gives 8 and no other option satisfies it.",
+      "as": "256 ক 2 ৰ ঘাত হিচাপে লিখো: 256 = 2^8। ভিত্তি একেই, গতিকে ঘাতো একেই হ'ব লাগে, x = 8। একেই ভিত্তিৰ ঘাত পঢ়াই গোটেই পদ্ধতি; 256 ক ভিত্তিৰ লগত ৰিজাব নোৱাৰি। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 9 হৈছে the exponent one higher; 7 হৈছে the exponent one lower; 128 হৈছে অভেদে দিয়া মানৰ পৰা 120 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 8 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2504,8 +2504,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "216 = 6^3, so x = 3.",
-      "as": "x = 3।"
+      "en": "Write 216 as a power of 6: 216 = 6^3. The bases are equal, so the exponents must be equal and x = 3. Reading the exponent off the same base is the whole method; comparing 216 with the base instead gives nothing. The other options fail the same test: 4 is the exponent one higher; 2 is the exponent one lower; 36 is off by 33 from the value the identity gives. Check: the identity gives 3 and no other option satisfies it.",
+      "as": "216 ক 6 ৰ ঘাত হিচাপে লিখো: 216 = 6^3। ভিত্তি একেই, গতিকে ঘাতো একেই হ'ব লাগে, x = 3। একেই ভিত্তিৰ ঘাত পঢ়াই গোটেই পদ্ধতি; 216 ক ভিত্তিৰ লগত ৰিজাব নোৱাৰি। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 4 হৈছে the exponent one higher; 2 হৈছে the exponent one lower; 36 হৈছে অভেদে দিয়া মানৰ পৰা 33 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 3 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2535,8 +2535,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "x² + 1/x² = 14² - 2 = 194.",
-      "as": "x² + 1/x² = 194।"
+      "en": "Square the given equation: (x + 1/x)² = 14², which expands to x² + 2 + 1/x² = 196. The cross term is always 2, so x² + 1/x² = 196 - 2 = 194. The sign of the given sum decides whether the 2 is added or subtracted, and squaring alone stops one step too early. The other options fail the same test: 196 is squaring without subtracting 2; 198 is adding 2 instead of subtracting; 192 is off by 2 from the value the identity gives. Check: the identity gives 194 and no other option satisfies it.",
+      "as": "দিয়া সমীকৰণটোৰ বৰ্গ কৰো: (x + 1/x)² = 14², যিটো মুকলি কৰিলে x² + 2 + 1/x² = 196 হয়। মাজৰ পদটো সদায় 2, গতিকে x² + 1/x² = 196 - 2 = 194। দিয়া যোগফলৰ চিনেই ঠিক কৰে 2 যোগ নে বিয়োগ, আৰু মাত্ৰ বৰ্গ কৰিলে এখোজ আগতেই ৰৈ যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 196 হৈছে squaring without subtracting 2; 198 হৈছে adding 2 instead of subtracting; 192 হৈছে অভেদে দিয়া মানৰ পৰা 2 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 194 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2566,8 +2566,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "x² + 1/x² = 15² - 2 = 223.",
-      "as": "x² + 1/x² = 223।"
+      "en": "Square the given equation: (x + 1/x)² = 15², which expands to x² + 2 + 1/x² = 225. The cross term is always 2, so x² + 1/x² = 225 - 2 = 223. The sign of the given sum decides whether the 2 is added or subtracted, and squaring alone stops one step too early. The other options fail the same test: 225 is squaring without subtracting 2; 227 is adding 2 instead of subtracting; 221 is off by 2 from the value the identity gives. Check: the identity gives 223 and no other option satisfies it.",
+      "as": "দিয়া সমীকৰণটোৰ বৰ্গ কৰো: (x + 1/x)² = 15², যিটো মুকলি কৰিলে x² + 2 + 1/x² = 225 হয়। মাজৰ পদটো সদায় 2, গতিকে x² + 1/x² = 225 - 2 = 223। দিয়া যোগফলৰ চিনেই ঠিক কৰে 2 যোগ নে বিয়োগ, আৰু মাত্ৰ বৰ্গ কৰিলে এখোজ আগতেই ৰৈ যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 225 হৈছে squaring without subtracting 2; 227 হৈছে adding 2 instead of subtracting; 221 হৈছে অভেদে দিয়া মানৰ পৰা 2 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 223 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2597,8 +2597,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "a²+b²+c² = 20² - 2×100 = 200.",
-      "as": "a²+b²+c² = 200।"
+      "en": "Start from (a + b + c)² = a² + b² + c² + 2(ab + bc + ca). With the sum 20 the left side is 400, and twice the pairwise sum is 2 x 100 = 200, so a² + b² + c² = 400 - 200 = 200. The pairwise sum enters twice, which is the step most rows get wrong. The other options fail the same test: 400 is the square of the sum, with nothing taken off; 300 is the sum of the pairwise products taken off once; 600 is off by 400 from the value the identity gives. Check: the identity gives 200 and no other option satisfies it.",
+      "as": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca) ৰ পৰা আৰম্ভ কৰো। যোগফল 20 হ'লে বাওঁপক্ষ 400, আৰু যোৰে যোৰে পূৰণফলৰ দুগুণ 2 x 100 = 200, গতিকে a² + b² + c² = 400 - 200 = 200। যোৰে যোৰে যোগফল দুবাৰ আহে, সেই খোজটোৱেই বেছিভাগ শাৰীত ভুল হয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 400 হৈছে the square of the sum, with nothing taken off; 300 হৈছে the sum of the pairwise products taken off once; 600 হৈছে অভেদে দিয়া মানৰ পৰা 400 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 200 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2628,8 +2628,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "a²+b²+c² = 17² - 2×72 = 145.",
-      "as": "a²+b²+c² = 145।"
+      "en": "Start from (a + b + c)² = a² + b² + c² + 2(ab + bc + ca). With the sum 17 the left side is 289, and twice the pairwise sum is 2 x 72 = 144, so a² + b² + c² = 289 - 144 = 145. The pairwise sum enters twice, which is the step most rows get wrong. The other options fail the same test: 289 is the square of the sum, with nothing taken off; 217 is the sum of the pairwise products taken off once; 433 is off by 288 from the value the identity gives. Check: the identity gives 145 and no other option satisfies it.",
+      "as": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca) ৰ পৰা আৰম্ভ কৰো। যোগফল 17 হ'লে বাওঁপক্ষ 289, আৰু যোৰে যোৰে পূৰণফলৰ দুগুণ 2 x 72 = 144, গতিকে a² + b² + c² = 289 - 144 = 145। যোৰে যোৰে যোগফল দুবাৰ আহে, সেই খোজটোৱেই বেছিভাগ শাৰীত ভুল হয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 289 হৈছে the square of the sum, with nothing taken off; 217 হৈছে the sum of the pairwise products taken off once; 433 হৈছে অভেদে দিয়া মানৰ পৰা 288 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 145 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2659,8 +2659,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "a²+b²+c² = 19² - 2×85 = 191.",
-      "as": "a²+b²+c² = 191।"
+      "en": "Start from (a + b + c)² = a² + b² + c² + 2(ab + bc + ca). With the sum 19 the left side is 361, and twice the pairwise sum is 2 x 85 = 170, so a² + b² + c² = 361 - 170 = 191. The pairwise sum enters twice, which is the step most rows get wrong. The other options fail the same test: 361 is the square of the sum, with nothing taken off; 276 is the sum of the pairwise products taken off once; 531 is off by 340 from the value the identity gives. Check: the identity gives 191 and no other option satisfies it.",
+      "as": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca) ৰ পৰা আৰম্ভ কৰো। যোগফল 19 হ'লে বাওঁপক্ষ 361, আৰু যোৰে যোৰে পূৰণফলৰ দুগুণ 2 x 85 = 170, গতিকে a² + b² + c² = 361 - 170 = 191। যোৰে যোৰে যোগফল দুবাৰ আহে, সেই খোজটোৱেই বেছিভাগ শাৰীত ভুল হয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 361 হৈছে the square of the sum, with nothing taken off; 276 হৈছে the sum of the pairwise products taken off once; 531 হৈছে অভেদে দিয়া মানৰ পৰা 340 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 191 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2690,8 +2690,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Evaluate the bracket first: 13² − 3×40 = 169 − 120 = 49. Then multiply: 13 × 49 = 637.",
-      "as": "প্ৰথমে বন্ধনীৰ মান উলিওৱা: 13² − 3×40 = 169 − 120 = 49। তাৰপিছত পূৰণ কৰা: 13 × 49 = 637।"
+      "en": "Use a³ + b³ + c³ - 3abc = (a + b + c)(a² + b² + c² - ab - bc - ca). The first bracket is 13, and the second is 169 - 80 - 40 = 49, so the value is 13 x 49 = 637. The second bracket is the square of the sum, less twice the pairwise sum, less the pairwise sum again. The other options fail the same test: 1677 is off by 1040 from the value the identity gives; 2197 is the cube of the sum, with nothing taken off; 318 is off by 319 from the value the identity gives. Check: the identity gives 637 and no other option satisfies it.",
+      "as": "a³ + b³ + c³ - 3abc = (a + b + c)(a² + b² + c² - ab - bc - ca) ব্যৱহাৰ কৰো। প্ৰথম বন্ধনী 13, দ্বিতীয় বন্ধনী 169 - 80 - 40 = 49, গতিকে মান 13 x 49 = 637। দ্বিতীয় বন্ধনী হৈছে যোগফলৰ বৰ্গ, তাৰ পৰা যোৰে যোৰে যোগফলৰ দুগুণ, তাৰ পিছত যোৰে যোৰে যোগফল আকৌ এবাৰ। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1677 হৈছে অভেদে দিয়া মানৰ পৰা 1040 ব্যৱধানত; 2197 হৈছে the cube of the sum, with nothing taken off; 318 হৈছে অভেদে দিয়া মানৰ পৰা 319 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 637 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2721,8 +2721,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Evaluate the bracket first: 14² − 3×45 = 196 − 135 = 61. Then multiply: 14 × 61 = 854.",
-      "as": "প্ৰথমে বন্ধনীৰ মান উলিওৱা: 14² − 3×45 = 196 − 135 = 61। তাৰপিছত পূৰণ কৰা: 14 × 61 = 854।"
+      "en": "Use a³ + b³ + c³ - 3abc = (a + b + c)(a² + b² + c² - ab - bc - ca). The first bracket is 14, and the second is 196 - 90 - 45 = 61, so the value is 14 x 61 = 854. The second bracket is the square of the sum, less twice the pairwise sum, less the pairwise sum again. The other options fail the same test: 2114 is off by 1260 from the value the identity gives; 2744 is the cube of the sum, with nothing taken off; 427 is off by 427 from the value the identity gives. Check: the identity gives 854 and no other option satisfies it.",
+      "as": "a³ + b³ + c³ - 3abc = (a + b + c)(a² + b² + c² - ab - bc - ca) ব্যৱহাৰ কৰো। প্ৰথম বন্ধনী 14, দ্বিতীয় বন্ধনী 196 - 90 - 45 = 61, গতিকে মান 14 x 61 = 854। দ্বিতীয় বন্ধনী হৈছে যোগফলৰ বৰ্গ, তাৰ পৰা যোৰে যোৰে যোগফলৰ দুগুণ, তাৰ পিছত যোৰে যোৰে যোগফল আকৌ এবাৰ। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 2114 হৈছে অভেদে দিয়া মানৰ পৰা 1260 ব্যৱধানত; 2744 হৈছে the cube of the sum, with nothing taken off; 427 হৈছে অভেদে দিয়া মানৰ পৰা 427 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 854 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2752,8 +2752,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Multiply out: (x + 13)(x + 6) = x² + (13 + 6)x + 78. The coefficient of x is the sum of the two constants, 13 + 6 = 19.",
-      "as": "পূৰণ কৰা: (x + 13)(x + 6) = x² + 19x + 78; সেয়ে x ৰ সহগ = 19।"
+      "en": "Expanding (x + 13)(x + 6) gives x² + 13x + 6x + 78, so the x-term collects 13 + 6 = 19 and the coefficient of x is 19. The coefficient is the sum of the two constants, while their product is the constant term and never the x-coefficient. The other options fail the same test: 78 is the constant term, which is the product; 7 is the difference of the two numbers; 20 is the coefficient plus one. Check: the identity gives 19 and no other option satisfies it.",
+      "as": "(x + 13)(x + 6) মুকলি কৰিলে x² + 13x + 6x + 78 পোৱা যায়, গতিকে x ৰ পদ 13 + 6 = 19, আৰু x ৰ সহগ 19। সহগটো দুয়ো ধ্ৰুৱকৰ যোগফল, আনহাতে পূৰণফলটো ধ্ৰুৱক পদ, x ৰ সহগ কেতিয়াও নহয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 78 হৈছে the constant term, which is the product; 7 হৈছে the difference of the two numbers; 20 হৈছে the coefficient plus one। পৰীক্ষা: অভেদটোৱে 19 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2783,8 +2783,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Multiply out: (x + 9)(x + 7) = x² + (9 + 7)x + 63. The coefficient of x is the sum of the two constants, 9 + 7 = 16.",
-      "as": "পূৰণ কৰা: (x + 9)(x + 7) = x² + 16x + 63; সেয়ে x ৰ সহগ = 16।"
+      "en": "Expanding (x + 9)(x + 7) gives x² + 9x + 7x + 63, so the x-term collects 9 + 7 = 16 and the coefficient of x is 16. The coefficient is the sum of the two constants, while their product is the constant term and never the x-coefficient. The other options fail the same test: 63 is the constant term, which is the product; 2 is the difference of the two numbers; 17 is the coefficient plus one. Check: the identity gives 16 and no other option satisfies it.",
+      "as": "(x + 9)(x + 7) মুকলি কৰিলে x² + 9x + 7x + 63 পোৱা যায়, গতিকে x ৰ পদ 9 + 7 = 16, আৰু x ৰ সহগ 16। সহগটো দুয়ো ধ্ৰুৱকৰ যোগফল, আনহাতে পূৰণফলটো ধ্ৰুৱক পদ, x ৰ সহগ কেতিয়াও নহয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 63 হৈছে the constant term, which is the product; 2 হৈছে the difference of the two numbers; 17 হৈছে the coefficient plus one। পৰীক্ষা: অভেদটোৱে 16 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2814,8 +2814,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Multiply out: (x + 16)(x + 5) = x² + (16 + 5)x + 80. The coefficient of x is the sum of the two constants, 16 + 5 = 21.",
-      "as": "পূৰণ কৰা: (x + 16)(x + 5) = x² + 21x + 80; সেয়ে x ৰ সহগ = 21।"
+      "en": "Expanding (x + 16)(x + 5) gives x² + 16x + 5x + 80, so the x-term collects 16 + 5 = 21 and the coefficient of x is 21. The coefficient is the sum of the two constants, while their product is the constant term and never the x-coefficient. The other options fail the same test: 80 is the constant term, which is the product; 11 is the difference of the two numbers; 22 is the coefficient plus one. Check: the identity gives 21 and no other option satisfies it.",
+      "as": "(x + 16)(x + 5) মুকলি কৰিলে x² + 16x + 5x + 80 পোৱা যায়, গতিকে x ৰ পদ 16 + 5 = 21, আৰু x ৰ সহগ 21। সহগটো দুয়ো ধ্ৰুৱকৰ যোগফল, আনহাতে পূৰণফলটো ধ্ৰুৱক পদ, x ৰ সহগ কেতিয়াও নহয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 80 হৈছে the constant term, which is the product; 11 হৈছে the difference of the two numbers; 22 হৈছে the coefficient plus one। পৰীক্ষা: অভেদটোৱে 21 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2845,8 +2845,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Substituting x = 2 gives 17.",
-      "as": "x = 2 বহুৱাওঁলে 17 পোৱা যায়।"
+      "en": "The remainder theorem says the remainder of a polynomial divided by (x - 2) is the polynomial evaluated at x = 2. Putting x = 2 into x³ + 2x² + 3x - 5 gives 17, so the remainder is 17. Long division gives the same figure, because the remainder is exactly the value the polynomial takes at the zero of the divisor. The other options fail the same test: 19 is off by 2 from the value the identity gives; 15 is off by 2 from the value the identity gives; 8 is off by 9 from the value the identity gives. Check: the identity gives 17 and no other option satisfies it.",
+      "as": "ভাগশেষ উপপাদ্য অনুসৰি (x - 2) ৰে হৰণ কৰিলে ভাগশেষ হৈছে বহুপদটো x = 2 ত মান। x³ + 2x² + 3x - 5 ত x = 2 স্থাপন কৰিলে 17 পোৱা যায়, গতিকে ভাগশেষ 17। দীঘল হৰণেও একেই সংখ্যা দিয়ে, কাৰণ ভাগশেষ হৈছে হৰণকৰ শূন্যত বহুপদটোৰ মান। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 19 হৈছে অভেদে দিয়া মানৰ পৰা 2 ব্যৱধানত; 15 হৈছে অভেদে দিয়া মানৰ পৰা 2 ব্যৱধানত; 8 হৈছে অভেদে দিয়া মানৰ পৰা 9 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 17 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2876,8 +2876,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Substituting x = 4 gives 64.",
-      "as": "x = 4 বহুৱাওঁলে 64 পোৱা যায়।"
+      "en": "The remainder theorem says the remainder of a polynomial divided by (x - 4) is the polynomial evaluated at x = 4. Putting x = 4 into x³ + x² - 2x - 8 gives 64, so the remainder is 64. Long division gives the same figure, because the remainder is exactly the value the polynomial takes at the zero of the divisor. The other options fail the same test: 68 is off by 4 from the value the identity gives; 60 is off by 4 from the value the identity gives; 128 is off by 64 from the value the identity gives. Check: the identity gives 64 and no other option satisfies it.",
+      "as": "ভাগশেষ উপপাদ্য অনুসৰি (x - 4) ৰে হৰণ কৰিলে ভাগশেষ হৈছে বহুপদটো x = 4 ত মান। x³ + x² - 2x - 8 ত x = 4 স্থাপন কৰিলে 64 পোৱা যায়, গতিকে ভাগশেষ 64। দীঘল হৰণেও একেই সংখ্যা দিয়ে, কাৰণ ভাগশেষ হৈছে হৰণকৰ শূন্যত বহুপদটোৰ মান। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 68 হৈছে অভেদে দিয়া মানৰ পৰা 4 ব্যৱধানত; 60 হৈছে অভেদে দিয়া মানৰ পৰা 4 ব্যৱধানত; 128 হৈছে অভেদে দিয়া মানৰ পৰা 64 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 64 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2907,8 +2907,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Substituting x = 3 gives 56.",
-      "as": "x = 3 বহুৱাওঁলে 56 পোৱা যায়।"
+      "en": "The remainder theorem says the remainder of a polynomial divided by (x - 3) is the polynomial evaluated at x = 3. Putting x = 3 into x³ + 4x² - 3x + 2 gives 56, so the remainder is 56. Long division gives the same figure, because the remainder is exactly the value the polynomial takes at the zero of the divisor. The other options fail the same test: 59 is off by 3 from the value the identity gives; 53 is off by 3 from the value the identity gives; 27 is off by 29 from the value the identity gives. Check: the identity gives 56 and no other option satisfies it.",
+      "as": "ভাগশেষ উপপাদ্য অনুসৰি (x - 3) ৰে হৰণ কৰিলে ভাগশেষ হৈছে বহুপদটো x = 3 ত মান। x³ + 4x² - 3x + 2 ত x = 3 স্থাপন কৰিলে 56 পোৱা যায়, গতিকে ভাগশেষ 56। দীঘল হৰণেও একেই সংখ্যা দিয়ে, কাৰণ ভাগশেষ হৈছে হৰণকৰ শূন্যত বহুপদটোৰ মান। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 59 হৈছে অভেদে দিয়া মানৰ পৰা 3 ব্যৱধানত; 53 হৈছে অভেদে দিয়া মানৰ পৰা 3 ব্যৱধানত; 27 হৈছে অভেদে দিয়া মানৰ পৰা 29 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 56 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -2938,39 +2938,39 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Multiply above and below by the conjugate √13 − √3: the denominator becomes (√13)² − (√3)² = 13 − 3 = 10, so the result is (√13 − √3)/10.",
-      "as": "ওপৰ-তল দুয়োটাকে সংযুক্ত √13 − √3 ৰে পূৰণ কৰা: হৰ হয় 13 − 3 = 10; ফলাফল (√13 − √3)/10।"
+      "en": "Multiplying above and below by the conjugate (√13 - √3) turns the denominator into the difference of two squares, (13) - (3) = 10. The numerator becomes (√13 - √3), so the fraction is (√13 - √3) over 10. The conjugate carries a minus sign; a plus sign leaves the surd in the denominator. The other options fail the same test: (√13 + √3)/10 is the conjugate sign, leaving the surd in the denominator; (√13 - √3)/16 is the sum of the radicands in the denominator instead of their difference; 1/(10) is not a rationalised form of this fraction. Check: (√13 - √3)(√13 + √3) = 13 - 3 = 10, so the rationalised fraction is (√13 - √3) over 10.",
+      "as": "ওপৰ-তল দুয়োটাকে পৰিপূৰক (√13 - √3) ৰে পূৰণ কৰিলে হৰটো দুটা বৰ্গৰ বিয়োগফল হয়, (13) - (3) = 10। লৱ হয় (√13 - √3), গতিকে ভগ্নাংশটো 10 ৰ ওপৰত (√13 - √3)। পৰিপূৰকত বিয়োগ চিন থাকে; যোগ চিন দিলে কৰণিত কৰণী থাকিয়েই যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: (√13 + √3)/10 হৈছে পৰিপূৰকৰ চিন ভুল হৈ কৰণিত কৰণী ৰৈ যোৱা; (√13 - √3)/16 হৈছে কৰণিত বৰ্গমূল দুটাৰ বিয়োগ নহৈ যোগ; 1/(10) হৈছে এই ভগ্নাংশৰ কৰণী-মুক্ত ৰূপ নহয়। পৰীক্ষা: (√13 - √3)(√13 + √3) = 13 - 3 = 10, গতিকে কৰণী-মুক্ত ভগ্নাংশ 10 ৰ ওপৰত (√13 - √3)।"
     }
   },
   {
     "id": "num-elementary-algebra-094",
     "leaf": "elementary-algebra",
     "q": {
-      "en": "Rationalise the denominator: 1/(√10 + √9).",
-      "as": "হৰ পৰিমেয় কৰা: 1/(√10 + √9)।"
+      "en": "Rationalise the denominator: 1/(√11 + √6).",
+      "as": "কৰণি কৰণী-মুক্ত কৰক: 1/(√11 + √6)।"
     },
     "options": [
       {
-        "en": "(√10 + √9)/1",
-        "as": "(√10 + √9)/1"
+        "en": "(√11 + √6)/5",
+        "as": "(√11 + √6)/5"
       },
       {
-        "en": "(√10 - √9)/19",
-        "as": "(√10 - √9)/19"
+        "en": "(√11 - √6)/17",
+        "as": "(√11 - √6)/17"
       },
       {
-        "en": "1/(1)",
-        "as": "1/(1)"
+        "en": "1/(5)",
+        "as": "1/(5)"
       },
       {
-        "en": "(√10 - √9)/1",
-        "as": "(√10 - √9)/1"
+        "en": "(√11 - √6)/5",
+        "as": "(√11 - √6)/5"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Multiply above and below by the conjugate √10 − √9: the denominator becomes (√10)² − (√9)² = 10 − 9 = 1, so the result is (√10 − √9)/1.",
-      "as": "ওপৰ-তল দুয়োটাকে সংযুক্ত √10 − √9 ৰে পূৰণ কৰা: হৰ হয় 10 − 9 = 1; ফলাফল (√10 − √9)/1।"
+      "en": "Multiplying above and below by the conjugate (√11 - √6) turns the denominator into the difference of two squares, (11) - (6) = 5. The numerator becomes (√11 - √6), so the fraction is (√11 - √6) over 5. The conjugate carries a minus sign; a plus sign leaves the surd in the denominator. The other options fail the same test: (√11 + √6)/5 is the conjugate sign, leaving the surd in the denominator; (√11 - √6)/17 is the sum of the radicands in the denominator instead of their difference; 1/(5) is not a rationalised form of this fraction. Check: (√11 - √6)(√11 + √6) = 11 - 6 = 5, so the rationalised fraction is (√11 - √6) over 5.",
+      "as": "ওপৰ-তল দুয়োটাকে পৰিপূৰক (√11 - √6) ৰে পূৰণ কৰিলে হৰটো দুটা বৰ্গৰ বিয়োগফল হয়, (11) - (6) = 5। লৱ হয় (√11 - √6), গতিকে ভগ্নাংশটো 5 ৰ ওপৰত (√11 - √6)। পৰিপূৰকত বিয়োগ চিন থাকে; যোগ চিন দিলে কৰণিত কৰণী থাকিয়েই যায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: (√11 + √6)/5 হৈছে পৰিপূৰকৰ চিন ভুল হৈ কৰণিত কৰণী ৰৈ যোৱা; (√11 - √6)/17 হৈছে কৰণিত বৰ্গমূল দুটাৰ বিয়োগ নহৈ যোগ; 1/(5) হৈছে এই ভগ্নাংশৰ কৰণী-মুক্ত ৰূপ নহয়। পৰীক্ষা: (√11 - √6)(√11 + √6) = 11 - 6 = 5, গতিকে কৰণী-মুক্ত ভগ্নাংশ 5 ৰ ওপৰত (√11 - √6)।"
     }
   },
   {
@@ -3000,8 +3000,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "512 = 2^9, so x = 9.",
-      "as": "x = 9।"
+      "en": "Write 512 as a power of 2: 512 = 2^9. The bases are equal, so the exponents must be equal and x = 9. Reading the exponent off the same base is the whole method; comparing 512 with the base instead gives nothing. The other options fail the same test: 10 is the exponent one higher; 8 is the exponent one lower; 256 is off by 247 from the value the identity gives. Check: the identity gives 9 and no other option satisfies it.",
+      "as": "512 ক 2 ৰ ঘাত হিচাপে লিখো: 512 = 2^9। ভিত্তি একেই, গতিকে ঘাতো একেই হ'ব লাগে, x = 9। একেই ভিত্তিৰ ঘাত পঢ়াই গোটেই পদ্ধতি; 512 ক ভিত্তিৰ লগত ৰিজাব নোৱাৰি। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 10 হৈছে the exponent one higher; 8 হৈছে the exponent one lower; 256 হৈছে অভেদে দিয়া মানৰ পৰা 247 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 9 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   },
   {
@@ -3031,8 +3031,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "625 = 5^4, so x = 4.",
-      "as": "x = 4।"
+      "en": "Write 625 as a power of 5: 625 = 5^4. The bases are equal, so the exponents must be equal and x = 4. Reading the exponent off the same base is the whole method; comparing 625 with the base instead gives nothing. The other options fail the same test: 5 is the exponent one higher; 3 is the exponent one lower; 125 is off by 121 from the value the identity gives. Check: the identity gives 4 and no other option satisfies it.",
+      "as": "625 ক 5 ৰ ঘাত হিচাপে লিখো: 625 = 5^4। ভিত্তি একেই, গতিকে ঘাতো একেই হ'ব লাগে, x = 4। একেই ভিত্তিৰ ঘাত পঢ়াই গোটেই পদ্ধতি; 625 ক ভিত্তিৰ লগত ৰিজাব নোৱাৰি। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 5 হৈছে the exponent one higher; 3 হৈছে the exponent one lower; 125 হৈছে অভেদে দিয়া মানৰ পৰা 121 ব্যৱধানত। পৰীক্ষা: অভেদটোৱে 4 দিয়ে, আৰু আন কোনো বিকল্পে তাক পূৰণ নকৰে।"
     }
   }
 ]

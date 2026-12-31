@@ -1,0 +1,2472 @@
+{
+ "batch": 1392,
+ "file": "data/exams/dhs-dme-technical/numerical-aptitude/algebra-geometry/elementary-algebra/question-001.json",
+ "date": "2026-12-30",
+ "count": 98,
+ "mode": "Every row solved by applying its identity to the numbers in the stem (difference of squares and cubes, remainder theorem, conjugate, exponent comparison), then compared with the key.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "If x + 1/x = 3, the value of x² + 1/x² is",
+   "answer": "7",
+   "rule": "(x+1/x)^2 = 9, so x^2+1/x^2 = 9 - 2 = 7",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 1,
+   "question": "If a + b = 10 and ab = 21, then a² + b² equals",
+   "answer": "58",
+   "rule": "(a+b)^2 - 2ab = 100 - 42 = 58",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 2,
+   "question": "If x - 1/x = 3, the value of x² + 1/x² is",
+   "answer": "11",
+   "rule": "(x-1/x)^2 = 9, so x^2+1/x^2 = 9 + 2 = 11",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 3,
+   "question": "If x + 1/x = 4, find the value of x² + 1/x².",
+   "answer": "14",
+   "rule": "(x+1/x)^2 = 16, so x^2+1/x^2 = 16 - 2 = 14",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 4,
+   "question": "If x + 1/x = 5, find the value of x² + 1/x².",
+   "answer": "23",
+   "rule": "(x+1/x)^2 = 25, so x^2+1/x^2 = 25 - 2 = 23",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 5,
+   "question": "If x + 1/x = 6, find the value of x² + 1/x².",
+   "answer": "34",
+   "rule": "(x+1/x)^2 = 36, so x^2+1/x^2 = 36 - 2 = 34",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 6,
+   "question": "If x + 1/x = 7, find the value of x² + 1/x².",
+   "answer": "47",
+   "rule": "(x+1/x)^2 = 49, so x^2+1/x^2 = 49 - 2 = 47",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 7,
+   "question": "If x + 1/x = 8, find the value of x² + 1/x².",
+   "answer": "62",
+   "rule": "(x+1/x)^2 = 64, so x^2+1/x^2 = 64 - 2 = 62",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 8,
+   "question": "If x + 1/x = 9, find the value of x² + 1/x².",
+   "answer": "79",
+   "rule": "(x+1/x)^2 = 81, so x^2+1/x^2 = 81 - 2 = 79",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 9,
+   "question": "If x + 1/x = 10, find the value of x² + 1/x².",
+   "answer": "98",
+   "rule": "(x+1/x)^2 = 100, so x^2+1/x^2 = 100 - 2 = 98",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 10,
+   "question": "If a + b + c = 10 and ab + bc + ca = 30, find a² + b² + c².",
+   "answer": "40",
+   "rule": "(a+b+c)^2 - 2(ab+bc+ca) = 100 - 60 = 40",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 11,
+   "question": "If a + b + c = 12 and ab + bc + ca = 40, find a² + b² + c².",
+   "answer": "64",
+   "rule": "(a+b+c)^2 - 2(ab+bc+ca) = 144 - 80 = 64",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 12,
+   "question": "If a + b + c = 15 and ab + bc + ca = 60, find a² + b² + c².",
+   "answer": "105",
+   "rule": "(a+b+c)^2 - 2(ab+bc+ca) = 225 - 120 = 105",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 13,
+   "question": "If a + b + c = 9 and ab + bc + ca = 20, find a² + b² + c².",
+   "answer": "41",
+   "rule": "(a+b+c)^2 - 2(ab+bc+ca) = 81 - 40 = 41",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 14,
+   "question": "If a + b + c = 14 and ab + bc + ca = 50, find a² + b² + c².",
+   "answer": "96",
+   "rule": "(a+b+c)^2 - 2(ab+bc+ca) = 196 - 100 = 96",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 15,
+   "question": "If a + b + c = 11 and ab + bc + ca = 35, find a² + b² + c².",
+   "answer": "51",
+   "rule": "(a+b+c)^2 - 2(ab+bc+ca) = 121 - 70 = 51",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 16,
+   "question": "If a + b + c = 6 and ab + bc + ca = 11, find a³ + b³ + c³ - 3abc.",
+   "answer": "18",
+   "rule": "(a+b+c)((a+b+c)^2 - 3(ab+bc+ca)) = 6 x 3 = 18",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 17,
+   "question": "If a + b + c = 8 and ab + bc + ca = 19, find a³ + b³ + c³ - 3abc.",
+   "answer": "56",
+   "rule": "(a+b+c)((a+b+c)^2 - 3(ab+bc+ca)) = 8 x 7 = 56",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 18,
+   "question": "If a + b + c = 10 and ab + bc + ca = 31, find a³ + b³ + c³ - 3abc.",
+   "answer": "70",
+   "rule": "(a+b+c)((a+b+c)^2 - 3(ab+bc+ca)) = 10 x 7 = 70",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 19,
+   "question": "If a + b + c = 7 and ab + bc + ca = 14, find a³ + b³ + c³ - 3abc.",
+   "answer": "49",
+   "rule": "(a+b+c)((a+b+c)^2 - 3(ab+bc+ca)) = 7 x 7 = 49",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 20,
+   "question": "If a + b + c = 9 and ab + bc + ca = 26, find a³ + b³ + c³ - 3abc.",
+   "answer": "27",
+   "rule": "(a+b+c)((a+b+c)^2 - 3(ab+bc+ca)) = 9 x 3 = 27",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 21,
+   "question": "Find the coefficient of x in the expansion of (x + 5)(x + 7).",
+   "answer": "12",
+   "rule": "(x+5)(x+7) gives x-coefficient 5+7 = 12",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 22,
+   "question": "Find the coefficient of x in the expansion of (x + 8)(x + 3).",
+   "answer": "11",
+   "rule": "(x+8)(x+3) gives x-coefficient 8+3 = 11",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 23,
+   "question": "Find the coefficient of x in the expansion of (x + 9)(x + 4).",
+   "answer": "13",
+   "rule": "(x+9)(x+4) gives x-coefficient 9+4 = 13",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 24,
+   "question": "Find the coefficient of x in the expansion of (x + 6)(x + 11).",
+   "answer": "17",
+   "rule": "(x+6)(x+11) gives x-coefficient 6+11 = 17",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 25,
+   "question": "Find the coefficient of x in the expansion of (x + 12)(x + 5).",
+   "answer": "17",
+   "rule": "(x+12)(x+5) gives x-coefficient 12+5 = 17",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 26,
+   "question": "Find the coefficient of x in the expansion of (x + 7)(x + 13).",
+   "answer": "20",
+   "rule": "(x+7)(x+13) gives x-coefficient 7+13 = 20",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 27,
+   "question": "Find the remainder when x³ + x² - 3x + 2 is divided by (x - 2).",
+   "answer": "8",
+   "rule": "x³ + x² - 3x + 2 at x = 2 is 8",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 28,
+   "question": "Find the remainder when x³ + 2x² + 1x - 4 is divided by (x - 3).",
+   "answer": "44",
+   "rule": "x³ + 2x² + 1x - 4 at x = 3 is 44",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 29,
+   "question": "Find the remainder when x³ + x² + 2x - 5 is divided by (x - 4).",
+   "answer": "83",
+   "rule": "x³ + x² + 2x - 5 at x = 4 is 83",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 30,
+   "question": "Find the remainder when x³ - 2x² + 3x + 1 is divided by (x - 2).",
+   "answer": "7",
+   "rule": "x³ - 2x² + 3x + 1 at x = 2 is 7",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 31,
+   "question": "Find the remainder when x³ + 3x² - 2x + 4 is divided by (x - 1).",
+   "answer": "6",
+   "rule": "x³ + 3x² - 2x + 4 at x = 1 is 6",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 32,
+   "question": "Rationalise the denominator: 1/(√5 + √3).",
+   "answer": "(√5 - √3)/2",
+   "rule": "conjugate gives denominator 5 - 3 = 2",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 33,
+   "question": "Rationalise the denominator: 1/(√7 + √2).",
+   "answer": "(√7 - √2)/5",
+   "rule": "conjugate gives denominator 7 - 2 = 5",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 34,
+   "question": "Rationalise the denominator: 1/(√6 + √5).",
+   "answer": "(√6 - √5)",
+   "rule": "conjugate gives denominator 6 - 5 = 1",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 35,
+   "question": "Rationalise the denominator: 1/(√8 + √3).",
+   "answer": "(√8 - √3)/5",
+   "rule": "conjugate gives denominator 8 - 3 = 5",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 36,
+   "question": "Rationalise the denominator: 1/(√10 + √7).",
+   "answer": "(√10 - √7)/3",
+   "rule": "conjugate gives denominator 10 - 7 = 3",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 37,
+   "question": "Solve for x: 2^x = 32.",
+   "answer": "5",
+   "rule": "32 = 2^5, so x = 5",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 38,
+   "question": "Solve for x: 3^x = 81.",
+   "answer": "4",
+   "rule": "81 = 3^4, so x = 4",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 39,
+   "question": "Solve for x: 5^x = 125.",
+   "answer": "3",
+   "rule": "125 = 5^3, so x = 3",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 40,
+   "question": "Solve for x: 2^x = 128.",
+   "answer": "7",
+   "rule": "128 = 2^7, so x = 7",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 41,
+   "question": "Solve for x: 7^x = 343.",
+   "answer": "3",
+   "rule": "343 = 7^3, so x = 3",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 42,
+   "question": "If 2^(x+1) = 16, find x.",
+   "answer": "3",
+   "rule": "16 = 2^4, so x+1 = 4 and x = 3",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 43,
+   "question": "If 3^(x+1) = 27, find x.",
+   "answer": "2",
+   "rule": "27 = 3^3, so x+1 = 3 and x = 2",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 44,
+   "question": "If 5^(x+1) = 25, find x.",
+   "answer": "1",
+   "rule": "25 = 5^2, so x+1 = 2 and x = 1",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 45,
+   "question": "If 2^(x+1) = 64, find x.",
+   "answer": "5",
+   "rule": "64 = 2^6, so x+1 = 6 and x = 5",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 46,
+   "question": "If 4^(x+1) = 16, find x.",
+   "answer": "1",
+   "rule": "16 = 4^2, so x+1 = 2 and x = 1",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 47,
+   "question": "Simplify (x² - 9)/(x - 3) and evaluate at x = 7.",
+   "answer": "10",
+   "rule": "(x^2 - 9)/(x - 3) = x + 3, at x = 7 gives 10",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 48,
+   "question": "Simplify (x² - 25)/(x - 5) and evaluate at x = 9.",
+   "answer": "14",
+   "rule": "(x^2 - 25)/(x - 5) = x + 5, at x = 9 gives 14",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 49,
+   "question": "Simplify (x² - 16)/(x - 4) and evaluate at x = 11.",
+   "answer": "15",
+   "rule": "(x^2 - 16)/(x - 4) = x + 4, at x = 11 gives 15",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 50,
+   "question": "Simplify (x² - 36)/(x - 6) and evaluate at x = 13.",
+   "answer": "19",
+   "rule": "(x^2 - 36)/(x - 6) = x + 6, at x = 13 gives 19",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 51,
+   "question": "Simplify (x³ - 8)/(x - 2) and evaluate at x = 5.",
+   "answer": "39",
+   "rule": "(x^3 - 8)/(x - 2) = x^2 + 2x + 4, at x = 5 gives 39",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 52,
+   "question": "Simplify (x³ - 27)/(x - 3) and evaluate at x = 6.",
+   "answer": "63",
+   "rule": "(x^3 - 27)/(x - 3) = x^2 + 3x + 9, at x = 6 gives 63",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 53,
+   "question": "Simplify (x³ - 64)/(x - 4) and evaluate at x = 7.",
+   "answer": "93",
+   "rule": "(x^3 - 64)/(x - 4) = x^2 + 4x + 16, at x = 7 gives 93",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 54,
+   "question": "If a + b = 7 and ab = 12, find a² + b².",
+   "answer": "25",
+   "rule": "(a+b)^2 - 2ab = 49 - 24 = 25",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 55,
+   "question": "If a + b = 12 and ab = 32, find a² + b².",
+   "answer": "80",
+   "rule": "(a+b)^2 - 2ab = 144 - 64 = 80",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 56,
+   "question": "If a + b = 15 and ab = 50, find a² + b².",
+   "answer": "125",
+   "rule": "(a+b)^2 - 2ab = 225 - 100 = 125",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 57,
+   "question": "If a + b = 9 and ab = 18, find a² + b².",
+   "answer": "45",
+   "rule": "(a+b)^2 - 2ab = 81 - 36 = 45",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 58,
+   "question": "If a + b = 13 and ab = 40, find a² + b².",
+   "answer": "89",
+   "rule": "(a+b)^2 - 2ab = 169 - 80 = 89",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 59,
+   "question": "If a + b = 11 and ab = 24, find a² + b².",
+   "answer": "73",
+   "rule": "(a+b)^2 - 2ab = 121 - 48 = 73",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 60,
+   "question": "If x + 1/x = 11, find the value of x² + 1/x².",
+   "answer": "119",
+   "rule": "(x+1/x)^2 = 121, so x^2+1/x^2 = 121 - 2 = 119",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 61,
+   "question": "If x + 1/x = 12, find the value of x² + 1/x².",
+   "answer": "142",
+   "rule": "(x+1/x)^2 = 144, so x^2+1/x^2 = 144 - 2 = 142",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 62,
+   "question": "If x + 1/x = 13, find the value of x² + 1/x².",
+   "answer": "167",
+   "rule": "(x+1/x)^2 = 169, so x^2+1/x^2 = 169 - 2 = 167",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 63,
+   "question": "If a + b + c = 13 and ab + bc + ca = 42, find a² + b² + c².",
+   "answer": "85",
+   "rule": "(a+b+c)^2 - 2(ab+bc+ca) = 169 - 84 = 85",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 64,
+   "question": "If a + b + c = 16 and ab + bc + ca = 70, find a² + b² + c².",
+   "answer": "116",
+   "rule": "(a+b+c)^2 - 2(ab+bc+ca) = 256 - 140 = 116",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 65,
+   "question": "If a + b + c = 18 and ab + bc + ca = 90, find a² + b² + c².",
+   "answer": "144",
+   "rule": "(a+b+c)^2 - 2(ab+bc+ca) = 324 - 180 = 144",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 66,
+   "question": "If a + b + c = 11 and ab + bc + ca = 30, find a³ + b³ + c³ - 3abc.",
+   "answer": "341",
+   "rule": "(a+b+c)((a+b+c)^2 - 3(ab+bc+ca)) = 11 x 31 = 341",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 67,
+   "question": "If a + b + c = 12 and ab + bc + ca = 35, find a³ + b³ + c³ - 3abc.",
+   "answer": "468",
+   "rule": "(a+b+c)((a+b+c)^2 - 3(ab+bc+ca)) = 12 x 39 = 468",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 68,
+   "question": "Find the coefficient of x in the expansion of (x + 15)(x + 4).",
+   "answer": "19",
+   "rule": "(x+15)(x+4) gives x-coefficient 15+4 = 19",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 69,
+   "question": "Find the coefficient of x in the expansion of (x + 10)(x + 9).",
+   "answer": "19",
+   "rule": "(x+10)(x+9) gives x-coefficient 10+9 = 19",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 70,
+   "question": "Find the coefficient of x in the expansion of (x + 14)(x + 3).",
+   "answer": "17",
+   "rule": "(x+14)(x+3) gives x-coefficient 14+3 = 17",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 71,
+   "question": "Find the coefficient of x in the expansion of (x + 11)(x + 8).",
+   "answer": "19",
+   "rule": "(x+11)(x+8) gives x-coefficient 11+8 = 19",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 72,
+   "question": "Find the remainder when x³ + 2x² - 5x + 6 is divided by (x - 3).",
+   "answer": "36",
+   "rule": "x³ + 2x² - 5x + 6 at x = 3 is 36",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 73,
+   "question": "Find the remainder when x³ + x² - 4x + 3 is divided by (x - 2).",
+   "answer": "7",
+   "rule": "x³ + x² - 4x + 3 at x = 2 is 7",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 74,
+   "question": "Find the remainder when x³ + 3x² + 2x - 6 is divided by (x - 1).",
+   "answer": "0",
+   "rule": "x³ + 3x² + 2x - 6 at x = 1 is 0",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 75,
+   "question": "Rationalise the denominator: 1/(√11 + √2).",
+   "answer": "(√11 - √2)/9",
+   "rule": "conjugate gives denominator 11 - 2 = 9",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 76,
+   "question": "Rationalise the denominator: 1/(√9 + √4).",
+   "answer": "(√9 - √4)/5",
+   "rule": "conjugate gives denominator 9 - 4 = 5",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 77,
+   "question": "Rationalise the denominator: 1/(√12 + √5).",
+   "answer": "(√12 - √5)/7",
+   "rule": "conjugate gives denominator 12 - 5 = 7",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 78,
+   "question": "Solve for x: 3^x = 243.",
+   "answer": "5",
+   "rule": "243 = 3^5, so x = 5",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 79,
+   "question": "Solve for x: 2^x = 256.",
+   "answer": "8",
+   "rule": "256 = 2^8, so x = 8",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 80,
+   "question": "Solve for x: 6^x = 216.",
+   "answer": "3",
+   "rule": "216 = 6^3, so x = 3",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 81,
+   "question": "If x + 1/x = 14, find the value of x² + 1/x².",
+   "answer": "194",
+   "rule": "(x+1/x)^2 = 196, so x^2+1/x^2 = 196 - 2 = 194",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 82,
+   "question": "If x + 1/x = 15, find the value of x² + 1/x².",
+   "answer": "223",
+   "rule": "(x+1/x)^2 = 225, so x^2+1/x^2 = 225 - 2 = 223",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 83,
+   "question": "If a + b + c = 20 and ab + bc + ca = 100, find a² + b² + c².",
+   "answer": "200",
+   "rule": "(a+b+c)^2 - 2(ab+bc+ca) = 400 - 200 = 200",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 84,
+   "question": "If a + b + c = 17 and ab + bc + ca = 72, find a² + b² + c².",
+   "answer": "145",
+   "rule": "(a+b+c)^2 - 2(ab+bc+ca) = 289 - 144 = 145",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 85,
+   "question": "If a + b + c = 19 and ab + bc + ca = 85, find a² + b² + c².",
+   "answer": "191",
+   "rule": "(a+b+c)^2 - 2(ab+bc+ca) = 361 - 170 = 191",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 86,
+   "question": "If a + b + c = 13 and ab + bc + ca = 40, find a³ + b³ + c³ - 3abc.",
+   "answer": "637",
+   "rule": "(a+b+c)((a+b+c)^2 - 3(ab+bc+ca)) = 13 x 49 = 637",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 87,
+   "question": "If a + b + c = 14 and ab + bc + ca = 45, find a³ + b³ + c³ - 3abc.",
+   "answer": "854",
+   "rule": "(a+b+c)((a+b+c)^2 - 3(ab+bc+ca)) = 14 x 61 = 854",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 88,
+   "question": "Find the coefficient of x in the expansion of (x + 13)(x + 6).",
+   "answer": "19",
+   "rule": "(x+13)(x+6) gives x-coefficient 13+6 = 19",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 89,
+   "question": "Find the coefficient of x in the expansion of (x + 9)(x + 7).",
+   "answer": "16",
+   "rule": "(x+9)(x+7) gives x-coefficient 9+7 = 16",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 90,
+   "question": "Find the coefficient of x in the expansion of (x + 16)(x + 5).",
+   "answer": "21",
+   "rule": "(x+16)(x+5) gives x-coefficient 16+5 = 21",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 91,
+   "question": "Find the remainder when x³ + 2x² + 3x - 5 is divided by (x - 2).",
+   "answer": "17",
+   "rule": "x³ + 2x² + 3x - 5 at x = 2 is 17",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 92,
+   "question": "Find the remainder when x³ + x² - 2x - 8 is divided by (x - 4).",
+   "answer": "64",
+   "rule": "x³ + x² - 2x - 8 at x = 4 is 64",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 93,
+   "question": "Find the remainder when x³ + 4x² - 3x + 2 is divided by (x - 3).",
+   "answer": "56",
+   "rule": "x³ + 4x² - 3x + 2 at x = 3 is 56",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 94,
+   "question": "Rationalise the denominator: 1/(√13 + √3).",
+   "answer": "(√13 - √3)/10",
+   "rule": "conjugate gives denominator 13 - 3 = 10",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 95,
+   "question": "Rationalise the denominator: 1/(√11 + √6).",
+   "answer": "(√11 - √6)/5",
+   "rule": "conjugate gives denominator 11 - 6 = 5",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 96,
+   "question": "Solve for x: 2^x = 512.",
+   "answer": "9",
+   "rule": "512 = 2^9, so x = 9",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 97,
+   "question": "Solve for x: 5^x = 625.",
+   "answer": "4",
+   "rule": "625 = 5^4, so x = 4",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  }
+ ],
+ "questions": [
+  {
+   "q": 0,
+   "question": "If x + 1/x = 3, the value of x² + 1/x² is",
+   "answer": "7",
+   "rule": "(x+1/x)^2 = 9, so x^2+1/x^2 = 9 - 2 = 7",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 1,
+   "question": "If a + b = 10 and ab = 21, then a² + b² equals",
+   "answer": "58",
+   "rule": "(a+b)^2 - 2ab = 100 - 42 = 58",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 2,
+   "question": "If x - 1/x = 3, the value of x² + 1/x² is",
+   "answer": "11",
+   "rule": "(x-1/x)^2 = 9, so x^2+1/x^2 = 9 + 2 = 11",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 3,
+   "question": "If x + 1/x = 4, find the value of x² + 1/x².",
+   "answer": "14",
+   "rule": "(x+1/x)^2 = 16, so x^2+1/x^2 = 16 - 2 = 14",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 4,
+   "question": "If x + 1/x = 5, find the value of x² + 1/x².",
+   "answer": "23",
+   "rule": "(x+1/x)^2 = 25, so x^2+1/x^2 = 25 - 2 = 23",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 5,
+   "question": "If x + 1/x = 6, find the value of x² + 1/x².",
+   "answer": "34",
+   "rule": "(x+1/x)^2 = 36, so x^2+1/x^2 = 36 - 2 = 34",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 6,
+   "question": "If x + 1/x = 7, find the value of x² + 1/x².",
+   "answer": "47",
+   "rule": "(x+1/x)^2 = 49, so x^2+1/x^2 = 49 - 2 = 47",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 7,
+   "question": "If x + 1/x = 8, find the value of x² + 1/x².",
+   "answer": "62",
+   "rule": "(x+1/x)^2 = 64, so x^2+1/x^2 = 64 - 2 = 62",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 8,
+   "question": "If x + 1/x = 9, find the value of x² + 1/x².",
+   "answer": "79",
+   "rule": "(x+1/x)^2 = 81, so x^2+1/x^2 = 81 - 2 = 79",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 9,
+   "question": "If x + 1/x = 10, find the value of x² + 1/x².",
+   "answer": "98",
+   "rule": "(x+1/x)^2 = 100, so x^2+1/x^2 = 100 - 2 = 98",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 10,
+   "question": "If a + b + c = 10 and ab + bc + ca = 30, find a² + b² + c².",
+   "answer": "40",
+   "rule": "(a+b+c)^2 - 2(ab+bc+ca) = 100 - 60 = 40",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 11,
+   "question": "If a + b + c = 12 and ab + bc + ca = 40, find a² + b² + c².",
+   "answer": "64",
+   "rule": "(a+b+c)^2 - 2(ab+bc+ca) = 144 - 80 = 64",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 12,
+   "question": "If a + b + c = 15 and ab + bc + ca = 60, find a² + b² + c².",
+   "answer": "105",
+   "rule": "(a+b+c)^2 - 2(ab+bc+ca) = 225 - 120 = 105",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 13,
+   "question": "If a + b + c = 9 and ab + bc + ca = 20, find a² + b² + c².",
+   "answer": "41",
+   "rule": "(a+b+c)^2 - 2(ab+bc+ca) = 81 - 40 = 41",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 14,
+   "question": "If a + b + c = 14 and ab + bc + ca = 50, find a² + b² + c².",
+   "answer": "96",
+   "rule": "(a+b+c)^2 - 2(ab+bc+ca) = 196 - 100 = 96",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 15,
+   "question": "If a + b + c = 11 and ab + bc + ca = 35, find a² + b² + c².",
+   "answer": "51",
+   "rule": "(a+b+c)^2 - 2(ab+bc+ca) = 121 - 70 = 51",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 16,
+   "question": "If a + b + c = 6 and ab + bc + ca = 11, find a³ + b³ + c³ - 3abc.",
+   "answer": "18",
+   "rule": "(a+b+c)((a+b+c)^2 - 3(ab+bc+ca)) = 6 x 3 = 18",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 17,
+   "question": "If a + b + c = 8 and ab + bc + ca = 19, find a³ + b³ + c³ - 3abc.",
+   "answer": "56",
+   "rule": "(a+b+c)((a+b+c)^2 - 3(ab+bc+ca)) = 8 x 7 = 56",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 18,
+   "question": "If a + b + c = 10 and ab + bc + ca = 31, find a³ + b³ + c³ - 3abc.",
+   "answer": "70",
+   "rule": "(a+b+c)((a+b+c)^2 - 3(ab+bc+ca)) = 10 x 7 = 70",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 19,
+   "question": "If a + b + c = 7 and ab + bc + ca = 14, find a³ + b³ + c³ - 3abc.",
+   "answer": "49",
+   "rule": "(a+b+c)((a+b+c)^2 - 3(ab+bc+ca)) = 7 x 7 = 49",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 20,
+   "question": "If a + b + c = 9 and ab + bc + ca = 26, find a³ + b³ + c³ - 3abc.",
+   "answer": "27",
+   "rule": "(a+b+c)((a+b+c)^2 - 3(ab+bc+ca)) = 9 x 3 = 27",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 21,
+   "question": "Find the coefficient of x in the expansion of (x + 5)(x + 7).",
+   "answer": "12",
+   "rule": "(x+5)(x+7) gives x-coefficient 5+7 = 12",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 22,
+   "question": "Find the coefficient of x in the expansion of (x + 8)(x + 3).",
+   "answer": "11",
+   "rule": "(x+8)(x+3) gives x-coefficient 8+3 = 11",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 23,
+   "question": "Find the coefficient of x in the expansion of (x + 9)(x + 4).",
+   "answer": "13",
+   "rule": "(x+9)(x+4) gives x-coefficient 9+4 = 13",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 24,
+   "question": "Find the coefficient of x in the expansion of (x + 6)(x + 11).",
+   "answer": "17",
+   "rule": "(x+6)(x+11) gives x-coefficient 6+11 = 17",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 25,
+   "question": "Find the coefficient of x in the expansion of (x + 12)(x + 5).",
+   "answer": "17",
+   "rule": "(x+12)(x+5) gives x-coefficient 12+5 = 17",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 26,
+   "question": "Find the coefficient of x in the expansion of (x + 7)(x + 13).",
+   "answer": "20",
+   "rule": "(x+7)(x+13) gives x-coefficient 7+13 = 20",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 27,
+   "question": "Find the remainder when x³ + x² - 3x + 2 is divided by (x - 2).",
+   "answer": "8",
+   "rule": "x³ + x² - 3x + 2 at x = 2 is 8",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 28,
+   "question": "Find the remainder when x³ + 2x² + 1x - 4 is divided by (x - 3).",
+   "answer": "44",
+   "rule": "x³ + 2x² + 1x - 4 at x = 3 is 44",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 29,
+   "question": "Find the remainder when x³ + x² + 2x - 5 is divided by (x - 4).",
+   "answer": "83",
+   "rule": "x³ + x² + 2x - 5 at x = 4 is 83",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 30,
+   "question": "Find the remainder when x³ - 2x² + 3x + 1 is divided by (x - 2).",
+   "answer": "7",
+   "rule": "x³ - 2x² + 3x + 1 at x = 2 is 7",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 31,
+   "question": "Find the remainder when x³ + 3x² - 2x + 4 is divided by (x - 1).",
+   "answer": "6",
+   "rule": "x³ + 3x² - 2x + 4 at x = 1 is 6",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 32,
+   "question": "Rationalise the denominator: 1/(√5 + √3).",
+   "answer": "(√5 - √3)/2",
+   "rule": "conjugate gives denominator 5 - 3 = 2",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 33,
+   "question": "Rationalise the denominator: 1/(√7 + √2).",
+   "answer": "(√7 - √2)/5",
+   "rule": "conjugate gives denominator 7 - 2 = 5",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 34,
+   "question": "Rationalise the denominator: 1/(√6 + √5).",
+   "answer": "(√6 - √5)",
+   "rule": "conjugate gives denominator 6 - 5 = 1",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 35,
+   "question": "Rationalise the denominator: 1/(√8 + √3).",
+   "answer": "(√8 - √3)/5",
+   "rule": "conjugate gives denominator 8 - 3 = 5",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 36,
+   "question": "Rationalise the denominator: 1/(√10 + √7).",
+   "answer": "(√10 - √7)/3",
+   "rule": "conjugate gives denominator 10 - 7 = 3",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 37,
+   "question": "Solve for x: 2^x = 32.",
+   "answer": "5",
+   "rule": "32 = 2^5, so x = 5",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 38,
+   "question": "Solve for x: 3^x = 81.",
+   "answer": "4",
+   "rule": "81 = 3^4, so x = 4",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 39,
+   "question": "Solve for x: 5^x = 125.",
+   "answer": "3",
+   "rule": "125 = 5^3, so x = 3",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 40,
+   "question": "Solve for x: 2^x = 128.",
+   "answer": "7",
+   "rule": "128 = 2^7, so x = 7",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 41,
+   "question": "Solve for x: 7^x = 343.",
+   "answer": "3",
+   "rule": "343 = 7^3, so x = 3",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 42,
+   "question": "If 2^(x+1) = 16, find x.",
+   "answer": "3",
+   "rule": "16 = 2^4, so x+1 = 4 and x = 3",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 43,
+   "question": "If 3^(x+1) = 27, find x.",
+   "answer": "2",
+   "rule": "27 = 3^3, so x+1 = 3 and x = 2",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 44,
+   "question": "If 5^(x+1) = 25, find x.",
+   "answer": "1",
+   "rule": "25 = 5^2, so x+1 = 2 and x = 1",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 45,
+   "question": "If 2^(x+1) = 64, find x.",
+   "answer": "5",
+   "rule": "64 = 2^6, so x+1 = 6 and x = 5",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 46,
+   "question": "If 4^(x+1) = 16, find x.",
+   "answer": "1",
+   "rule": "16 = 4^2, so x+1 = 2 and x = 1",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 47,
+   "question": "Simplify (x² - 9)/(x - 3) and evaluate at x = 7.",
+   "answer": "10",
+   "rule": "(x^2 - 9)/(x - 3) = x + 3, at x = 7 gives 10",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 48,
+   "question": "Simplify (x² - 25)/(x - 5) and evaluate at x = 9.",
+   "answer": "14",
+   "rule": "(x^2 - 25)/(x - 5) = x + 5, at x = 9 gives 14",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 49,
+   "question": "Simplify (x² - 16)/(x - 4) and evaluate at x = 11.",
+   "answer": "15",
+   "rule": "(x^2 - 16)/(x - 4) = x + 4, at x = 11 gives 15",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 50,
+   "question": "Simplify (x² - 36)/(x - 6) and evaluate at x = 13.",
+   "answer": "19",
+   "rule": "(x^2 - 36)/(x - 6) = x + 6, at x = 13 gives 19",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 51,
+   "question": "Simplify (x³ - 8)/(x - 2) and evaluate at x = 5.",
+   "answer": "39",
+   "rule": "(x^3 - 8)/(x - 2) = x^2 + 2x + 4, at x = 5 gives 39",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 52,
+   "question": "Simplify (x³ - 27)/(x - 3) and evaluate at x = 6.",
+   "answer": "63",
+   "rule": "(x^3 - 27)/(x - 3) = x^2 + 3x + 9, at x = 6 gives 63",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 53,
+   "question": "Simplify (x³ - 64)/(x - 4) and evaluate at x = 7.",
+   "answer": "93",
+   "rule": "(x^3 - 64)/(x - 4) = x^2 + 4x + 16, at x = 7 gives 93",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 54,
+   "question": "If a + b = 7 and ab = 12, find a² + b².",
+   "answer": "25",
+   "rule": "(a+b)^2 - 2ab = 49 - 24 = 25",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 55,
+   "question": "If a + b = 12 and ab = 32, find a² + b².",
+   "answer": "80",
+   "rule": "(a+b)^2 - 2ab = 144 - 64 = 80",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 56,
+   "question": "If a + b = 15 and ab = 50, find a² + b².",
+   "answer": "125",
+   "rule": "(a+b)^2 - 2ab = 225 - 100 = 125",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 57,
+   "question": "If a + b = 9 and ab = 18, find a² + b².",
+   "answer": "45",
+   "rule": "(a+b)^2 - 2ab = 81 - 36 = 45",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 58,
+   "question": "If a + b = 13 and ab = 40, find a² + b².",
+   "answer": "89",
+   "rule": "(a+b)^2 - 2ab = 169 - 80 = 89",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 59,
+   "question": "If a + b = 11 and ab = 24, find a² + b².",
+   "answer": "73",
+   "rule": "(a+b)^2 - 2ab = 121 - 48 = 73",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 60,
+   "question": "If x + 1/x = 11, find the value of x² + 1/x².",
+   "answer": "119",
+   "rule": "(x+1/x)^2 = 121, so x^2+1/x^2 = 121 - 2 = 119",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 61,
+   "question": "If x + 1/x = 12, find the value of x² + 1/x².",
+   "answer": "142",
+   "rule": "(x+1/x)^2 = 144, so x^2+1/x^2 = 144 - 2 = 142",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 62,
+   "question": "If x + 1/x = 13, find the value of x² + 1/x².",
+   "answer": "167",
+   "rule": "(x+1/x)^2 = 169, so x^2+1/x^2 = 169 - 2 = 167",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 63,
+   "question": "If a + b + c = 13 and ab + bc + ca = 42, find a² + b² + c².",
+   "answer": "85",
+   "rule": "(a+b+c)^2 - 2(ab+bc+ca) = 169 - 84 = 85",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 64,
+   "question": "If a + b + c = 16 and ab + bc + ca = 70, find a² + b² + c².",
+   "answer": "116",
+   "rule": "(a+b+c)^2 - 2(ab+bc+ca) = 256 - 140 = 116",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 65,
+   "question": "If a + b + c = 18 and ab + bc + ca = 90, find a² + b² + c².",
+   "answer": "144",
+   "rule": "(a+b+c)^2 - 2(ab+bc+ca) = 324 - 180 = 144",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 66,
+   "question": "If a + b + c = 11 and ab + bc + ca = 30, find a³ + b³ + c³ - 3abc.",
+   "answer": "341",
+   "rule": "(a+b+c)((a+b+c)^2 - 3(ab+bc+ca)) = 11 x 31 = 341",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 67,
+   "question": "If a + b + c = 12 and ab + bc + ca = 35, find a³ + b³ + c³ - 3abc.",
+   "answer": "468",
+   "rule": "(a+b+c)((a+b+c)^2 - 3(ab+bc+ca)) = 12 x 39 = 468",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 68,
+   "question": "Find the coefficient of x in the expansion of (x + 15)(x + 4).",
+   "answer": "19",
+   "rule": "(x+15)(x+4) gives x-coefficient 15+4 = 19",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 69,
+   "question": "Find the coefficient of x in the expansion of (x + 10)(x + 9).",
+   "answer": "19",
+   "rule": "(x+10)(x+9) gives x-coefficient 10+9 = 19",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 70,
+   "question": "Find the coefficient of x in the expansion of (x + 14)(x + 3).",
+   "answer": "17",
+   "rule": "(x+14)(x+3) gives x-coefficient 14+3 = 17",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 71,
+   "question": "Find the coefficient of x in the expansion of (x + 11)(x + 8).",
+   "answer": "19",
+   "rule": "(x+11)(x+8) gives x-coefficient 11+8 = 19",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 72,
+   "question": "Find the remainder when x³ + 2x² - 5x + 6 is divided by (x - 3).",
+   "answer": "36",
+   "rule": "x³ + 2x² - 5x + 6 at x = 3 is 36",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 73,
+   "question": "Find the remainder when x³ + x² - 4x + 3 is divided by (x - 2).",
+   "answer": "7",
+   "rule": "x³ + x² - 4x + 3 at x = 2 is 7",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 74,
+   "question": "Find the remainder when x³ + 3x² + 2x - 6 is divided by (x - 1).",
+   "answer": "0",
+   "rule": "x³ + 3x² + 2x - 6 at x = 1 is 0",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 75,
+   "question": "Rationalise the denominator: 1/(√11 + √2).",
+   "answer": "(√11 - √2)/9",
+   "rule": "conjugate gives denominator 11 - 2 = 9",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 76,
+   "question": "Rationalise the denominator: 1/(√9 + √4).",
+   "answer": "(√9 - √4)/5",
+   "rule": "conjugate gives denominator 9 - 4 = 5",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 77,
+   "question": "Rationalise the denominator: 1/(√12 + √5).",
+   "answer": "(√12 - √5)/7",
+   "rule": "conjugate gives denominator 12 - 5 = 7",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 78,
+   "question": "Solve for x: 3^x = 243.",
+   "answer": "5",
+   "rule": "243 = 3^5, so x = 5",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 79,
+   "question": "Solve for x: 2^x = 256.",
+   "answer": "8",
+   "rule": "256 = 2^8, so x = 8",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 80,
+   "question": "Solve for x: 6^x = 216.",
+   "answer": "3",
+   "rule": "216 = 6^3, so x = 3",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 81,
+   "question": "If x + 1/x = 14, find the value of x² + 1/x².",
+   "answer": "194",
+   "rule": "(x+1/x)^2 = 196, so x^2+1/x^2 = 196 - 2 = 194",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 82,
+   "question": "If x + 1/x = 15, find the value of x² + 1/x².",
+   "answer": "223",
+   "rule": "(x+1/x)^2 = 225, so x^2+1/x^2 = 225 - 2 = 223",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 83,
+   "question": "If a + b + c = 20 and ab + bc + ca = 100, find a² + b² + c².",
+   "answer": "200",
+   "rule": "(a+b+c)^2 - 2(ab+bc+ca) = 400 - 200 = 200",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 84,
+   "question": "If a + b + c = 17 and ab + bc + ca = 72, find a² + b² + c².",
+   "answer": "145",
+   "rule": "(a+b+c)^2 - 2(ab+bc+ca) = 289 - 144 = 145",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 85,
+   "question": "If a + b + c = 19 and ab + bc + ca = 85, find a² + b² + c².",
+   "answer": "191",
+   "rule": "(a+b+c)^2 - 2(ab+bc+ca) = 361 - 170 = 191",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 86,
+   "question": "If a + b + c = 13 and ab + bc + ca = 40, find a³ + b³ + c³ - 3abc.",
+   "answer": "637",
+   "rule": "(a+b+c)((a+b+c)^2 - 3(ab+bc+ca)) = 13 x 49 = 637",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 87,
+   "question": "If a + b + c = 14 and ab + bc + ca = 45, find a³ + b³ + c³ - 3abc.",
+   "answer": "854",
+   "rule": "(a+b+c)((a+b+c)^2 - 3(ab+bc+ca)) = 14 x 61 = 854",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 88,
+   "question": "Find the coefficient of x in the expansion of (x + 13)(x + 6).",
+   "answer": "19",
+   "rule": "(x+13)(x+6) gives x-coefficient 13+6 = 19",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 89,
+   "question": "Find the coefficient of x in the expansion of (x + 9)(x + 7).",
+   "answer": "16",
+   "rule": "(x+9)(x+7) gives x-coefficient 9+7 = 16",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 90,
+   "question": "Find the coefficient of x in the expansion of (x + 16)(x + 5).",
+   "answer": "21",
+   "rule": "(x+16)(x+5) gives x-coefficient 16+5 = 21",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 91,
+   "question": "Find the remainder when x³ + 2x² + 3x - 5 is divided by (x - 2).",
+   "answer": "17",
+   "rule": "x³ + 2x² + 3x - 5 at x = 2 is 17",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 92,
+   "question": "Find the remainder when x³ + x² - 2x - 8 is divided by (x - 4).",
+   "answer": "64",
+   "rule": "x³ + x² - 2x - 8 at x = 4 is 64",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 93,
+   "question": "Find the remainder when x³ + 4x² - 3x + 2 is divided by (x - 3).",
+   "answer": "56",
+   "rule": "x³ + 4x² - 3x + 2 at x = 3 is 56",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 94,
+   "question": "Rationalise the denominator: 1/(√13 + √3).",
+   "answer": "(√13 - √3)/10",
+   "rule": "conjugate gives denominator 13 - 3 = 10",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 95,
+   "question": "Rationalise the denominator: 1/(√11 + √6).",
+   "answer": "(√11 - √6)/5",
+   "rule": "conjugate gives denominator 11 - 6 = 5",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 96,
+   "question": "Solve for x: 2^x = 512.",
+   "answer": "9",
+   "rule": "512 = 2^9, so x = 9",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 97,
+   "question": "Solve for x: 5^x = 625.",
+   "answer": "4",
+   "rule": "625 = 5^4, so x = 4",
+   "source": {
+    "title": "identity applied to the numbers in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  }
+ ],
+ "corrections": [
+  {
+   "q": 42,
+   "was": "key 4",
+   "now": "key 3",
+   "why": "the key sat on the exponent x + 1; the question asks for x"
+  },
+  {
+   "q": 43,
+   "was": "key 3",
+   "now": "key 2",
+   "why": "the key sat on the exponent x + 1; the question asks for x"
+  },
+  {
+   "q": 44,
+   "was": "key 2",
+   "now": "key 1",
+   "why": "the key sat on the exponent x + 1; the question asks for x"
+  },
+  {
+   "q": 45,
+   "was": "key 6",
+   "now": "key 5",
+   "why": "the key sat on the exponent x + 1; the question asks for x"
+  },
+  {
+   "q": 46,
+   "was": "key 2",
+   "now": "key 1",
+   "why": "the key sat on the exponent x + 1; the question asks for x"
+  },
+  {
+   "q": 2,
+   "was": "If x + 1/x = 3, find the value of x² + 1/x².",
+   "now": "If x - 1/x = 3, the value of x² + 1/x² is",
+   "why": "this row repeated another row exactly; the sign or the numbers were changed"
+  },
+  {
+   "q": 54,
+   "was": "If a + b = 10 and ab = 21, find a² + b².",
+   "now": "If a + b = 7 and ab = 12, find a² + b².",
+   "why": "this row repeated another row exactly; the sign or the numbers were changed"
+  },
+  {
+   "q": 95,
+   "was": "Rationalise the denominator: 1/(√10 + √9).",
+   "now": "Rationalise the denominator: 1/(√11 + √6).",
+   "why": "this row repeated another row exactly; the sign or the numbers were changed"
+  },
+  {
+   "q": 34,
+   "was": "option (√6 + √5)/1",
+   "now": "option (√6 + √5)",
+   "why": "written as a number instead of a division by one"
+  },
+  {
+   "q": 34,
+   "was": "option (√6 - √5)/1",
+   "now": "option (√6 - √5)",
+   "why": "written as a number instead of a division by one"
+  },
+  {
+   "q": 34,
+   "was": "option 1/(1)",
+   "now": "option 1/11",
+   "why": "written as a number instead of a division by one"
+  }
+ ],
+ "findings": [
+  {
+   "q": "five keys sat on x + 1 instead of x",
+   "rows": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "note": "2^(x+1) = 16 gives x + 1 = 4 and x = 3, but the key was 4"
+  },
+  {
+   "q": "two rows repeated another row exactly",
+   "rows": [
+    2,
+    54
+   ],
+   "note": "row 2 was the same x + 1/x = 3 as row 0, and row 54 the same a + b = 10, ab = 21 as row 1"
+  },
+  {
+   "q": "four options were written as a division by one",
+   "rows": [
+    34,
+    95
+   ],
+   "note": "(√6 - √5)/1 and 1/(1) are not numbers a student would read as an answer; row 95 also had √10 - √9 = 1, so the answer could be read off the stem"
+  },
+  {
+   "q": "explanations under the floor",
+   "rows": "all 98",
+   "note": "6 to 29 words in English and 5 to 24 in Assamese, no identity named and no Check line"
+  }
+ ],
+ "summary": {
+  "keys_changed": 5,
+  "stems_repaired": 3,
+  "options_changed": 14,
+  "rows_rewritten": 98
+ },
+ "limitation": "none: every row is a single algebraic identity with one value."
+}
