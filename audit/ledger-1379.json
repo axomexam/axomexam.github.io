@@ -1,0 +1,53 @@
+{
+ "batch": 1379,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme/general-knowledge/economics/question-001.json"
+ ],
+ "rows": 80,
+ "why": "first audit of this file: the word counts passed the floor, but every explanation was a machine template. Each one repeated the stem, gave the answer and one thin fact, then added the same clause 'and each of them names another tax, body or crop' no matter what the row asked, and the Check line copied the first sentence. Four rows also asked a fact already asked in the same file.",
+ "rows_rewritten": 80,
+ "stems_rewritten": 6,
+ "keys_changed": 0,
+ "method": "each key decided from the Act, article, date, scheme or body the row names; every explanation now states that rule and says what each wrong option actually is.",
+ "duplicate_repairs": {
+  "note": "Tocklai/Jorhat was asked twice (3 and 24), the Guwahati auction twice (8 and 25), and rows 12, 31 and 40 all came down to 'Assam is agrarian'. 24, 31 and 40 were repointed to fresh Assam facts.",
+  "rows": [
+   24,
+   31,
+   40
+  ]
+ },
+ "other_repairs": {
+  "two_true_options": [
+   78
+  ],
+  "off_topic_figure": [
+   2
+  ]
+ },
+ "gates": {
+  "audit_file": "PASS 80 clean, 0 failing, 0 advisory",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A22 B22 C22 D14, longest run 4",
+  "no_removal": "PASS 80->80 rows, 320->320 options",
+  "verified_coverage": "PASS 80/80",
+  "digits945": "PASS",
+  "scan_quality": "PASS 80 rows, 0 reused cells",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 41,
+  "en_median": 52,
+  "as_min": 35,
+  "as_median": 42
+ },
+ "verified": {
+  "rows": 80,
+  "page_confirmed": 0,
+  "row_only": 80,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "limitation": "Assam's tea share is given as the textbook figure above half of India's output; the exact percentage moves a little year to year."
+}

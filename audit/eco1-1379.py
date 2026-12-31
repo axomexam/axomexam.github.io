@@ -37,13 +37,13 @@ R[1] = (
  "1935 চনত স্থাপিত হৈছিল।")
 
 R[2] = (
- "Assam grows a little over half of India's tea, on the plains of the Brahmaputra and in the Barak valley, so more "
- "than half is the right figure. Less than 10, about 10 and about 25 per cent would fit West Bengal or the southern "
- "gardens, so more than half is the answer. "
- "Check: Assam produces more than half of India's tea.",
- "অসমে ব্ৰহ্মপুত্ৰৰ সমতল আৰু বৰাক উপত্যকাত ভাৰতৰ চাহৰ অলপ আধাতকৈ বেছি উৎপাদন কৰে, গতিকে আধাতকৈ বেছিয়েই শুদ্ধ "
- "সংখ্যা। 10 তকৈ কম, প্ৰায় 10 আৰু প্ৰায় 25 শতাংশ পশ্চিম বংগ বা দক্ষিণৰ বাগিচাৰ লগত মিলে, গতিকে আধাতকৈ বেছিয়েই "
- "উত্তৰ। পৰীক্ষা: অসমে ভাৰতৰ আধাতকৈ বেছি চাহ উৎপাদন কৰে।")
+ "Assam grows a little over half of India's total tea production, on the Brahmaputra plains and in the Barak valley, "
+ "so the state's share is more than half, above 50 per cent. Less than 10, about 10 and about 25 per cent would fit "
+ "West Bengal or the southern gardens, so more than half is the answer. "
+ "Check: Assam's share of India's tea production is more than half, above 50 per cent.",
+ "অসমে ব্ৰহ্মপুত্ৰৰ সমতল আৰু বৰাক উপত্যকাত ভাৰতৰ মুঠ চাহ উৎপাদনৰ অলপ আধাতকৈ বেছি উৎপাদন কৰে, গতিকে ৰাজ্যখনৰ "
+ "অংশ আধাতকৈ বেছি, 50 শতাংশৰ ওপৰত। 10 তকৈ কম, প্ৰায় 10 আৰু প্ৰায় 25 শতাংশ পশ্চিম বংগ বা দক্ষিণৰ বাগিচাৰ লগত "
+ "মিলে, গতিকে আধাতকৈ বেছিয়েই উত্তৰ। পৰীক্ষা: ভাৰতৰ চাহ উৎপাদনত অসমৰ অংশ আধাতকৈ বেছি, 50 শতাংশৰ ওপৰত।")
 
 R[3] = (
  "The Tocklai Tea Research Institute, founded in 1911, stands at Jorhat in upper Assam, the centre of the tea belt. "

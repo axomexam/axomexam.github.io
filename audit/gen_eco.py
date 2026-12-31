@@ -3,7 +3,7 @@
 import importlib.util as u
 import json
 
-FILES = ('audit/eco1-1379.py',)
+FILES = ('audit/eco1-1379.py', 'audit/eco2-1379.py')
 P = 'data/exams/dhs-dme/general-knowledge/economics/question-001.json'
 
 

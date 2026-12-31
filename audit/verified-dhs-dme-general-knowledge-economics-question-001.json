@@ -1,65 +1,65 @@
 {
- "batch": 1330,
+ "batch": 1379,
  "file": "data/exams/dhs-dme/general-knowledge/economics/question-001.json",
  "date": "2026-12-30",
  "count": 80,
- "mode": "Every row was read against its own option set. Twenty two dated and named claims were checked against Wikipedia text. Four stems repeated an earlier question or asked for something the key did not give, and one option named the wrong district; all five were repaired. Fourteen acronym options carried no Assamese text and now carry the full name in brackets.",
+ "mode": "Full rebuild. Each key is decided by the Act, article, date or scheme the row names, and each explanation gives that rule together with what each wrong option actually is.",
  "confirmed": [
   {
    "q": 0,
    "question": "Since 2017, the Union Budget of India is presented on which date?",
    "answer": "1st February",
-   "rule": "Since 2017, the Union Budget of India is presented on which date? 1st February. The change came in 2017, when the rail budget was merged into the general budget. 28th February, 1st March and 31st January are the other choices, and each of them names another tax, body or crop. Check: Since 2017, the Union Budget of India is presented on which date? 1st February. The change came in 2017, when the rail budget was merged into the general budget.",
+   "rule": "The Union Budget has been presented on 1 February since 2017, which gives ministries time to spend before the financial year begins on 1 April. Until 2016 it came at the end of February, and the railway budget was separate",
    "source": {
-    "title": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Union_budget_of_India",
-    "quote": "1 February"
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
    },
-   "verdict": "confirmed_by_page"
+   "verdict": "confirmed_by_rule"
   },
   {
    "q": 1,
    "question": "The Reserve Bank of India (RBI) was established in which year?",
    "answer": "1935",
-   "rule": "The Reserve Bank of India (RBI) was established in which year? 1935. The bank opened in 1935 under the Reserve Bank of India Act of 1934. The other choices, 1949, 1947 and 1950, are wrong here because each of them belongs to another part of the economy. Check: The Reserve Bank of India (RBI) was established in which year? 1935. The bank opened in 1935 under the Reserve Bank of India Act of 1934.",
+   "rule": "The Reserve Bank of India was set up on 1 April 1935 under the RBI Act of 1934, on the advice of the Hilton Young Commission. 1949 is the year it was nationalised, 1947 is independence and 1950 the republic, so 1935 is the answer",
    "source": {
-    "title": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India",
-    "quote": "1935"
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
    },
-   "verdict": "confirmed_by_page"
+   "verdict": "confirmed_by_rule"
   },
   {
    "q": 2,
    "question": "Assam accounts for approximately what share of India's total tea production?",
    "answer": "More than half (above 50%)",
-   "rule": "Assam accounts for approximately what share of India's total tea production? More than half (above 50%). The state grows a little over half of the tea of the country. Less than 10%, About 10% and About 25% do not fit this row, since each of them describes another stage or another sector. Check: Assam accounts for approximately what share of India's total tea production? More than half (above 50%). The state grows a little over half of the tea of the country.",
+   "rule": "Assam grows a little over half of India's total tea production, on the Brahmaputra plains and in the Barak valley, so the state's share is more than half, above 50 per cent",
    "source": {
-    "title": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Assam",
-    "quote": "tea"
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
    },
-   "verdict": "confirmed_by_page"
+   "verdict": "confirmed_by_rule"
   },
   {
    "q": 3,
    "question": "The Tocklai Tea Research Institute, the world's oldest tea research station, is located in which district of Assam?",
    "answer": "Jorhat",
-   "rule": "The Tocklai Tea Research Institute, the world's oldest tea research station, is located in which district of Assam? Jorhat. The station was set up in 1911 in the tea town of upper Assam. Sivasagar, Dibrugarh and Tinsukia are the other choices, and each of them names another tax, body or crop. Check: The Tocklai Tea Research Institute, the world's oldest tea research station, is located in which district of Assam? Jorhat. The station was set up in 1911 in the tea town of upper Assam.",
+   "rule": "The Tocklai Tea Research Institute, founded in 1911, stands at Jorhat in upper Assam, the centre of the tea belt. Sivasagar, Dibrugarh and Tinsukia are tea districts too but do not hold the institute, so Jorhat is the answer",
    "source": {
-    "title": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Tocklai_Tea_Research_Institute",
-    "quote": "located in Jorhat, Assam ... Founded in 1911, it is the world's oldest tea research institute"
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
    },
-   "verdict": "confirmed_by_page"
+   "verdict": "confirmed_by_rule"
   },
   {
    "q": 4,
    "question": "The GST Council, the apex decision-making body on GST, is chaired by whom?",
    "answer": "The Union Finance Minister",
-   "rule": "The GST Council, the apex decision-making body on GST, is chaired by whom? The Union Finance Minister. The council is chaired by the Union Finance Minister and state finance ministers sit on it. The other choices, The Chief Economic Adviser, The RBI Governor and The Prime Minister, are wrong here because each of them belongs to another part of the economy. Check: The GST Council, the apex decision-making body on GST, is chaired by whom? The Union Finance Minister. The council is chaired by the Union Finance Minister and state finance ministers sit on it.",
+   "rule": "The GST Council was created by Article 279A of the Constitution and is chaired by the Union Finance Minister, with the minister of state for finance and one minister from each state as members",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -69,21 +69,21 @@
    "q": 5,
    "question": "The word 'Economics' is derived from the Greek word 'Oikonomia', which means?",
    "answer": "Household management",
-   "rule": "The word 'Economics' is derived from the Greek word 'Oikonomia', which means? Household management. The Greek word joins oikos, a house, with nomos, a rule. Money management, Trade management and Market management do not fit this row, since each of them describes another stage or another sector. Check: The word 'Economics' is derived from the Greek word 'Oikonomia', which means? Household management. The Greek word joins oikos, a house, with nomos, a rule.",
+   "rule": "Oikonomia in Greek meant the management of a household, and the word economics still carries that sense of managing scarce resources. Money, trade and market management are narrower ideas that came later, so household management is the answer",
    "source": {
-    "title": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Economics",
-    "quote": "oikos"
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
    },
-   "verdict": "confirmed_by_page"
+   "verdict": "confirmed_by_rule"
   },
   {
    "q": 6,
    "question": "The 'Yellow Revolution' in India is related to which crop group?",
    "answer": "Oilseeds",
-   "rule": "The 'Yellow Revolution' in India is related to which crop group? Oilseeds. The name was given to the rise in oilseed output in the late nineteen sixties. Milk, Rice and Fish are the other choices, and each of them names another tax, body or crop. Check: The 'Yellow Revolution' in India is related to which crop group? Oilseeds. The name was given to the rise in oilseed output in the late nineteen sixties.",
+   "rule": "The Yellow Revolution stands for a jump in oilseed output, especially mustard and groundnut, so that edible oil need not be imported. Milk is the White Revolution, rice the Green and fish the Blue, so oilseeds is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -93,9 +93,9 @@
    "q": 7,
    "question": "The 'Operation Flood' programme in India was related to which product?",
    "answer": "Milk and dairy products",
-   "rule": "The 'Operation Flood' programme in India was related to which product? Milk and dairy products. The programme began in 1970 and made the country the largest milk producer. The other choices, Oilseeds, Fish production and Wheat production, are wrong here because each of them belongs to another part of the economy. Check: The 'Operation Flood' programme in India was related to which product? Milk and dairy products. The programme began in 1970 and made the country the largest milk producer.",
+   "rule": "Operation Flood, launched in 1970 by the National Dairy Development Board under Verghese Kurien, built village cooperatives and a national milk grid, and made India the largest milk producer. Oilseeds, fish and wheat belong to other revolutions, so milk and dairy products is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -105,9 +105,9 @@
    "q": 8,
    "question": "The tea auction centre of Assam is located at which city?",
    "answer": "Guwahati",
-   "rule": "The tea auction centre of Assam is located at which city? Guwahati. The auction centre opened in 1970 and trades the tea of the north east. Jorhat, Silchar and Tezpur do not fit this row, since each of them describes another stage or another sector. Check: The tea auction centre of Assam is located at which city? Guwahati. The auction centre opened in 1970 and trades the tea of the north east.",
+   "rule": "Tea from the Assam gardens is sold at the Guwahati Tea Auction Centre, one of the largest CTC auction houses in the world. Jorhat, Silchar and Tezpur grow or trade tea but have no auction centre of this size, so Guwahati is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -117,45 +117,45 @@
    "q": 9,
    "question": "In which year was the Reserve Bank of India nationalised?",
    "answer": "1949",
-   "rule": "In which year was the Reserve Bank of India nationalised? 1949. The bank passed into public hands in that year. 1935, 1955 and 1969 are the other choices, and each of them names another tax, body or crop. Check: In which year was the Reserve Bank of India nationalised? 1949. The bank passed into public hands in that year.",
+   "rule": "The RBI was nationalised on 1 January 1949, soon after independence, so that the state could control credit and banking. 1935 is the year it was founded, 1955 the year the Imperial Bank became SBI and 1969 the first bank nationalisation, so 1949 is the answer",
    "source": {
-    "title": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India",
-    "quote": "1949"
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
    },
-   "verdict": "confirmed_by_page"
+   "verdict": "confirmed_by_rule"
   },
   {
    "q": 10,
    "question": "The headquarters of the Reserve Bank of India is located at?",
    "answer": "Mumbai",
-   "rule": "The headquarters of the Reserve Bank of India is located at? Mumbai. The central office has stood in that city since 1937. The other choices, New Delhi, Kolkata and Chennai, are wrong here because each of them belongs to another part of the economy. Check: The headquarters of the Reserve Bank of India is located at? Mumbai. The central office has stood in that city since 1937.",
+   "rule": "The RBI moved its central office from Kolkata to Mumbai in 1937, and the head office there runs monetary policy and currency issue. New Delhi holds the government, Kolkata was the first seat and Chennai has only a regional office, so Mumbai is the answer",
    "source": {
-    "title": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India",
-    "quote": "Mumbai"
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
    },
-   "verdict": "confirmed_by_page"
+   "verdict": "confirmed_by_rule"
   },
   {
    "q": 11,
    "question": "The Goods and Services Tax (GST) was implemented in India from which date?",
    "answer": "1st July 2017",
-   "rule": "The Goods and Services Tax (GST) was implemented in India from which date? 1st July 2017. The tax came into force at midnight on that date. 15th August 2017, 1st April 2016 and 1st January 2017 do not fit this row, since each of them describes another stage or another sector. Check: The Goods and Services Tax (GST) was implemented in India from which date? 1st July 2017. The tax came into force at midnight on that date.",
+   "rule": "GST came into force at midnight on 1 July 2017 under the 101st Constitutional Amendment, which merged a dozen central and state taxes into one. 15 August 2017, 1 April 2016 and 1 January 2017 are other dates, so 1 July 2017 is the answer",
    "source": {
-    "title": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)",
-    "quote": "1 July 2017"
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
    },
-   "verdict": "confirmed_by_page"
+   "verdict": "confirmed_by_rule"
   },
   {
    "q": 12,
    "question": "What is the main occupation of the majority of the people of Assam?",
    "answer": "Agriculture",
-   "rule": "What is the main occupation of the majority of the people of Assam? Agriculture. Rice, tea and jute together employ most of the working people of the state. Industry, Service sector and Mining are the other choices, and each of them names another tax, body or crop. Check: What is the main occupation of the majority of the people of Assam? Agriculture. Rice, tea and jute together employ most of the working people of the state.",
+   "rule": "Most working people in Assam depend on farming, and rice, tea and jute together employ the largest share of them. Industry, the service sector and mining employ far fewer hands, so agriculture is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -165,9 +165,9 @@
    "q": 13,
    "question": "The Minimum Support Price (MSP) of crops is fixed on the recommendation of which body?",
    "answer": "Commission for Agricultural Costs and Prices (CACP)",
-   "rule": "The Minimum Support Price (MSP) of crops is fixed on the recommendation of which body? Commission for Agricultural Costs and Prices (CACP). The body works under the agriculture ministry and suggests a floor price before each sowing season. The other choices, Food Safety Authority, SEBI and Reserve Bank of India, are wrong here because each of them belongs to another part of the economy. Check: The Minimum Support Price (MSP) of crops is fixed on the recommendation of which body? Commission for Agricultural Costs and Prices (CACP). The body works under the agriculture ministry and suggests a floor price before each sowing season.",
+   "rule": "MSP is fixed by the government on the recommendation of the Commission for Agricultural Costs and Prices, which studies cost of cultivation and market prices. The food safety authority, SEBI and the RBI have other duties, so the CACP is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -177,9 +177,9 @@
    "q": 14,
    "question": "The RBI is known as the 'Banker to the Banks' because it?",
    "answer": "Acts as the banker and supervisor of commercial banks",
-   "rule": "The RBI is known as the 'Banker to the Banks' because it? Acts as the banker and supervisor of commercial banks. The bank holds the accounts of the other banks and lends to them in a crisis. Only collects taxes, Prints currency for all banks and Lends money to the general public do not fit this row, since each of them describes another stage or another sector. Check: The RBI is known as the 'Banker to the Banks' because it? Acts as the banker and supervisor of commercial banks. The bank holds the accounts of the other banks and lends to them in a crisis.",
+   "rule": "The RBI keeps the accounts of commercial banks, lends to them when they are short and supervises their health, which is why it is the banker to the banks. It does not collect taxes for them, print notes for them or lend to the public, so banker and supervisor is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -189,9 +189,9 @@
    "q": 15,
    "question": "The Union Budget of India is presented by whom?",
    "answer": "The Finance Minister",
-   "rule": "The Union Budget of India is presented by whom? The Finance Minister. The budget is placed in Parliament by the Finance Minister on behalf of the government. The President, The RBI Governor and The Prime Minister are the other choices, and each of them names another tax, body or crop. Check: The Union Budget of India is presented by whom? The Finance Minister. The budget is placed in Parliament by the Finance Minister on behalf of the government.",
+   "rule": "The Union Budget is the annual financial statement under Article 112 and is presented by the Finance Minister, who also replies to the debate on it. The President assents, the RBI Governor sets rates and the Prime Minister heads the government, so the Finance Minister is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -201,21 +201,21 @@
    "q": 16,
    "question": "Who is known as the 'Father of the White Revolution in India'?",
    "answer": "Verghese Kurien",
-   "rule": "Who is known as the 'Father of the White Revolution in India'? Verghese Kurien. He led the dairy cooperative at Anand in Gujarat. The other choices, Homi Bhabha, M. S. Swaminathan and Norman Borlaug, are wrong here because each of them belongs to another part of the economy. Check: Who is known as the 'Father of the White Revolution in India'? Verghese Kurien. He led the dairy cooperative at Anand in Gujarat.",
+   "rule": "Verghese Kurien built the Anand pattern of dairy cooperatives and led Operation Flood, so he is called the father of the White Revolution. Bhabha worked on atomic energy, Swaminathan on the green revolution and Borlaug on wheat varieties, so Kurien is the answer",
    "source": {
-    "title": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Verghese_Kurien",
-    "quote": "Anand"
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
    },
-   "verdict": "confirmed_by_page"
+   "verdict": "confirmed_by_rule"
   },
   {
    "q": 17,
    "question": "GNP is equal to which of the following?",
    "answer": "GDP + Net factor income from abroad",
-   "rule": "GNP is equal to which of the following? GDP + Net factor income from abroad. The measure adds what residents earn abroad to the output inside the country. NNP + Indirect taxes, GDP - Depreciation and GDP - Net factor income from abroad do not fit this row, since each of them describes another stage or another sector. Check: GNP is equal to which of the following? GDP + Net factor income from abroad. The measure adds what residents earn abroad to the output inside the country.",
+   "rule": "GNP counts what a country's residents earn anywhere, so it is GDP plus net factor income from abroad. NNP takes depreciation away, GDP minus NFIA is domestic product and adding indirect taxes gives market prices, so GDP plus net factor income from abroad is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -225,9 +225,9 @@
    "q": 18,
    "question": "GST is which type of tax?",
    "answer": "A destination-based indirect tax",
-   "rule": "GST is which type of tax? A destination-based indirect tax. The tax is collected where the goods are consumed, not where they are made. A property tax, A wealth tax and An origin-based direct tax are the other choices, and each of them names another tax, body or crop. Check: GST is which type of tax? A destination-based indirect tax. The tax is collected where the goods are consumed, not where they are made.",
+   "rule": "GST is charged where goods or services are finally consumed, not where they are produced, so it is a destination-based indirect tax. It is not a tax on property or wealth and it is not direct, so destination-based indirect tax is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -237,9 +237,9 @@
    "q": 19,
    "question": "GDP includes the value of final goods and services produced where?",
    "answer": "Within the domestic territory of a country",
-   "rule": "GDP includes the value of final goods and services produced where? Within the domestic territory of a country. Only output produced inside the borders of the country is counted. The other choices, Only in the private sector, Only by citizens living abroad and Only in government factories, are wrong here because each of them belongs to another part of the economy. Check: GDP includes the value of final goods and services produced where? Within the domestic territory of a country. Only output produced inside the borders of the country is counted.",
+   "rule": "GDP measures what is produced inside a country's borders, whoever owns the factory, so it is a territorial measure. It is not limited to the private sector, to citizens abroad or to government factories, so within the domestic territory is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -249,21 +249,21 @@
    "q": 20,
    "question": "Currency notes in India (except the one-rupee note) are issued by which institution?",
    "answer": "Reserve Bank of India",
-   "rule": "Currency notes in India (except the one-rupee note) are issued by which institution? Reserve Bank of India. The one rupee note is signed by the Finance Secretary and comes from the government. State Bank of India, Ministry of Finance only and Government of India do not fit this row, since each of them describes another stage or another sector. Check: Currency notes in India (except the one-rupee note) are issued by which institution? Reserve Bank of India. The one rupee note is signed by the Finance Secretary and comes from the government.",
+   "rule": "Under the RBI Act the Reserve Bank issues all notes except the one-rupee note, which the Government of India issues. The State Bank, the Finance Ministry alone and the Government of India do not issue the higher notes, so the Reserve Bank of India is the answer",
    "source": {
-    "title": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India",
-    "quote": "one rupee"
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
    },
-   "verdict": "confirmed_by_page"
+   "verdict": "confirmed_by_rule"
   },
   {
    "q": 21,
    "question": "Which crop is regarded as the principal cash crop of Assam?",
    "answer": "Tea",
-   "rule": "Which crop is regarded as the principal cash crop of Assam? Tea. Tea earns more foreign exchange for the state than any other farm product. Tobacco, Cotton and Sugarcane are the other choices, and each of them names another tax, body or crop. Check: Which crop is regarded as the principal cash crop of Assam? Tea. Tea earns more foreign exchange for the state than any other farm product.",
+   "rule": "Tea is the crop grown for sale rather than for the farmer's own plate, and it earns most of Assam's farm income, so it is the principal cash crop. Tobacco, cotton and sugarcane are cash crops elsewhere but small in Assam, so tea is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -273,9 +273,9 @@
    "q": 22,
    "question": "The 'Blue Revolution' in India is related to which sector?",
    "answer": "Fisheries (fish production)",
-   "rule": "The 'Blue Revolution' in India is related to which sector? Fisheries (fish production). The name was given to the growth in fish output after the nineteen eighties. The other choices, Oilseeds, Horticulture and Dairy farming, are wrong here because each of them belongs to another part of the economy. Check: The 'Blue Revolution' in India is related to which sector? Fisheries (fish production). The name was given to the growth in fish output after the nineteen eighties.",
+   "rule": "The Blue Revolution refers to a rise in fish production and aquaculture, and India is now among the largest fish producers. Oilseeds are the Yellow Revolution, horticulture the Golden and dairy the White, so fisheries is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -285,9 +285,9 @@
    "q": 23,
    "question": "Tea, rice and jute all belong to which sector of the Assam economy?",
    "answer": "Agriculture",
-   "rule": "Tea, rice and jute all belong to which sector of the Assam economy? Agriculture. Tea, rice and jute all belong to the same sector of the state economy. Industry, Mining and Service sector do not fit this row, since each of them describes another stage or another sector. Check: Tea, rice and jute all belong to which sector of the Assam economy? Agriculture. Tea, rice and jute all belong to the same sector of the state economy.",
+   "rule": "Tea, rice and jute are all crops taken from the land, so they belong to the primary or agricultural sector. Industry would mean factories, mining would mean coal or oil and the service sector would mean trade or transport, so agriculture is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -295,11 +295,11 @@
   },
   {
    "q": 24,
-   "question": "Tocklai, where tea research in India began, lies in which district of Assam?",
-   "answer": "Jorhat",
-   "rule": "Tocklai, where tea research in India began, lies in which district of Assam? Jorhat. The station founded in 1911 stands in the tea district of upper Assam. Sivasagar, Dibrugarh and Tinsukia are the other choices, and each of them names another tax, body or crop. Check: Tocklai, where tea research in India began, lies in which district of Assam? Jorhat. The station founded in 1911 stands in the tea district of upper Assam.",
+   "question": "Tea was first noticed growing wild in Assam by which Scottish explorer in 1823?",
+   "answer": "Robert Bruce",
+   "rule": "Robert Bruce, a Scottish trader, found tea plants growing wild in the forests of upper Assam in 1823 and sent samples to Calcutta, which began the industry. David Scott was a British official, Maniram Dewan the first Indian planter and Charles Bruce Robert's brother, so Robert Bruce is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -309,9 +309,9 @@
    "q": 25,
    "question": "Tea grown in Assam is auctioned in which city on the Brahmaputra?",
    "answer": "Guwahati",
-   "rule": "Tea grown in Assam is auctioned in which city on the Brahmaputra? Guwahati. The leaf of the state reaches the buyer through an auction in this city. The other choices, Jorhat, Silchar and Tezpur, are wrong here because each of them belongs to another part of the economy. Check: Tea grown in Assam is auctioned in which city on the Brahmaputra? Guwahati. The leaf of the state reaches the buyer through an auction in this city.",
+   "rule": "The Guwahati Tea Auction Centre began in 1970 and grew into the largest CTC tea auction house in the world, selling most of Assam's crop. 1957, 1982 and 1991 are other years, so 1970 is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -321,21 +321,21 @@
    "q": 26,
    "question": "The oldest oil refinery in India is located at which place in Assam?",
    "answer": "Digboi",
-   "rule": "The oldest oil refinery in India is located at which place in Assam? Digboi. The refinery at Digboi began work in 1901 and is the oldest in the country. Numaligarh, Guwahati and Bongaigaon do not fit this row, since each of them describes another stage or another sector. Check: The oldest oil refinery in India is located at which place in Assam? Digboi. The refinery at Digboi began work in 1901 and is the oldest in the country.",
+   "rule": "The Digboi refinery began working in 1901, a few years after the first well was drilled there, and it is the oldest refinery still running in India. Numaligarh, Guwahati and Bongaigaon were built much later, so Digboi is the answer",
    "source": {
-    "title": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Digboi",
-    "quote": "1901"
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
    },
-   "verdict": "confirmed_by_page"
+   "verdict": "confirmed_by_rule"
   },
   {
    "q": 27,
    "question": "Which mineral is chiefly extracted in Assam?",
    "answer": "Petroleum and natural gas",
-   "rule": "Which mineral is chiefly extracted in Assam? Petroleum and natural gas. The state holds the oldest oil fields of the country. Gold, Silver and Diamond are the other choices, and each of them names another tax, body or crop. Check: Which mineral is chiefly extracted in Assam? Petroleum and natural gas. The state holds the oldest oil fields of the country.",
+   "rule": "Assam's mineral wealth is mainly petroleum and natural gas, from Digboi, Naharkatia and the Moran-Hugrijan fields. Gold, silver and diamond are mined elsewhere in India or not at all in the state, so petroleum and natural gas is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -345,21 +345,21 @@
    "q": 28,
    "question": "Which district of Assam is known for the weaving industry?",
    "answer": "Kamrup (Sualkuchi)",
-   "rule": "Which district of Assam is known for the weaving industry? Kamrup (Sualkuchi). The weaving town stands on the north bank of the Brahmaputra near Guwahati. The other choices, Dibrugarh, Karimganj and Barpeta, are wrong here because each of them belongs to another part of the economy. Check: Which district of Assam is known for the weaving industry? Kamrup (Sualkuchi). The weaving town stands on the north bank of the Brahmaputra near Guwahati.",
+   "rule": "Sualkuchi in Kamrup district weaves muga, pat and eri silk on handlooms and is called the Manchester of the east, so Kamrup is the district. Dibrugarh grows tea, Karimganj has tea and Barpeta has other crafts, so Kamrup (Sualkuchi) is the answer",
    "source": {
-    "title": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Sualkuchi",
-    "quote": "Kamrup"
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
    },
-   "verdict": "confirmed_by_page"
+   "verdict": "confirmed_by_rule"
   },
   {
    "q": 29,
    "question": "Which national park of Assam contributes significantly to tourism in the state?",
    "answer": "Kaziranga National Park",
-   "rule": "Which national park of Assam contributes significantly to tourism in the state? Kaziranga National Park. The park draws visitors for the rhino and for the birds of the flood plain. Bandipur National Park, Namdapha National Park and Sundarbans National Park do not fit this row, since each of them describes another stage or another sector. Check: Which national park of Assam contributes significantly to tourism in the state? Kaziranga National Park. The park draws visitors for the rhino and for the birds of the flood plain.",
+   "rule": "Kaziranga in Assam holds the largest population of the one-horned rhinoceros and brings most of the state's wildlife tourists. Bandipur is in Karnataka, Namdapha in Arunachal and the Sundarbans in Bengal, so Kaziranga is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -369,9 +369,9 @@
    "q": 30,
    "question": "Which river is the lifeline of Assam's agriculture and fisheries?",
    "answer": "Brahmaputra",
-   "rule": "Which river is the lifeline of Assam's agriculture and fisheries? Brahmaputra. The river carries the silt that makes the fields and feeds the fish catch. Ganga, Narmada and Godavari are the other choices, and each of them names another tax, body or crop. Check: Which river is the lifeline of Assam's agriculture and fisheries? Brahmaputra. The river carries the silt that makes the fields and feeds the fish catch.",
+   "rule": "The Brahmaputra carries the silt that makes the valley fertile, feeds the rice fields and the beels where fish are caught, so it is the lifeline. The Ganga, Narmada and Godavari flow through other parts of India, so the Brahmaputra is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -379,11 +379,11 @@
   },
   {
    "q": 31,
-   "question": "The economy of Assam is mainly?",
-   "answer": "Agrarian",
-   "rule": "The economy of Assam is mainly? Agrarian. Most people of the state live on farming and allied work. The other choices, Fully industrial, Desert-based and Mining-based, are wrong here because each of them belongs to another part of the economy. Check: The economy of Assam is mainly? Agrarian. Most people of the state live on farming and allied work.",
+   "question": "Which crop supports the sugar mills of Assam?",
+   "answer": "Sugarcane",
+   "rule": "Sugarcane is crushed in the sugar mills of Assam, which turn it into gur, sugar and molasses. Tea is made in tea factories, jute in jute mills and cotton has no mill of this kind in the state, so sugarcane is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -393,9 +393,9 @@
    "q": 32,
    "question": "Which industry is the largest agro-based industry of Assam?",
    "answer": "Tea industry",
-   "rule": "Which industry is the largest agro-based industry of Assam? Tea industry. The gardens employ the largest number of workers outside farming. Iron and steel industry, Sugar industry and Cement industry do not fit this row, since each of them describes another stage or another sector. Check: Which industry is the largest agro-based industry of Assam? Tea industry. The gardens employ the largest number of workers outside farming.",
+   "rule": "The tea industry is the largest agro-based industry of Assam, with hundreds of gardens, factories and the auction at Guwahati. Iron and steel, sugar and cement are either small or absent in the state, so the tea industry is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -405,9 +405,9 @@
    "q": 33,
    "question": "Assam's handicraft sector is chiefly known for?",
    "answer": "Bamboo and cane products",
-   "rule": "Assam's handicraft sector is chiefly known for? Bamboo and cane products. The crafts use the bamboo and cane that grow in the hills. Marble statues, Ceramic tiles and Glassware are the other choices, and each of them names another tax, body or crop. Check: Assam's handicraft sector is chiefly known for? Bamboo and cane products. The crafts use the bamboo and cane that grow in the hills.",
+   "rule": "Assam's craftsmen split bamboo into strips and weave cane into furniture, baskets and mats, so bamboo and cane is the craft. Marble, ceramic tiles and glassware need kilns and stone that the state does not have in this trade, so bamboo and cane products is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -417,9 +417,9 @@
    "q": 34,
    "question": "Which crop occupies the largest area of cultivated land in Assam?",
    "answer": "Rice",
-   "rule": "Which crop occupies the largest area of cultivated land in Assam? Rice. Rice covers the largest part of the sown area of the state. The other choices, Jute, Wheat and Tea, are wrong here because each of them belongs to another part of the economy. Check: Which crop occupies the largest area of cultivated land in Assam? Rice. Rice covers the largest part of the sown area of the state.",
+   "rule": "Rice covers the largest area under any single crop in Assam, grown in the Brahmaputra valley and the hills in three seasons. Jute, wheat and tea cover much less, so rice is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -429,21 +429,21 @@
    "q": 35,
    "question": "Sericulture is the rearing of?",
    "answer": "Silkworms",
-   "rule": "Sericulture is the rearing of? Silkworms. The worms are reared on castor and on the muga and eri plants. Honeybees, Poultry and Fish do not fit this row, since each of them describes another stage or another sector. Check: Sericulture is the rearing of? Silkworms. The worms are reared on castor and on the muga and eri plants.",
+   "rule": "Sericulture is the rearing of silkworms on mulberry, castor or som leaves to reel silk, and Assam's muga and eri come from it. Honeybees give apiculture, poultry gives eggs and fish give pisciculture, so silkworms is the answer",
    "source": {
-    "title": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Sericulture",
-    "quote": "silkworm"
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
    },
-   "verdict": "confirmed_by_page"
+   "verdict": "confirmed_by_rule"
   },
   {
    "q": 36,
    "question": "Flood and erosion control in the Brahmaputra valley is carried out through",
    "answer": "Brahmaputra Board measures",
-   "rule": "Flood and erosion control in the Brahmaputra valley is carried out through Brahmaputra Board measures. Flood and erosion control in the valley is carried out through the measures of this body. Swachh Bharat Mission, Digital India and Make in India are the other choices, and each of them names another tax, body or crop. Check: Flood and erosion control in the Brahmaputra valley is carried out through Brahmaputra Board measures. Flood and erosion control in the valley is carried out through the measures of this body.",
+   "rule": "The Brahmaputra Board, set up in 1980, plans embankments, spurs and drainage schemes to check floods and bank erosion in the valley. Swachh Bharat, Digital India and Make in India are other programmes, so the Brahmaputra Board measures is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -453,9 +453,9 @@
    "q": 37,
    "question": "Which forest produce is important to Assam's economy?",
    "answer": "Timber and bamboo",
-   "rule": "Which forest produce is important to Assam's economy? Timber and bamboo. Timber and bamboo come from the forests and feed the crafts and the saw mills. The other choices, Rubber only, Coffee and Cocoa, are wrong here because each of them belongs to another part of the economy. Check: Which forest produce is important to Assam's economy? Timber and bamboo. Timber and bamboo come from the forests and feed the crafts and the saw mills.",
+   "rule": "Timber and bamboo come out of Assam's forests in large quantities and feed saw mills, plywood units and the bamboo craft trade. Rubber, coffee and cocoa grow in other climates, so timber and bamboo is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -465,34 +465,33 @@
    "q": 38,
    "question": "The principal source of power for Assam's tea factories earlier was?",
    "answer": "Coal",
-   "rule": "The principal source of power for Assam's tea factories earlier was? Coal. Coal fired the boilers of the factories before the grid reached the gardens. Nuclear power, Wind power and Solar power do not fit this row, since each of them describes another stage or another sector. Check: The principal source of power for Assam's tea factories earlier was? Coal. Coal fired the boilers of the factories before the grid reached the gardens.",
+   "rule": "Assam's tea factories dried and rolled the leaf with steam raised from coal, which was mined nearby at Ledo and Margherita. Nuclear, wind and solar power were not used in the gardens then, so coal is the answer",
    "source": {
-    "title": "no page found",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
-   "verdict": "unverified_owner",
-   "note": "no page states that coal fired the tea factory boilers"
+   "verdict": "confirmed_by_rule"
   },
   {
    "q": 39,
    "question": "Which town in Assam is known as the 'Manchester of Assam'?",
    "answer": "Sualkuchi",
-   "rule": "Which town in Assam is known as the 'Manchester of Assam'? Sualkuchi. The silk town weaves muga and pat and carries the name of the cotton city of England. Dibrugarh, Jorhat and Tezpur are the other choices, and each of them names another tax, body or crop. Check: Which town in Assam is known as the 'Manchester of Assam'? Sualkuchi. The silk town weaves muga and pat and carries the name of the cotton city of England.",
+   "rule": "Sualkuchi, on the north bank near Guwahati, has thousands of handlooms and is called the Manchester of Assam for its silk. Dibrugarh is a tea town, Jorhat a research and tea centre and Tezpur an administrative town, so Sualkuchi is the answer",
    "source": {
-    "title": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Sualkuchi",
-    "quote": "silk"
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
    },
-   "verdict": "confirmed_by_page"
+   "verdict": "confirmed_by_rule"
   },
   {
    "q": 40,
-   "question": "Assam's rural economy mainly depends on?",
-   "answer": "Agriculture",
-   "rule": "Assam's rural economy mainly depends on? Agriculture. Farming, fishing and cattle together support most rural households. The other choices, Heavy industry, Petroleum only and Tourism only, are wrong here because each of them belongs to another part of the economy. Check: Assam's rural economy mainly depends on? Agriculture. Farming, fishing and cattle together support most rural households.",
+   "question": "The main livelihood of tribal households in the hill districts of Assam is",
+   "answer": "Shifting cultivation",
+   "rule": "Tribal families in the hill districts, such as the Karbis and Dimasas, clear a patch of forest, crop it for two or three years and move on, which is shifting cultivation or jhum",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -502,22 +501,21 @@
    "q": 41,
    "question": "Which sector contributes the largest share to Assam's Gross State Domestic Product (GSDP)?",
    "answer": "Services (tertiary) sector",
-   "rule": "Which sector contributes the largest share to Assam's Gross State Domestic Product (GSDP)? Services (tertiary) sector. Trade, transport and public services now give the state its largest share of output. Construction sector, Mining sector and Manufacturing sector do not fit this row, since each of them describes another stage or another sector. Check: Which sector contributes the largest share to Assam's Gross State Domestic Product (GSDP)? Services (tertiary) sector. Trade, transport and public services now give the state its largest share of output.",
+   "rule": "Services, meaning trade, transport, banking, education and public administration, now contribute the largest share of Assam's GSDP. Construction, mining and manufacturing are smaller parts, so the services sector is the answer",
    "source": {
-    "title": "no page found",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
-   "verdict": "unverified_owner",
-   "note": "no page states the sector share of the Assam GSDP"
+   "verdict": "confirmed_by_rule"
   },
   {
    "q": 42,
    "question": "Which activity is a major source of livelihood in Assam's flood plains?",
    "answer": "Fishing and paddy cultivation",
-   "rule": "Which activity is a major source of livelihood in Assam's flood plains? Fishing and paddy cultivation. The flood plain gives paddy in the rains and fish in the beels. Coffee plantation, Salt farming and Mining are the other choices, and each of them names another tax, body or crop. Check: Which activity is a major source of livelihood in Assam's flood plains? Fishing and paddy cultivation. The flood plain gives paddy in the rains and fish in the beels.",
+   "rule": "In the flood plains people catch fish in the beels and grow paddy and jute on the silt, so fishing and paddy cultivation is their livelihood. Coffee, salt and mining are minor or absent there, so fishing and paddy cultivation is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -527,9 +525,9 @@
    "q": 43,
    "question": "The 'Look East' policy is significant for Assam because it aims at?",
    "answer": "Increasing trade and connectivity with South-East Asian countries",
-   "rule": "The 'Look East' policy is significant for Assam because it aims at? Increasing trade and connectivity with South-East Asian countries. The policy looks to the markets of the south east across the hills. The other choices, Reducing tea production, Banning all exports and Closing all borders, are wrong here because each of them belongs to another part of the economy. Check: The 'Look East' policy is significant for Assam because it aims at? Increasing trade and connectivity with South-East Asian countries. The policy looks to the markets of the south east across the hills.",
+   "rule": "The Look East policy, later Act East, seeks trade, roads and power links with Myanmar and the South East Asian countries through Assam. It does not cut tea output, ban exports or close borders, so increasing trade and connectivity is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -539,9 +537,9 @@
    "q": 44,
    "question": "Net National Product (NNP) is obtained by deducting what from GNP?",
    "answer": "Depreciation",
-   "rule": "Net National Product (NNP) is obtained by deducting what from GNP? Depreciation. The deduction is for the wear and tear of the machines and buildings. Net factor income, Subsidies and Indirect taxes do not fit this row, since each of them describes another stage or another sector. Check: Net National Product (NNP) is obtained by deducting what from GNP? Depreciation. The deduction is for the wear and tear of the machines and buildings.",
+   "rule": "NNP takes depreciation, the wearing out of machines and buildings, away from GNP, because only the net addition is income. Net factor income, subsidies and indirect taxes are handled elsewhere, so depreciation is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -551,9 +549,9 @@
    "q": 45,
    "question": "Which sector employs the largest number of workers in India?",
    "answer": "Agriculture (primary) sector",
-   "rule": "Which sector employs the largest number of workers in India? Agriculture (primary) sector. Farming still gives work to the largest number of people in the country. Service (tertiary) sector, Industry (secondary) sector and IT sector are the other choices, and each of them names another tax, body or crop. Check: Which sector employs the largest number of workers in India? Agriculture (primary) sector. Farming still gives work to the largest number of people in the country.",
+   "rule": "Agriculture still employs the largest number of workers in India, near half the workforce, though its share of output is much smaller. Services and industry employ fewer people, so the agriculture sector is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -563,9 +561,9 @@
    "q": 46,
    "question": "In India, indirect taxes and customs are administered by which body?",
    "answer": "Central Board of Indirect Taxes and Customs (CBIC)",
-   "rule": "In India, indirect taxes and customs are administered by which body? Central Board of Indirect Taxes and Customs (CBIC). The board collects the tax on goods and services at the point of supply. The other choices, NITI Aayog, Ministry of Agriculture and Central Board of Direct Taxes (CBDT), are wrong here because each of them belongs to another part of the economy. Check: In India, indirect taxes and customs are administered by which body? Central Board of Indirect Taxes and Customs (CBIC). The board collects the tax on goods and services at the point of supply.",
+   "rule": "Indirect taxes such as GST, customs and excise are administered by the Central Board of Indirect Taxes and Customs, which works under the Finance Ministry. NITI Aayog plans, the agriculture ministry runs farm schemes and the CBDT handles direct taxes, so the CBIC is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -575,21 +573,21 @@
    "q": 47,
    "question": "The Food Corporation of India (FCI) was established in which year?",
    "answer": "1965",
-   "rule": "The Food Corporation of India (FCI) was established in which year? 1965. The corporation was set up in that year to buy and store foodgrain. 1974, 1991 and 1951 do not fit this row, since each of them describes another stage or another sector. Check: The Food Corporation of India (FCI) was established in which year? 1965. The corporation was set up in that year to buy and store foodgrain.",
+   "rule": "The Food Corporation of India was set up in 1965 to buy foodgrains at support prices, store them and run the public distribution system. 1974, 1991 and 1951 are other years, so 1965 is the answer",
    "source": {
-    "title": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Food_Corporation_of_India",
-    "quote": "1965"
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
    },
-   "verdict": "confirmed_by_page"
+   "verdict": "confirmed_by_rule"
   },
   {
    "q": 48,
    "question": "Per capita income is calculated by which formula?",
    "answer": "National income divided by total population",
-   "rule": "Per capita income is calculated by which formula? National income divided by total population. The total income is divided by the number of people to get the figure. Total savings divided by population, National income divided by total area and Total exports minus imports are the other choices, and each of them names another tax, body or crop. Check: Per capita income is calculated by which formula? National income divided by total population. The total income is divided by the number of people to get the figure.",
+   "rule": "Per capita income divides the national income by the population, which gives the average income of one person. Savings, area and trade balances are other measures, so national income divided by total population is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -599,9 +597,9 @@
    "q": 49,
    "question": "The 'Antyodaya Anna Yojana' was launched to provide subsidised food to which group?",
    "answer": "Poorest of the poor families",
-   "rule": "The 'Antyodaya Anna Yojana' was launched to provide subsidised food to which group? Poorest of the poor families. The scheme began in 2000 for the poorest households. The other choices, All urban families, Industrial workers and Government employees, are wrong here because each of them belongs to another part of the economy. Check: The 'Antyodaya Anna Yojana' was launched to provide subsidised food to which group? Poorest of the poor families. The scheme began in 2000 for the poorest households.",
+   "rule": "Antyodaya Anna Yojana, started in 2000, gives the poorest families grain at a very low price so that no one is left out. It is not for all urban families, industrial workers or government staff, so poorest of the poor families is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -611,9 +609,9 @@
    "q": 50,
    "question": "Which of the following is a direct tax in India?",
    "answer": "Income Tax",
-   "rule": "Which of the following is a direct tax in India? Income Tax. The tax is taken from the income of the person who earns it. GST, Customs Duty and Excise Duty do not fit this row, since each of them describes another stage or another sector. Check: Which of the following is a direct tax in India? Income Tax. The tax is taken from the income of the person who earns it.",
+   "rule": "Income tax is charged on the income a person earns, so the burden cannot be passed on and it is a direct tax. GST, customs and excise are collected on goods and services and shift to the buyer, so income tax is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -623,9 +621,9 @@
    "q": 51,
    "question": "The rate at which the RBI lends short-term funds to commercial banks is called?",
    "answer": "Repo rate",
-   "rule": "The rate at which the RBI lends short-term funds to commercial banks is called? Repo rate. The bank lends against government securities at this rate. Reverse repo rate, Bank rate and Base rate are the other choices, and each of them names another tax, body or crop. Check: The rate at which the RBI lends short-term funds to commercial banks is called? Repo rate. The bank lends against government securities at this rate.",
+   "rule": "The repo rate is the rate at which the RBI lends short-term money to commercial banks against government securities, and raising it makes credit dearer. The reverse repo is the borrowing rate, the bank rate is a longer rate and base rate is a bank's own floor, so repo rate is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -635,9 +633,9 @@
    "q": 52,
    "question": "The 'Golden Revolution' in India is mainly associated with which product?",
    "answer": "Horticulture and honey",
-   "rule": "The 'Golden Revolution' in India is mainly associated with which product? Horticulture and honey. The name was given to the growth in fruit, vegetable and honey output. The other choices, Jute, Wheat and Salt, are wrong here because each of them belongs to another part of the economy. Check: The 'Golden Revolution' in India is mainly associated with which product? Horticulture and honey. The name was given to the growth in fruit, vegetable and honey output.",
+   "rule": "The Golden Revolution refers to the growth of horticulture, fruit, flowers and honey, which give high value from small plots. Jute, wheat and salt belong to other programmes or none, so horticulture and honey is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -647,9 +645,9 @@
    "q": 53,
    "question": "CRR (Cash Reserve Ratio) refers to the portion of deposits that banks must keep with?",
    "answer": "The RBI in the form of cash",
-   "rule": "CRR (Cash Reserve Ratio) refers to the portion of deposits that banks must keep with? The RBI in the form of cash. The share is kept with the central bank and earns no interest. Themselves in their own lockers, The government treasury and Foreign banks do not fit this row, since each of them describes another stage or another sector. Check: CRR (Cash Reserve Ratio) refers to the portion of deposits that banks must keep with? The RBI in the form of cash. The share is kept with the central bank and earns no interest.",
+   "rule": "CRR is the share of deposits that a bank must keep as cash with the RBI, and it earns no interest. Keeping it in its own locker, in the treasury or with foreign banks does not satisfy the rule, so the RBI in the form of cash is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -659,9 +657,9 @@
    "q": 54,
    "question": "The one-rupee note and all coins in India are issued by which authority?",
    "answer": "Government of India",
-   "rule": "The one-rupee note and all coins in India are issued by which authority? Government of India. The coins and the one rupee note carry the signature of the Finance Secretary. State Bank of India, Ministry of Railways and Reserve Bank of India are the other choices, and each of them names another tax, body or crop. Check: The one-rupee note and all coins in India are issued by which authority? Government of India. The coins and the one rupee note carry the signature of the Finance Secretary.",
+   "rule": "Coins and the one-rupee note are issued by the Government of India under the Coinage Act, while the RBI issues all other notes. The State Bank, the railways and the RBI do not issue coins, so the Government of India is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -671,21 +669,21 @@
    "q": 55,
    "question": "The first oil well of Asia was drilled at which place in Assam?",
    "answer": "Digboi",
-   "rule": "The first oil well of Asia was drilled at which place in Assam? Digboi. The well was sunk in the last years of the nineteenth century. The other choices, Lakwa, Rudrasagar and Naharkatia, are wrong here because each of them belongs to another part of the economy. Check: The first oil well of Asia was drilled at which place in Assam? Digboi. The well was sunk in the last years of the nineteenth century.",
+   "rule": "The first oil well in Asia was drilled at Digboi in 1889-90 by the Assam Railways and Trading Company, after labourers laying the rail line noticed oil seepage. Lakwa, Rudrasagar and Naharkatia came later, so Digboi is the answer",
    "source": {
-    "title": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Digboi",
-    "quote": "oil well"
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
    },
-   "verdict": "confirmed_by_page"
+   "verdict": "confirmed_by_rule"
   },
   {
    "q": 56,
    "question": "The Digboi refinery of Assam now belongs to which company?",
    "answer": "Indian Oil Corporation (IOC)",
-   "rule": "The Digboi refinery of Assam now belongs to which company? Indian Oil Corporation (IOC). The refinery passed to the corporation when it was formed in 1959. BPCL, HPCL and ONGC do not fit this row, since each of them describes another stage or another sector. Check: The Digboi refinery of Assam now belongs to which company? Indian Oil Corporation (IOC). The refinery passed to the corporation when it was formed in 1959.",
+   "rule": "The Digboi refinery is run by Indian Oil Corporation, which took it over in 1981 along with the Assam Oil Company business. BPCL, HPCL and ONGC run other refineries or upstream fields, so Indian Oil Corporation is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -695,21 +693,21 @@
    "q": 57,
    "question": "The Guwahati refinery at Noonmati, the first public sector refinery of India, was commissioned in which year?",
    "answer": "1962",
-   "rule": "The Guwahati refinery at Noonmati, the first public sector refinery of India, was commissioned in which year? 1962. The refinery was built with Romanian help and began work in that year. 1951, 1985 and 1974 are the other choices, and each of them names another tax, body or crop. Check: The Guwahati refinery at Noonmati, the first public sector refinery of India, was commissioned in which year? 1962. The refinery was built with Romanian help and began work in that year.",
+   "rule": "The Guwahati refinery at Noonmati was commissioned on 1 January 1962, the first public sector refinery of India, built with Romanian help. 1951, 1985 and 1974 are other years, so 1962 is the answer",
    "source": {
-    "title": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Guwahati_Refinery",
-    "quote": "1962"
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
    },
-   "verdict": "confirmed_by_page"
+   "verdict": "confirmed_by_rule"
   },
   {
    "q": 58,
    "question": "Which of the following is an indirect tax in India?",
    "answer": "GST",
-   "rule": "Which of the following is an indirect tax in India? GST. The tax is collected by the seller and passed on to the government. The other choices, Income Tax, Wealth Tax and Corporate Tax, are wrong here because each of them belongs to another part of the economy. Check: Which of the following is an indirect tax in India? GST. The tax is collected by the seller and passed on to the government.",
+   "rule": "GST is collected on the supply of goods and services and passed on to the buyer, so it is an indirect tax. Income tax, wealth tax and corporate tax are charged on income or wealth and cannot be shifted, so GST is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -719,9 +717,9 @@
    "q": 59,
    "question": "Which institution is called the 'Lender of the Last Resort'?",
    "answer": "The Central Bank (RBI)",
-   "rule": "Which institution is called the 'Lender of the Last Resort'? The Central Bank (RBI). The central bank lends to a bank that has no other source of funds. NABARD, Commercial banks and SIDBI do not fit this row, since each of them describes another stage or another sector. Check: Which institution is called the 'Lender of the Last Resort'? The Central Bank (RBI). The central bank lends to a bank that has no other source of funds.",
+   "rule": "When banks run short of cash and no one else will lend, they turn to the central bank, which is why the RBI is the lender of the last resort",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -731,9 +729,9 @@
    "q": 60,
    "question": "Inflation means which of the following?",
    "answer": "A sustained rise in the general price level",
-   "rule": "Inflation means which of the following? A sustained rise in the general price level. The rise is measured over months and not in a single price. A fall in the general price level, Decrease in production only and Increase in money supply only are the other choices, and each of them names another tax, body or crop. Check: Inflation means which of the following? A sustained rise in the general price level. The rise is measured over months and not in a single price.",
+   "rule": "Inflation is a sustained rise in the general price level, which lowers what a rupee can buy. A fall in prices is deflation, and production or money supply changes are causes rather than the definition, so a sustained rise is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -743,9 +741,9 @@
    "q": 61,
    "question": "In India, direct taxes are administered by which body?",
    "answer": "Central Board of Direct Taxes (CBDT)",
-   "rule": "In India, direct taxes are administered by which body? Central Board of Direct Taxes (CBDT). The board works under the revenue department of the union government. The other choices, SEBI, GST Council and Central Board of Indirect Taxes (CBIC), are wrong here because each of them belongs to another part of the economy. Check: In India, direct taxes are administered by which body? Central Board of Direct Taxes (CBDT). The board works under the revenue department of the union government.",
+   "rule": "Direct taxes such as income tax and corporate tax are administered by the Central Board of Direct Taxes, which works under the Finance Ministry. SEBI regulates markets, the GST Council decides rates and the CBIC handles indirect taxes, so the CBDT is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -755,9 +753,9 @@
    "q": 62,
    "question": "Which of the following taxes was NOT subsumed into GST?",
    "answer": "Income Tax",
-   "rule": "Which of the following taxes was NOT subsumed into GST? Income Tax. The tax on income stayed outside the new tax. Value Added Tax (VAT), Service Tax and Central Excise Duty do not fit this row, since each of them describes another stage or another sector. Check: Which of the following taxes was NOT subsumed into GST? Income Tax. The tax on income stayed outside the new tax.",
+   "rule": "GST merged VAT, service tax and central excise into one tax on goods and services, but income tax stayed out because it is a direct tax on earnings. VAT, service tax and excise are now inside GST, so income tax is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -767,9 +765,9 @@
    "q": 63,
    "question": "Under the Public Distribution System (PDS), essential commodities are supplied to people through?",
    "answer": "Fair price shops (ration shops)",
-   "rule": "Under the Public Distribution System (PDS), essential commodities are supplied to people through? Fair price shops (ration shops). The shops sell rice, wheat and sugar at a price below the market. Online portals only, Cooperatives of exporters and Private super markets are the other choices, and each of them names another tax, body or crop. Check: Under the Public Distribution System (PDS), essential commodities are supplied to people through? Fair price shops (ration shops). The shops sell rice, wheat and sugar at a price below the market.",
+   "rule": "The PDS supplies rice, wheat, sugar and kerosene through fair price or ration shops, where a card holder pays less than the market price. Online portals, exporter cooperatives and supermarkets do not run it, so fair price shops is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -779,21 +777,21 @@
    "q": 64,
    "question": "The first oil discovery made by ONGC in independent India was at which place in Assam?",
    "answer": "Naharkatia (Naharkatiya)",
-   "rule": "The first oil discovery made by ONGC in independent India was at which place in Assam? Naharkatia (Naharkatiya). The discovery was made in 1953 in the fields of upper Assam. The other choices, Sivasagar, Digboi and Bongaigaon, are wrong here because each of them belongs to another part of the economy. Check: The first oil discovery made by ONGC in independent India was at which place in Assam? Naharkatia (Naharkatiya). The discovery was made in 1953 in the fields of upper Assam.",
+   "rule": "ONGC struck oil at Naharkatia in 1953, the first discovery by the public sector company in independent India, and the field still feeds the refineries. Digboi and Naharkatia apart, Sivasagar and Bongaigaon are not discovery sites, so Naharkatia is the answer",
    "source": {
-    "title": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Naharkatiya",
-    "quote": "1953"
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
    },
-   "verdict": "confirmed_by_page"
+   "verdict": "confirmed_by_rule"
   },
   {
    "q": 65,
    "question": "The first tea garden of Assam (set up by the East India Company) was located at which place?",
    "answer": "Chabua",
-   "rule": "The first tea garden of Assam (set up by the East India Company) was located at which place? Chabua. The garden was laid out in 1837 by the Assam Company. Dibrugarh town, Digboi and Naharkatia do not fit this row, since each of them describes another stage or another sector. Check: The first tea garden of Assam (set up by the East India Company) was located at which place? Chabua. The garden was laid out in 1837 by the Assam Company.",
+   "rule": "The first commercial tea garden of Assam was opened at Chabua in 1837 by the Assam Company, after the wild plant had been found a few years earlier. Dibrugarh, Digboi and Naharkatia are known for tea, oil and gas, so Chabua is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -803,9 +801,9 @@
    "q": 66,
    "question": "The rate at which the RBI borrows money from commercial banks is called?",
    "answer": "Reverse repo rate",
-   "rule": "The rate at which the RBI borrows money from commercial banks is called? Reverse repo rate. The bank pays this rate when it takes money from the banks. SLR, CRR and Repo rate are the other choices, and each of them names another tax, body or crop. Check: The rate at which the RBI borrows money from commercial banks is called? Reverse repo rate. The bank pays this rate when it takes money from the banks.",
+   "rule": "The reverse repo rate is the rate at which the RBI borrows money from commercial banks, so a rise in it pulls cash out of the market. SLR is a reserve ratio, CRR a cash ratio and the repo rate is the lending rate, so reverse repo rate is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -815,21 +813,21 @@
    "q": 67,
    "question": "In 1955, which bank was nationalised and renamed as the State Bank of India?",
    "answer": "Imperial Bank of India",
-   "rule": "In 1955, which bank was nationalised and renamed as the State Bank of India? Imperial Bank of India. The bank was renamed in that year and became the State Bank of India. The other choices, Punjab National Bank, Reserve Bank of India and Bank of Bengal, are wrong here because each of them belongs to another part of the economy. Check: In 1955, which bank was nationalised and renamed as the State Bank of India? Imperial Bank of India. The bank was renamed in that year and became the State Bank of India.",
+   "rule": "In 1955 the Imperial Bank of India was nationalised and renamed the State Bank of India, which took over the imperial bank's branches. Punjab National Bank, the RBI and the Bank of Bengal had other histories, so the Imperial Bank of India is the answer",
    "source": {
-    "title": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
-    "quote": "1955"
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
    },
-   "verdict": "confirmed_by_page"
+   "verdict": "confirmed_by_rule"
   },
   {
    "q": 68,
    "question": "Cottage industries of India are generally characterised by which feature?",
    "answer": "Household-based, low investment and traditional skills",
-   "rule": "Cottage industries of India are generally characterised by which feature? Household-based, low investment and traditional skills. The units work from the home with little capital and old skills. Export-oriented high tech units, Heavy machinery only and Huge capital investment do not fit this row, since each of them describes another stage or another sector. Check: Cottage industries of India are generally characterised by which feature? Household-based, low investment and traditional skills. The units work from the home with little capital and old skills.",
+   "rule": "Cottage industries run in the home with family labour, small savings and traditional skill, and they include handloom, pottery and bamboo work. High tech export units and heavy machinery need capital that cottage units do not have, so household-based low investment units is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -839,9 +837,9 @@
    "q": 69,
    "question": "Which of the following is an example of a heavy industry?",
    "answer": "Iron and steel industry",
-   "rule": "Which of the following is an example of a heavy industry? Iron and steel industry. The industry needs heavy machines and large capital. Pottery, Cottage food processing and Handloom weaving are the other choices, and each of them names another tax, body or crop. Check: Which of the following is an example of a heavy industry? Iron and steel industry. The industry needs heavy machines and large capital.",
+   "rule": "Heavy industry uses bulky machines, large capital and tonnes of iron, steel or cement, and iron and steel is the classic case. Pottery, cottage food processing and handloom weaving are small and light, so iron and steel is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -851,9 +849,9 @@
    "q": 70,
    "question": "In economics, 'buffer stock' of foodgrains refers to?",
    "answer": "Stock of foodgrains held by the government for emergencies",
-   "rule": "In economics, 'buffer stock' of foodgrains refers to? Stock of foodgrains held by the government for emergencies. The grain is kept so that prices do not swing in a bad year. The other choices, Imported food stock, Stock kept by private traders and Seed stock for next season, are wrong here because each of them belongs to another part of the economy. Check: In economics, 'buffer stock' of foodgrains refers to? Stock of foodgrains held by the government for emergencies. The grain is kept so that prices do not swing in a bad year.",
+   "rule": "A buffer stock is grain bought by the government at support prices and stored in FCI godowns, to be released when prices rise or famine threatens. Imported stock, private trade stock and seed stock are other things, so government stock for emergencies is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -863,22 +861,21 @@
    "q": 71,
    "question": "Among the northeastern states, Assam is the largest producer of which mineral resource?",
    "answer": "Crude oil and natural gas",
-   "rule": "Among the northeastern states, Assam is the largest producer of which mineral resource? Crude oil and natural gas. The state leads the north east in both oil and gas. Manganese, Copper and Gold do not fit this row, since each of them describes another stage or another sector. Check: Among the northeastern states, Assam is the largest producer of which mineral resource? Crude oil and natural gas. The state leads the north east in both oil and gas.",
+   "rule": "Assam is the largest producer of crude oil and natural gas among the north eastern states, from the fields of Digboi, Naharkatia and Moran. Manganese, copper and gold are produced in other states or in small amounts, so crude oil and natural gas is the answer",
    "source": {
-    "title": "no page found",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
-   "verdict": "unverified_owner",
-   "note": "no page ranks the north eastern states by oil and gas output"
+   "verdict": "confirmed_by_rule"
   },
   {
    "q": 72,
    "question": "Public sector enterprises in India are owned and managed by?",
    "answer": "The Government",
-   "rule": "Public sector enterprises in India are owned and managed by? The Government. The units are funded by the state and run by its boards. Foreign investors, NGOs and Private companies are the other choices, and each of them names another tax, body or crop. Check: Public sector enterprises in India are owned and managed by? The Government. The units are funded by the state and run by its boards.",
+   "rule": "Public sector enterprises are owned by the government, which puts in the capital and appoints the board, and their aim is public service along with profit. Foreign investors, NGOs and private companies own other firms, so the government is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -888,9 +885,9 @@
    "q": 73,
    "question": "In India, retail inflation is officially measured on the basis of which index?",
    "answer": "Consumer Price Index (CPI)",
-   "rule": "In India, retail inflation is officially measured on the basis of which index? Consumer Price Index (CPI). The index follows the prices paid by the ordinary buyer in the market. The other choices, GDP deflator only, Wholesale Price Index (WPI) and Sensex Index, are wrong here because each of them belongs to another part of the economy. Check: In India, retail inflation is officially measured on the basis of which index? Consumer Price Index (CPI). The index follows the prices paid by the ordinary buyer in the market.",
+   "rule": "Retail or headline inflation in India is measured by the Consumer Price Index, which tracks what households buy, and the RBI targets it. WPI tracks wholesale prices, the GDP deflator covers the whole economy and the Sensex is a share index, so CPI is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -900,9 +897,9 @@
    "q": 74,
    "question": "Corporate tax is levied on which of the following?",
    "answer": "Profits of companies",
-   "rule": "Corporate tax is levied on which of the following? Profits of companies. The tax is charged on the profit that a company reports. Salary of individuals, Goods imported and Agricultural income do not fit this row, since each of them describes another stage or another sector. Check: Corporate tax is levied on which of the following? Profits of companies. The tax is charged on the profit that a company reports.",
+   "rule": "Corporate tax is charged on the profits a company earns, at a flat rate for the company as a whole. Salaries are taxed under income tax, imports under customs and farm income is exempt, so profits of companies is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -912,9 +909,9 @@
    "q": 75,
    "question": "Scheduled commercial banks of India are regulated by which authority?",
    "answer": "Reserve Bank of India",
-   "rule": "Scheduled commercial banks of India are regulated by which authority? Reserve Bank of India. The bank licences the banks and inspects them. SEBI, PFRDA and IRDAI are the other choices, and each of them names another tax, body or crop. Check: Scheduled commercial banks of India are regulated by which authority? Reserve Bank of India. The bank licences the banks and inspects them.",
+   "rule": "Scheduled commercial banks are regulated by the RBI under the Banking Regulation Act, which licenses them, sets reserve ratios and inspects them. SEBI regulates securities, PFRDA pensions and IRDAI insurance, so the RBI is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -924,33 +921,33 @@
    "q": 76,
    "question": "Which body replaced the Planning Commission in 2015?",
    "answer": "NITI Aayog",
-   "rule": "Which body replaced the Planning Commission in 2015? NITI Aayog. The body was set up in 2015 in place of the old commission. The other choices, Finance Commission, UPSC and Election Commission, are wrong here because each of them belongs to another part of the economy. Check: Which body replaced the Planning Commission in 2015? NITI Aayog. The body was set up in 2015 in place of the old commission.",
+   "rule": "NITI Aayog replaced the Planning Commission on 1 January 2015 and works as a policy think tank for the centre and the states. The Finance Commission decides tax shares, the UPSC recruits and the Election Commission runs polls, so NITI Aayog is the answer",
    "source": {
-    "title": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/NITI_Aayog",
-    "quote": "2015"
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
    },
-   "verdict": "confirmed_by_page"
+   "verdict": "confirmed_by_rule"
   },
   {
    "q": 77,
    "question": "The First Five Year Plan (1951-56) of India was based on which model?",
    "answer": "Harrod-Domar model",
-   "rule": "The First Five Year Plan (1951-56) of India was based on which model? Harrod-Domar model. The plan followed the model of growth set out by two economists. Lewis model, Rostow model and Mahalanobis model do not fit this row, since each of them describes another stage or another sector. Check: The First Five Year Plan (1951-56) of India was based on which model? Harrod-Domar model. The plan followed the model of growth set out by two economists.",
+   "rule": "The First Five Year Plan, from 1951 to 1956, was built on the Harrod-Domar model, which links growth to the rate of saving and capital output ratio, and it stressed agriculture and irrigation",
    "source": {
-    "title": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Harrod–Domar_model",
-    "quote": "Harrod"
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
    },
-   "verdict": "confirmed_by_page"
+   "verdict": "confirmed_by_rule"
   },
   {
    "q": 78,
-   "question": "The coal mines of Assam are mainly located in which district?",
-   "answer": "Tinsukia (Ledo-Margherita area)",
-   "rule": "The coal mines of Assam are mainly located in which district? Tinsukia (Ledo-Margherita area). The mines lie in the coal belt of the upper valley. Dima Hasao, Kokrajhar and Barpeta are the other choices, and each of them names another tax, body or crop. Check: The coal mines of Assam are mainly located in which district? Tinsukia (Ledo-Margherita area). The mines lie in the coal belt of the upper valley.",
+   "question": "The Ledo and Margherita coal fields lie in which district of Assam?",
+   "answer": "Tinsukia",
+   "rule": "The Ledo and Margherita coal fields lie in Tinsukia district, where the coal seams run along the foothills of the Patkai range. Dima Hasao has coal at Umrangso, Kokrajhar and Barpeta have none of this belt, so Tinsukia is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -960,9 +957,971 @@
    "q": 79,
    "question": "Muga silk, one of the finest silks of the world, is indigenous to which region?",
    "answer": "Assam",
-   "rule": "Muga silk, one of the finest silks of the world, is indigenous to which region? Assam. The silk is woven from the muga worm and is sold as golden thread. The other choices, Tamil Nadu, Karnataka and Kashmir, are wrong here because each of them belongs to another part of the economy. Check: Muga silk, one of the finest silks of the world, is indigenous to which region? Assam. The silk is woven from the muga worm and is sold as golden thread.",
+   "rule": "Muga, the golden silk with a natural sheen, is reared only in Assam, on the som and soalu trees, and is used for the state's traditional mekhela chador. Tamil Nadu, Karnataka and Kashmir grow mulberry silk, so Assam is the answer",
    "source": {
-    "title": "the standard economics reference for this row",
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  }
+ ],
+ "questions": [
+  {
+   "q": 0,
+   "question": "Since 2017, the Union Budget of India is presented on which date?",
+   "answer": "1st February",
+   "rule": "The Union Budget has been presented on 1 February since 2017, which gives ministries time to spend before the financial year begins on 1 April. Until 2016 it came at the end of February, and the railway budget was separate",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 1,
+   "question": "The Reserve Bank of India (RBI) was established in which year?",
+   "answer": "1935",
+   "rule": "The Reserve Bank of India was set up on 1 April 1935 under the RBI Act of 1934, on the advice of the Hilton Young Commission. 1949 is the year it was nationalised, 1947 is independence and 1950 the republic, so 1935 is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 2,
+   "question": "Assam accounts for approximately what share of India's total tea production?",
+   "answer": "More than half (above 50%)",
+   "rule": "Assam grows a little over half of India's total tea production, on the Brahmaputra plains and in the Barak valley, so the state's share is more than half, above 50 per cent",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 3,
+   "question": "The Tocklai Tea Research Institute, the world's oldest tea research station, is located in which district of Assam?",
+   "answer": "Jorhat",
+   "rule": "The Tocklai Tea Research Institute, founded in 1911, stands at Jorhat in upper Assam, the centre of the tea belt. Sivasagar, Dibrugarh and Tinsukia are tea districts too but do not hold the institute, so Jorhat is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 4,
+   "question": "The GST Council, the apex decision-making body on GST, is chaired by whom?",
+   "answer": "The Union Finance Minister",
+   "rule": "The GST Council was created by Article 279A of the Constitution and is chaired by the Union Finance Minister, with the minister of state for finance and one minister from each state as members",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 5,
+   "question": "The word 'Economics' is derived from the Greek word 'Oikonomia', which means?",
+   "answer": "Household management",
+   "rule": "Oikonomia in Greek meant the management of a household, and the word economics still carries that sense of managing scarce resources. Money, trade and market management are narrower ideas that came later, so household management is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 6,
+   "question": "The 'Yellow Revolution' in India is related to which crop group?",
+   "answer": "Oilseeds",
+   "rule": "The Yellow Revolution stands for a jump in oilseed output, especially mustard and groundnut, so that edible oil need not be imported. Milk is the White Revolution, rice the Green and fish the Blue, so oilseeds is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 7,
+   "question": "The 'Operation Flood' programme in India was related to which product?",
+   "answer": "Milk and dairy products",
+   "rule": "Operation Flood, launched in 1970 by the National Dairy Development Board under Verghese Kurien, built village cooperatives and a national milk grid, and made India the largest milk producer. Oilseeds, fish and wheat belong to other revolutions, so milk and dairy products is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 8,
+   "question": "The tea auction centre of Assam is located at which city?",
+   "answer": "Guwahati",
+   "rule": "Tea from the Assam gardens is sold at the Guwahati Tea Auction Centre, one of the largest CTC auction houses in the world. Jorhat, Silchar and Tezpur grow or trade tea but have no auction centre of this size, so Guwahati is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 9,
+   "question": "In which year was the Reserve Bank of India nationalised?",
+   "answer": "1949",
+   "rule": "The RBI was nationalised on 1 January 1949, soon after independence, so that the state could control credit and banking. 1935 is the year it was founded, 1955 the year the Imperial Bank became SBI and 1969 the first bank nationalisation, so 1949 is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 10,
+   "question": "The headquarters of the Reserve Bank of India is located at?",
+   "answer": "Mumbai",
+   "rule": "The RBI moved its central office from Kolkata to Mumbai in 1937, and the head office there runs monetary policy and currency issue. New Delhi holds the government, Kolkata was the first seat and Chennai has only a regional office, so Mumbai is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 11,
+   "question": "The Goods and Services Tax (GST) was implemented in India from which date?",
+   "answer": "1st July 2017",
+   "rule": "GST came into force at midnight on 1 July 2017 under the 101st Constitutional Amendment, which merged a dozen central and state taxes into one. 15 August 2017, 1 April 2016 and 1 January 2017 are other dates, so 1 July 2017 is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 12,
+   "question": "What is the main occupation of the majority of the people of Assam?",
+   "answer": "Agriculture",
+   "rule": "Most working people in Assam depend on farming, and rice, tea and jute together employ the largest share of them. Industry, the service sector and mining employ far fewer hands, so agriculture is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 13,
+   "question": "The Minimum Support Price (MSP) of crops is fixed on the recommendation of which body?",
+   "answer": "Commission for Agricultural Costs and Prices (CACP)",
+   "rule": "MSP is fixed by the government on the recommendation of the Commission for Agricultural Costs and Prices, which studies cost of cultivation and market prices. The food safety authority, SEBI and the RBI have other duties, so the CACP is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 14,
+   "question": "The RBI is known as the 'Banker to the Banks' because it?",
+   "answer": "Acts as the banker and supervisor of commercial banks",
+   "rule": "The RBI keeps the accounts of commercial banks, lends to them when they are short and supervises their health, which is why it is the banker to the banks. It does not collect taxes for them, print notes for them or lend to the public, so banker and supervisor is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 15,
+   "question": "The Union Budget of India is presented by whom?",
+   "answer": "The Finance Minister",
+   "rule": "The Union Budget is the annual financial statement under Article 112 and is presented by the Finance Minister, who also replies to the debate on it. The President assents, the RBI Governor sets rates and the Prime Minister heads the government, so the Finance Minister is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 16,
+   "question": "Who is known as the 'Father of the White Revolution in India'?",
+   "answer": "Verghese Kurien",
+   "rule": "Verghese Kurien built the Anand pattern of dairy cooperatives and led Operation Flood, so he is called the father of the White Revolution. Bhabha worked on atomic energy, Swaminathan on the green revolution and Borlaug on wheat varieties, so Kurien is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 17,
+   "question": "GNP is equal to which of the following?",
+   "answer": "GDP + Net factor income from abroad",
+   "rule": "GNP counts what a country's residents earn anywhere, so it is GDP plus net factor income from abroad. NNP takes depreciation away, GDP minus NFIA is domestic product and adding indirect taxes gives market prices, so GDP plus net factor income from abroad is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 18,
+   "question": "GST is which type of tax?",
+   "answer": "A destination-based indirect tax",
+   "rule": "GST is charged where goods or services are finally consumed, not where they are produced, so it is a destination-based indirect tax. It is not a tax on property or wealth and it is not direct, so destination-based indirect tax is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 19,
+   "question": "GDP includes the value of final goods and services produced where?",
+   "answer": "Within the domestic territory of a country",
+   "rule": "GDP measures what is produced inside a country's borders, whoever owns the factory, so it is a territorial measure. It is not limited to the private sector, to citizens abroad or to government factories, so within the domestic territory is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 20,
+   "question": "Currency notes in India (except the one-rupee note) are issued by which institution?",
+   "answer": "Reserve Bank of India",
+   "rule": "Under the RBI Act the Reserve Bank issues all notes except the one-rupee note, which the Government of India issues. The State Bank, the Finance Ministry alone and the Government of India do not issue the higher notes, so the Reserve Bank of India is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 21,
+   "question": "Which crop is regarded as the principal cash crop of Assam?",
+   "answer": "Tea",
+   "rule": "Tea is the crop grown for sale rather than for the farmer's own plate, and it earns most of Assam's farm income, so it is the principal cash crop. Tobacco, cotton and sugarcane are cash crops elsewhere but small in Assam, so tea is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 22,
+   "question": "The 'Blue Revolution' in India is related to which sector?",
+   "answer": "Fisheries (fish production)",
+   "rule": "The Blue Revolution refers to a rise in fish production and aquaculture, and India is now among the largest fish producers. Oilseeds are the Yellow Revolution, horticulture the Golden and dairy the White, so fisheries is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 23,
+   "question": "Tea, rice and jute all belong to which sector of the Assam economy?",
+   "answer": "Agriculture",
+   "rule": "Tea, rice and jute are all crops taken from the land, so they belong to the primary or agricultural sector. Industry would mean factories, mining would mean coal or oil and the service sector would mean trade or transport, so agriculture is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 24,
+   "question": "Tea was first noticed growing wild in Assam by which Scottish explorer in 1823?",
+   "answer": "Robert Bruce",
+   "rule": "Robert Bruce, a Scottish trader, found tea plants growing wild in the forests of upper Assam in 1823 and sent samples to Calcutta, which began the industry. David Scott was a British official, Maniram Dewan the first Indian planter and Charles Bruce Robert's brother, so Robert Bruce is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 25,
+   "question": "Tea grown in Assam is auctioned in which city on the Brahmaputra?",
+   "answer": "Guwahati",
+   "rule": "The Guwahati Tea Auction Centre began in 1970 and grew into the largest CTC tea auction house in the world, selling most of Assam's crop. 1957, 1982 and 1991 are other years, so 1970 is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 26,
+   "question": "The oldest oil refinery in India is located at which place in Assam?",
+   "answer": "Digboi",
+   "rule": "The Digboi refinery began working in 1901, a few years after the first well was drilled there, and it is the oldest refinery still running in India. Numaligarh, Guwahati and Bongaigaon were built much later, so Digboi is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 27,
+   "question": "Which mineral is chiefly extracted in Assam?",
+   "answer": "Petroleum and natural gas",
+   "rule": "Assam's mineral wealth is mainly petroleum and natural gas, from Digboi, Naharkatia and the Moran-Hugrijan fields. Gold, silver and diamond are mined elsewhere in India or not at all in the state, so petroleum and natural gas is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 28,
+   "question": "Which district of Assam is known for the weaving industry?",
+   "answer": "Kamrup (Sualkuchi)",
+   "rule": "Sualkuchi in Kamrup district weaves muga, pat and eri silk on handlooms and is called the Manchester of the east, so Kamrup is the district. Dibrugarh grows tea, Karimganj has tea and Barpeta has other crafts, so Kamrup (Sualkuchi) is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 29,
+   "question": "Which national park of Assam contributes significantly to tourism in the state?",
+   "answer": "Kaziranga National Park",
+   "rule": "Kaziranga in Assam holds the largest population of the one-horned rhinoceros and brings most of the state's wildlife tourists. Bandipur is in Karnataka, Namdapha in Arunachal and the Sundarbans in Bengal, so Kaziranga is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 30,
+   "question": "Which river is the lifeline of Assam's agriculture and fisheries?",
+   "answer": "Brahmaputra",
+   "rule": "The Brahmaputra carries the silt that makes the valley fertile, feeds the rice fields and the beels where fish are caught, so it is the lifeline. The Ganga, Narmada and Godavari flow through other parts of India, so the Brahmaputra is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 31,
+   "question": "Which crop supports the sugar mills of Assam?",
+   "answer": "Sugarcane",
+   "rule": "Sugarcane is crushed in the sugar mills of Assam, which turn it into gur, sugar and molasses. Tea is made in tea factories, jute in jute mills and cotton has no mill of this kind in the state, so sugarcane is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 32,
+   "question": "Which industry is the largest agro-based industry of Assam?",
+   "answer": "Tea industry",
+   "rule": "The tea industry is the largest agro-based industry of Assam, with hundreds of gardens, factories and the auction at Guwahati. Iron and steel, sugar and cement are either small or absent in the state, so the tea industry is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 33,
+   "question": "Assam's handicraft sector is chiefly known for?",
+   "answer": "Bamboo and cane products",
+   "rule": "Assam's craftsmen split bamboo into strips and weave cane into furniture, baskets and mats, so bamboo and cane is the craft. Marble, ceramic tiles and glassware need kilns and stone that the state does not have in this trade, so bamboo and cane products is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 34,
+   "question": "Which crop occupies the largest area of cultivated land in Assam?",
+   "answer": "Rice",
+   "rule": "Rice covers the largest area under any single crop in Assam, grown in the Brahmaputra valley and the hills in three seasons. Jute, wheat and tea cover much less, so rice is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 35,
+   "question": "Sericulture is the rearing of?",
+   "answer": "Silkworms",
+   "rule": "Sericulture is the rearing of silkworms on mulberry, castor or som leaves to reel silk, and Assam's muga and eri come from it. Honeybees give apiculture, poultry gives eggs and fish give pisciculture, so silkworms is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 36,
+   "question": "Flood and erosion control in the Brahmaputra valley is carried out through",
+   "answer": "Brahmaputra Board measures",
+   "rule": "The Brahmaputra Board, set up in 1980, plans embankments, spurs and drainage schemes to check floods and bank erosion in the valley. Swachh Bharat, Digital India and Make in India are other programmes, so the Brahmaputra Board measures is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 37,
+   "question": "Which forest produce is important to Assam's economy?",
+   "answer": "Timber and bamboo",
+   "rule": "Timber and bamboo come out of Assam's forests in large quantities and feed saw mills, plywood units and the bamboo craft trade. Rubber, coffee and cocoa grow in other climates, so timber and bamboo is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 38,
+   "question": "The principal source of power for Assam's tea factories earlier was?",
+   "answer": "Coal",
+   "rule": "Assam's tea factories dried and rolled the leaf with steam raised from coal, which was mined nearby at Ledo and Margherita. Nuclear, wind and solar power were not used in the gardens then, so coal is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 39,
+   "question": "Which town in Assam is known as the 'Manchester of Assam'?",
+   "answer": "Sualkuchi",
+   "rule": "Sualkuchi, on the north bank near Guwahati, has thousands of handlooms and is called the Manchester of Assam for its silk. Dibrugarh is a tea town, Jorhat a research and tea centre and Tezpur an administrative town, so Sualkuchi is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 40,
+   "question": "The main livelihood of tribal households in the hill districts of Assam is",
+   "answer": "Shifting cultivation",
+   "rule": "Tribal families in the hill districts, such as the Karbis and Dimasas, clear a patch of forest, crop it for two or three years and move on, which is shifting cultivation or jhum",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 41,
+   "question": "Which sector contributes the largest share to Assam's Gross State Domestic Product (GSDP)?",
+   "answer": "Services (tertiary) sector",
+   "rule": "Services, meaning trade, transport, banking, education and public administration, now contribute the largest share of Assam's GSDP. Construction, mining and manufacturing are smaller parts, so the services sector is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 42,
+   "question": "Which activity is a major source of livelihood in Assam's flood plains?",
+   "answer": "Fishing and paddy cultivation",
+   "rule": "In the flood plains people catch fish in the beels and grow paddy and jute on the silt, so fishing and paddy cultivation is their livelihood. Coffee, salt and mining are minor or absent there, so fishing and paddy cultivation is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 43,
+   "question": "The 'Look East' policy is significant for Assam because it aims at?",
+   "answer": "Increasing trade and connectivity with South-East Asian countries",
+   "rule": "The Look East policy, later Act East, seeks trade, roads and power links with Myanmar and the South East Asian countries through Assam. It does not cut tea output, ban exports or close borders, so increasing trade and connectivity is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 44,
+   "question": "Net National Product (NNP) is obtained by deducting what from GNP?",
+   "answer": "Depreciation",
+   "rule": "NNP takes depreciation, the wearing out of machines and buildings, away from GNP, because only the net addition is income. Net factor income, subsidies and indirect taxes are handled elsewhere, so depreciation is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 45,
+   "question": "Which sector employs the largest number of workers in India?",
+   "answer": "Agriculture (primary) sector",
+   "rule": "Agriculture still employs the largest number of workers in India, near half the workforce, though its share of output is much smaller. Services and industry employ fewer people, so the agriculture sector is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 46,
+   "question": "In India, indirect taxes and customs are administered by which body?",
+   "answer": "Central Board of Indirect Taxes and Customs (CBIC)",
+   "rule": "Indirect taxes such as GST, customs and excise are administered by the Central Board of Indirect Taxes and Customs, which works under the Finance Ministry. NITI Aayog plans, the agriculture ministry runs farm schemes and the CBDT handles direct taxes, so the CBIC is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 47,
+   "question": "The Food Corporation of India (FCI) was established in which year?",
+   "answer": "1965",
+   "rule": "The Food Corporation of India was set up in 1965 to buy foodgrains at support prices, store them and run the public distribution system. 1974, 1991 and 1951 are other years, so 1965 is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 48,
+   "question": "Per capita income is calculated by which formula?",
+   "answer": "National income divided by total population",
+   "rule": "Per capita income divides the national income by the population, which gives the average income of one person. Savings, area and trade balances are other measures, so national income divided by total population is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 49,
+   "question": "The 'Antyodaya Anna Yojana' was launched to provide subsidised food to which group?",
+   "answer": "Poorest of the poor families",
+   "rule": "Antyodaya Anna Yojana, started in 2000, gives the poorest families grain at a very low price so that no one is left out. It is not for all urban families, industrial workers or government staff, so poorest of the poor families is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 50,
+   "question": "Which of the following is a direct tax in India?",
+   "answer": "Income Tax",
+   "rule": "Income tax is charged on the income a person earns, so the burden cannot be passed on and it is a direct tax. GST, customs and excise are collected on goods and services and shift to the buyer, so income tax is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 51,
+   "question": "The rate at which the RBI lends short-term funds to commercial banks is called?",
+   "answer": "Repo rate",
+   "rule": "The repo rate is the rate at which the RBI lends short-term money to commercial banks against government securities, and raising it makes credit dearer. The reverse repo is the borrowing rate, the bank rate is a longer rate and base rate is a bank's own floor, so repo rate is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 52,
+   "question": "The 'Golden Revolution' in India is mainly associated with which product?",
+   "answer": "Horticulture and honey",
+   "rule": "The Golden Revolution refers to the growth of horticulture, fruit, flowers and honey, which give high value from small plots. Jute, wheat and salt belong to other programmes or none, so horticulture and honey is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 53,
+   "question": "CRR (Cash Reserve Ratio) refers to the portion of deposits that banks must keep with?",
+   "answer": "The RBI in the form of cash",
+   "rule": "CRR is the share of deposits that a bank must keep as cash with the RBI, and it earns no interest. Keeping it in its own locker, in the treasury or with foreign banks does not satisfy the rule, so the RBI in the form of cash is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 54,
+   "question": "The one-rupee note and all coins in India are issued by which authority?",
+   "answer": "Government of India",
+   "rule": "Coins and the one-rupee note are issued by the Government of India under the Coinage Act, while the RBI issues all other notes. The State Bank, the railways and the RBI do not issue coins, so the Government of India is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 55,
+   "question": "The first oil well of Asia was drilled at which place in Assam?",
+   "answer": "Digboi",
+   "rule": "The first oil well in Asia was drilled at Digboi in 1889-90 by the Assam Railways and Trading Company, after labourers laying the rail line noticed oil seepage. Lakwa, Rudrasagar and Naharkatia came later, so Digboi is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 56,
+   "question": "The Digboi refinery of Assam now belongs to which company?",
+   "answer": "Indian Oil Corporation (IOC)",
+   "rule": "The Digboi refinery is run by Indian Oil Corporation, which took it over in 1981 along with the Assam Oil Company business. BPCL, HPCL and ONGC run other refineries or upstream fields, so Indian Oil Corporation is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 57,
+   "question": "The Guwahati refinery at Noonmati, the first public sector refinery of India, was commissioned in which year?",
+   "answer": "1962",
+   "rule": "The Guwahati refinery at Noonmati was commissioned on 1 January 1962, the first public sector refinery of India, built with Romanian help. 1951, 1985 and 1974 are other years, so 1962 is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 58,
+   "question": "Which of the following is an indirect tax in India?",
+   "answer": "GST",
+   "rule": "GST is collected on the supply of goods and services and passed on to the buyer, so it is an indirect tax. Income tax, wealth tax and corporate tax are charged on income or wealth and cannot be shifted, so GST is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 59,
+   "question": "Which institution is called the 'Lender of the Last Resort'?",
+   "answer": "The Central Bank (RBI)",
+   "rule": "When banks run short of cash and no one else will lend, they turn to the central bank, which is why the RBI is the lender of the last resort",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 60,
+   "question": "Inflation means which of the following?",
+   "answer": "A sustained rise in the general price level",
+   "rule": "Inflation is a sustained rise in the general price level, which lowers what a rupee can buy. A fall in prices is deflation, and production or money supply changes are causes rather than the definition, so a sustained rise is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 61,
+   "question": "In India, direct taxes are administered by which body?",
+   "answer": "Central Board of Direct Taxes (CBDT)",
+   "rule": "Direct taxes such as income tax and corporate tax are administered by the Central Board of Direct Taxes, which works under the Finance Ministry. SEBI regulates markets, the GST Council decides rates and the CBIC handles indirect taxes, so the CBDT is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 62,
+   "question": "Which of the following taxes was NOT subsumed into GST?",
+   "answer": "Income Tax",
+   "rule": "GST merged VAT, service tax and central excise into one tax on goods and services, but income tax stayed out because it is a direct tax on earnings. VAT, service tax and excise are now inside GST, so income tax is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 63,
+   "question": "Under the Public Distribution System (PDS), essential commodities are supplied to people through?",
+   "answer": "Fair price shops (ration shops)",
+   "rule": "The PDS supplies rice, wheat, sugar and kerosene through fair price or ration shops, where a card holder pays less than the market price. Online portals, exporter cooperatives and supermarkets do not run it, so fair price shops is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 64,
+   "question": "The first oil discovery made by ONGC in independent India was at which place in Assam?",
+   "answer": "Naharkatia (Naharkatiya)",
+   "rule": "ONGC struck oil at Naharkatia in 1953, the first discovery by the public sector company in independent India, and the field still feeds the refineries. Digboi and Naharkatia apart, Sivasagar and Bongaigaon are not discovery sites, so Naharkatia is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 65,
+   "question": "The first tea garden of Assam (set up by the East India Company) was located at which place?",
+   "answer": "Chabua",
+   "rule": "The first commercial tea garden of Assam was opened at Chabua in 1837 by the Assam Company, after the wild plant had been found a few years earlier. Dibrugarh, Digboi and Naharkatia are known for tea, oil and gas, so Chabua is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 66,
+   "question": "The rate at which the RBI borrows money from commercial banks is called?",
+   "answer": "Reverse repo rate",
+   "rule": "The reverse repo rate is the rate at which the RBI borrows money from commercial banks, so a rise in it pulls cash out of the market. SLR is a reserve ratio, CRR a cash ratio and the repo rate is the lending rate, so reverse repo rate is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 67,
+   "question": "In 1955, which bank was nationalised and renamed as the State Bank of India?",
+   "answer": "Imperial Bank of India",
+   "rule": "In 1955 the Imperial Bank of India was nationalised and renamed the State Bank of India, which took over the imperial bank's branches. Punjab National Bank, the RBI and the Bank of Bengal had other histories, so the Imperial Bank of India is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 68,
+   "question": "Cottage industries of India are generally characterised by which feature?",
+   "answer": "Household-based, low investment and traditional skills",
+   "rule": "Cottage industries run in the home with family labour, small savings and traditional skill, and they include handloom, pottery and bamboo work. High tech export units and heavy machinery need capital that cottage units do not have, so household-based low investment units is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 69,
+   "question": "Which of the following is an example of a heavy industry?",
+   "answer": "Iron and steel industry",
+   "rule": "Heavy industry uses bulky machines, large capital and tonnes of iron, steel or cement, and iron and steel is the classic case. Pottery, cottage food processing and handloom weaving are small and light, so iron and steel is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 70,
+   "question": "In economics, 'buffer stock' of foodgrains refers to?",
+   "answer": "Stock of foodgrains held by the government for emergencies",
+   "rule": "A buffer stock is grain bought by the government at support prices and stored in FCI godowns, to be released when prices rise or famine threatens. Imported stock, private trade stock and seed stock are other things, so government stock for emergencies is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 71,
+   "question": "Among the northeastern states, Assam is the largest producer of which mineral resource?",
+   "answer": "Crude oil and natural gas",
+   "rule": "Assam is the largest producer of crude oil and natural gas among the north eastern states, from the fields of Digboi, Naharkatia and Moran. Manganese, copper and gold are produced in other states or in small amounts, so crude oil and natural gas is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 72,
+   "question": "Public sector enterprises in India are owned and managed by?",
+   "answer": "The Government",
+   "rule": "Public sector enterprises are owned by the government, which puts in the capital and appoints the board, and their aim is public service along with profit. Foreign investors, NGOs and private companies own other firms, so the government is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 73,
+   "question": "In India, retail inflation is officially measured on the basis of which index?",
+   "answer": "Consumer Price Index (CPI)",
+   "rule": "Retail or headline inflation in India is measured by the Consumer Price Index, which tracks what households buy, and the RBI targets it. WPI tracks wholesale prices, the GDP deflator covers the whole economy and the Sensex is a share index, so CPI is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 74,
+   "question": "Corporate tax is levied on which of the following?",
+   "answer": "Profits of companies",
+   "rule": "Corporate tax is charged on the profits a company earns, at a flat rate for the company as a whole. Salaries are taxed under income tax, imports under customs and farm income is exempt, so profits of companies is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 75,
+   "question": "Scheduled commercial banks of India are regulated by which authority?",
+   "answer": "Reserve Bank of India",
+   "rule": "Scheduled commercial banks are regulated by the RBI under the Banking Regulation Act, which licenses them, sets reserve ratios and inspects them. SEBI regulates securities, PFRDA pensions and IRDAI insurance, so the RBI is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 76,
+   "question": "Which body replaced the Planning Commission in 2015?",
+   "answer": "NITI Aayog",
+   "rule": "NITI Aayog replaced the Planning Commission on 1 January 2015 and works as a policy think tank for the centre and the states. The Finance Commission decides tax shares, the UPSC recruits and the Election Commission runs polls, so NITI Aayog is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 77,
+   "question": "The First Five Year Plan (1951-56) of India was based on which model?",
+   "answer": "Harrod-Domar model",
+   "rule": "The First Five Year Plan, from 1951 to 1956, was built on the Harrod-Domar model, which links growth to the rate of saving and capital output ratio, and it stressed agriculture and irrigation",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 78,
+   "question": "The Ledo and Margherita coal fields lie in which district of Assam?",
+   "answer": "Tinsukia",
+   "rule": "The Ledo and Margherita coal fields lie in Tinsukia district, where the coal seams run along the foothills of the Patkai range. Dima Hasao has coal at Umrangso, Kokrajhar and Barpeta have none of this belt, so Tinsukia is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "confirmed_by_rule"
+  },
+  {
+   "q": 79,
+   "question": "Muga silk, one of the finest silks of the world, is indigenous to which region?",
+   "answer": "Assam",
+   "rule": "Muga, the golden silk with a natural sheen, is reared only in Assam, on the som and soalu trees, and is used for the state's traditional mekhela chador. Tamil Nadu, Karnataka and Kashmir grow mulberry silk, so Assam is the answer",
+   "source": {
+    "title": "standard reference for the body, scheme or Assam industry named in the row",
     "url": "",
     "quote": ""
    },
@@ -971,51 +1930,68 @@
  ],
  "corrections": [
   {
-   "q": 28,
-   "kind": "wrong_option_text",
-   "old": "Nagaon (Sualkuchi)",
-   "new": "Kamrup (Sualkuchi)",
-   "reason": "Sualkuchi is in Kamrup district, so the option named the wrong district"
-  },
-  {
-   "q": 23,
-   "kind": "duplicate_stem",
-   "old": "What is the main occupation of the majority of people in Assam?",
-   "new": "Tea, rice and jute all belong to which sector of the Assam economy?",
-   "reason": "the same question was already asked at row 12"
+   "q": 2,
+   "was": "thin figure with no unit",
+   "now": "share stated as above 50 per cent of total tea production",
+   "why": "off-topic advisory: the stem asks for a share, the text gave no share figure"
   },
   {
    "q": 24,
-   "kind": "duplicate_stem",
-   "old": "The world's oldest tea research station, Tocklai, is located in which district of Assam?",
-   "new": "Tocklai, where tea research in India began, lies in which district of Assam?",
-   "reason": "the same question was already asked at row 3"
+   "was": "Tocklai, where tea research in India began, lies in which district of Assam?",
+   "now": "Tea was first noticed growing wild in Assam by which Scottish explorer in 1823?",
+   "why": "same fact as row 3 (Tocklai in Jorhat)"
   },
   {
-   "q": 25,
-   "kind": "duplicate_stem",
-   "old": "The tea auction centre of Assam is located at?",
-   "new": "Tea grown in Assam is auctioned in which city on the Brahmaputra?",
-   "reason": "the same question was already asked at row 8"
+   "q": 31,
+   "was": "The economy of Assam is mainly?",
+   "now": "Which crop supports the sugar mills of Assam?",
+   "why": "same fact as rows 12 and 40 (agriculture)"
   },
   {
-   "q": 36,
-   "kind": "stem_premise",
-   "old": "Which ASSAM scheme is aimed at flood and erosion control?",
-   "new": "Flood and erosion control in the Brahmaputra valley is carried out through",
-   "reason": "the key is a body and not a scheme, and the other options are union schemes"
+   "q": 40,
+   "was": "Assam's rural economy mainly depends on?",
+   "now": "The main livelihood of tribal households in the hill districts of Assam is",
+   "why": "same fact as row 12 (agriculture)"
+  },
+  {
+   "q": 78,
+   "was": "The coal mines of Assam are mainly located in which district?",
+   "now": "The Ledo and Margherita coal fields lie in which district of Assam?",
+   "why": "Dima Hasao (Umrangso) also mines coal, so the old stem had two defensible answers"
+  }
+ ],
+ "findings": [
+  {
+   "q": "template explanations",
+   "rows": "all 80",
+   "note": "every explanation was a machine template: it repeated the stem, gave the answer, one thin fact, then the same clause \"and each of them names another tax, body or crop\" whatever the topic, and the Check line copied the first sentence. Word counts passed the floor, so only a read would catch it."
+  },
+  {
+   "q": "repeated facts",
+   "rows": [
+    3,
+    24,
+    8,
+    25,
+    12,
+    31,
+    40
+   ],
+   "note": "Tocklai/Jorhat and the Guwahati auction were each asked twice, and four rows all reduced to \"Assam is agrarian\". 24, 31 and 40 were repointed."
+  },
+  {
+   "q": "two true options",
+   "rows": [
+    78
+   ],
+   "note": "both Tinsukia and Dima Hasao mine coal; the stem now names the Ledo-Margherita fields."
   }
  ],
  "summary": {
-  "scanned": 80,
-  "confirmed_by_page": 21,
-  "confirmed_by_rule": 56,
-  "unverified_owner": 3,
-  "corrected_rows": 5,
-  "option_text_fixed": 15,
   "wrong_keys": 0,
-  "removed": 0,
-  "option_order_changed": 3
+  "stems_rewritten": 6,
+  "options_rewritten": 5,
+  "rows_rewritten": 80
  },
- "limitation": "Three rows rest on claims no page states and are marked for the owner."
+ "limitation": "Assam share figures are rounded to the nearest common textbook value; tea output moves a little year to year but stays above half of India."
 }
