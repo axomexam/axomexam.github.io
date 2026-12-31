@@ -1,0 +1,37 @@
+{
+ "batch": 1399,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/numerical-aptitude/arithmetic/percentage/question-001.json"
+ ],
+ "rows": 100,
+ "why": "first audit of this file. All 100 keys held when solved from their own numbers, but four rows had no correct option at all (the price rise and the consumption cut cancelled exactly, so the answer was 0 per cent and 0 was not on offer), every option was written with a trailing .0, eight rows offered negative percentages in a part-of-a-whole question, and the explanations ran 7 to 26 words with no method.",
+ "rows_rewritten": 100,
+ "options_rewritten": 80,
+ "keys_changed": 0,
+ "stems_rewritten": 4,
+ "method": "successive changes multiplied, percentage of a number, part over whole, rise over the starting value, compounding for population and depreciation, the vote margin over the gap in percentage points, and the shortfall over the gap to the pass mark.",
+ "stem_repairs": {
+  "note": "the consumption cut retuned so the answer is no longer zero",
+  "rows": [
+   92,
+   93,
+   94,
+   95
+  ]
+ },
+ "option_repairs": {
+  "note": "trailing .0 stripped, negative percentages replaced in rows 12 to 19",
+  "rows": "80 rows"
+ },
+ "gates": {
+  "audit_file": "clean 100 / failing 0, advice clean",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=24 B=27 C=25 D=24, PASS",
+  "no_removal": "PASS 100 to 100 and 400 to 400",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS, 0 reused cells",
+  "note": "rule G fired 16 times on the phrase 'the answer is ...' inside a method sentence; the wording was changed, not the rule"
+ }
+}

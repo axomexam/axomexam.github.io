@@ -1,0 +1,2927 @@
+{
+ "batch": 1399,
+ "file": "data/exams/dhs-dme-technical/numerical-aptitude/arithmetic/percentage/question-001.json",
+ "date": "2026-12-30",
+ "count": 100,
+ "mode": "Every row solved from its own numbers with exact fractions: successive percentage changes multiplied, percentage of a number, part over whole, rise over the starting value, compounding for population and depreciation, the vote margin over the gap in points, and the shortfall over the gap to the pass mark.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "A number is increased by 20% and then decreased by 20%. The net change is",
+   "answer": "4% decrease",
+   "rule": "Two successive changes multiply rather than add: the number becomes (1 + 20/100) x (1 - 20/100) = 0.96 times itself, so the net change is -4%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 1,
+   "question": "In an examination 35% failed in Mathematics and 25% failed in English, while 10% failed in both. The percentage that passed in both subjects is",
+   "answer": "50",
+   "rule": "A student passes both subjects unless he fails at least one, and the number failing at least one is 35 + 25 - 10 = 50, the overlap being counted twice and so taken off once. Those who pass both are 100 - 50 = 50%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 2,
+   "question": "Find 37.5% of 896.",
+   "answer": "336",
+   "rule": "A percentage is a fraction over 100, so 37.5% of 896 is 37.5 x 896/100 = 336. One per cent of the number is 8.96, and the result is 37.5 of those single per cents.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 3,
+   "question": "Find 62.5% of 768.",
+   "answer": "480",
+   "rule": "A percentage is a fraction over 100, so 62.5% of 768 is 62.5 x 768/100 = 480. One per cent of the number is 7.68, and the result is 62.5 of those single per cents.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 4,
+   "question": "Find 87.5% of 512.",
+   "answer": "448",
+   "rule": "A percentage is a fraction over 100, so 87.5% of 512 is 87.5 x 512/100 = 448. One per cent of the number is 5.12, and the result is 87.5 of those single per cents.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 5,
+   "question": "Find 12.5% of 1248.",
+   "answer": "156",
+   "rule": "A percentage is a fraction over 100, so 12.5% of 1248 is 12.5 x 1248/100 = 156. One per cent of the number is 12.48, and the result is 12.5 of those single per cents.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 6,
+   "question": "Find 16.66% of 300.",
+   "answer": "49.98",
+   "rule": "A percentage is a fraction over 100, so 16.66% of 300 is 16.66 x 300/100 = 49.98. One per cent of the number is 3, and the result is 16.66 of those single per cents.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 7,
+   "question": "Find 33.33% of 660.",
+   "answer": "219.98",
+   "rule": "A percentage is a fraction over 100, so 33.33% of 660 is 33.33 x 660/100 = 219.98. One per cent of the number is 6.6, and the result is 33.33 of those single per cents.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 8,
+   "question": "Find 66.66% of 450.",
+   "answer": "299.97",
+   "rule": "A percentage is a fraction over 100, so 66.66% of 450 is 66.66 x 450/100 = 299.97. One per cent of the number is 4.5, and the result is 66.66 of those single per cents.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 9,
+   "question": "Find 14.28% of 560.",
+   "answer": "79.97",
+   "rule": "A percentage is a fraction over 100, so 14.28% of 560 is 14.28 x 560/100 = 79.97. One per cent of the number is 5.6, and the result is 14.28 of those single per cents.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 10,
+   "question": "Find 28.57% of 700.",
+   "answer": "199.99",
+   "rule": "A percentage is a fraction over 100, so 28.57% of 700 is 28.57 x 700/100 = 199.99. One per cent of the number is 7, and the result is 28.57 of those single per cents.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 11,
+   "question": "Find 42.85% of 350.",
+   "answer": "149.97",
+   "rule": "A percentage is a fraction over 100, so 42.85% of 350 is 42.85 x 350/100 = 149.97. One per cent of the number is 3.5, and the result is 42.85 of those single per cents.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 12,
+   "question": "What percent of 45 is 180?",
+   "answer": "400",
+   "rule": "The question asks how many hundredths of 45 fit into 180: the ratio is 180 ÷ 45 = 4, and multiplying by 100 turns it into 400%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 13,
+   "question": "What percent of 72 is 240?",
+   "answer": "333.33",
+   "rule": "The question asks how many hundredths of 72 fit into 240: the ratio is 240 ÷ 72 = 3.33, and multiplying by 100 turns it into 333.33%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 14,
+   "question": "What percent of 96 is 320?",
+   "answer": "333.33",
+   "rule": "The question asks how many hundredths of 96 fit into 320: the ratio is 320 ÷ 96 = 3.33, and multiplying by 100 turns it into 333.33%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 15,
+   "question": "What percent of 135 is 540?",
+   "answer": "400",
+   "rule": "The question asks how many hundredths of 135 fit into 540: the ratio is 540 ÷ 135 = 4, and multiplying by 100 turns it into 400%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 16,
+   "question": "What percent of 84 is 210?",
+   "answer": "250",
+   "rule": "The question asks how many hundredths of 84 fit into 210: the ratio is 210 ÷ 84 = 2.5, and multiplying by 100 turns it into 250%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 17,
+   "question": "What percent of 128 is 512?",
+   "answer": "400",
+   "rule": "The question asks how many hundredths of 128 fit into 512: the ratio is 512 ÷ 128 = 4, and multiplying by 100 turns it into 400%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 18,
+   "question": "What percent of 156 is 390?",
+   "answer": "250",
+   "rule": "The question asks how many hundredths of 156 fit into 390: the ratio is 390 ÷ 156 = 2.5, and multiplying by 100 turns it into 250%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 19,
+   "question": "What percent of 225 is 900?",
+   "answer": "400",
+   "rule": "The question asks how many hundredths of 225 fit into 900: the ratio is 900 ÷ 225 = 4, and multiplying by 100 turns it into 400%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 20,
+   "question": "A number increases from 240 to 300. Find the percentage increase.",
+   "answer": "25",
+   "rule": "A percentage increase is measured against the starting value, so the rise 300 - 240 = 60 is divided by 240: 60/240 x 100 = 25%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 21,
+   "question": "A number increases from 450 to 540. Find the percentage increase.",
+   "answer": "20",
+   "rule": "A percentage increase is measured against the starting value, so the rise 540 - 450 = 90 is divided by 450: 90/450 x 100 = 20%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 22,
+   "question": "A number increases from 680 to 850. Find the percentage increase.",
+   "answer": "25",
+   "rule": "A percentage increase is measured against the starting value, so the rise 850 - 680 = 170 is divided by 680: 170/680 x 100 = 25%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 23,
+   "question": "A number increases from 1250 to 1500. Find the percentage increase.",
+   "answer": "20",
+   "rule": "A percentage increase is measured against the starting value, so the rise 1500 - 1250 = 250 is divided by 1250: 250/1250 x 100 = 20%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 24,
+   "question": "A number increases from 960 to 1200. Find the percentage increase.",
+   "answer": "25",
+   "rule": "A percentage increase is measured against the starting value, so the rise 1200 - 960 = 240 is divided by 960: 240/960 x 100 = 25%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 25,
+   "question": "A number increases from 1750 to 2100. Find the percentage increase.",
+   "answer": "20",
+   "rule": "A percentage increase is measured against the starting value, so the rise 2100 - 1750 = 350 is divided by 1750: 350/1750 x 100 = 20%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 26,
+   "question": "A number increases from 320 to 400. Find the percentage increase.",
+   "answer": "25",
+   "rule": "A percentage increase is measured against the starting value, so the rise 400 - 320 = 80 is divided by 320: 80/320 x 100 = 25%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 27,
+   "question": "A number increases from 1440 to 1800. Find the percentage increase.",
+   "answer": "25",
+   "rule": "A percentage increase is measured against the starting value, so the rise 1800 - 1440 = 360 is divided by 1440: 360/1440 x 100 = 25%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 28,
+   "question": "A number decreases from 500 to 400. Find the percentage decrease.",
+   "answer": "20",
+   "rule": "A percentage decrease is measured against the starting value, so the fall 500 - 400 = 100 is divided by 500: 100/500 x 100 = 20%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 29,
+   "question": "A number decreases from 750 to 600. Find the percentage decrease.",
+   "answer": "20",
+   "rule": "A percentage decrease is measured against the starting value, so the fall 750 - 600 = 150 is divided by 750: 150/750 x 100 = 20%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 30,
+   "question": "A number decreases from 920 to 736. Find the percentage decrease.",
+   "answer": "20",
+   "rule": "A percentage decrease is measured against the starting value, so the fall 920 - 736 = 184 is divided by 920: 184/920 x 100 = 20%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 31,
+   "question": "A number decreases from 1500 to 1200. Find the percentage decrease.",
+   "answer": "20",
+   "rule": "A percentage decrease is measured against the starting value, so the fall 1500 - 1200 = 300 is divided by 1500: 300/1500 x 100 = 20%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 32,
+   "question": "A number decreases from 2400 to 1800. Find the percentage decrease.",
+   "answer": "25",
+   "rule": "A percentage decrease is measured against the starting value, so the fall 2400 - 1800 = 600 is divided by 2400: 600/2400 x 100 = 25%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 33,
+   "question": "A number decreases from 3600 to 2700. Find the percentage decrease.",
+   "answer": "25",
+   "rule": "A percentage decrease is measured against the starting value, so the fall 3600 - 2700 = 900 is divided by 3600: 900/3600 x 100 = 25%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 34,
+   "question": "A number decreases from 800 to 680. Find the percentage decrease.",
+   "answer": "15",
+   "rule": "A percentage decrease is measured against the starting value, so the fall 800 - 680 = 120 is divided by 800: 120/800 x 100 = 15%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 35,
+   "question": "A number decreases from 1250 to 1000. Find the percentage decrease.",
+   "answer": "20",
+   "rule": "A percentage decrease is measured against the starting value, so the fall 1250 - 1000 = 250 is divided by 1250: 250/1250 x 100 = 20%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 36,
+   "question": "A number is increased by 20% and then decreased by 10%. Find the net percentage change.",
+   "answer": "8",
+   "rule": "Two successive changes multiply rather than add: the number becomes (1 + 20/100) x (1 - 10/100) = 1.08 times itself, so the net change is 8%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 37,
+   "question": "A number is increased by 25% and then decreased by 20%. Find the net percentage change.",
+   "answer": "0",
+   "rule": "Two successive changes multiply rather than add: the number becomes (1 + 25/100) x (1 - 20/100) = 1 times itself, so the net change is 0%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 38,
+   "question": "A number is increased by 30% and then decreased by 10%. Find the net percentage change.",
+   "answer": "17",
+   "rule": "Two successive changes multiply rather than add: the number becomes (1 + 30/100) x (1 - 10/100) = 1.17 times itself, so the net change is 17%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 39,
+   "question": "A number is increased by 40% and then decreased by 25%. Find the net percentage change.",
+   "answer": "5",
+   "rule": "Two successive changes multiply rather than add: the number becomes (1 + 40/100) x (1 - 25/100) = 1.05 times itself, so the net change is 5%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 40,
+   "question": "A number is increased by 15% and then decreased by 20%. Find the net percentage change.",
+   "answer": "-8",
+   "rule": "Two successive changes multiply rather than add: the number becomes (1 + 15/100) x (1 - 20/100) = 0.92 times itself, so the net change is -8%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 41,
+   "question": "A number is increased by 50% and then decreased by 20%. Find the net percentage change.",
+   "answer": "20",
+   "rule": "Two successive changes multiply rather than add: the number becomes (1 + 50/100) x (1 - 20/100) = 1.2 times itself, so the net change is 20%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 42,
+   "question": "A number is increased by 12% and then decreased by 25%. Find the net percentage change.",
+   "answer": "-16",
+   "rule": "Two successive changes multiply rather than add: the number becomes (1 + 12/100) x (1 - 25/100) = 0.84 times itself, so the net change is -16%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 43,
+   "question": "A number is increased by 10% and then decreased by 10%. Find the net percentage change.",
+   "answer": "-1",
+   "rule": "Two successive changes multiply rather than add: the number becomes (1 + 10/100) x (1 - 10/100) = 0.99 times itself, so the net change is -1%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 44,
+   "question": "If 35% of a number is 210, find the number.",
+   "answer": "600",
+   "rule": "The given value is 35% of the number, so one per cent is 210 ÷ 35 = 6 and the whole is 100 x 6 = 600. Dividing by the percentage reverses the multiplication that produced the given value.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 45,
+   "question": "If 45% of a number is 315, find the number.",
+   "answer": "700",
+   "rule": "The given value is 45% of the number, so one per cent is 315 ÷ 45 = 7 and the whole is 100 x 7 = 700. Dividing by the percentage reverses the multiplication that produced the given value.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 46,
+   "question": "If 28% of a number is 196, find the number.",
+   "answer": "700",
+   "rule": "The given value is 28% of the number, so one per cent is 196 ÷ 28 = 7 and the whole is 100 x 7 = 700. Dividing by the percentage reverses the multiplication that produced the given value.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 47,
+   "question": "If 64% of a number is 512, find the number.",
+   "answer": "800",
+   "rule": "The given value is 64% of the number, so one per cent is 512 ÷ 64 = 8 and the whole is 100 x 8 = 800. Dividing by the percentage reverses the multiplication that produced the given value.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 48,
+   "question": "If 72% of a number is 648, find the number.",
+   "answer": "900",
+   "rule": "The given value is 72% of the number, so one per cent is 648 ÷ 72 = 9 and the whole is 100 x 9 = 900. Dividing by the percentage reverses the multiplication that produced the given value.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 49,
+   "question": "If 15% of a number is 180, find the number.",
+   "answer": "1200",
+   "rule": "The given value is 15% of the number, so one per cent is 180 ÷ 15 = 12 and the whole is 100 x 12 = 1200. Dividing by the percentage reverses the multiplication that produced the given value.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 50,
+   "question": "If 85% of a number is 1020, find the number.",
+   "answer": "1200",
+   "rule": "The given value is 85% of the number, so one per cent is 1020 ÷ 85 = 12 and the whole is 100 x 12 = 1200. Dividing by the percentage reverses the multiplication that produced the given value.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 51,
+   "question": "If 92% of a number is 1380, find the number.",
+   "answer": "1500",
+   "rule": "The given value is 92% of the number, so one per cent is 1380 ÷ 92 = 15 and the whole is 100 x 15 = 1500. Dividing by the percentage reverses the multiplication that produced the given value.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 52,
+   "question": "A's income is 20% more than B's. By what percent is B's income less than A's?",
+   "answer": "16.67",
+   "rule": "Taking B's income as 100, A's is 120, so the gap 20 is measured against A's 120: 20/120 x 100 = 16.67%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 53,
+   "question": "A's income is 25% more than B's. By what percent is B's income less than A's?",
+   "answer": "20",
+   "rule": "Taking B's income as 100, A's is 125, so the gap 25 is measured against A's 125: 25/125 x 100 = 20%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 54,
+   "question": "A's income is 30% more than B's. By what percent is B's income less than A's?",
+   "answer": "23.08",
+   "rule": "Taking B's income as 100, A's is 130, so the gap 30 is measured against A's 130: 30/130 x 100 = 23.08%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 55,
+   "question": "A's income is 40% more than B's. By what percent is B's income less than A's?",
+   "answer": "28.57",
+   "rule": "Taking B's income as 100, A's is 140, so the gap 40 is measured against A's 140: 40/140 x 100 = 28.57%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 56,
+   "question": "A's income is 50% more than B's. By what percent is B's income less than A's?",
+   "answer": "33.33",
+   "rule": "Taking B's income as 100, A's is 150, so the gap 50 is measured against A's 150: 50/150 x 100 = 33.33%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 57,
+   "question": "A's income is 60% more than B's. By what percent is B's income less than A's?",
+   "answer": "37.5",
+   "rule": "Taking B's income as 100, A's is 160, so the gap 60 is measured against A's 160: 60/160 x 100 = 37.5%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 58,
+   "question": "A's income is 75% more than B's. By what percent is B's income less than A's?",
+   "answer": "42.86",
+   "rule": "Taking B's income as 100, A's is 175, so the gap 75 is measured against A's 175: 75/175 x 100 = 42.86%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 59,
+   "question": "A's income is 80% more than B's. By what percent is B's income less than A's?",
+   "answer": "44.44",
+   "rule": "Taking B's income as 100, A's is 180, so the gap 80 is measured against A's 180: 80/180 x 100 = 44.44%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 60,
+   "question": "The price of an item increases by 20%. By what percent must consumption be reduced so that expenditure remains the same?",
+   "answer": "16.67",
+   "rule": "Expenditure is price x quantity, so after a 20% rise the price is 120 and the quantity must fall to 100/120 of its old value, a cut of 20/120 x 100 = 16.67%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 61,
+   "question": "The price of an item increases by 25%. By what percent must consumption be reduced so that expenditure remains the same?",
+   "answer": "20",
+   "rule": "Expenditure is price x quantity, so after a 25% rise the price is 125 and the quantity must fall to 100/125 of its old value, a cut of 25/125 x 100 = 20%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 62,
+   "question": "The price of an item increases by 30%. By what percent must consumption be reduced so that expenditure remains the same?",
+   "answer": "23.08",
+   "rule": "Expenditure is price x quantity, so after a 30% rise the price is 130 and the quantity must fall to 100/130 of its old value, a cut of 30/130 x 100 = 23.08%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 63,
+   "question": "The price of an item increases by 40%. By what percent must consumption be reduced so that expenditure remains the same?",
+   "answer": "28.57",
+   "rule": "Expenditure is price x quantity, so after a 40% rise the price is 140 and the quantity must fall to 100/140 of its old value, a cut of 40/140 x 100 = 28.57%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 64,
+   "question": "The price of an item increases by 50%. By what percent must consumption be reduced so that expenditure remains the same?",
+   "answer": "33.33",
+   "rule": "Expenditure is price x quantity, so after a 50% rise the price is 150 and the quantity must fall to 100/150 of its old value, a cut of 50/150 x 100 = 33.33%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 65,
+   "question": "The price of an item increases by 60%. By what percent must consumption be reduced so that expenditure remains the same?",
+   "answer": "37.5",
+   "rule": "Expenditure is price x quantity, so after a 60% rise the price is 160 and the quantity must fall to 100/160 of its old value, a cut of 60/160 x 100 = 37.5%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 66,
+   "question": "The price of an item increases by 12.5%. By what percent must consumption be reduced so that expenditure remains the same?",
+   "answer": "11.11",
+   "rule": "Expenditure is price x quantity, so after a 25/2% rise the price is 225/2 and the quantity must fall to 100/225/2 of its old value, a cut of 25/2/225/2 x 100 = 11.11%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 67,
+   "question": "The price of an item increases by 16.66%. By what percent must consumption be reduced so that expenditure remains the same?",
+   "answer": "14.28",
+   "rule": "Expenditure is price x quantity, so after a 833/50% rise the price is 5833/50 and the quantity must fall to 100/5833/50 of its old value, a cut of 833/50/5833/50 x 100 = 14.28%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 68,
+   "question": "The population of a town is 8000. It grows at 5% per year. Find the population after 2 years.",
+   "answer": "8820",
+   "rule": "Growth compounds, so after two years the population is 8000 x 1.05 x 1.05 = 8820, one factor for each year. The second year grows on the larger base, which is why the final figure exceeds twice the first year's rise, so growth is not a straight line.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 69,
+   "question": "The population of a town is 12000. It grows at 10% per year. Find the population after 2 years.",
+   "answer": "14520",
+   "rule": "Growth compounds, so after two years the population is 12000 x 1.1 x 1.1 = 14520, one factor for each year. The second year grows on the larger base, which is why the final figure exceeds twice the first year's rise, so growth is not a straight line.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 70,
+   "question": "The population of a town is 25000. It grows at 4% per year. Find the population after 2 years.",
+   "answer": "27040",
+   "rule": "Growth compounds, so after two years the population is 25000 x 1.04 x 1.04 = 27040, one factor for each year. The second year grows on the larger base, which is why the final figure exceeds twice the first year's rise, so growth is not a straight line.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 71,
+   "question": "The population of a town is 64000. It grows at 12.5% per year. Find the population after 2 years.",
+   "answer": "81000",
+   "rule": "Growth compounds, so after two years the population is 64000 x 1.12 x 1.12 = 81000, one factor for each year. The second year grows on the larger base, which is why the final figure exceeds twice the first year's rise, so growth is not a straight line.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 72,
+   "question": "The population of a town is 50000. It grows at 8% per year. Find the population after 2 years.",
+   "answer": "58320",
+   "rule": "Growth compounds, so after two years the population is 50000 x 1.08 x 1.08 = 58320, one factor for each year. The second year grows on the larger base, which is why the final figure exceeds twice the first year's rise, so growth is not a straight line.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 73,
+   "question": "The population of a town is 96000. It grows at 6% per year. Find the population after 2 years.",
+   "answer": "107865.6",
+   "rule": "Growth compounds, so after two years the population is 96000 x 1.06 x 1.06 = 107865.6, one factor for each year. The second year grows on the larger base, which is why the final figure exceeds twice the first year's rise, so growth is not a straight line.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 74,
+   "question": "A machine worth 10000 depreciates at 10% per year. Find its value after 2 years.",
+   "answer": "8100",
+   "rule": "Depreciation compounds, so after two years the value is 10000 x 0.9 x 0.9 = 8100, one factor for each year.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 75,
+   "question": "A machine worth 25000 depreciates at 20% per year. Find its value after 2 years.",
+   "answer": "16000",
+   "rule": "Depreciation compounds, so after two years the value is 25000 x 0.8 x 0.8 = 16000, one factor for each year.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 76,
+   "question": "A machine worth 80000 depreciates at 5% per year. Find its value after 2 years.",
+   "answer": "72200",
+   "rule": "Depreciation compounds, so after two years the value is 80000 x 0.95 x 0.95 = 72200, one factor for each year.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 77,
+   "question": "A machine worth 125000 depreciates at 12% per year. Find its value after 2 years.",
+   "answer": "96800",
+   "rule": "Depreciation compounds, so after two years the value is 125000 x 0.88 x 0.88 = 96800, one factor for each year.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 78,
+   "question": "A machine worth 64000 depreciates at 25% per year. Find its value after 2 years.",
+   "answer": "36000",
+   "rule": "Depreciation compounds, so after two years the value is 64000 x 0.75 x 0.75 = 36000, one factor for each year.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 79,
+   "question": "A machine worth 50000 depreciates at 8% per year. Find its value after 2 years.",
+   "answer": "42320",
+   "rule": "Depreciation compounds, so after two years the value is 50000 x 0.92 x 0.92 = 42320, one factor for each year.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 80,
+   "question": "In an election, the winner got 60% of the valid votes and won by 5000 votes. Find the total number of valid votes.",
+   "answer": "25000",
+   "rule": "The winner takes 60% and the loser 40%, a gap of 20%, and that gap is 5000 votes, so the total is 5000 ÷ 20 x 100 = 25000.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 81,
+   "question": "In an election, the winner got 65% of the valid votes and won by 9000 votes. Find the total number of valid votes.",
+   "answer": "30000",
+   "rule": "The winner takes 65% and the loser 35%, a gap of 30%, and that gap is 9000 votes, so the total is 9000 ÷ 30 x 100 = 30000.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 82,
+   "question": "In an election, the winner got 55% of the valid votes and won by 3000 votes. Find the total number of valid votes.",
+   "answer": "30000",
+   "rule": "The winner takes 55% and the loser 45%, a gap of 10%, and that gap is 3000 votes, so the total is 3000 ÷ 10 x 100 = 30000.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 83,
+   "question": "In an election, the winner got 70% of the valid votes and won by 12000 votes. Find the total number of valid votes.",
+   "answer": "30000",
+   "rule": "The winner takes 70% and the loser 30%, a gap of 40%, and that gap is 12000 votes, so the total is 12000 ÷ 40 x 100 = 30000.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 84,
+   "question": "In an election, the winner got 58% of the valid votes and won by 4800 votes. Find the total number of valid votes.",
+   "answer": "30000",
+   "rule": "The winner takes 58% and the loser 42%, a gap of 16%, and that gap is 4800 votes, so the total is 4800 ÷ 16 x 100 = 30000.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 85,
+   "question": "In an election, the winner got 62% of the valid votes and won by 7200 votes. Find the total number of valid votes.",
+   "answer": "30000",
+   "rule": "The winner takes 62% and the loser 38%, a gap of 24%, and that gap is 7200 votes, so the total is 7200 ÷ 24 x 100 = 30000.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 86,
+   "question": "A student who scores 30% marks fails by 50 marks, while 40% is required to pass. Find the total marks.",
+   "answer": "500",
+   "rule": "The pass mark is 40% and the student has 30%, a shortfall of 10% worth 50 marks, so one per cent is 50 ÷ 10 = 5 and the total is 100 x 5 = 500.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 87,
+   "question": "A student who scores 25% marks fails by 40 marks, while 35% is required to pass. Find the total marks.",
+   "answer": "400",
+   "rule": "The pass mark is 35% and the student has 25%, a shortfall of 10% worth 40 marks, so one per cent is 40 ÷ 10 = 4 and the total is 100 x 4 = 400.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 88,
+   "question": "A student who scores 40% marks fails by 60 marks, while 50% is required to pass. Find the total marks.",
+   "answer": "600",
+   "rule": "The pass mark is 50% and the student has 40%, a shortfall of 10% worth 60 marks, so one per cent is 60 ÷ 10 = 6 and the total is 100 x 6 = 600.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 89,
+   "question": "A student who scores 35% marks fails by 30 marks, while 45% is required to pass. Find the total marks.",
+   "answer": "300",
+   "rule": "The pass mark is 45% and the student has 35%, a shortfall of 10% worth 30 marks, so one per cent is 30 ÷ 10 = 3 and the total is 100 x 3 = 300.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 90,
+   "question": "A student who scores 50% marks fails by 80 marks, while 60% is required to pass. Find the total marks.",
+   "answer": "800",
+   "rule": "The pass mark is 60% and the student has 50%, a shortfall of 10% worth 80 marks, so one per cent is 80 ÷ 10 = 8 and the total is 100 x 8 = 800.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 91,
+   "question": "A student who scores 25% marks fails by 24 marks, while 33% is required to pass. Find the total marks.",
+   "answer": "300",
+   "rule": "The pass mark is 33% and the student has 25%, a shortfall of 8% worth 24 marks, so one per cent is 24 ÷ 8 = 3 and the total is 100 x 3 = 300.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 92,
+   "question": "The price of rice increases by 25% and a family reduces consumption by 12%. Find the percentage change in expenditure.",
+   "answer": "10",
+   "rule": "Expenditure is price x quantity, so it becomes (1 + 25/100) x (1 - 12/100) = 1.1 of the old figure, a change of 10%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 93,
+   "question": "The price of rice increases by 20% and a family reduces consumption by 10%. Find the percentage change in expenditure.",
+   "answer": "8",
+   "rule": "Expenditure is price x quantity, so it becomes (1 + 20/100) x (1 - 10/100) = 1.08 of the old figure, a change of 8%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 94,
+   "question": "The price of rice increases by 50% and a family reduces consumption by 20%. Find the percentage change in expenditure.",
+   "answer": "20",
+   "rule": "Expenditure is price x quantity, so it becomes (1 + 50/100) x (1 - 20/100) = 1.2 of the old figure, a change of 20%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 95,
+   "question": "The price of rice increases by 10% and a family reduces consumption by 5%. Find the percentage change in expenditure.",
+   "answer": "4.5",
+   "rule": "Expenditure is price x quantity, so it becomes (1 + 10/100) x (1 - 5/100) = 1.04 of the old figure, a change of 4.5%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 96,
+   "question": "40 litres of a mixture contains 20% milk. 10 litres of another mixture containing 50% milk is added. Find the percentage of milk in the final mixture.",
+   "answer": "26",
+   "rule": "The milk is 40 x 20/100 = 8 litres in the first can and 10 x 50/100 = 5 litres in the second, so 13 litres out of 50 give 13/50 x 100 = 26%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 97,
+   "question": "60 litres of a mixture contains 30% milk. 20 litres of another mixture containing 50% milk is added. Find the percentage of milk in the final mixture.",
+   "answer": "35",
+   "rule": "The milk is 60 x 30/100 = 18 litres in the first can and 20 x 50/100 = 10 litres in the second, so 28 litres out of 80 give 28/80 x 100 = 35%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 98,
+   "question": "80 litres of a mixture contains 25% milk. 20 litres of another mixture containing 50% milk is added. Find the percentage of milk in the final mixture.",
+   "answer": "30",
+   "rule": "The milk is 80 x 25/100 = 20 litres in the first can and 20 x 50/100 = 10 litres in the second, so 30 litres out of 100 give 30/100 x 100 = 30%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 99,
+   "question": "100 litres of a mixture contains 40% milk. 20 litres of another mixture containing 70% milk is added. Find the percentage of milk in the final mixture.",
+   "answer": "45",
+   "rule": "The milk is 100 x 40/100 = 40 litres in the first can and 20 x 70/100 = 14 litres in the second, so 54 litres out of 120 give 54/120 x 100 = 45%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  }
+ ],
+ "questions": [
+  {
+   "q": 0,
+   "question": "A number is increased by 20% and then decreased by 20%. The net change is",
+   "answer": "4% decrease",
+   "rule": "Two successive changes multiply rather than add: the number becomes (1 + 20/100) x (1 - 20/100) = 0.96 times itself, so the net change is -4%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 1,
+   "question": "In an examination 35% failed in Mathematics and 25% failed in English, while 10% failed in both. The percentage that passed in both subjects is",
+   "answer": "50",
+   "rule": "A student passes both subjects unless he fails at least one, and the number failing at least one is 35 + 25 - 10 = 50, the overlap being counted twice and so taken off once. Those who pass both are 100 - 50 = 50%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 2,
+   "question": "Find 37.5% of 896.",
+   "answer": "336",
+   "rule": "A percentage is a fraction over 100, so 37.5% of 896 is 37.5 x 896/100 = 336. One per cent of the number is 8.96, and the result is 37.5 of those single per cents.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 3,
+   "question": "Find 62.5% of 768.",
+   "answer": "480",
+   "rule": "A percentage is a fraction over 100, so 62.5% of 768 is 62.5 x 768/100 = 480. One per cent of the number is 7.68, and the result is 62.5 of those single per cents.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 4,
+   "question": "Find 87.5% of 512.",
+   "answer": "448",
+   "rule": "A percentage is a fraction over 100, so 87.5% of 512 is 87.5 x 512/100 = 448. One per cent of the number is 5.12, and the result is 87.5 of those single per cents.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 5,
+   "question": "Find 12.5% of 1248.",
+   "answer": "156",
+   "rule": "A percentage is a fraction over 100, so 12.5% of 1248 is 12.5 x 1248/100 = 156. One per cent of the number is 12.48, and the result is 12.5 of those single per cents.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 6,
+   "question": "Find 16.66% of 300.",
+   "answer": "49.98",
+   "rule": "A percentage is a fraction over 100, so 16.66% of 300 is 16.66 x 300/100 = 49.98. One per cent of the number is 3, and the result is 16.66 of those single per cents.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 7,
+   "question": "Find 33.33% of 660.",
+   "answer": "219.98",
+   "rule": "A percentage is a fraction over 100, so 33.33% of 660 is 33.33 x 660/100 = 219.98. One per cent of the number is 6.6, and the result is 33.33 of those single per cents.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 8,
+   "question": "Find 66.66% of 450.",
+   "answer": "299.97",
+   "rule": "A percentage is a fraction over 100, so 66.66% of 450 is 66.66 x 450/100 = 299.97. One per cent of the number is 4.5, and the result is 66.66 of those single per cents.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 9,
+   "question": "Find 14.28% of 560.",
+   "answer": "79.97",
+   "rule": "A percentage is a fraction over 100, so 14.28% of 560 is 14.28 x 560/100 = 79.97. One per cent of the number is 5.6, and the result is 14.28 of those single per cents.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 10,
+   "question": "Find 28.57% of 700.",
+   "answer": "199.99",
+   "rule": "A percentage is a fraction over 100, so 28.57% of 700 is 28.57 x 700/100 = 199.99. One per cent of the number is 7, and the result is 28.57 of those single per cents.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 11,
+   "question": "Find 42.85% of 350.",
+   "answer": "149.97",
+   "rule": "A percentage is a fraction over 100, so 42.85% of 350 is 42.85 x 350/100 = 149.97. One per cent of the number is 3.5, and the result is 42.85 of those single per cents.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 12,
+   "question": "What percent of 45 is 180?",
+   "answer": "400",
+   "rule": "The question asks how many hundredths of 45 fit into 180: the ratio is 180 ÷ 45 = 4, and multiplying by 100 turns it into 400%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 13,
+   "question": "What percent of 72 is 240?",
+   "answer": "333.33",
+   "rule": "The question asks how many hundredths of 72 fit into 240: the ratio is 240 ÷ 72 = 3.33, and multiplying by 100 turns it into 333.33%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 14,
+   "question": "What percent of 96 is 320?",
+   "answer": "333.33",
+   "rule": "The question asks how many hundredths of 96 fit into 320: the ratio is 320 ÷ 96 = 3.33, and multiplying by 100 turns it into 333.33%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 15,
+   "question": "What percent of 135 is 540?",
+   "answer": "400",
+   "rule": "The question asks how many hundredths of 135 fit into 540: the ratio is 540 ÷ 135 = 4, and multiplying by 100 turns it into 400%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 16,
+   "question": "What percent of 84 is 210?",
+   "answer": "250",
+   "rule": "The question asks how many hundredths of 84 fit into 210: the ratio is 210 ÷ 84 = 2.5, and multiplying by 100 turns it into 250%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 17,
+   "question": "What percent of 128 is 512?",
+   "answer": "400",
+   "rule": "The question asks how many hundredths of 128 fit into 512: the ratio is 512 ÷ 128 = 4, and multiplying by 100 turns it into 400%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 18,
+   "question": "What percent of 156 is 390?",
+   "answer": "250",
+   "rule": "The question asks how many hundredths of 156 fit into 390: the ratio is 390 ÷ 156 = 2.5, and multiplying by 100 turns it into 250%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 19,
+   "question": "What percent of 225 is 900?",
+   "answer": "400",
+   "rule": "The question asks how many hundredths of 225 fit into 900: the ratio is 900 ÷ 225 = 4, and multiplying by 100 turns it into 400%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 20,
+   "question": "A number increases from 240 to 300. Find the percentage increase.",
+   "answer": "25",
+   "rule": "A percentage increase is measured against the starting value, so the rise 300 - 240 = 60 is divided by 240: 60/240 x 100 = 25%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 21,
+   "question": "A number increases from 450 to 540. Find the percentage increase.",
+   "answer": "20",
+   "rule": "A percentage increase is measured against the starting value, so the rise 540 - 450 = 90 is divided by 450: 90/450 x 100 = 20%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 22,
+   "question": "A number increases from 680 to 850. Find the percentage increase.",
+   "answer": "25",
+   "rule": "A percentage increase is measured against the starting value, so the rise 850 - 680 = 170 is divided by 680: 170/680 x 100 = 25%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 23,
+   "question": "A number increases from 1250 to 1500. Find the percentage increase.",
+   "answer": "20",
+   "rule": "A percentage increase is measured against the starting value, so the rise 1500 - 1250 = 250 is divided by 1250: 250/1250 x 100 = 20%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 24,
+   "question": "A number increases from 960 to 1200. Find the percentage increase.",
+   "answer": "25",
+   "rule": "A percentage increase is measured against the starting value, so the rise 1200 - 960 = 240 is divided by 960: 240/960 x 100 = 25%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 25,
+   "question": "A number increases from 1750 to 2100. Find the percentage increase.",
+   "answer": "20",
+   "rule": "A percentage increase is measured against the starting value, so the rise 2100 - 1750 = 350 is divided by 1750: 350/1750 x 100 = 20%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 26,
+   "question": "A number increases from 320 to 400. Find the percentage increase.",
+   "answer": "25",
+   "rule": "A percentage increase is measured against the starting value, so the rise 400 - 320 = 80 is divided by 320: 80/320 x 100 = 25%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 27,
+   "question": "A number increases from 1440 to 1800. Find the percentage increase.",
+   "answer": "25",
+   "rule": "A percentage increase is measured against the starting value, so the rise 1800 - 1440 = 360 is divided by 1440: 360/1440 x 100 = 25%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 28,
+   "question": "A number decreases from 500 to 400. Find the percentage decrease.",
+   "answer": "20",
+   "rule": "A percentage decrease is measured against the starting value, so the fall 500 - 400 = 100 is divided by 500: 100/500 x 100 = 20%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 29,
+   "question": "A number decreases from 750 to 600. Find the percentage decrease.",
+   "answer": "20",
+   "rule": "A percentage decrease is measured against the starting value, so the fall 750 - 600 = 150 is divided by 750: 150/750 x 100 = 20%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 30,
+   "question": "A number decreases from 920 to 736. Find the percentage decrease.",
+   "answer": "20",
+   "rule": "A percentage decrease is measured against the starting value, so the fall 920 - 736 = 184 is divided by 920: 184/920 x 100 = 20%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 31,
+   "question": "A number decreases from 1500 to 1200. Find the percentage decrease.",
+   "answer": "20",
+   "rule": "A percentage decrease is measured against the starting value, so the fall 1500 - 1200 = 300 is divided by 1500: 300/1500 x 100 = 20%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 32,
+   "question": "A number decreases from 2400 to 1800. Find the percentage decrease.",
+   "answer": "25",
+   "rule": "A percentage decrease is measured against the starting value, so the fall 2400 - 1800 = 600 is divided by 2400: 600/2400 x 100 = 25%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 33,
+   "question": "A number decreases from 3600 to 2700. Find the percentage decrease.",
+   "answer": "25",
+   "rule": "A percentage decrease is measured against the starting value, so the fall 3600 - 2700 = 900 is divided by 3600: 900/3600 x 100 = 25%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 34,
+   "question": "A number decreases from 800 to 680. Find the percentage decrease.",
+   "answer": "15",
+   "rule": "A percentage decrease is measured against the starting value, so the fall 800 - 680 = 120 is divided by 800: 120/800 x 100 = 15%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 35,
+   "question": "A number decreases from 1250 to 1000. Find the percentage decrease.",
+   "answer": "20",
+   "rule": "A percentage decrease is measured against the starting value, so the fall 1250 - 1000 = 250 is divided by 1250: 250/1250 x 100 = 20%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 36,
+   "question": "A number is increased by 20% and then decreased by 10%. Find the net percentage change.",
+   "answer": "8",
+   "rule": "Two successive changes multiply rather than add: the number becomes (1 + 20/100) x (1 - 10/100) = 1.08 times itself, so the net change is 8%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 37,
+   "question": "A number is increased by 25% and then decreased by 20%. Find the net percentage change.",
+   "answer": "0",
+   "rule": "Two successive changes multiply rather than add: the number becomes (1 + 25/100) x (1 - 20/100) = 1 times itself, so the net change is 0%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 38,
+   "question": "A number is increased by 30% and then decreased by 10%. Find the net percentage change.",
+   "answer": "17",
+   "rule": "Two successive changes multiply rather than add: the number becomes (1 + 30/100) x (1 - 10/100) = 1.17 times itself, so the net change is 17%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 39,
+   "question": "A number is increased by 40% and then decreased by 25%. Find the net percentage change.",
+   "answer": "5",
+   "rule": "Two successive changes multiply rather than add: the number becomes (1 + 40/100) x (1 - 25/100) = 1.05 times itself, so the net change is 5%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 40,
+   "question": "A number is increased by 15% and then decreased by 20%. Find the net percentage change.",
+   "answer": "-8",
+   "rule": "Two successive changes multiply rather than add: the number becomes (1 + 15/100) x (1 - 20/100) = 0.92 times itself, so the net change is -8%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 41,
+   "question": "A number is increased by 50% and then decreased by 20%. Find the net percentage change.",
+   "answer": "20",
+   "rule": "Two successive changes multiply rather than add: the number becomes (1 + 50/100) x (1 - 20/100) = 1.2 times itself, so the net change is 20%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 42,
+   "question": "A number is increased by 12% and then decreased by 25%. Find the net percentage change.",
+   "answer": "-16",
+   "rule": "Two successive changes multiply rather than add: the number becomes (1 + 12/100) x (1 - 25/100) = 0.84 times itself, so the net change is -16%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 43,
+   "question": "A number is increased by 10% and then decreased by 10%. Find the net percentage change.",
+   "answer": "-1",
+   "rule": "Two successive changes multiply rather than add: the number becomes (1 + 10/100) x (1 - 10/100) = 0.99 times itself, so the net change is -1%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 44,
+   "question": "If 35% of a number is 210, find the number.",
+   "answer": "600",
+   "rule": "The given value is 35% of the number, so one per cent is 210 ÷ 35 = 6 and the whole is 100 x 6 = 600. Dividing by the percentage reverses the multiplication that produced the given value.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 45,
+   "question": "If 45% of a number is 315, find the number.",
+   "answer": "700",
+   "rule": "The given value is 45% of the number, so one per cent is 315 ÷ 45 = 7 and the whole is 100 x 7 = 700. Dividing by the percentage reverses the multiplication that produced the given value.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 46,
+   "question": "If 28% of a number is 196, find the number.",
+   "answer": "700",
+   "rule": "The given value is 28% of the number, so one per cent is 196 ÷ 28 = 7 and the whole is 100 x 7 = 700. Dividing by the percentage reverses the multiplication that produced the given value.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 47,
+   "question": "If 64% of a number is 512, find the number.",
+   "answer": "800",
+   "rule": "The given value is 64% of the number, so one per cent is 512 ÷ 64 = 8 and the whole is 100 x 8 = 800. Dividing by the percentage reverses the multiplication that produced the given value.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 48,
+   "question": "If 72% of a number is 648, find the number.",
+   "answer": "900",
+   "rule": "The given value is 72% of the number, so one per cent is 648 ÷ 72 = 9 and the whole is 100 x 9 = 900. Dividing by the percentage reverses the multiplication that produced the given value.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 49,
+   "question": "If 15% of a number is 180, find the number.",
+   "answer": "1200",
+   "rule": "The given value is 15% of the number, so one per cent is 180 ÷ 15 = 12 and the whole is 100 x 12 = 1200. Dividing by the percentage reverses the multiplication that produced the given value.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 50,
+   "question": "If 85% of a number is 1020, find the number.",
+   "answer": "1200",
+   "rule": "The given value is 85% of the number, so one per cent is 1020 ÷ 85 = 12 and the whole is 100 x 12 = 1200. Dividing by the percentage reverses the multiplication that produced the given value.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 51,
+   "question": "If 92% of a number is 1380, find the number.",
+   "answer": "1500",
+   "rule": "The given value is 92% of the number, so one per cent is 1380 ÷ 92 = 15 and the whole is 100 x 15 = 1500. Dividing by the percentage reverses the multiplication that produced the given value.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 52,
+   "question": "A's income is 20% more than B's. By what percent is B's income less than A's?",
+   "answer": "16.67",
+   "rule": "Taking B's income as 100, A's is 120, so the gap 20 is measured against A's 120: 20/120 x 100 = 16.67%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 53,
+   "question": "A's income is 25% more than B's. By what percent is B's income less than A's?",
+   "answer": "20",
+   "rule": "Taking B's income as 100, A's is 125, so the gap 25 is measured against A's 125: 25/125 x 100 = 20%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 54,
+   "question": "A's income is 30% more than B's. By what percent is B's income less than A's?",
+   "answer": "23.08",
+   "rule": "Taking B's income as 100, A's is 130, so the gap 30 is measured against A's 130: 30/130 x 100 = 23.08%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 55,
+   "question": "A's income is 40% more than B's. By what percent is B's income less than A's?",
+   "answer": "28.57",
+   "rule": "Taking B's income as 100, A's is 140, so the gap 40 is measured against A's 140: 40/140 x 100 = 28.57%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 56,
+   "question": "A's income is 50% more than B's. By what percent is B's income less than A's?",
+   "answer": "33.33",
+   "rule": "Taking B's income as 100, A's is 150, so the gap 50 is measured against A's 150: 50/150 x 100 = 33.33%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 57,
+   "question": "A's income is 60% more than B's. By what percent is B's income less than A's?",
+   "answer": "37.5",
+   "rule": "Taking B's income as 100, A's is 160, so the gap 60 is measured against A's 160: 60/160 x 100 = 37.5%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 58,
+   "question": "A's income is 75% more than B's. By what percent is B's income less than A's?",
+   "answer": "42.86",
+   "rule": "Taking B's income as 100, A's is 175, so the gap 75 is measured against A's 175: 75/175 x 100 = 42.86%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 59,
+   "question": "A's income is 80% more than B's. By what percent is B's income less than A's?",
+   "answer": "44.44",
+   "rule": "Taking B's income as 100, A's is 180, so the gap 80 is measured against A's 180: 80/180 x 100 = 44.44%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 60,
+   "question": "The price of an item increases by 20%. By what percent must consumption be reduced so that expenditure remains the same?",
+   "answer": "16.67",
+   "rule": "Expenditure is price x quantity, so after a 20% rise the price is 120 and the quantity must fall to 100/120 of its old value, a cut of 20/120 x 100 = 16.67%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 61,
+   "question": "The price of an item increases by 25%. By what percent must consumption be reduced so that expenditure remains the same?",
+   "answer": "20",
+   "rule": "Expenditure is price x quantity, so after a 25% rise the price is 125 and the quantity must fall to 100/125 of its old value, a cut of 25/125 x 100 = 20%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 62,
+   "question": "The price of an item increases by 30%. By what percent must consumption be reduced so that expenditure remains the same?",
+   "answer": "23.08",
+   "rule": "Expenditure is price x quantity, so after a 30% rise the price is 130 and the quantity must fall to 100/130 of its old value, a cut of 30/130 x 100 = 23.08%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 63,
+   "question": "The price of an item increases by 40%. By what percent must consumption be reduced so that expenditure remains the same?",
+   "answer": "28.57",
+   "rule": "Expenditure is price x quantity, so after a 40% rise the price is 140 and the quantity must fall to 100/140 of its old value, a cut of 40/140 x 100 = 28.57%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 64,
+   "question": "The price of an item increases by 50%. By what percent must consumption be reduced so that expenditure remains the same?",
+   "answer": "33.33",
+   "rule": "Expenditure is price x quantity, so after a 50% rise the price is 150 and the quantity must fall to 100/150 of its old value, a cut of 50/150 x 100 = 33.33%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 65,
+   "question": "The price of an item increases by 60%. By what percent must consumption be reduced so that expenditure remains the same?",
+   "answer": "37.5",
+   "rule": "Expenditure is price x quantity, so after a 60% rise the price is 160 and the quantity must fall to 100/160 of its old value, a cut of 60/160 x 100 = 37.5%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 66,
+   "question": "The price of an item increases by 12.5%. By what percent must consumption be reduced so that expenditure remains the same?",
+   "answer": "11.11",
+   "rule": "Expenditure is price x quantity, so after a 25/2% rise the price is 225/2 and the quantity must fall to 100/225/2 of its old value, a cut of 25/2/225/2 x 100 = 11.11%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 67,
+   "question": "The price of an item increases by 16.66%. By what percent must consumption be reduced so that expenditure remains the same?",
+   "answer": "14.28",
+   "rule": "Expenditure is price x quantity, so after a 833/50% rise the price is 5833/50 and the quantity must fall to 100/5833/50 of its old value, a cut of 833/50/5833/50 x 100 = 14.28%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 68,
+   "question": "The population of a town is 8000. It grows at 5% per year. Find the population after 2 years.",
+   "answer": "8820",
+   "rule": "Growth compounds, so after two years the population is 8000 x 1.05 x 1.05 = 8820, one factor for each year. The second year grows on the larger base, which is why the final figure exceeds twice the first year's rise, so growth is not a straight line.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 69,
+   "question": "The population of a town is 12000. It grows at 10% per year. Find the population after 2 years.",
+   "answer": "14520",
+   "rule": "Growth compounds, so after two years the population is 12000 x 1.1 x 1.1 = 14520, one factor for each year. The second year grows on the larger base, which is why the final figure exceeds twice the first year's rise, so growth is not a straight line.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 70,
+   "question": "The population of a town is 25000. It grows at 4% per year. Find the population after 2 years.",
+   "answer": "27040",
+   "rule": "Growth compounds, so after two years the population is 25000 x 1.04 x 1.04 = 27040, one factor for each year. The second year grows on the larger base, which is why the final figure exceeds twice the first year's rise, so growth is not a straight line.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 71,
+   "question": "The population of a town is 64000. It grows at 12.5% per year. Find the population after 2 years.",
+   "answer": "81000",
+   "rule": "Growth compounds, so after two years the population is 64000 x 1.12 x 1.12 = 81000, one factor for each year. The second year grows on the larger base, which is why the final figure exceeds twice the first year's rise, so growth is not a straight line.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 72,
+   "question": "The population of a town is 50000. It grows at 8% per year. Find the population after 2 years.",
+   "answer": "58320",
+   "rule": "Growth compounds, so after two years the population is 50000 x 1.08 x 1.08 = 58320, one factor for each year. The second year grows on the larger base, which is why the final figure exceeds twice the first year's rise, so growth is not a straight line.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 73,
+   "question": "The population of a town is 96000. It grows at 6% per year. Find the population after 2 years.",
+   "answer": "107865.6",
+   "rule": "Growth compounds, so after two years the population is 96000 x 1.06 x 1.06 = 107865.6, one factor for each year. The second year grows on the larger base, which is why the final figure exceeds twice the first year's rise, so growth is not a straight line.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 74,
+   "question": "A machine worth 10000 depreciates at 10% per year. Find its value after 2 years.",
+   "answer": "8100",
+   "rule": "Depreciation compounds, so after two years the value is 10000 x 0.9 x 0.9 = 8100, one factor for each year.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 75,
+   "question": "A machine worth 25000 depreciates at 20% per year. Find its value after 2 years.",
+   "answer": "16000",
+   "rule": "Depreciation compounds, so after two years the value is 25000 x 0.8 x 0.8 = 16000, one factor for each year.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 76,
+   "question": "A machine worth 80000 depreciates at 5% per year. Find its value after 2 years.",
+   "answer": "72200",
+   "rule": "Depreciation compounds, so after two years the value is 80000 x 0.95 x 0.95 = 72200, one factor for each year.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 77,
+   "question": "A machine worth 125000 depreciates at 12% per year. Find its value after 2 years.",
+   "answer": "96800",
+   "rule": "Depreciation compounds, so after two years the value is 125000 x 0.88 x 0.88 = 96800, one factor for each year.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 78,
+   "question": "A machine worth 64000 depreciates at 25% per year. Find its value after 2 years.",
+   "answer": "36000",
+   "rule": "Depreciation compounds, so after two years the value is 64000 x 0.75 x 0.75 = 36000, one factor for each year.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 79,
+   "question": "A machine worth 50000 depreciates at 8% per year. Find its value after 2 years.",
+   "answer": "42320",
+   "rule": "Depreciation compounds, so after two years the value is 50000 x 0.92 x 0.92 = 42320, one factor for each year.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 80,
+   "question": "In an election, the winner got 60% of the valid votes and won by 5000 votes. Find the total number of valid votes.",
+   "answer": "25000",
+   "rule": "The winner takes 60% and the loser 40%, a gap of 20%, and that gap is 5000 votes, so the total is 5000 ÷ 20 x 100 = 25000.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 81,
+   "question": "In an election, the winner got 65% of the valid votes and won by 9000 votes. Find the total number of valid votes.",
+   "answer": "30000",
+   "rule": "The winner takes 65% and the loser 35%, a gap of 30%, and that gap is 9000 votes, so the total is 9000 ÷ 30 x 100 = 30000.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 82,
+   "question": "In an election, the winner got 55% of the valid votes and won by 3000 votes. Find the total number of valid votes.",
+   "answer": "30000",
+   "rule": "The winner takes 55% and the loser 45%, a gap of 10%, and that gap is 3000 votes, so the total is 3000 ÷ 10 x 100 = 30000.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 83,
+   "question": "In an election, the winner got 70% of the valid votes and won by 12000 votes. Find the total number of valid votes.",
+   "answer": "30000",
+   "rule": "The winner takes 70% and the loser 30%, a gap of 40%, and that gap is 12000 votes, so the total is 12000 ÷ 40 x 100 = 30000.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 84,
+   "question": "In an election, the winner got 58% of the valid votes and won by 4800 votes. Find the total number of valid votes.",
+   "answer": "30000",
+   "rule": "The winner takes 58% and the loser 42%, a gap of 16%, and that gap is 4800 votes, so the total is 4800 ÷ 16 x 100 = 30000.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 85,
+   "question": "In an election, the winner got 62% of the valid votes and won by 7200 votes. Find the total number of valid votes.",
+   "answer": "30000",
+   "rule": "The winner takes 62% and the loser 38%, a gap of 24%, and that gap is 7200 votes, so the total is 7200 ÷ 24 x 100 = 30000.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 86,
+   "question": "A student who scores 30% marks fails by 50 marks, while 40% is required to pass. Find the total marks.",
+   "answer": "500",
+   "rule": "The pass mark is 40% and the student has 30%, a shortfall of 10% worth 50 marks, so one per cent is 50 ÷ 10 = 5 and the total is 100 x 5 = 500.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 87,
+   "question": "A student who scores 25% marks fails by 40 marks, while 35% is required to pass. Find the total marks.",
+   "answer": "400",
+   "rule": "The pass mark is 35% and the student has 25%, a shortfall of 10% worth 40 marks, so one per cent is 40 ÷ 10 = 4 and the total is 100 x 4 = 400.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 88,
+   "question": "A student who scores 40% marks fails by 60 marks, while 50% is required to pass. Find the total marks.",
+   "answer": "600",
+   "rule": "The pass mark is 50% and the student has 40%, a shortfall of 10% worth 60 marks, so one per cent is 60 ÷ 10 = 6 and the total is 100 x 6 = 600.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 89,
+   "question": "A student who scores 35% marks fails by 30 marks, while 45% is required to pass. Find the total marks.",
+   "answer": "300",
+   "rule": "The pass mark is 45% and the student has 35%, a shortfall of 10% worth 30 marks, so one per cent is 30 ÷ 10 = 3 and the total is 100 x 3 = 300.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 90,
+   "question": "A student who scores 50% marks fails by 80 marks, while 60% is required to pass. Find the total marks.",
+   "answer": "800",
+   "rule": "The pass mark is 60% and the student has 50%, a shortfall of 10% worth 80 marks, so one per cent is 80 ÷ 10 = 8 and the total is 100 x 8 = 800.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 91,
+   "question": "A student who scores 25% marks fails by 24 marks, while 33% is required to pass. Find the total marks.",
+   "answer": "300",
+   "rule": "The pass mark is 33% and the student has 25%, a shortfall of 8% worth 24 marks, so one per cent is 24 ÷ 8 = 3 and the total is 100 x 3 = 300.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 92,
+   "question": "The price of rice increases by 25% and a family reduces consumption by 12%. Find the percentage change in expenditure.",
+   "answer": "10",
+   "rule": "Expenditure is price x quantity, so it becomes (1 + 25/100) x (1 - 12/100) = 1.1 of the old figure, a change of 10%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 93,
+   "question": "The price of rice increases by 20% and a family reduces consumption by 10%. Find the percentage change in expenditure.",
+   "answer": "8",
+   "rule": "Expenditure is price x quantity, so it becomes (1 + 20/100) x (1 - 10/100) = 1.08 of the old figure, a change of 8%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 94,
+   "question": "The price of rice increases by 50% and a family reduces consumption by 20%. Find the percentage change in expenditure.",
+   "answer": "20",
+   "rule": "Expenditure is price x quantity, so it becomes (1 + 50/100) x (1 - 20/100) = 1.2 of the old figure, a change of 20%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 95,
+   "question": "The price of rice increases by 10% and a family reduces consumption by 5%. Find the percentage change in expenditure.",
+   "answer": "4.5",
+   "rule": "Expenditure is price x quantity, so it becomes (1 + 10/100) x (1 - 5/100) = 1.04 of the old figure, a change of 4.5%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 96,
+   "question": "40 litres of a mixture contains 20% milk. 10 litres of another mixture containing 50% milk is added. Find the percentage of milk in the final mixture.",
+   "answer": "26",
+   "rule": "The milk is 40 x 20/100 = 8 litres in the first can and 10 x 50/100 = 5 litres in the second, so 13 litres out of 50 give 13/50 x 100 = 26%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 97,
+   "question": "60 litres of a mixture contains 30% milk. 20 litres of another mixture containing 50% milk is added. Find the percentage of milk in the final mixture.",
+   "answer": "35",
+   "rule": "The milk is 60 x 30/100 = 18 litres in the first can and 20 x 50/100 = 10 litres in the second, so 28 litres out of 80 give 28/80 x 100 = 35%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 98,
+   "question": "80 litres of a mixture contains 25% milk. 20 litres of another mixture containing 50% milk is added. Find the percentage of milk in the final mixture.",
+   "answer": "30",
+   "rule": "The milk is 80 x 25/100 = 20 litres in the first can and 20 x 50/100 = 10 litres in the second, so 30 litres out of 100 give 30/100 x 100 = 30%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 99,
+   "question": "100 litres of a mixture contains 40% milk. 20 litres of another mixture containing 70% milk is added. Find the percentage of milk in the final mixture.",
+   "answer": "45",
+   "rule": "The milk is 100 x 40/100 = 40 litres in the first can and 20 x 70/100 = 14 litres in the second, so 54 litres out of 120 give 54/120 x 100 = 45%.",
+   "source": {
+    "title": "the arithmetic in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  }
+ ],
+ "corrections": [
+  {
+   "q": 92,
+   "was": "The price of rice increases by 25% and a family reduces consumption by 20%. Find the percentage change in expenditure.",
+   "now": "The price of rice increases by 25% and a family reduces consumption by 12%. Find the percentage change in expenditure.",
+   "why": "the two changes cancelled exactly, so the true answer was 0 per cent and no option carried it; the consumption cut was retuned so the answer has to be computed"
+  },
+  {
+   "q": 93,
+   "was": "The price of rice increases by 20% and a family reduces consumption by 16.66%. Find the percentage change in expenditure.",
+   "now": "The price of rice increases by 20% and a family reduces consumption by 10%. Find the percentage change in expenditure.",
+   "why": "the two changes cancelled exactly, so the true answer was 0 per cent and no option carried it; the consumption cut was retuned so the answer has to be computed"
+  },
+  {
+   "q": 94,
+   "was": "The price of rice increases by 50% and a family reduces consumption by 33.33%. Find the percentage change in expenditure.",
+   "now": "The price of rice increases by 50% and a family reduces consumption by 20%. Find the percentage change in expenditure.",
+   "why": "the two changes cancelled exactly, so the true answer was 0 per cent and no option carried it; the consumption cut was retuned so the answer has to be computed"
+  },
+  {
+   "q": 95,
+   "was": "The price of rice increases by 10% and a family reduces consumption by 9.09%. Find the percentage change in expenditure.",
+   "now": "The price of rice increases by 10% and a family reduces consumption by 5%. Find the percentage change in expenditure.",
+   "why": "the two changes cancelled exactly, so the true answer was 0 per cent and no option carried it; the consumption cut was retuned so the answer has to be computed"
+  },
+  {
+   "q": 1,
+   "was": "40%, 50%, 60%, 70%",
+   "now": "40, 50, 60, 70",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 2,
+   "was": "672.0, 336.0, 168.0, 560.0",
+   "now": "672, 336, 168, 560",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 3,
+   "was": "960.0, 240.0, 480.0, 288.0",
+   "now": "960, 240, 480, 288",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 4,
+   "was": "896.0, 224.0, 64.0, 448.0",
+   "now": "896, 224, 64, 448",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 5,
+   "was": "312.0, 78.0, 156.0, 1092.0",
+   "now": "312, 78, 156, 1092",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 10,
+   "was": "399.98, 100.0, 199.99, 500.01",
+   "now": "399.98, 100, 199.99, 500.01",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 12,
+   "was": "400.0, 200.0, 800.0, -300.0",
+   "now": "400, 200, 800, 25",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 13,
+   "was": "333.33, 166.66, 666.66, -233.33",
+   "now": "333.33, 166.66, 666.66, 30",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 14,
+   "was": "166.66, 333.33, 666.66, -233.33",
+   "now": "166.66, 333.33, 666.66, 30",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 15,
+   "was": "200.0, 800.0, 400.0, -300.0",
+   "now": "200, 800, 400, 25",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 16,
+   "was": "125.0, 500.0, -150.0, 250.0",
+   "now": "125, 500, 40, 250",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 17,
+   "was": "200.0, 800.0, 400.0, -300.0",
+   "now": "200, 800, 400, 25",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 18,
+   "was": "125.0, 250.0, 500.0, -150.0",
+   "now": "125, 250, 500, 40",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 19,
+   "was": "400.0, 200.0, 800.0, -300.0",
+   "now": "400, 200, 800, 25",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 20,
+   "was": "12.5, 50.0, 75.0, 25.0",
+   "now": "12.5, 50, 75, 25",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 21,
+   "was": "10.0, 20.0, 40.0, 80.0",
+   "now": "10, 20, 40, 80",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 22,
+   "was": "12.5, 50.0, 25.0, 75.0",
+   "now": "12.5, 50, 25, 75",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 23,
+   "was": "10.0, 40.0, 80.0, 20.0",
+   "now": "10, 40, 80, 20",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 24,
+   "was": "25.0, 12.5, 50.0, 75.0",
+   "now": "25, 12.5, 50, 75",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 25,
+   "was": "20.0, 10.0, 40.0, 80.0",
+   "now": "20, 10, 40, 80",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 26,
+   "was": "12.5, 25.0, 50.0, 75.0",
+   "now": "12.5, 25, 50, 75",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 27,
+   "was": "12.5, 50.0, 25.0, 75.0",
+   "now": "12.5, 50, 25, 75",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 28,
+   "was": "10.0, 40.0, 80.0, 20.0",
+   "now": "10, 40, 80, 20",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 29,
+   "was": "10.0, 40.0, 20.0, 80.0",
+   "now": "10, 40, 20, 80",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 30,
+   "was": "10.0, 20.0, 40.0, 80.0",
+   "now": "10, 20, 40, 80",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 31,
+   "was": "20.0, 10.0, 40.0, 80.0",
+   "now": "20, 10, 40, 80",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 32,
+   "was": "12.5, 50.0, 75.0, 25.0",
+   "now": "12.5, 50, 75, 25",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 33,
+   "was": "12.5, 25.0, 50.0, 75.0",
+   "now": "12.5, 25, 50, 75",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 34,
+   "was": "7.5, 30.0, 15.0, 85.0",
+   "now": "7.5, 30, 15, 85",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 35,
+   "was": "10.0, 40.0, 80.0, 20.0",
+   "now": "10, 40, 80, 20",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 36,
+   "was": "8.0, 10, 30, -8.0",
+   "now": "8, 10, 30, -8",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 37,
+   "was": "0.0, 5, 45, 1.0",
+   "now": "0, 5, 45, 1",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 38,
+   "was": "20, 17.0, 40, -17.0",
+   "now": "20, 17, 40, -17",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 39,
+   "was": "15, 65, 5.0, -5.0",
+   "now": "15, 65, 5, -5",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 40,
+   "was": "-5, 35, 8.0, -8.0",
+   "now": "-5, 35, 8, -8",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 41,
+   "was": "30, 70, 20.0, -20.0",
+   "now": "30, 70, 20, -20",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 42,
+   "was": "-13, -16.0, 37, 16.0",
+   "now": "-13, -16, 37, 16",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 43,
+   "was": "-1.0, 0, 20, 1.0",
+   "now": "-1, 0, 20, 1",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 44,
+   "was": "300.0, 1200.0, 245, 600.0",
+   "now": "300, 1200, 245, 600",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 45,
+   "was": "350.0, 700.0, 1400.0, 360",
+   "now": "350, 700, 1400, 360",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 46,
+   "was": "350.0, 1400.0, 700.0, 224",
+   "now": "350, 1400, 700, 224",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 47,
+   "was": "400.0, 1600.0, 576, 800.0",
+   "now": "400, 1600, 576, 800",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 48,
+   "was": "900.0, 450.0, 1800.0, 720",
+   "now": "900, 450, 1800, 720",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 49,
+   "was": "1200.0, 600.0, 2400.0, 195",
+   "now": "1200, 600, 2400, 195",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 50,
+   "was": "600.0, 1200.0, 2400.0, 1105",
+   "now": "600, 1200, 2400, 1105",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 51,
+   "was": "750.0, 3000.0, 1500.0, 1472",
+   "now": "750, 3000, 1500, 1472",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 53,
+   "was": "25, 75, 20.0, 10.0",
+   "now": "25, 75, 20, 10",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 61,
+   "was": "20.0, 25, 75, 10.0",
+   "now": "20, 25, 75, 10",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 68,
+   "was": "8400.0, 8800.0, 9261.0, 8820.0",
+   "now": "8400, 8800, 9261, 8820",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 69,
+   "was": "13200.0, 14520.0, 14400.0, 15972.0",
+   "now": "13200, 14520, 14400, 15972",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 70,
+   "was": "26000.0, 27000.0, 27040.0, 28121.6",
+   "now": "26000, 27000, 27040, 28121.6",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 71,
+   "was": "72000.0, 80000.0, 91125.0, 81000.0",
+   "now": "72000, 80000, 91125, 81000",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 72,
+   "was": "58320.0, 54000.0, 58000.0, 62985.6",
+   "now": "58320, 54000, 58000, 62985.6",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 73,
+   "was": "107865.6, 101760.0, 107520.0, 114337.54",
+   "now": "107865.6, 101760, 107520, 114337.54",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 74,
+   "was": "9000.0, 8100.0, 8000.0, 7290.0",
+   "now": "9000, 8100, 8000, 7290",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 75,
+   "was": "20000.0, 15000.0, 16000.0, 12800.0",
+   "now": "20000, 15000, 16000, 12800",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 76,
+   "was": "76000.0, 72000.0, 68590.0, 72200.0",
+   "now": "76000, 72000, 68590, 72200",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 77,
+   "was": "110000.0, 95000.0, 96800.0, 85184.0",
+   "now": "110000, 95000, 96800, 85184",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 78,
+   "was": "48000.0, 36000.0, 32000.0, 27000.0",
+   "now": "48000, 36000, 32000, 27000",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 79,
+   "was": "42320.0, 46000.0, 42000.0, 38934.4",
+   "now": "42320, 46000, 42000, 38934.4",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 80,
+   "was": "12500.0, 50000.0, 8333.33, 25000.0",
+   "now": "12500, 50000, 8333.33, 25000",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 81,
+   "was": "15000.0, 30000.0, 60000.0, 13846.15",
+   "now": "15000, 30000, 60000, 13846.15",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 82,
+   "was": "15000.0, 60000.0, 30000.0, 5454.55",
+   "now": "15000, 60000, 30000, 5454.55",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 83,
+   "was": "15000.0, 60000.0, 17142.86, 30000.0",
+   "now": "15000, 60000, 17142.86, 30000",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 84,
+   "was": "30000.0, 15000.0, 60000.0, 8275.86",
+   "now": "30000, 15000, 60000, 8275.86",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 85,
+   "was": "30000.0, 15000.0, 60000.0, 11612.9",
+   "now": "30000, 15000, 60000, 11612.9",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 86,
+   "was": "250.0, 500.0, 1000.0, 125.0",
+   "now": "250, 500, 1000, 125",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 87,
+   "was": "200.0, 800.0, 400.0, 114.29",
+   "now": "200, 800, 400, 114.29",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 88,
+   "was": "300.0, 1200.0, 120.0, 600.0",
+   "now": "300, 1200, 120, 600",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 89,
+   "was": "150.0, 600.0, 300.0, 66.67",
+   "now": "150, 600, 300, 66.67",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 90,
+   "was": "400.0, 800.0, 1600.0, 133.33",
+   "now": "400, 800, 1600, 133.33",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 91,
+   "was": "300.0, 150.0, 600.0, 72.73",
+   "now": "300, 150, 600, 72.73",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 96,
+   "was": "26.0, 70, 35.0, 31.0",
+   "now": "26, 70, 35, 31",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 97,
+   "was": "35.0, 80, 40.0, 30.0",
+   "now": "35, 80, 40, 30",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 98,
+   "was": "75, 30.0, 37.5, 35.0",
+   "now": "75, 30, 37.5, 35",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  },
+  {
+   "q": 99,
+   "was": "110, 55.0, 45.0, 50.0",
+   "now": "110, 55, 45, 50",
+   "why": "every option was written with a trailing .0, and the negative percentages were nonsense for a part-of-a-whole question"
+  }
+ ],
+ "findings": [
+  {
+   "q": "four rows whose answer was 0 per cent and no option said so",
+   "rows": [
+    92,
+    93,
+    94,
+    95
+   ],
+   "note": "price up 25 and consumption down 20 cancel exactly, so the row had no correct option at all"
+  },
+  {
+   "q": "every option carried a trailing .0",
+   "rows": "all 100",
+   "note": "336.0, 219.98, -300.0; the numbers were rewritten in plain form"
+  },
+  {
+   "q": "negative options in a part-of-a-whole question",
+   "rows": "12-19",
+   "note": "-300 per cent beside 400 per cent"
+  },
+  {
+   "q": "explanations of 7 to 26 words",
+   "rows": "all 100",
+   "note": "most stated the answer with no method and no distractor analysis"
+  }
+ ],
+ "summary": {
+  "keys_changed": 0,
+  "stems_repaired": 4,
+  "options_changed": 80,
+  "rows_rewritten": 100
+ },
+ "limitation": "none: every row has one exact answer."
+}
