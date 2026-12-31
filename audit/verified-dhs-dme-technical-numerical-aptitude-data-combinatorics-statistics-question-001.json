@@ -1,0 +1,2351 @@
+{
+ "batch": 1384,
+ "file": "data/exams/dhs-dme-technical/numerical-aptitude/data-combinatorics/statistics/question-001.json",
+ "date": "2026-12-30",
+ "count": 95,
+ "mode": "Full rebuild of the explanations. Every key was recomputed from the numbers in the stem before any text was written. Each explanation states the definition used, shows the arithmetic and says what each wrong option represents.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "The median of 3, 7, 9, 12, 15 is",
+   "answer": "9",
+   "rule": "The data 3, 7, 9, 12, 15 is already in order and has five values, so the median is the third one, 9. 12 and 7 are neighbouring values, and 10.5 is the mean, not the median",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 1,
+   "question": "The mode of the data 2, 3, 3, 4, 5, 3, 6 is",
+   "answer": "3",
+   "rule": "The mode is the value that appears most often: 3 occurs three times while 2, 4, 5 and 6 occur once each, so the mode is 3. 4, 5 and 6 are single values, and none of them repeats",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 2,
+   "question": "Find the mean of the data: 4, 6, 8, 10, 12.",
+   "answer": "8.0",
+   "rule": "The mean is the total divided by the count: 4 + 6 + 8 + 10 + 12 = 40 and 40/5 = 8. 40 is the sum before dividing, 6.67 comes from dividing 40 by six, and 10 is the largest value",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 3,
+   "question": "Find the mean of the data: 5, 9, 11, 15.",
+   "answer": "10.0",
+   "rule": "The total is 5 + 9 + 11 + 15 = 40 over four values, so the mean is 40/4 = 10. 40 is the sum, 8 would divide by five, and 12 is a value above the mean",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 4,
+   "question": "Find the mean of the data: 12, 18, 24, 30, 36.",
+   "answer": "24.0",
+   "rule": "The sum is 12 + 18 + 24 + 30 + 36 = 120 and there are five values, so the mean is 120/5 = 24. 120 is the sum itself, 20 comes from dividing by six, and 26 is a wrong average",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 5,
+   "question": "Find the mean of the data: 7, 14, 21, 28.",
+   "answer": "17.5",
+   "rule": "The total is 7 + 14 + 21 + 28 = 70 and there are four values, so the mean is 70/4 = 17.5. 70 is the sum, 14 is the second value, and 19.5 is a wrong average",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 6,
+   "question": "Find the mean of the data: 3, 7, 9, 11, 15.",
+   "answer": "9.0",
+   "rule": "The sum is 3 + 7 + 9 + 11 + 15 = 45 over five values, so the mean is 45/5 = 9. 45 is the sum, 7.5 divides by six, and 11 is one of the values",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 7,
+   "question": "Find the median of the data: 3, 5, 7, 9, 11.",
+   "answer": "7",
+   "rule": "With five values in order the median is the middle one, here 7. 3 and 11 are the smallest and largest, and 8 is the mean of the middle pair, which is not needed for an odd count",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 8,
+   "question": "Find the median of the data: 4, 8, 10, 12, 15, 18.",
+   "answer": "11.0",
+   "rule": "Six values in order give an even count, so the median is the average of the third and fourth: (10 + 12)/2 = 11. 11.17 is the mean of all six, 4 and 18 are the end values",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 9,
+   "question": "Find the median of the data: 2, 6, 9, 13, 17.",
+   "answer": "9",
+   "rule": "The five values are in order, so the median is the third, 9. 9.4 is the mean of the data, 2 is the smallest and 17 the largest. Check: the median of 2, 6, 9, 13, 17 is 9",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 10,
+   "question": "Find the median of the data: 5, 10, 15, 20, 25, 30.",
+   "answer": "17.5",
+   "rule": "Six values give an even count, so the median is the average of the third and fourth: (15 + 20)/2 = 17.5. 18.5 comes from averaging the wrong pair, 5 and 30 are the end values",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 11,
+   "question": "Find the mode of the data: 2, 3, 3, 4, 5, 3.",
+   "answer": "3",
+   "rule": "The value 3 appears three times and every other value once, so the mode is 3. 3.33 is the mean of the data, 5 is the largest value, and 4 is a single occurrence",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 12,
+   "question": "Find the mode of the data: 7, 8, 8, 9, 10, 8, 11.",
+   "answer": "8",
+   "rule": "Eight appears three times, more often than any other value, so the mode is 8. 8.71 is the mean, 11 is the largest value, and 9 occurs once. Check: the mode of 7, 8, 8, 9, 10, 8, 11 is 8",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 13,
+   "question": "Find the mode of the data: 5, 6, 6, 7, 7, 7, 8.",
+   "answer": "7",
+   "rule": "Seven occurs three times while 6 occurs twice, so the mode is 7. 6.57 is the mean, 8 is the largest value, and 9 does not appear at all. Check: the mode of 5, 6, 6, 7, 7, 7, 8 is 7",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 14,
+   "question": "Find the mode of the data: 1, 2, 2, 3, 4, 2.",
+   "answer": "2",
+   "rule": "Two appears three times and the other values once each, so the mode is 2. 2.33 is the mean, 4 is the largest value, and 3 occurs only once. Check: the mode of 1, 2, 2, 3, 4, 2 is 2",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 15,
+   "question": "Find the range of the data: 12, 5, 18, 7, 25.",
+   "answer": "20",
+   "rule": "The range is the largest value minus the smallest: 25 - 5 = 20. 25 and 5 are those two values themselves, and 30 is their sum. Check: the range of 12, 5, 18, 7, 25 is 20",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 16,
+   "question": "Find the range of the data: 40, 15, 60, 22.",
+   "answer": "45",
+   "rule": "The largest value is 60 and the smallest 15, so the range is 60 - 15 = 45. 60 and 15 are the end values and 75 is their sum",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 17,
+   "question": "Find the range of the data: 9, 3, 17, 11, 6.",
+   "answer": "14",
+   "rule": "The largest is 17 and the smallest 3, so the range is 17 - 3 = 14. 17 and 3 are the end values, and 20 is their sum. Check: the range of 9, 3, 17, 11, 6 is 14",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 18,
+   "question": "Find the mean of the following distribution: values 10, 20, 30 with frequencies 2, 3, 5.",
+   "answer": "23.0",
+   "rule": "The mean of a frequency table is the total of value times frequency divided by the total frequency: (10x2 + 20x3 + 30x5)/(2 + 3 + 5) = (20 + 60 + 150)/10 = 230/10 = 23",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 19,
+   "question": "Find the mean of the following distribution: values 5, 10, 15, 20 with frequencies 4, 6, 8, 2.",
+   "answer": "12.0",
+   "rule": "The weighted total is 5x4 + 10x6 + 15x8 + 20x2 = 20 + 60 + 120 + 40 = 240 over 4 + 6 + 8 + 2 = 20 observations, so the mean is 240/20 = 12",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 20,
+   "question": "Find the mean of the following distribution: values 2, 4, 6 with frequencies 5, 3, 2.",
+   "answer": "3.4",
+   "rule": "The weighted total is 2x5 + 4x3 + 6x2 = 10 + 12 + 12 = 34 over 5 + 3 + 2 = 10 observations, so the mean is 34/10 = 3.4",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 21,
+   "question": "Find the mean of the following distribution: values 100, 200, 300 with frequencies 3, 4, 3.",
+   "answer": "200.0",
+   "rule": "The weighted total is 100x3 + 200x4 + 300x3 = 300 + 800 + 900 = 2000 over 3 + 4 + 3 = 10 observations, so the mean is 2000/10 = 200",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 22,
+   "question": "Find the median of the grouped data: classes 0-10, 10-20, 20-30, 30-40, 40-50 with frequencies 4, 6, 10, 8, 2.",
+   "answer": "25.0",
+   "rule": "The total frequency is 4 + 6 + 10 + 8 + 2 = 30, so the median lies at the 15th observation. The running totals reach 10 after 10-20 and 20 after 20-30, so the median class is 20-30, and 20 + (15 - 10)/10 x 10 = 25",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 23,
+   "question": "Find the median of the grouped data: classes 0-10, 10-20, 20-30, 30-40 with frequencies 5, 10, 15, 10.",
+   "answer": "23.33",
+   "rule": "The total frequency is 5 + 10 + 15 + 10 = 40, so the median is at the 20th observation. The running totals are 5, 15 and 30, so the median class is 20-30 and the median is 20 + (20 - 15)/15 x 10 = 20 + 3.33 = 23.33",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 24,
+   "question": "Find the mode of the grouped data where the modal class is 20-30 with f₀ = 6, f₁ = 10 and f₂ = 8.",
+   "answer": "26.67",
+   "rule": "The grouped mode is L + (f1 - f0)/(2f1 - f0 - f2) x h with L = 20, f1 = 10, f0 = 6, f2 = 8 and h = 10: 20 + (10 - 6)/(20 - 6 - 8) x 10 = 20 + 4/6 x 10 = 26.67",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 25,
+   "question": "Find the mode of the grouped data where the modal class is 10-20 with f₀ = 4, f₁ = 12 and f₂ = 6.",
+   "answer": "15.71",
+   "rule": "With L = 10, f1 = 12, f0 = 4, f2 = 6 and h = 10 the mode is 10 + (12 - 4)/(24 - 4 - 6) x 10 = 10 + 8/14 x 10 = 15.71",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 26,
+   "question": "Find the mode of the grouped data where the modal class is 30-40 with f₀ = 5, f₁ = 15 and f₂ = 10.",
+   "answer": "36.67",
+   "rule": "With L = 30, f1 = 15, f0 = 5, f2 = 10 and h = 10 the mode is 30 + (15 - 5)/(30 - 5 - 10) x 10 = 30 + 10/15 x 10 = 36.67",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 27,
+   "question": "The mean marks of 20 students in class A is 60 and of 30 students in class B is 70. Find the combined mean.",
+   "answer": "66.0",
+   "rule": "The combined mean weights each class by its strength: (20 x 60 + 30 x 70)/50 = (1200 + 2100)/50 = 3300/50 = 66. 65 is the plain average of 60 and 70, 130 is their sum, and 71 is above both means",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 28,
+   "question": "The mean marks of 15 students in class A is 40 and of 25 students in class B is 60. Find the combined mean.",
+   "answer": "52.5",
+   "rule": "The combined mean is (15 x 40 + 25 x 60)/40 = (600 + 1500)/40 = 2100/40 = 52.5. 50 is the plain average of the two means, 100 is their sum, and 57.5 would need the classes to be the other way round",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 29,
+   "question": "The mean marks of 10 students in class A is 50 and of 40 students in class B is 75. Find the combined mean.",
+   "answer": "70.0",
+   "rule": "The combined mean is (10 x 50 + 40 x 75)/50 = (500 + 3000)/50 = 3500/50 = 70. 62.5 is the plain average, 125 is the sum of the means, and 75 is class B's own mean",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 30,
+   "question": "The mean marks of 12 students in class A is 30 and of 18 students in class B is 45. Find the combined mean.",
+   "answer": "39.0",
+   "rule": "The combined mean is (12 x 30 + 18 x 45)/30 = (360 + 810)/30 = 1170/30 = 39. 37.5 is the plain average, 75 is the sum of the means, and 44 is above both",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 31,
+   "question": "The mean of 5 observations is 20. Four of them are 18, 22, 19, 21. Find the missing observation.",
+   "answer": "20",
+   "rule": "A mean of 20 over five observations means the total is 5 x 20 = 100. The four known values add to 18 + 22 + 19 + 21 = 80, so the missing value is 100 - 80 = 20",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 32,
+   "question": "The mean of 6 observations is 15. Four of them are 12, 18, 14, 16, 13. Find the missing observation.",
+   "answer": "17",
+   "rule": "A mean of 15 over six observations means the total is 6 x 15 = 90. The five known values add to 12 + 18 + 14 + 16 + 13 = 73, so the missing value is 90 - 73 = 17",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 33,
+   "question": "The mean of 4 observations is 25. Three of them are 20, 30 and 25. Find the missing observation.",
+   "answer": "25",
+   "rule": "A mean of 25 over four observations means the total is 4 x 25 = 100. The three known values add to 20 + 30 + 25 = 75, so the missing value is 100 - 75 = 25",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 34,
+   "question": "If 5 is added to every observation of a data set, by how much does the mean increase?",
+   "answer": "5",
+   "rule": "Adding 5 to every observation adds 5 to the total, and dividing by the same number of observations leaves the mean 5 higher. 0 would mean no change, 10 doubles the shift, and 2.5 wrongly halves it",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 35,
+   "question": "If 10 is added to every observation of a data set, by how much does the mean increase?",
+   "answer": "10",
+   "rule": "The mean moves by exactly the amount added to each observation, so it rises by 10. 0 would mean the mean is unchanged, 20 doubles the shift, and 5.0 halves it",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 36,
+   "question": "If 7 is added to every observation of a data set, by how much does the mean increase?",
+   "answer": "7",
+   "rule": "A constant added to every observation passes straight into the mean, so the increase is 7. 0 would deny any change, 14 doubles it, and 3.5 halves it. Check: adding 7 to every value raises the mean by 7",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 37,
+   "question": "If 12 is added to every observation of a data set, by how much does the mean increase?",
+   "answer": "12",
+   "rule": "The shift in the mean equals the constant added, so the mean rises by 12. 0 leaves the mean alone, 24 doubles the shift, and 6.0 halves it. Check: adding 12 to every value raises the mean by 12",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 38,
+   "question": "Find the mean of the first 10 natural numbers.",
+   "answer": "5.5",
+   "rule": "The first ten natural numbers are 1 to 10, whose total is 55, so the mean is 55/10 = 5.5. 5.0 is the median of the list, 10 is the largest number, and 10.5 would be the mean of the first twenty",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 39,
+   "question": "Find the mean of the first 20 natural numbers.",
+   "answer": "10.5",
+   "rule": "The first twenty natural numbers add to 20 x 21/2 = 210, so the mean is 210/20 = 10.5. 10.0 is the median, 20 is the largest number, and 15.5 is a wrong average",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 40,
+   "question": "Find the mean of the first 50 natural numbers.",
+   "answer": "25.5",
+   "rule": "The first fifty natural numbers add to 50 x 51/2 = 1275, so the mean is 1275/50 = 25.5. 25.0 is the median, 50 is the largest number, and 30.5 is a wrong average",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 41,
+   "question": "Find the mean of the first 100 natural numbers.",
+   "answer": "50.5",
+   "rule": "The first hundred natural numbers add to 100 x 101/2 = 5050, so the mean is 5050/100 = 50.5. 50.0 is the median, 100 is the largest number, and 55.5 is a wrong average",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 42,
+   "question": "Find the standard deviation of the data: 2, 4, 6, 8.",
+   "answer": "2.24",
+   "rule": "The mean of 2, 4, 6, 8 is 5, so the deviations are -3, -1, 1 and 3. Their squares are 9, 1, 1 and 9, which average 20/4 = 5, and the square root of 5 is 2.24",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 43,
+   "question": "Find the standard deviation of the data: 5, 5, 5, 5.",
+   "answer": "0.0",
+   "rule": "Every value is 5, so the mean is 5 and every deviation is 0; the variance and the standard deviation are both 0. 1.0 and 2.0 assume some spread that the data does not have, and 5.0 is the value itself",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 44,
+   "question": "Find the standard deviation of the data: 1, 3, 5, 7.",
+   "answer": "2.24",
+   "rule": "The mean of 1, 3, 5, 7 is 4, so the deviations are -3, -1, 1 and 3, whose squares average 20/4 = 5; the square root of 5 is 2.24",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 45,
+   "question": "Find the mean of the data: 6, 8, 10, 12, 14.",
+   "answer": "10.0",
+   "rule": "The total is 6 + 8 + 10 + 12 + 14 = 50 over five values, so the mean is 50/5 = 10. 50 is the sum, 11 and 9 are wrong averages that ignore the symmetry about 10",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 46,
+   "question": "Find the mean of the data: 9, 12, 15, 18.",
+   "answer": "13.5",
+   "rule": "The total is 9 + 12 + 15 + 18 = 54 over four values, so the mean is 54/4 = 13.5. 54 is the sum, 14.5 and 12.5 are wrong averages",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 47,
+   "question": "Find the mean of the data: 11, 13, 15, 17, 19.",
+   "answer": "15.0",
+   "rule": "The five values add to 11 + 13 + 15 + 17 + 19 = 75, so the mean is 75/5 = 15. 75 is the sum, 16 and 14 are wrong averages",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 48,
+   "question": "Find the median of the data: 6, 9, 12, 15, 18.",
+   "answer": "12",
+   "rule": "Five values in order put the median at the third, 12. 6 and 18 are the end values, and 14 is the average of the last two. Check: the median of 6, 9, 12, 15, 18 is 12",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 49,
+   "question": "Find the median of the data: 10, 20, 30, 40.",
+   "answer": "25.0",
+   "rule": "Four values give an even count, so the median is the average of the middle two: (20 + 30)/2 = 25. 10 and 40 are the end values, and 27 is a wrong average",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 50,
+   "question": "Find the median of the data: 7, 11, 15, 19, 23, 27.",
+   "answer": "17.0",
+   "rule": "Six values give an even count, so the median is the average of the third and fourth: (15 + 19)/2 = 17. 7 and 27 are the end values, and 19 is one of the middle pair",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 51,
+   "question": "Find the mode of the data: 4, 5, 5, 6, 7.",
+   "answer": "5",
+   "rule": "The value 5 appears twice and the others once, so the mode is 5. 5.4 is the mean, 7 is the largest value, and 6 occurs once. Check: the mode of 4, 5, 5, 6, 7 is 5",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 52,
+   "question": "Find the mode of the data: 2, 2, 3, 4, 5.",
+   "answer": "2",
+   "rule": "Two appears twice and every other value once, so the mode is 2. 3.2 is the mean, 5 is the largest value, and 3 occurs once. Check: the mode of 2, 2, 3, 4, 5 is 2",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 53,
+   "question": "Find the mode of the data: 9, 10, 10, 11, 12.",
+   "answer": "10",
+   "rule": "Ten appears twice while the other values appear once, so the mode is 10. 10.4 is the mean, 12 is the largest value, and 11 occurs once. Check: the mode of 9, 10, 10, 11, 12 is 10",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 54,
+   "question": "Find the range of the data: 15, 4, 22, 9, 30.",
+   "answer": "26",
+   "rule": "The largest value is 30 and the smallest 4, so the range is 30 - 4 = 26. 30 and 4 are the end values, and 34 is their sum",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 55,
+   "question": "Find the range of the data: 50, 12, 70, 33.",
+   "answer": "58",
+   "rule": "The largest is 70 and the smallest 12, so the range is 70 - 12 = 58. 70 and 12 are the end values, and 82 is their sum. Check: the range of 50, 12, 70, 33 is 58",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 56,
+   "question": "Find the range of the data: 8, 2, 19, 14.",
+   "answer": "17",
+   "rule": "The largest is 19 and the smallest 2, so the range is 19 - 2 = 17. 19 and 2 are the end values, and 21 is their sum. Check: the range of 8, 2, 19, 14 is 17",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 57,
+   "question": "Find the mean of the following distribution: values 10, 30, 50 with frequencies 3, 4, 3.",
+   "answer": "30.0",
+   "rule": "The weighted total is 10x3 + 30x4 + 50x3 = 30 + 120 + 150 = 300 over 3 + 4 + 3 = 10 observations, so the mean is 300/10 = 30",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 58,
+   "question": "Find the mean of the following distribution: values 20, 40, 60 with frequencies 5, 2, 3.",
+   "answer": "36.0",
+   "rule": "The weighted total is 20x5 + 40x2 + 60x3 = 100 + 80 + 180 = 360 over 5 + 2 + 3 = 10 observations, so the mean is 360/10 = 36",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 59,
+   "question": "Find the mean of the following distribution: values 1, 2, 3, 4 with frequencies 2, 3, 4, 1.",
+   "answer": "2.4",
+   "rule": "The weighted total is 1x2 + 2x3 + 3x4 + 4x1 = 2 + 6 + 12 + 4 = 24 over 2 + 3 + 4 + 1 = 10 observations, so the mean is 24/10 = 2.4",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 60,
+   "question": "The mean marks of 30 students in class A is 55 and of 20 students in class B is 45. Find the combined mean.",
+   "answer": "51.0",
+   "rule": "The combined mean is (30 x 55 + 20 x 45)/50 = (1650 + 900)/50 = 2550/50 = 51. 50 is the plain average of 55 and 45, 100 is their sum, and 56 is above both means",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 61,
+   "question": "The mean marks of 25 students in class A is 70 and of 35 students in class B is 50. Find the combined mean.",
+   "answer": "58.33",
+   "rule": "The combined mean is (25 x 70 + 35 x 50)/60 = (1750 + 1750)/60 = 3500/60 = 58.33. 60 is the plain average, 120 is the sum of the means, and 63.33 weights the classes the wrong way",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 62,
+   "question": "The mean marks of 40 students in class A is 65 and of 10 students in class B is 85. Find the combined mean.",
+   "answer": "69.0",
+   "rule": "The combined mean is (40 x 65 + 10 x 85)/50 = (2600 + 850)/50 = 3450/50 = 69. 75 is the plain average, 150 is the sum of the means, and 74 is above both",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 63,
+   "question": "Find the mean of the first 8 natural numbers.",
+   "answer": "4.5",
+   "rule": "The first eight natural numbers add to 8 x 9/2 = 36, so the mean is 36/8 = 4.5. 4.0 is the median, 8 is the largest number, and 9.5 is a wrong average",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 64,
+   "question": "Find the mean of the first 15 natural numbers.",
+   "answer": "8.0",
+   "rule": "The first fifteen natural numbers add to 15 x 16/2 = 120, so the mean is 120/15 = 8. 7.5 is the median, 15 is the largest number, and 13.0 is a wrong average",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 65,
+   "question": "Find the mean of the first 30 natural numbers.",
+   "answer": "15.5",
+   "rule": "The first thirty natural numbers add to 30 x 31/2 = 465, so the mean is 465/30 = 15.5. 15.0 is the median, 30 is the largest number, and 20.5 is a wrong average",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 66,
+   "question": "Find the standard deviation of the data: 3, 5, 7, 9.",
+   "answer": "2.24",
+   "rule": "The mean of 3, 5, 7, 9 is 6, so the deviations are -3, -1, 1 and 3, whose squares average 20/4 = 5; the square root of 5 is 2.24",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 67,
+   "question": "Find the standard deviation of the data: 10, 12, 14, 16.",
+   "answer": "2.24",
+   "rule": "The mean of 10, 12, 14, 16 is 13, so the deviations are -3, -1, 1 and 3, whose squares average 5; the square root of 5 is 2.24. 5.0 is the variance, 3.24 and 1.24 are wrong roots",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 68,
+   "question": "If 8 is added to every observation of a data set, by how much does the mean increase?",
+   "answer": "8",
+   "rule": "Adding 8 to every observation raises the total by 8 times the count, so the mean rises by exactly 8. 0 would mean no change, 16 doubles the shift, and 4.0 halves it",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 69,
+   "question": "If 15 is added to every observation of a data set, by how much does the mean increase?",
+   "answer": "15",
+   "rule": "The mean shifts by the constant added to each observation, so it rises by 15. 0 leaves the mean unchanged, 30 doubles the shift, and 7.5 halves it. Check: adding 15 to every value raises the mean by 15",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 70,
+   "question": "Find the mode of the grouped data where the modal class is 10-20 with f₀ = 5, f₁ = 10 and f₂ = 7.",
+   "answer": "16.25",
+   "rule": "With L = 10, f1 = 10, f0 = 5, f2 = 7 and h = 10 the mode is 10 + (10 - 5)/(20 - 5 - 7) x 10 = 10 + 5/8 x 10 = 16.25",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 71,
+   "question": "Find the mode of the grouped data where the modal class is 40-50 with f₀ = 8, f₁ = 14 and f₂ = 6.",
+   "answer": "44.29",
+   "rule": "With L = 40, f1 = 14, f0 = 8, f2 = 6 and h = 10 the mode is 40 + (14 - 8)/(28 - 8 - 6) x 10 = 40 + 6/14 x 10 = 44.29",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 72,
+   "question": "Find the mean of the data: 14, 16, 18, 20.",
+   "answer": "17.0",
+   "rule": "The total is 14 + 16 + 18 + 20 = 68 over four values, so the mean is 68/4 = 17. 68 is the sum, 19 and 15 are wrong averages",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 73,
+   "question": "Find the mean of the data: 25, 35, 45.",
+   "answer": "35.0",
+   "rule": "The total is 25 + 35 + 45 = 105 over three values, so the mean is 105/3 = 35. 105 is the sum, 37 and 33 are wrong averages",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 74,
+   "question": "Find the mean of the data: 8, 12, 16, 20, 24.",
+   "answer": "16.0",
+   "rule": "The five values add to 8 + 12 + 16 + 20 + 24 = 80, so the mean is 80/5 = 16. 80 is the sum, 18 and 14 are wrong averages",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 75,
+   "question": "Find the mean of the data: 50, 60, 70, 80.",
+   "answer": "65.0",
+   "rule": "The total is 50 + 60 + 70 + 80 = 260 over four values, so the mean is 260/4 = 65. 260 is the sum, 67 and 63 are wrong averages",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 76,
+   "question": "Find the median of the data: 2, 4, 6, 8, 10.",
+   "answer": "6",
+   "rule": "Five values in order put the median at the third, 6. 2 and 10 are the end values, and 8 is the fourth value. Check: the median of 2, 4, 6, 8, 10 is 6",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 77,
+   "question": "Find the median of the data: 12, 15, 18, 21, 24, 27.",
+   "answer": "19.5",
+   "rule": "Six values give an even count, so the median is the average of the third and fourth: (18 + 21)/2 = 19.5. 12 and 27 are the end values, and 21.5 is a wrong average",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 78,
+   "question": "Find the median of the data: 5, 15, 25, 35.",
+   "answer": "20.0",
+   "rule": "Four values give an even count, so the median is the average of the middle two: (15 + 25)/2 = 20. 5 and 35 are the end values, and 22 is a wrong average",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 79,
+   "question": "Find the median of the data: 9, 18, 27, 36, 45.",
+   "answer": "27",
+   "rule": "Five values in order put the median at the third, 27. 9 and 45 are the end values, and 29 is a wrong average. Check: the median of 9, 18, 27, 36, 45 is 27",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 80,
+   "question": "Find the mode of the data: 3, 4, 4, 5, 6.",
+   "answer": "4",
+   "rule": "The value 4 appears twice and the others once, so the mode is 4. 4.4 is the mean, 6 is the largest value, and 5 occurs once. Check: the mode of 3, 4, 4, 5, 6 is 4",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 81,
+   "question": "Find the mode of the data: 1, 1, 2, 3.",
+   "answer": "1",
+   "rule": "One appears twice and the others once, so the mode is 1. 1.75 is the mean, 2 and 3 occur once each. Check: the mode of 1, 1, 2, 3 is 1",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 82,
+   "question": "Find the mode of the data: 6, 7, 7, 8, 9, 7.",
+   "answer": "7",
+   "rule": "Seven appears three times while 6, 8 and 9 appear once, so the mode is 7. 7.33 is the mean, 9 is the largest value, and 8 occurs once. Check: the mode of 6, 7, 7, 8, 9, 7 is 7",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 83,
+   "question": "Find the range of the data: 100, 45, 78, 23, 90.",
+   "answer": "77",
+   "rule": "The largest value is 100 and the smallest 23, so the range is 100 - 23 = 77. 100 and 23 are the end values, and 123 is their sum",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 84,
+   "question": "Find the range of the data: 66, 12, 88, 41.",
+   "answer": "76",
+   "rule": "The largest is 88 and the smallest 12, so the range is 88 - 12 = 76. 88 and 12 are the end values, and 100 is their sum. Check: the range of 66, 12, 88, 41 is 76",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 85,
+   "question": "Find the range of the data: 35, 7, 52, 19.",
+   "answer": "45",
+   "rule": "The largest is 52 and the smallest 7, so the range is 52 - 7 = 45. 52 and 7 are the end values, and 59 is their sum. Check: the range of 35, 7, 52, 19 is 45",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 86,
+   "question": "Find the mean of the following distribution: values 5, 15, 25 with frequencies 2, 5, 3.",
+   "answer": "16.0",
+   "rule": "The weighted total is 5x2 + 15x5 + 25x3 = 10 + 75 + 75 = 160 over 2 + 5 + 3 = 10 observations, so the mean is 160/10 = 16",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 87,
+   "question": "Find the mean of the following distribution: values 10, 20, 30, 40 with frequencies 1, 2, 3, 4.",
+   "answer": "30.0",
+   "rule": "The weighted total is 10x1 + 20x2 + 30x3 + 40x4 = 10 + 40 + 90 + 160 = 300 over 1 + 2 + 3 + 4 = 10 observations, so the mean is 300/10 = 30",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 88,
+   "question": "Find the mean of the following distribution: values 2, 6, 10 with frequencies 4, 4, 2.",
+   "answer": "5.2",
+   "rule": "The weighted total is 2x4 + 6x4 + 10x2 = 8 + 24 + 20 = 52 over 4 + 4 + 2 = 10 observations, so the mean is 52/10 = 5.2",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 89,
+   "question": "The mean marks of 18 students in class A is 45 and of 12 students in class B is 60. Find the combined mean.",
+   "answer": "51.0",
+   "rule": "The combined mean is (18 x 45 + 12 x 60)/30 = (810 + 720)/30 = 1530/30 = 51. 52.5 is the plain average of 45 and 60, 105 is their sum, and 56 is above both means",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 90,
+   "question": "The mean marks of 24 students in class A is 80 and of 36 students in class B is 55. Find the combined mean.",
+   "answer": "65.0",
+   "rule": "The combined mean is (24 x 80 + 36 x 55)/60 = (1920 + 1980)/60 = 3900/60 = 65. 67.5 is the plain average, 135 is the sum of the means, and 70 is above both",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 91,
+   "question": "The mean of 5 observations is 12. 4 of them are 10, 14, 11, 13. Find the missing observation.",
+   "answer": "12",
+   "rule": "A mean of 12 over five observations means the total is 5 x 12 = 60. The four known values add to 10 + 14 + 11 + 13 = 48, so the missing value is 60 - 48 = 12",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 92,
+   "question": "The mean of 6 observations is 18. 5 of them are 15, 20, 17, 19, 16. Find the missing observation.",
+   "answer": "21",
+   "rule": "A mean of 18 over six observations means the total is 6 x 18 = 108. The five known values add to 15 + 20 + 17 + 19 + 16 = 87, so the missing value is 108 - 87 = 21",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 93,
+   "question": "Find the mean of the first 12 natural numbers.",
+   "answer": "6.5",
+   "rule": "The first twelve natural numbers add to 12 x 13/2 = 78, so the mean is 78/12 = 6.5. 6.0 is the median, 12 is the largest number, and 11.5 is a wrong average",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 94,
+   "question": "Find the mean of the first 40 natural numbers.",
+   "answer": "20.5",
+   "rule": "The first forty natural numbers add to 40 x 41/2 = 820, so the mean is 820/40 = 20.5. 20.0 is the median, 40 is the largest number, and 25.5 is the mean of the first fifty",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  }
+ ],
+ "questions": [
+  {
+   "q": 0,
+   "question": "The median of 3, 7, 9, 12, 15 is",
+   "answer": "9",
+   "rule": "The data 3, 7, 9, 12, 15 is already in order and has five values, so the median is the third one, 9. 12 and 7 are neighbouring values, and 10.5 is the mean, not the median",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 1,
+   "question": "The mode of the data 2, 3, 3, 4, 5, 3, 6 is",
+   "answer": "3",
+   "rule": "The mode is the value that appears most often: 3 occurs three times while 2, 4, 5 and 6 occur once each, so the mode is 3. 4, 5 and 6 are single values, and none of them repeats",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 2,
+   "question": "Find the mean of the data: 4, 6, 8, 10, 12.",
+   "answer": "8.0",
+   "rule": "The mean is the total divided by the count: 4 + 6 + 8 + 10 + 12 = 40 and 40/5 = 8. 40 is the sum before dividing, 6.67 comes from dividing 40 by six, and 10 is the largest value",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 3,
+   "question": "Find the mean of the data: 5, 9, 11, 15.",
+   "answer": "10.0",
+   "rule": "The total is 5 + 9 + 11 + 15 = 40 over four values, so the mean is 40/4 = 10. 40 is the sum, 8 would divide by five, and 12 is a value above the mean",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 4,
+   "question": "Find the mean of the data: 12, 18, 24, 30, 36.",
+   "answer": "24.0",
+   "rule": "The sum is 12 + 18 + 24 + 30 + 36 = 120 and there are five values, so the mean is 120/5 = 24. 120 is the sum itself, 20 comes from dividing by six, and 26 is a wrong average",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 5,
+   "question": "Find the mean of the data: 7, 14, 21, 28.",
+   "answer": "17.5",
+   "rule": "The total is 7 + 14 + 21 + 28 = 70 and there are four values, so the mean is 70/4 = 17.5. 70 is the sum, 14 is the second value, and 19.5 is a wrong average",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 6,
+   "question": "Find the mean of the data: 3, 7, 9, 11, 15.",
+   "answer": "9.0",
+   "rule": "The sum is 3 + 7 + 9 + 11 + 15 = 45 over five values, so the mean is 45/5 = 9. 45 is the sum, 7.5 divides by six, and 11 is one of the values",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 7,
+   "question": "Find the median of the data: 3, 5, 7, 9, 11.",
+   "answer": "7",
+   "rule": "With five values in order the median is the middle one, here 7. 3 and 11 are the smallest and largest, and 8 is the mean of the middle pair, which is not needed for an odd count",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 8,
+   "question": "Find the median of the data: 4, 8, 10, 12, 15, 18.",
+   "answer": "11.0",
+   "rule": "Six values in order give an even count, so the median is the average of the third and fourth: (10 + 12)/2 = 11. 11.17 is the mean of all six, 4 and 18 are the end values",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 9,
+   "question": "Find the median of the data: 2, 6, 9, 13, 17.",
+   "answer": "9",
+   "rule": "The five values are in order, so the median is the third, 9. 9.4 is the mean of the data, 2 is the smallest and 17 the largest. Check: the median of 2, 6, 9, 13, 17 is 9",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 10,
+   "question": "Find the median of the data: 5, 10, 15, 20, 25, 30.",
+   "answer": "17.5",
+   "rule": "Six values give an even count, so the median is the average of the third and fourth: (15 + 20)/2 = 17.5. 18.5 comes from averaging the wrong pair, 5 and 30 are the end values",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 11,
+   "question": "Find the mode of the data: 2, 3, 3, 4, 5, 3.",
+   "answer": "3",
+   "rule": "The value 3 appears three times and every other value once, so the mode is 3. 3.33 is the mean of the data, 5 is the largest value, and 4 is a single occurrence",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 12,
+   "question": "Find the mode of the data: 7, 8, 8, 9, 10, 8, 11.",
+   "answer": "8",
+   "rule": "Eight appears three times, more often than any other value, so the mode is 8. 8.71 is the mean, 11 is the largest value, and 9 occurs once. Check: the mode of 7, 8, 8, 9, 10, 8, 11 is 8",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 13,
+   "question": "Find the mode of the data: 5, 6, 6, 7, 7, 7, 8.",
+   "answer": "7",
+   "rule": "Seven occurs three times while 6 occurs twice, so the mode is 7. 6.57 is the mean, 8 is the largest value, and 9 does not appear at all. Check: the mode of 5, 6, 6, 7, 7, 7, 8 is 7",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 14,
+   "question": "Find the mode of the data: 1, 2, 2, 3, 4, 2.",
+   "answer": "2",
+   "rule": "Two appears three times and the other values once each, so the mode is 2. 2.33 is the mean, 4 is the largest value, and 3 occurs only once. Check: the mode of 1, 2, 2, 3, 4, 2 is 2",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 15,
+   "question": "Find the range of the data: 12, 5, 18, 7, 25.",
+   "answer": "20",
+   "rule": "The range is the largest value minus the smallest: 25 - 5 = 20. 25 and 5 are those two values themselves, and 30 is their sum. Check: the range of 12, 5, 18, 7, 25 is 20",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 16,
+   "question": "Find the range of the data: 40, 15, 60, 22.",
+   "answer": "45",
+   "rule": "The largest value is 60 and the smallest 15, so the range is 60 - 15 = 45. 60 and 15 are the end values and 75 is their sum",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 17,
+   "question": "Find the range of the data: 9, 3, 17, 11, 6.",
+   "answer": "14",
+   "rule": "The largest is 17 and the smallest 3, so the range is 17 - 3 = 14. 17 and 3 are the end values, and 20 is their sum. Check: the range of 9, 3, 17, 11, 6 is 14",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 18,
+   "question": "Find the mean of the following distribution: values 10, 20, 30 with frequencies 2, 3, 5.",
+   "answer": "23.0",
+   "rule": "The mean of a frequency table is the total of value times frequency divided by the total frequency: (10x2 + 20x3 + 30x5)/(2 + 3 + 5) = (20 + 60 + 150)/10 = 230/10 = 23",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 19,
+   "question": "Find the mean of the following distribution: values 5, 10, 15, 20 with frequencies 4, 6, 8, 2.",
+   "answer": "12.0",
+   "rule": "The weighted total is 5x4 + 10x6 + 15x8 + 20x2 = 20 + 60 + 120 + 40 = 240 over 4 + 6 + 8 + 2 = 20 observations, so the mean is 240/20 = 12",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 20,
+   "question": "Find the mean of the following distribution: values 2, 4, 6 with frequencies 5, 3, 2.",
+   "answer": "3.4",
+   "rule": "The weighted total is 2x5 + 4x3 + 6x2 = 10 + 12 + 12 = 34 over 5 + 3 + 2 = 10 observations, so the mean is 34/10 = 3.4",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 21,
+   "question": "Find the mean of the following distribution: values 100, 200, 300 with frequencies 3, 4, 3.",
+   "answer": "200.0",
+   "rule": "The weighted total is 100x3 + 200x4 + 300x3 = 300 + 800 + 900 = 2000 over 3 + 4 + 3 = 10 observations, so the mean is 2000/10 = 200",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 22,
+   "question": "Find the median of the grouped data: classes 0-10, 10-20, 20-30, 30-40, 40-50 with frequencies 4, 6, 10, 8, 2.",
+   "answer": "25.0",
+   "rule": "The total frequency is 4 + 6 + 10 + 8 + 2 = 30, so the median lies at the 15th observation. The running totals reach 10 after 10-20 and 20 after 20-30, so the median class is 20-30, and 20 + (15 - 10)/10 x 10 = 25",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 23,
+   "question": "Find the median of the grouped data: classes 0-10, 10-20, 20-30, 30-40 with frequencies 5, 10, 15, 10.",
+   "answer": "23.33",
+   "rule": "The total frequency is 5 + 10 + 15 + 10 = 40, so the median is at the 20th observation. The running totals are 5, 15 and 30, so the median class is 20-30 and the median is 20 + (20 - 15)/15 x 10 = 20 + 3.33 = 23.33",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 24,
+   "question": "Find the mode of the grouped data where the modal class is 20-30 with f₀ = 6, f₁ = 10 and f₂ = 8.",
+   "answer": "26.67",
+   "rule": "The grouped mode is L + (f1 - f0)/(2f1 - f0 - f2) x h with L = 20, f1 = 10, f0 = 6, f2 = 8 and h = 10: 20 + (10 - 6)/(20 - 6 - 8) x 10 = 20 + 4/6 x 10 = 26.67",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 25,
+   "question": "Find the mode of the grouped data where the modal class is 10-20 with f₀ = 4, f₁ = 12 and f₂ = 6.",
+   "answer": "15.71",
+   "rule": "With L = 10, f1 = 12, f0 = 4, f2 = 6 and h = 10 the mode is 10 + (12 - 4)/(24 - 4 - 6) x 10 = 10 + 8/14 x 10 = 15.71",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 26,
+   "question": "Find the mode of the grouped data where the modal class is 30-40 with f₀ = 5, f₁ = 15 and f₂ = 10.",
+   "answer": "36.67",
+   "rule": "With L = 30, f1 = 15, f0 = 5, f2 = 10 and h = 10 the mode is 30 + (15 - 5)/(30 - 5 - 10) x 10 = 30 + 10/15 x 10 = 36.67",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 27,
+   "question": "The mean marks of 20 students in class A is 60 and of 30 students in class B is 70. Find the combined mean.",
+   "answer": "66.0",
+   "rule": "The combined mean weights each class by its strength: (20 x 60 + 30 x 70)/50 = (1200 + 2100)/50 = 3300/50 = 66. 65 is the plain average of 60 and 70, 130 is their sum, and 71 is above both means",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 28,
+   "question": "The mean marks of 15 students in class A is 40 and of 25 students in class B is 60. Find the combined mean.",
+   "answer": "52.5",
+   "rule": "The combined mean is (15 x 40 + 25 x 60)/40 = (600 + 1500)/40 = 2100/40 = 52.5. 50 is the plain average of the two means, 100 is their sum, and 57.5 would need the classes to be the other way round",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 29,
+   "question": "The mean marks of 10 students in class A is 50 and of 40 students in class B is 75. Find the combined mean.",
+   "answer": "70.0",
+   "rule": "The combined mean is (10 x 50 + 40 x 75)/50 = (500 + 3000)/50 = 3500/50 = 70. 62.5 is the plain average, 125 is the sum of the means, and 75 is class B's own mean",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 30,
+   "question": "The mean marks of 12 students in class A is 30 and of 18 students in class B is 45. Find the combined mean.",
+   "answer": "39.0",
+   "rule": "The combined mean is (12 x 30 + 18 x 45)/30 = (360 + 810)/30 = 1170/30 = 39. 37.5 is the plain average, 75 is the sum of the means, and 44 is above both",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 31,
+   "question": "The mean of 5 observations is 20. Four of them are 18, 22, 19, 21. Find the missing observation.",
+   "answer": "20",
+   "rule": "A mean of 20 over five observations means the total is 5 x 20 = 100. The four known values add to 18 + 22 + 19 + 21 = 80, so the missing value is 100 - 80 = 20",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 32,
+   "question": "The mean of 6 observations is 15. Four of them are 12, 18, 14, 16, 13. Find the missing observation.",
+   "answer": "17",
+   "rule": "A mean of 15 over six observations means the total is 6 x 15 = 90. The five known values add to 12 + 18 + 14 + 16 + 13 = 73, so the missing value is 90 - 73 = 17",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 33,
+   "question": "The mean of 4 observations is 25. Three of them are 20, 30 and 25. Find the missing observation.",
+   "answer": "25",
+   "rule": "A mean of 25 over four observations means the total is 4 x 25 = 100. The three known values add to 20 + 30 + 25 = 75, so the missing value is 100 - 75 = 25",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 34,
+   "question": "If 5 is added to every observation of a data set, by how much does the mean increase?",
+   "answer": "5",
+   "rule": "Adding 5 to every observation adds 5 to the total, and dividing by the same number of observations leaves the mean 5 higher. 0 would mean no change, 10 doubles the shift, and 2.5 wrongly halves it",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 35,
+   "question": "If 10 is added to every observation of a data set, by how much does the mean increase?",
+   "answer": "10",
+   "rule": "The mean moves by exactly the amount added to each observation, so it rises by 10. 0 would mean the mean is unchanged, 20 doubles the shift, and 5.0 halves it",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 36,
+   "question": "If 7 is added to every observation of a data set, by how much does the mean increase?",
+   "answer": "7",
+   "rule": "A constant added to every observation passes straight into the mean, so the increase is 7. 0 would deny any change, 14 doubles it, and 3.5 halves it. Check: adding 7 to every value raises the mean by 7",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 37,
+   "question": "If 12 is added to every observation of a data set, by how much does the mean increase?",
+   "answer": "12",
+   "rule": "The shift in the mean equals the constant added, so the mean rises by 12. 0 leaves the mean alone, 24 doubles the shift, and 6.0 halves it. Check: adding 12 to every value raises the mean by 12",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 38,
+   "question": "Find the mean of the first 10 natural numbers.",
+   "answer": "5.5",
+   "rule": "The first ten natural numbers are 1 to 10, whose total is 55, so the mean is 55/10 = 5.5. 5.0 is the median of the list, 10 is the largest number, and 10.5 would be the mean of the first twenty",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 39,
+   "question": "Find the mean of the first 20 natural numbers.",
+   "answer": "10.5",
+   "rule": "The first twenty natural numbers add to 20 x 21/2 = 210, so the mean is 210/20 = 10.5. 10.0 is the median, 20 is the largest number, and 15.5 is a wrong average",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 40,
+   "question": "Find the mean of the first 50 natural numbers.",
+   "answer": "25.5",
+   "rule": "The first fifty natural numbers add to 50 x 51/2 = 1275, so the mean is 1275/50 = 25.5. 25.0 is the median, 50 is the largest number, and 30.5 is a wrong average",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 41,
+   "question": "Find the mean of the first 100 natural numbers.",
+   "answer": "50.5",
+   "rule": "The first hundred natural numbers add to 100 x 101/2 = 5050, so the mean is 5050/100 = 50.5. 50.0 is the median, 100 is the largest number, and 55.5 is a wrong average",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 42,
+   "question": "Find the standard deviation of the data: 2, 4, 6, 8.",
+   "answer": "2.24",
+   "rule": "The mean of 2, 4, 6, 8 is 5, so the deviations are -3, -1, 1 and 3. Their squares are 9, 1, 1 and 9, which average 20/4 = 5, and the square root of 5 is 2.24",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 43,
+   "question": "Find the standard deviation of the data: 5, 5, 5, 5.",
+   "answer": "0.0",
+   "rule": "Every value is 5, so the mean is 5 and every deviation is 0; the variance and the standard deviation are both 0. 1.0 and 2.0 assume some spread that the data does not have, and 5.0 is the value itself",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 44,
+   "question": "Find the standard deviation of the data: 1, 3, 5, 7.",
+   "answer": "2.24",
+   "rule": "The mean of 1, 3, 5, 7 is 4, so the deviations are -3, -1, 1 and 3, whose squares average 20/4 = 5; the square root of 5 is 2.24",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 45,
+   "question": "Find the mean of the data: 6, 8, 10, 12, 14.",
+   "answer": "10.0",
+   "rule": "The total is 6 + 8 + 10 + 12 + 14 = 50 over five values, so the mean is 50/5 = 10. 50 is the sum, 11 and 9 are wrong averages that ignore the symmetry about 10",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 46,
+   "question": "Find the mean of the data: 9, 12, 15, 18.",
+   "answer": "13.5",
+   "rule": "The total is 9 + 12 + 15 + 18 = 54 over four values, so the mean is 54/4 = 13.5. 54 is the sum, 14.5 and 12.5 are wrong averages",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 47,
+   "question": "Find the mean of the data: 11, 13, 15, 17, 19.",
+   "answer": "15.0",
+   "rule": "The five values add to 11 + 13 + 15 + 17 + 19 = 75, so the mean is 75/5 = 15. 75 is the sum, 16 and 14 are wrong averages",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 48,
+   "question": "Find the median of the data: 6, 9, 12, 15, 18.",
+   "answer": "12",
+   "rule": "Five values in order put the median at the third, 12. 6 and 18 are the end values, and 14 is the average of the last two. Check: the median of 6, 9, 12, 15, 18 is 12",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 49,
+   "question": "Find the median of the data: 10, 20, 30, 40.",
+   "answer": "25.0",
+   "rule": "Four values give an even count, so the median is the average of the middle two: (20 + 30)/2 = 25. 10 and 40 are the end values, and 27 is a wrong average",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 50,
+   "question": "Find the median of the data: 7, 11, 15, 19, 23, 27.",
+   "answer": "17.0",
+   "rule": "Six values give an even count, so the median is the average of the third and fourth: (15 + 19)/2 = 17. 7 and 27 are the end values, and 19 is one of the middle pair",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 51,
+   "question": "Find the mode of the data: 4, 5, 5, 6, 7.",
+   "answer": "5",
+   "rule": "The value 5 appears twice and the others once, so the mode is 5. 5.4 is the mean, 7 is the largest value, and 6 occurs once. Check: the mode of 4, 5, 5, 6, 7 is 5",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 52,
+   "question": "Find the mode of the data: 2, 2, 3, 4, 5.",
+   "answer": "2",
+   "rule": "Two appears twice and every other value once, so the mode is 2. 3.2 is the mean, 5 is the largest value, and 3 occurs once. Check: the mode of 2, 2, 3, 4, 5 is 2",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 53,
+   "question": "Find the mode of the data: 9, 10, 10, 11, 12.",
+   "answer": "10",
+   "rule": "Ten appears twice while the other values appear once, so the mode is 10. 10.4 is the mean, 12 is the largest value, and 11 occurs once. Check: the mode of 9, 10, 10, 11, 12 is 10",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 54,
+   "question": "Find the range of the data: 15, 4, 22, 9, 30.",
+   "answer": "26",
+   "rule": "The largest value is 30 and the smallest 4, so the range is 30 - 4 = 26. 30 and 4 are the end values, and 34 is their sum",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 55,
+   "question": "Find the range of the data: 50, 12, 70, 33.",
+   "answer": "58",
+   "rule": "The largest is 70 and the smallest 12, so the range is 70 - 12 = 58. 70 and 12 are the end values, and 82 is their sum. Check: the range of 50, 12, 70, 33 is 58",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 56,
+   "question": "Find the range of the data: 8, 2, 19, 14.",
+   "answer": "17",
+   "rule": "The largest is 19 and the smallest 2, so the range is 19 - 2 = 17. 19 and 2 are the end values, and 21 is their sum. Check: the range of 8, 2, 19, 14 is 17",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 57,
+   "question": "Find the mean of the following distribution: values 10, 30, 50 with frequencies 3, 4, 3.",
+   "answer": "30.0",
+   "rule": "The weighted total is 10x3 + 30x4 + 50x3 = 30 + 120 + 150 = 300 over 3 + 4 + 3 = 10 observations, so the mean is 300/10 = 30",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 58,
+   "question": "Find the mean of the following distribution: values 20, 40, 60 with frequencies 5, 2, 3.",
+   "answer": "36.0",
+   "rule": "The weighted total is 20x5 + 40x2 + 60x3 = 100 + 80 + 180 = 360 over 5 + 2 + 3 = 10 observations, so the mean is 360/10 = 36",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 59,
+   "question": "Find the mean of the following distribution: values 1, 2, 3, 4 with frequencies 2, 3, 4, 1.",
+   "answer": "2.4",
+   "rule": "The weighted total is 1x2 + 2x3 + 3x4 + 4x1 = 2 + 6 + 12 + 4 = 24 over 2 + 3 + 4 + 1 = 10 observations, so the mean is 24/10 = 2.4",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 60,
+   "question": "The mean marks of 30 students in class A is 55 and of 20 students in class B is 45. Find the combined mean.",
+   "answer": "51.0",
+   "rule": "The combined mean is (30 x 55 + 20 x 45)/50 = (1650 + 900)/50 = 2550/50 = 51. 50 is the plain average of 55 and 45, 100 is their sum, and 56 is above both means",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 61,
+   "question": "The mean marks of 25 students in class A is 70 and of 35 students in class B is 50. Find the combined mean.",
+   "answer": "58.33",
+   "rule": "The combined mean is (25 x 70 + 35 x 50)/60 = (1750 + 1750)/60 = 3500/60 = 58.33. 60 is the plain average, 120 is the sum of the means, and 63.33 weights the classes the wrong way",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 62,
+   "question": "The mean marks of 40 students in class A is 65 and of 10 students in class B is 85. Find the combined mean.",
+   "answer": "69.0",
+   "rule": "The combined mean is (40 x 65 + 10 x 85)/50 = (2600 + 850)/50 = 3450/50 = 69. 75 is the plain average, 150 is the sum of the means, and 74 is above both",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 63,
+   "question": "Find the mean of the first 8 natural numbers.",
+   "answer": "4.5",
+   "rule": "The first eight natural numbers add to 8 x 9/2 = 36, so the mean is 36/8 = 4.5. 4.0 is the median, 8 is the largest number, and 9.5 is a wrong average",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 64,
+   "question": "Find the mean of the first 15 natural numbers.",
+   "answer": "8.0",
+   "rule": "The first fifteen natural numbers add to 15 x 16/2 = 120, so the mean is 120/15 = 8. 7.5 is the median, 15 is the largest number, and 13.0 is a wrong average",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 65,
+   "question": "Find the mean of the first 30 natural numbers.",
+   "answer": "15.5",
+   "rule": "The first thirty natural numbers add to 30 x 31/2 = 465, so the mean is 465/30 = 15.5. 15.0 is the median, 30 is the largest number, and 20.5 is a wrong average",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 66,
+   "question": "Find the standard deviation of the data: 3, 5, 7, 9.",
+   "answer": "2.24",
+   "rule": "The mean of 3, 5, 7, 9 is 6, so the deviations are -3, -1, 1 and 3, whose squares average 20/4 = 5; the square root of 5 is 2.24",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 67,
+   "question": "Find the standard deviation of the data: 10, 12, 14, 16.",
+   "answer": "2.24",
+   "rule": "The mean of 10, 12, 14, 16 is 13, so the deviations are -3, -1, 1 and 3, whose squares average 5; the square root of 5 is 2.24. 5.0 is the variance, 3.24 and 1.24 are wrong roots",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 68,
+   "question": "If 8 is added to every observation of a data set, by how much does the mean increase?",
+   "answer": "8",
+   "rule": "Adding 8 to every observation raises the total by 8 times the count, so the mean rises by exactly 8. 0 would mean no change, 16 doubles the shift, and 4.0 halves it",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 69,
+   "question": "If 15 is added to every observation of a data set, by how much does the mean increase?",
+   "answer": "15",
+   "rule": "The mean shifts by the constant added to each observation, so it rises by 15. 0 leaves the mean unchanged, 30 doubles the shift, and 7.5 halves it. Check: adding 15 to every value raises the mean by 15",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 70,
+   "question": "Find the mode of the grouped data where the modal class is 10-20 with f₀ = 5, f₁ = 10 and f₂ = 7.",
+   "answer": "16.25",
+   "rule": "With L = 10, f1 = 10, f0 = 5, f2 = 7 and h = 10 the mode is 10 + (10 - 5)/(20 - 5 - 7) x 10 = 10 + 5/8 x 10 = 16.25",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 71,
+   "question": "Find the mode of the grouped data where the modal class is 40-50 with f₀ = 8, f₁ = 14 and f₂ = 6.",
+   "answer": "44.29",
+   "rule": "With L = 40, f1 = 14, f0 = 8, f2 = 6 and h = 10 the mode is 40 + (14 - 8)/(28 - 8 - 6) x 10 = 40 + 6/14 x 10 = 44.29",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 72,
+   "question": "Find the mean of the data: 14, 16, 18, 20.",
+   "answer": "17.0",
+   "rule": "The total is 14 + 16 + 18 + 20 = 68 over four values, so the mean is 68/4 = 17. 68 is the sum, 19 and 15 are wrong averages",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 73,
+   "question": "Find the mean of the data: 25, 35, 45.",
+   "answer": "35.0",
+   "rule": "The total is 25 + 35 + 45 = 105 over three values, so the mean is 105/3 = 35. 105 is the sum, 37 and 33 are wrong averages",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 74,
+   "question": "Find the mean of the data: 8, 12, 16, 20, 24.",
+   "answer": "16.0",
+   "rule": "The five values add to 8 + 12 + 16 + 20 + 24 = 80, so the mean is 80/5 = 16. 80 is the sum, 18 and 14 are wrong averages",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 75,
+   "question": "Find the mean of the data: 50, 60, 70, 80.",
+   "answer": "65.0",
+   "rule": "The total is 50 + 60 + 70 + 80 = 260 over four values, so the mean is 260/4 = 65. 260 is the sum, 67 and 63 are wrong averages",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 76,
+   "question": "Find the median of the data: 2, 4, 6, 8, 10.",
+   "answer": "6",
+   "rule": "Five values in order put the median at the third, 6. 2 and 10 are the end values, and 8 is the fourth value. Check: the median of 2, 4, 6, 8, 10 is 6",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 77,
+   "question": "Find the median of the data: 12, 15, 18, 21, 24, 27.",
+   "answer": "19.5",
+   "rule": "Six values give an even count, so the median is the average of the third and fourth: (18 + 21)/2 = 19.5. 12 and 27 are the end values, and 21.5 is a wrong average",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 78,
+   "question": "Find the median of the data: 5, 15, 25, 35.",
+   "answer": "20.0",
+   "rule": "Four values give an even count, so the median is the average of the middle two: (15 + 25)/2 = 20. 5 and 35 are the end values, and 22 is a wrong average",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 79,
+   "question": "Find the median of the data: 9, 18, 27, 36, 45.",
+   "answer": "27",
+   "rule": "Five values in order put the median at the third, 27. 9 and 45 are the end values, and 29 is a wrong average. Check: the median of 9, 18, 27, 36, 45 is 27",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 80,
+   "question": "Find the mode of the data: 3, 4, 4, 5, 6.",
+   "answer": "4",
+   "rule": "The value 4 appears twice and the others once, so the mode is 4. 4.4 is the mean, 6 is the largest value, and 5 occurs once. Check: the mode of 3, 4, 4, 5, 6 is 4",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 81,
+   "question": "Find the mode of the data: 1, 1, 2, 3.",
+   "answer": "1",
+   "rule": "One appears twice and the others once, so the mode is 1. 1.75 is the mean, 2 and 3 occur once each. Check: the mode of 1, 1, 2, 3 is 1",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 82,
+   "question": "Find the mode of the data: 6, 7, 7, 8, 9, 7.",
+   "answer": "7",
+   "rule": "Seven appears three times while 6, 8 and 9 appear once, so the mode is 7. 7.33 is the mean, 9 is the largest value, and 8 occurs once. Check: the mode of 6, 7, 7, 8, 9, 7 is 7",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 83,
+   "question": "Find the range of the data: 100, 45, 78, 23, 90.",
+   "answer": "77",
+   "rule": "The largest value is 100 and the smallest 23, so the range is 100 - 23 = 77. 100 and 23 are the end values, and 123 is their sum",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 84,
+   "question": "Find the range of the data: 66, 12, 88, 41.",
+   "answer": "76",
+   "rule": "The largest is 88 and the smallest 12, so the range is 88 - 12 = 76. 88 and 12 are the end values, and 100 is their sum. Check: the range of 66, 12, 88, 41 is 76",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 85,
+   "question": "Find the range of the data: 35, 7, 52, 19.",
+   "answer": "45",
+   "rule": "The largest is 52 and the smallest 7, so the range is 52 - 7 = 45. 52 and 7 are the end values, and 59 is their sum. Check: the range of 35, 7, 52, 19 is 45",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 86,
+   "question": "Find the mean of the following distribution: values 5, 15, 25 with frequencies 2, 5, 3.",
+   "answer": "16.0",
+   "rule": "The weighted total is 5x2 + 15x5 + 25x3 = 10 + 75 + 75 = 160 over 2 + 5 + 3 = 10 observations, so the mean is 160/10 = 16",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 87,
+   "question": "Find the mean of the following distribution: values 10, 20, 30, 40 with frequencies 1, 2, 3, 4.",
+   "answer": "30.0",
+   "rule": "The weighted total is 10x1 + 20x2 + 30x3 + 40x4 = 10 + 40 + 90 + 160 = 300 over 1 + 2 + 3 + 4 = 10 observations, so the mean is 300/10 = 30",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 88,
+   "question": "Find the mean of the following distribution: values 2, 6, 10 with frequencies 4, 4, 2.",
+   "answer": "5.2",
+   "rule": "The weighted total is 2x4 + 6x4 + 10x2 = 8 + 24 + 20 = 52 over 4 + 4 + 2 = 10 observations, so the mean is 52/10 = 5.2",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 89,
+   "question": "The mean marks of 18 students in class A is 45 and of 12 students in class B is 60. Find the combined mean.",
+   "answer": "51.0",
+   "rule": "The combined mean is (18 x 45 + 12 x 60)/30 = (810 + 720)/30 = 1530/30 = 51. 52.5 is the plain average of 45 and 60, 105 is their sum, and 56 is above both means",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 90,
+   "question": "The mean marks of 24 students in class A is 80 and of 36 students in class B is 55. Find the combined mean.",
+   "answer": "65.0",
+   "rule": "The combined mean is (24 x 80 + 36 x 55)/60 = (1920 + 1980)/60 = 3900/60 = 65. 67.5 is the plain average, 135 is the sum of the means, and 70 is above both",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 91,
+   "question": "The mean of 5 observations is 12. 4 of them are 10, 14, 11, 13. Find the missing observation.",
+   "answer": "12",
+   "rule": "A mean of 12 over five observations means the total is 5 x 12 = 60. The four known values add to 10 + 14 + 11 + 13 = 48, so the missing value is 60 - 48 = 12",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 92,
+   "question": "The mean of 6 observations is 18. 5 of them are 15, 20, 17, 19, 16. Find the missing observation.",
+   "answer": "21",
+   "rule": "A mean of 18 over six observations means the total is 6 x 18 = 108. The five known values add to 15 + 20 + 17 + 19 + 16 = 87, so the missing value is 108 - 87 = 21",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 93,
+   "question": "Find the mean of the first 12 natural numbers.",
+   "answer": "6.5",
+   "rule": "The first twelve natural numbers add to 12 x 13/2 = 78, so the mean is 78/12 = 6.5. 6.0 is the median, 12 is the largest number, and 11.5 is a wrong average",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 94,
+   "question": "Find the mean of the first 40 natural numbers.",
+   "answer": "20.5",
+   "rule": "The first forty natural numbers add to 40 x 41/2 = 820, so the mean is 820/40 = 20.5. 20.0 is the median, 40 is the largest number, and 25.5 is the mean of the first fifty",
+   "source": {
+    "title": "recomputed from the numbers printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  }
+ ],
+ "corrections": [
+  {
+   "q": 33,
+   "was": "The mean of 4 observations is 25. Four of them are 20, 30, 25.",
+   "now": "The mean of 4 observations is 25. Three of them are 20, 30 and 25.",
+   "why": "the stem said four known values but listed three"
+  },
+  {
+   "q": 43,
+   "was": "option -1.0",
+   "now": "option 2.0",
+   "why": "a standard deviation cannot be negative"
+  },
+  {
+   "q": 59,
+   "was": "option -1.6",
+   "now": "option 4.0",
+   "why": "the mean of positive data cannot be negative"
+  },
+  {
+   "q": 88,
+   "was": "option 1.2000000000000002",
+   "now": "option 3.2",
+   "why": "a floating point artefact left in the option text"
+  }
+ ],
+ "findings": [
+  {
+   "q": "explanations below the floor",
+   "rows": "all 95",
+   "note": "every explanation was 7 to 26 words, a bare line such as \"Mean = 40/5 = 8.\" with no note on the wrong options and no Check line."
+  },
+  {
+   "q": "keys",
+   "rows": "all 95",
+   "note": "all 95 recomputed (mean, median, mode, range, weighted mean, grouped median and mode, combined mean, missing observation, effect of a constant shift, first-n mean, standard deviation) and all were correct; no key changed."
+  },
+  {
+   "q": "impossible options",
+   "rows": [
+    43,
+    59
+   ],
+   "note": "a negative standard deviation and a negative mean of positive data were offered as distractors."
+  },
+  {
+   "q": "float artefact",
+   "rows": [
+    88
+   ],
+   "note": "one option read 1.2000000000000002."
+  }
+ ],
+ "summary": {
+  "wrong_keys": 0,
+  "stems_rewritten": 1,
+  "options_rewritten": 3,
+  "rows_rewritten": 95
+ },
+ "limitation": "standard deviations are rounded to two decimals; grouped median and mode use the class width 10 stated by the classes."
+}
