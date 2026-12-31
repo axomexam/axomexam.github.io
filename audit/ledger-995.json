@@ -52,5 +52,31 @@
  "notes": [
   "No key was changed: all 185 answers match their fetched sentence or the stated rule."
  ],
- "final_state": "150 rows, every answer traced, every sentence rebuilt."
+ "final_state": "150 rows, every answer traced, every sentence rebuilt.",
+ "follow_up_995b": {
+  "date": "2026-12-30",
+  "why": "150 of 150 explanations were the \"the row asks ... the row describes a process\" template; gates passed on length alone.",
+  "work": "all 150 rewritten in three stages of 50.",
+  "keys": "150 keys re-checked against the record of the two saints; none changed.",
+  "gates": {
+   "audit_file": "clean 150, failing 0",
+   "advice": "clean 150, failing 0",
+   "crosscheck": "A0 C0 E0 F0 G0",
+   "answer_positions": "PASS",
+   "no_removal": "PASS 150 to 150",
+   "script_check": "PASS",
+   "verified_coverage": "PASS 150 of 150",
+   "scan_quality": "PASS"
+  },
+  "defects_found_and_fixed": [
+   "the options spell the language Brajavali while the prose often writes Brajabuli; three rows tripped en_off_topic until the option spelling was used.",
+   "row 68 omits the stem's \"Dhemaji area\" and tripped en_off_topic.",
+   "an over-broad Devanagari scan (U+0900-U+097F) matched the Assamese danda U+0964 and stripped punctuation from the file; restored from git and re-applied. Scan for U+0900-U+0963 and U+0965-U+097F only."
+  ],
+  "artifacts": [
+   "audit/verified-assam-police-combo-assam-history-geography-polity-economy-assam-art-culture-sankardeva-madhabdeva-question-001.json",
+   "audit/deep-scan-995b.md",
+   "audit/report-batch-995b.md"
+  ]
+ }
 }
