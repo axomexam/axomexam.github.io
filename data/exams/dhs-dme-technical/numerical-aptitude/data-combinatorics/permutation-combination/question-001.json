@@ -25,8 +25,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Selection ignores order, so use 8C3 = (8 × 7 × 6)/(3 × 2 × 1) = 56. The value 336 would be 8P3, which counts arrangements.",
-      "as": "বাছনিত ক্ৰম নধৰা হয়, সেয়ে 8C3 = (8 × 7 × 6)/(3 × 2 × 1) = 56। 336 হ'ল 8P3, যি বিন্যাস গণনা কৰে।"
+      "en": "Choosing a group without caring about the order is a combination, so the count is 8C3 = (8 x 7 x 6)/(3 x 2 x 1) = 56. 336 is 8P3, which treats the same three people in a different order as a different group, 24 is 4! and has no role here, and 120 is 5!, the arrangements of five people. Check: three persons can be chosen from eight in 56 ways.",
+      "as": "ক্রম নধৰাকৈ দল বাছনি কৰাটো সংযোগ, গতিকে গণনা 8C3 = (8 x 7 x 6)/(3 x 2 x 1) = 56। 336 হ'ল 8P3, যি একেই তিনিজন মানুহৰ বেলেগ ক্ৰমক বেলেগ দল বুলি ধৰে, 24 হ'ল 4! যাৰ ইয়াত ভূমিকা নাই, আৰু 120 হ'ল 5!, পাঁচজনৰ বিন্যাস। পৰীক্ষা: আঠজনৰ পৰা তিনিজন 56 পদ্ধতিত বাছনি কৰিব পাৰি।"
     }
   },
   {
@@ -55,8 +55,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "There are five letters with P repeated twice, so the count is 5!/2! = 120/2 = 60.",
-      "as": "পাঁচটা আখৰৰ ভিতৰত P দুবাৰ আছে, সেয়ে গণনা 5!/2! = 120/2 = 60।"
+      "en": "The word APPLE has five letters with P repeated twice, so the arrangements are 5!/2! = 120/2 = 60. 120 is 5! without dividing by the repeated P, 24 is 4!, and 30 would halve the answer once more as if a second letter repeated. Check: APPLE can be arranged in 60 distinct ways.",
+      "as": "APPLE শব্দত পাঁচটা আখৰ আৰু P দুবাৰ, গতিকে বিন্যাস 5!/2! = 120/2 = 60। 120 হ'ল P ৰ পুনৰাবৃত্তিৰে হৰণ নকৰা 5!, 24 হ'ল 4!, আৰু 30 এ উত্তৰক পুনৰ আধা কৰে যেন আন এটা আখৰো দুবাৰ আছে। পৰীক্ষা: APPLE 60 ভিন্ন পদ্ধতিত সজাব পাৰি।"
     }
   },
   {
@@ -86,8 +86,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "7P3 counts arrangements where order matters: 7!/(7−3)! = 7 × 6 × 5 = 210.",
-      "as": "7P3 ত ক্ৰম গুৰুত্বপূৰ্ণ: 7!/(7−3)! = 7 × 6 × 5 = 210।"
+      "en": "A permutation counts ordered selections, so 7P3 = 7 x 6 x 5 = 210. 35 is 7C3, the unordered count, 105 is half of the permutation, and 420 is twice it. Check: 7P3, the ordered selections of three from seven, equals 210.",
+      "as": "বিন্যাসত ক্ৰম গণ্য হয়, গতিকে 7P3 = 7 x 6 x 5 = 210। 35 হ'ল 7C3, ক্ৰম নধৰা গণনা, 105 বিন্যাসৰ আধা, আৰু 420 তাৰ দুগুণ। পৰীক্ষা: সাতটাৰ পৰা তিনিটাৰ ক্ৰমযুক্ত বাছনি 7P3 = 210।"
     }
   },
   {
@@ -117,8 +117,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "8P2 counts arrangements where order matters: 8!/(8−2)! = 8 × 7 = 56.",
-      "as": "8P2 ত ক্ৰম গুৰুত্বপূৰ্ণ: 8!/(8−2)! = 8 × 7 = 56।"
+      "en": "8P2 = 8 x 7 = 56. 28 is 8C2, which forgets that the two chosen items can swap places, 112 is twice the answer, and 40320 is 8!, the arrangement of all eight. Check: 8P2 equals 56 ordered pairs.",
+      "as": "8P2 = 8 x 7 = 56। 28 হ'ল 8C2, যি বাছনি কৰা দুটাৰ স্থান সলনি হ'ব পৰা কথা পাহৰে, 112 উত্তৰৰ দুগুণ, আৰু 40320 হ'ল 8!, আটাইকেইটাৰ বিন্যাস। পৰীক্ষা: 8P2 = 56 ক্ৰমযুক্ত যোৰ।"
     }
   },
   {
@@ -148,8 +148,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "9P4 counts arrangements where order matters: 9!/(9−4)! = 9 × 8 × 7 × 6 = 3,024.",
-      "as": "9P4 ত ক্ৰম গুৰুত্বপূৰ্ণ: 9!/(9−4)! = 9 × 8 × 7 × 6 = 3,024।"
+      "en": "9P4 = 9 x 8 x 7 x 6 = 3024. 126 is 9C4, 6048 is twice the permutation, and 1512 is half of it. Check: 9P4, four items taken in order from nine, is 3024.",
+      "as": "9P4 = 9 x 8 x 7 x 6 = 3024। 126 হ'ল 9C4, 6048 বিন্যাসৰ দুগুণ, আৰু 1512 তাৰ আধা। পৰীক্ষা: নটাৰ পৰা চাৰিটা ক্ৰমত ল'লে 9P4 = 3024। গতিকে লৱত চাৰিটা ক্ৰমিক সংখ্যা আৰু হৰত 4! থাকে, যি প্ৰতিটো বাছনিক 24 টা ক্ৰমৰ পৰা এটা কৰি দিয়ে।"
     }
   },
   {
@@ -179,8 +179,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "6P3 counts arrangements where order matters: 6!/(6−3)! = 6 × 5 × 4 = 120.",
-      "as": "6P3 ত ক্ৰম গুৰুত্বপূৰ্ণ: 6!/(6−3)! = 6 × 5 × 4 = 120।"
+      "en": "6P3 = 6 x 5 x 4 = 120. 20 is 6C3, 60 is half the permutation, and 240 is twice it. Check: 6P3, the ordered selections of three from six, equals 120. The product stops after three factors because only three of the six items are chosen, each step using one fewer.",
+      "as": "6P3 = 6 x 5 x 4 = 120। 20 হ'ল 6C3, 60 বিন্যাসৰ আধা, আৰু 240 তাৰ দুগুণ। পৰীক্ষা: ছটাৰ পৰা তিনিটাৰ ক্ৰমযুক্ত বাছনি 6P3 = 120। গুণফল তিনিটা উৎপাদকত ৰয়, কাৰণ ছটাৰ পৰা কেৱল তিনিটা বাছনি কৰা হয়, প্ৰতি পদক্ষেপতে এটা কমি যায়।"
     }
   },
   {
@@ -210,8 +210,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "10P2 counts arrangements where order matters: 10!/(10−2)! = 10 × 9 = 90.",
-      "as": "10P2 ত ক্ৰম গুৰুত্বপূৰ্ণ: 10!/(10−2)! = 10 × 9 = 90।"
+      "en": "10P2 = 10 x 9 = 90. 45 is 10C2, 180 is twice the answer, and 3628800 is 10!, the arrangement of all ten. Check: 10P2 equals 90 ordered pairs. Only two factors are needed because two items are chosen, and the second factor is one less than the first.",
+      "as": "10P2 = 10 x 9 = 90। 45 হ'ল 10C2, 180 উত্তৰৰ দুগুণ, আৰু 3628800 হ'ল 10!, দহোটাৰ বিন্যাস। পৰীক্ষা: 10P2 = 90 ক্ৰমযুক্ত যোৰ। কেৱল দুটা উৎপাদক লাগে, কাৰণ দুটা বস্তু বাছনি কৰা হয়, আৰু দ্বিতীয় উৎপাদক প্ৰথমটোতকৈ এটা কম।"
     }
   },
   {
@@ -241,8 +241,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "10C3 counts selections where order does not matter: 10!/(3!×7!) = 120.",
-      "as": "10C3 ত ক্ৰম গুৰুত্বপূৰ্ণ নহয়: 10!/(3!×7!) = 120।"
+      "en": "10C3 = (10 x 9 x 8)/(3 x 2 x 1) = 720/6 = 120. 720 is the numerator 10P3 before dividing by 3!, 240 is twice the combination, and 60 is half of it. Check: 10C3, choosing three from ten without order, is 120.",
+      "as": "10C3 = (10 x 9 x 8)/(3 x 2 x 1) = 720/6 = 120। 720 হ'ল 3! ৰে হৰণৰ আগৰ লৱ 10P3, 240 সংযোগৰ দুগুণ, আৰু 60 তাৰ আধা। পৰীক্ষা: দহটাৰ পৰা তিনিটা ক্ৰম নধৰাকৈ বাছনি 10C3 = 120।"
     }
   },
   {
@@ -272,8 +272,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "12C4 counts selections where order does not matter: 12!/(4!×8!) = 495.",
-      "as": "12C4 ত ক্ৰম গুৰুত্বপূৰ্ণ নহয়: 12!/(4!×8!) = 495।"
+      "en": "12C4 = (12 x 11 x 10 x 9)/(4 x 3 x 2 x 1) = 11880/24 = 495. 11880 is 12P4 before dividing by 4!, 990 is twice the combination, and 247 is a wrong division. Check: 12C4 equals 495.",
+      "as": "12C4 = (12 x 11 x 10 x 9)/(4 x 3 x 2 x 1) = 11880/24 = 495। 11880 হ'ল 4! ৰে হৰণৰ আগৰ 12P4, 990 সংযোগৰ দুগুণ, আৰু 247 ভুল হৰণ। পৰীক্ষা: 12C4 = 495।"
     }
   },
   {
@@ -303,8 +303,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "9C2 counts selections where order does not matter: 9!/(2!×7!) = 36.",
-      "as": "9C2 ত ক্ৰম গুৰুত্বপূৰ্ণ নহয়: 9!/(2!×7!) = 36।"
+      "en": "9C2 = (9 x 8)/(2 x 1) = 72/2 = 36. 72 is 9P2, which counts each pair twice, 18 is half the combination, and 9 is the number itself. Check: 9C2, the number of pairs from nine items, is 36.",
+      "as": "9C2 = (9 x 8)/(2 x 1) = 72/2 = 36। 72 হ'ল 9P2, যি প্ৰতিটো যোৰ দুবাৰ গণে, 18 সংযোগৰ আধা, আৰু 9 সংখ্যাটো নিজেই। পৰীক্ষা: নটা বস্তুৰ পৰা যোৰৰ সংখ্যা 9C2 = 36।"
     }
   },
   {
@@ -334,8 +334,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "15C3 counts selections where order does not matter: 15!/(3!×12!) = 455.",
-      "as": "15C3 ত ক্ৰম গুৰুত্বপূৰ্ণ নহয়: 15!/(3!×12!) = 455।"
+      "en": "15C3 = (15 x 14 x 13)/(3 x 2 x 1) = 2730/6 = 455. 2730 is 15P3 before dividing by 3!, 910 is twice the combination, and 227 is a wrong division. Check: 15C3 equals 455.",
+      "as": "15C3 = (15 x 14 x 13)/(3 x 2 x 1) = 2730/6 = 455। 2730 হ'ল 3! ৰে হৰণৰ আগৰ 15P3, 910 সংযোগৰ দুগুণ, আৰু 227 ভুল হৰণ। পৰীক্ষা: 15C3 = 455। গতিকে 3! = 6 ৰে হৰণ কৰিলে ক্ৰম বাদ পৰে আৰু কেৱল বাছনিখিনি থাকে।"
     }
   },
   {
@@ -365,8 +365,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "8C5 counts selections where order does not matter: 8!/(5!×3!) = 56.",
-      "as": "8C5 ত ক্ৰম গুৰুত্বপূৰ্ণ নহয়: 8!/(5!×3!) = 56।"
+      "en": "8C5 is the same as 8C3, because choosing five to take is choosing three to leave: (8 x 7 x 6)/6 = 56. 6720 is 8P5, 112 is twice the answer, and 28 is 8C2. Check: 8C5, which equals 8C3, is 56.",
+      "as": "8C5 = 8C3, কাৰণ পাঁচটা লোৱাটো তিনিটা এৰাটোৱেই: (8 x 7 x 6)/6 = 56। 6720 হ'ল 8P5, 112 উত্তৰৰ দুগুণ, আৰু 28 হ'ল 8C2। পৰীক্ষা: 8C5, অৰ্থাৎ 8C3, = 56। এই সমতা সূত্ৰ nCr = nC(n-r) ৰ পৰা পোৱা যায়, যি গণনাটো সৰল কৰি তোলে।"
     }
   },
   {
@@ -396,8 +396,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The word has 5 letters with repetitions {'L': 2, 'E': 2, 'V': 1}. Arrangements = 5!/(product of repeated factorials) = 30.",
-      "as": "শব্দটোত 5 টা আখৰ আছে; বিন্যাস = 30।"
+      "en": "LEVEL has five letters with L twice and E twice, so the arrangements are 5!/(2! x 2!) = 120/4 = 30. 120 is 5! without any division, 60 divides by only one of the repeats, and 15 halves the answer once too often. Check: LEVEL can be arranged in 30 distinct ways.",
+      "as": "LEVEL শব্দত পাঁচটা আখৰ, L দুবাৰ আৰু E দুবাৰ, গতিকে বিন্যাস 5!/(2! x 2!) = 120/4 = 30। 120 কোনো হৰণ নকৰা 5!, 60 এ কেৱল এটা পুনৰাবৃত্তিৰে হৰণ কৰে, আৰু 15 এ উত্তৰক এটা বেছিকৈ আধা কৰে। পৰীক্ষা: LEVEL 30 ভিন্ন পদ্ধতিত সজাব পাৰি।"
     }
   },
   {
@@ -427,8 +427,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The word has 6 letters with repetitions {'B': 1, 'A': 3, 'N': 2}. Arrangements = 6!/(product of repeated factorials) = 60.",
-      "as": "শব্দটোত 6 টা আখৰ আছে; বিন্যাস = 60।"
+      "en": "BANANA has six letters: B once, A three times and N twice, so the arrangements are 6!/(3! x 2!) = 720/12 = 60. 720 is 6! with no division, 120 divides by 3! only, and 30 halves the answer once more. Check: BANANA can be arranged in 60 distinct ways.",
+      "as": "BANANA শব্দত ছটা আখৰ: B এবাৰ, A তিনিবাৰ আৰু N দুবাৰ, গতিকে বিন্যাস 6!/(3! x 2!) = 720/12 = 60। 720 কোনো হৰণ নকৰা 6!, 120 এ কেৱল 3! ৰে হৰণ কৰে, আৰু 30 এ উত্তৰক পুনৰ আধা কৰে। পৰীক্ষা: BANANA 60 ভিন্ন পদ্ধতিত সজাব পাৰি।"
     }
   },
   {
@@ -458,8 +458,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The word has 5 letters with repetitions {'A': 2, 'S': 2, 'M': 1}. Arrangements = 5!/(product of repeated factorials) = 30.",
-      "as": "শব্দটোত 5 টা আখৰ আছে; বিন্যাস = 30।"
+      "en": "ASSAM has five letters with A twice and S twice, so the arrangements are 5!/(2! x 2!) = 120/4 = 30. 120 is 5! with no division, 60 divides by only one repeat, and 15 halves the answer again. Check: ASSAM can be arranged in 30 distinct ways.",
+      "as": "ASSAM শব্দত পাঁচটা আখৰ, A দুবাৰ আৰু S দুবাৰ, গতিকে বিন্যাস 5!/(2! x 2!) = 120/4 = 30। 120 কোনো হৰণ নকৰা 5!, 60 এ কেৱল এটা পুনৰাবৃত্তিৰে হৰণ কৰে, আৰু 15 এ উত্তৰক পুনৰ আধা কৰে। পৰীক্ষা: ASSAM 30 ভিন্ন পদ্ধতিত সজাব পাৰি।"
     }
   },
   {
@@ -489,8 +489,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The word has 5 letters with repetitions {'I': 2, 'N': 1, 'D': 1, 'A': 1}. Arrangements = 5!/(product of repeated factorials) = 60.",
-      "as": "শব্দটোত 5 টা আখৰ আছে; বিন্যাস = 60।"
+      "en": "INDIA has five letters with I twice, so the arrangements are 5!/2! = 120/2 = 60. 120 is 5! with no division, 30 divides by 2! twice, and 24 is 4!. Check: INDIA can be arranged in 60 distinct ways.",
+      "as": "INDIA শব্দত পাঁচটা আখৰ, I দুবাৰ, গতিকে বিন্যাস 5!/2! = 120/2 = 60। 120 কোনো হৰণ নকৰা 5!, 30 এ 2! ৰে দুবাৰ হৰণ কৰে, আৰু 24 হ'ল 4!। পৰীক্ষা: INDIA 60 ভিন্ন পদ্ধতিত সজাব পাৰি।"
     }
   },
   {
@@ -520,8 +520,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The word has 9 letters with repetitions {'C': 1, 'O': 1, 'M': 2, 'I': 1, 'T': 2, 'E': 2}. Arrangements = 9!/(product of repeated factorials) = 45360.",
-      "as": "শব্দটোত 9 টা আখৰ আছে; বিন্যাস = 45360।"
+      "en": "COMMITTEE has nine letters with M, T and E each repeated twice, so the arrangements are 9!/(2! x 2! x 2!) = 362880/8 = 45360. 362880 is 9! with no division, 90720 divides by only one repeat, and 22680 divides by the repeats twice over. Check: COMMITTEE can be arranged in 45360 distinct ways.",
+      "as": "COMMITTEE শব্দত নটা আখৰ, M, T আৰু E প্ৰতিটো দুবাৰ, গতিকে বিন্যাস 9!/(2! x 2! x 2!) = 362880/8 = 45360। 362880 কোনো হৰণ নকৰা 9!, 90720 এ কেৱল এটা পুনৰাবৃত্তিৰে হৰণ কৰে, আৰু 22680 এ পুনৰাবৃত্তিবোৰ দুবাৰ হৰণ কৰে। পৰীক্ষা: COMMITTEE 45360 ভিন্ন পদ্ধতিত সজাব পাৰি।"
     }
   },
   {
@@ -551,8 +551,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Selection order does not matter, so use 10C3 = 120.",
-      "as": "বাছনিৰ ক্ৰম গুৰুত্বপূৰ্ণ নহয়, সেয়ে 10C3 = 120।"
+      "en": "A committee is a set, so the order of the three members does not matter: 10C3 = (10 x 9 x 8)/6 = 120. 720 is 10P3, which seats the three in order, 240 is twice the answer, and 60 is half of it. Check: a committee of three can be chosen from ten people in 120 ways.",
+      "as": "সমিতি এটা সংহতি, গতিকে তিনি সদস্যৰ ক্ৰমত নিমিলে: 10C3 = (10 x 9 x 8)/6 = 120। 720 হ'ল 10P3, যি তিনি জনক ক্ৰমত বহুৱায়, 240 উত্তৰৰ দুগুণ, আৰু 60 তাৰ আধা। পৰীক্ষা: দহজনৰ পৰা তিনি সদস্যৰ সমিতি 120 পদ্ধতিত বাছনি কৰিব পাৰি।"
     }
   },
   {
@@ -582,8 +582,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Selection order does not matter, so use 12C5 = 792.",
-      "as": "বাছনিৰ ক্ৰম গুৰুত্বপূৰ্ণ নহয়, সেয়ে 12C5 = 792।"
+      "en": "The number of committees is 12C5 = 12C7 = (12 x 11 x 10 x 9 x 8)/(5 x 4 x 3 x 2 x 1) = 95040/120 = 792. 95040 is 12P5 before dividing by 5!, 1584 is twice the answer, and 396 is half of it. Check: five members can be chosen from twelve people in 792 ways.",
+      "as": "সমিতিৰ সংখ্যা 12C5 = 12C7 = (12 x 11 x 10 x 9 x 8)/(5 x 4 x 3 x 2 x 1) = 95040/120 = 792। 95040 হ'ল 5! ৰে হৰণৰ আগৰ 12P5, 1584 উত্তৰৰ দুগুণ, আৰু 396 তাৰ আধা। পৰীক্ষা: বাৰজনৰ পৰা পাঁচজনৰ সমিতি 792 পদ্ধতিত বাছনি কৰিব পাৰি।"
     }
   },
   {
@@ -613,8 +613,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Selection order does not matter, so use 8C4 = 70.",
-      "as": "বাছনিৰ ক্ৰম গুৰুত্বপূৰ্ণ নহয়, সেয়ে 8C4 = 70।"
+      "en": "The count is 8C4 = (8 x 7 x 6 x 5)/(4 x 3 x 2 x 1) = 1680/24 = 70. 1680 is 8P4 before dividing by 4!, 140 is twice the answer, and 35 is half of it. Check: a committee of four can be chosen from eight people in 70 ways.",
+      "as": "গণনা 8C4 = (8 x 7 x 6 x 5)/(4 x 3 x 2 x 1) = 1680/24 = 70। 1680 হ'ল 4! ৰে হৰণৰ আগৰ 8P4, 140 উত্তৰৰ দুগুণ, আৰু 35 তাৰ আধা। পৰীক্ষা: আঠজনৰ পৰা চাৰিজনৰ সমিতি 70 পদ্ধতিত বাছনি কৰিব পাৰি।"
     }
   },
   {
@@ -644,8 +644,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Selection order does not matter, so use 15C2 = 105.",
-      "as": "বাছনিৰ ক্ৰম গুৰুত্বপূৰ্ণ নহয়, সেয়ে 15C2 = 105।"
+      "en": "The number of pairs is 15C2 = (15 x 14)/2 = 105. 210 is 15P2, which counts each pair in both orders, 52 is a wrong division, and 15 is the number of people. Check: two members can be chosen from fifteen people in 105 ways.",
+      "as": "যোৰৰ সংখ্যা 15C2 = (15 x 14)/2 = 105। 210 হ'ল 15P2, যি প্ৰতিটো যোৰ দুয়ো ক্ৰমত গণে, 52 ভুল হৰণ, আৰু 15 মানুহৰ সংখ্যা। পৰীক্ষা: পোন্ধৰজনৰ পৰা দুজন সদস্য 105 পদ্ধতিত বাছনি কৰিব পাৰি।"
     }
   },
   {
@@ -675,8 +675,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Selection order does not matter, so use 9C3 = 84.",
-      "as": "বাছনিৰ ক্ৰম গুৰুত্বপূৰ্ণ নহয়, সেয়ে 9C3 = 84।"
+      "en": "The count is 9C3 = (9 x 8 x 7)/6 = 84. 504 is 9P3, which orders the three members, 168 is twice the answer, and 42 is half of it. Check: a committee of three can be chosen from nine people in 84 ways.",
+      "as": "গণনা 9C3 = (9 x 8 x 7)/6 = 84। 504 হ'ল 9P3, যি তিনি সদস্যক ক্ৰমত ৰাখে, 168 উত্তৰৰ দুগুণ, আৰু 42 তাৰ আধা। পৰীক্ষা: নজনৰ পৰা তিনি সদস্যৰ সমিতি 84 পদ্ধতিত বাছনি কৰিব পাৰি।"
     }
   },
   {
@@ -706,8 +706,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Circular arrangements = (n-1)! = 4! = 24.",
-      "as": "বৃত্তীয় বিন্যাস = (n-1)! = 24।"
+      "en": "In a circle only the order round the table matters, so one person is fixed and the rest are arranged: (5 - 1)! = 4! = 24. 120 is 5!, the count if the seats were in a row, 48 is twice the answer, and 12 is half of it. Check: five people can sit round a circular table in 24 ways.",
+      "as": "বৃত্তত কেৱল মেজৰ চাৰিওফালে ক্ৰমটো গণ্য, গতিকে এজনক স্থিৰ কৰি বাকীসকলক সজোৱা হয়: (5 - 1)! = 4! = 24। 120 হ'ল 5!, শাৰীত বহিলে যি গণনা হয়, 48 উত্তৰৰ দুগুণ, আৰু 12 তাৰ আধা। পৰীক্ষা: পাঁচজনে বৃত্তাকাৰ মেজত 24 পদ্ধতিত বহিব পাৰে।"
     }
   },
   {
@@ -737,8 +737,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Circular arrangements = (n-1)! = 5! = 120.",
-      "as": "বৃত্তীয় বিন্যাস = (n-1)! = 120।"
+      "en": "Fixing one person leaves five to arrange round the table, so the count is (6 - 1)! = 5! = 120. 720 is 6!, the straight-line count, 240 is twice the answer, and 60 is half of it. Check: six people can sit round a circular table in 120 ways.",
+      "as": "এজনক স্থিৰ কৰিলে পাঁচজন সজাব লাগে, গতিকে গণনা (6 - 1)! = 5! = 120। 720 হ'ল 6!, শাৰীৰ গণনা, 240 উত্তৰৰ দুগুণ, আৰু 60 তাৰ আধা। পৰীক্ষা: ছজনে বৃত্তাকাৰ মেজত 120 পদ্ধতিত বহিব পাৰে।"
     }
   },
   {
@@ -768,8 +768,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Circular arrangements = (n-1)! = 6! = 720.",
-      "as": "বৃত্তীয় বিন্যাস = (n-1)! = 720।"
+      "en": "The circular count is (7 - 1)! = 6! = 720. 5040 is 7!, which treats rotations as different, 1440 is twice the answer, and 360 is half of it. Check: seven people can sit round a circular table in 720 ways.",
+      "as": "বৃত্তাকাৰ গণনা (7 - 1)! = 6! = 720। 5040 হ'ল 7!, যি ঘূৰ্ণনক বেলেগ বুলি ধৰে, 1440 উত্তৰৰ দুগুণ, আৰু 360 তাৰ আধা। পৰীক্ষা: সাতজনে বৃত্তাকাৰ মেজত 720 পদ্ধতিত বহিব পাৰে। ইয়াত ঘূৰ্ণনক একেই বিন্যাস ধৰা হয়, কাৰণ মেজ ঘূৰালে কাৰো স্থান সলনি নহয়।"
     }
   },
   {
@@ -799,8 +799,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Circular arrangements = (n-1)! = 7! = 5040.",
-      "as": "বৃত্তীয় বিন্যাস = (n-1)! = 5040।"
+      "en": "The count is (8 - 1)! = 7! = 5040. 40320 is 8!, the row arrangement, 10080 is twice the answer, and 2520 is half of it. Check: eight people can sit round a circular table in 5040 ways.",
+      "as": "গণনা (8 - 1)! = 7! = 5040। 40320 হ'ল 8!, শাৰীৰ বিন্যাস, 10080 উত্তৰৰ দুগুণ, আৰু 2520 তাৰ আধা। পৰীক্ষা: আঠজনে বৃত্তাকাৰ মেজত 5040 পদ্ধতিত বহিব পাৰে। আটাইকেইটা আসন একে, গতিকে এজনক স্থিৰ কৰিলে বাকী সাতজনৰ ক্ৰমেই গণ্য হয়।"
     }
   },
   {
@@ -830,8 +830,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Each pair of the 10 people shakes hands once, so count the pairs: 10C2 = 10×9/2 = 45.",
-      "as": "10 জনৰ প্ৰতিজোৰে এবাৰ হাত মিলায়, সেয়ে যোৰ গণনা কৰা: 10C2 = 10×9/2 = 45।"
+      "en": "Each handshake joins two people, so the count is the number of pairs: 10C2 = (10 x 9)/2 = 45. 90 is 10P2, which counts every handshake twice, 100 is the square of 10, and 11 is one more than the number of people. Check: ten people shake hands 45 times in all.",
+      "as": "প্ৰতিটো হাত মিলোৱাই দুজনক জোৰে, গতিকে গণনা যোৰৰ সংখ্যা: 10C2 = (10 x 9)/2 = 45। 90 হ'ল 10P2, যি প্ৰতিটো হাত মিলোৱা দুবাৰ গণে, 100 দহৰ বৰ্গ, আৰু 11 মানুহৰ সংখ্যাতকৈ এটা বেছি। পৰীক্ষা: দহজনে মুঠতে 45 বাৰ হাত মিলায়।"
     }
   },
   {
@@ -861,8 +861,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Each pair of the 12 people shakes hands once, so count the pairs: 12C2 = 12×11/2 = 66.",
-      "as": "12 জনৰ প্ৰতিজোৰে এবাৰ হাত মিলায়, সেয়ে যোৰ গণনা কৰা: 12C2 = 12×11/2 = 66।"
+      "en": "The handshakes are the pairs of twelve people: 12C2 = (12 x 11)/2 = 66. 132 is 12P2, which double counts, 144 is the square of 12, and 13 is one more than the number of people. Check: twelve people shake hands 66 times.",
+      "as": "হাত মিলোৱা মানে বাৰজনৰ যোৰ: 12C2 = (12 x 11)/2 = 66। 132 হ'ল 12P2, যি দুবাৰ গণে, 144 বাৰৰ বৰ্গ, আৰু 13 মানুহৰ সংখ্যাতকৈ এটা বেছি। পৰীক্ষা: বাৰজনে 66 বাৰ হাত মিলায়। প্ৰতিজন মানুহে বাকী এঘাৰজনৰ লগত হাত মিলায়, কিন্তু প্ৰতিটো মিলন দুজনৰ মাজত হোৱা বাবে আধা কৰিব লাগে।"
     }
   },
   {
@@ -892,8 +892,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Each pair of the 15 people shakes hands once, so count the pairs: 15C2 = 15×14/2 = 105.",
-      "as": "15 জনৰ প্ৰতিজোৰে এবাৰ হাত মিলায়, সেয়ে যোৰ গণনা কৰা: 15C2 = 15×14/2 = 105।"
+      "en": "The count is 15C2 = (15 x 14)/2 = 105. 210 is 15P2 with the double count, 225 is the square of 15, and 16 is one more than the number of people. Check: fifteen people shake hands 105 times.",
+      "as": "গণনা 15C2 = (15 x 14)/2 = 105। 210 হ'ল দুবাৰ গণা 15P2, 225 পোন্ধৰৰ বৰ্গ, আৰু 16 মানুহৰ সংখ্যাতকৈ এটা বেছি। পৰীক্ষা: পোন্ধৰজনে 105 বাৰ হাত মিলায়। পোন্ধৰজনে চৈধ্যজনৰ লগত হাত মিলালে মুঠ 210 হয়, কিন্তু প্ৰতিটো মিলন দুবাৰ গণা হয়।"
     }
   },
   {
@@ -923,8 +923,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Each pair of the 20 people shakes hands once, so count the pairs: 20C2 = 20×19/2 = 190.",
-      "as": "20 জনৰ প্ৰতিজোৰে এবাৰ হাত মিলায়, সেয়ে যোৰ গণনা কৰা: 20C2 = 20×19/2 = 190।"
+      "en": "The count is 20C2 = (20 x 19)/2 = 190. 380 is 20P2, which counts each pair twice, 400 is the square of 20, and 21 is one more than the number of people. Check: twenty people shake hands 190 times.",
+      "as": "গণনা 20C2 = (20 x 19)/2 = 190। 380 হ'ল 20P2, যি প্ৰতিটো যোৰ দুবাৰ গণে, 400 বিশৰ বৰ্গ, আৰু 21 মানুহৰ সংখ্যাতকৈ এটা বেছি। পৰীক্ষা: বিশজনে 190 বাৰ হাত মিলায়। বিশজনে উনৈশজনৰ লগত হাত মিলালে 380 হয়, কিন্তু প্ৰতিটো মিলন দুজনৰ মাজত, গতিকে আধা কৰিলে 190।"
     }
   },
   {
@@ -954,8 +954,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Each pair of the 8 people shakes hands once, so count the pairs: 8C2 = 8×7/2 = 28.",
-      "as": "8 জনৰ প্ৰতিজোৰে এবাৰ হাত মিলায়, সেয়ে যোৰ গণনা কৰা: 8C2 = 8×7/2 = 28।"
+      "en": "The count is 8C2 = (8 x 7)/2 = 28. 56 is 8P2, which counts both orders of each pair, 64 is the square of 8, and 9 is one more than the number of people. Check: eight people shake hands 28 times.",
+      "as": "গণনা 8C2 = (8 x 7)/2 = 28। 56 হ'ল 8P2, যি প্ৰতিটো যোৰৰ দুয়ো ক্ৰম গণে, 64 আঠৰ বৰ্গ, আৰু 9 মানুহৰ সংখ্যাতকৈ এটা বেছি। পৰীক্ষা: আঠজনে 28 বাৰ হাত মিলায়। আঠজনে সাতজনৰ লগত হাত মিলালে 56 হয়, কিন্তু প্ৰতিটো মিলন দুবাৰ গণা হয়, গতিকে 28।"
     }
   },
   {
@@ -985,8 +985,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "First place has 5 choices, then 4, and so on: 5P3 = 60.",
-      "as": "প্ৰথম স্থানত 5 টা বিকল্প, তাৰ পিছত 4; সেয়ে 60।"
+      "en": "The hundreds place can take any of 5 digits, then the tens any of the 4 left, then the units any of the 3 left: 5 x 4 x 3 = 60. 125 is 5 cubed, which allows repetition, 10 is 5 + 5 and 120 is 5!, the arrangement of five digits. Check: 5 distinct digits give 60 three-digit numbers without repetition.",
+      "as": "শতকৰ ঠাইত 5 টা অংকৰ যিকোনো এটা, তাৰ পিছত দহকত বাকী 4 ৰ এটা, তাৰ পিছত এককত বাকী 3 ৰ এটা: 5 x 4 x 3 = 60। 125 হ'ল 5 ৰ ঘন, যি পুনৰাবৃত্তি অনুমতি দিয়ে, 10 হ'ল 5 + 5, আৰু 120 হ'ল 5!, পাঁচটা অংকৰ বিন্যাস। পৰীক্ষা: 5 টা ভিন্ন অংকৰ পৰা পুনৰাবৃত্তি নোহোৱাকৈ 60 টা তিনিঅংকৰ সংখ্যা হয়।"
     }
   },
   {
@@ -1016,8 +1016,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "First place has 6 choices, then 5, and so on: 6P3 = 120.",
-      "as": "প্ৰথম স্থানত 6 টা বিকল্প, তাৰ পিছত 5; সেয়ে 120।"
+      "en": "Each of the three places can take any of the six digits, and no digit repeats, so the count is 6 x 5 x 4 = 120. 216 is 6 cubed, which allows repetition, 20 is 6 + 6 + 6 plus two, and 240 doubles the answer. Check: 6 distinct digits give 120 three-digit numbers without repetition.",
+      "as": "তিনিও ঠাইত ছটা অংকৰ যিকোনো এটা বহিব পাৰে, আৰু কোনো অংকৰ পুনৰাবৃত্তি নহয়, গতিকে গণনা 6 x 5 x 4 = 120। 216 হ'ল 6 ৰ ঘন, যি পুনৰাবৃত্তি অনুমতি দিয়ে, 20 ভুল যোগ, আৰু 240 উত্তৰৰ দুগুণ। পৰীক্ষা: 6 টা ভিন্ন অংকৰ পৰা পুনৰাবৃত্তি নোহোৱাকৈ 120 টা তিনিঅংকৰ সংখ্যা হয়।"
     }
   },
   {
@@ -1047,8 +1047,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "First place has 4 choices, then 3, and so on: 4P2 = 12.",
-      "as": "প্ৰথম স্থানত 4 টা বিকল্প, তাৰ পিছত 3; সেয়ে 12।"
+      "en": "The tens place takes any of 4 digits and the units any of the remaining 3, so the count is 4 x 3 = 12. 16 is 4 squared, which allows the same digit twice, 6 is 3! and 24 is 4!. Check: 4 distinct digits give 12 two-digit numbers without repetition.",
+      "as": "দহকৰ ঠাইত 4 টা অংকৰ যিকোনো এটা আৰু এককত বাকী 3 ৰ এটা, গতিকে গণনা 4 x 3 = 12। 16 হ'ল 4 ৰ বৰ্গ, যি একেই অংক দুবাৰ ল'ব দিয়ে, 6 হ'ল 3! আৰু 24 হ'ল 4!। পৰীক্ষা: 4 টা ভিন্ন অংকৰ পৰা পুনৰাবৃত্তি নোহোৱাকৈ 12 টা দুঅংকৰ সংখ্যা হয়।"
     }
   },
   {
@@ -1078,8 +1078,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "First place has 7 choices, then 6, and so on: 7P3 = 210.",
-      "as": "প্ৰথম স্থানত 7 টা বিকল্প, তাৰ পিছত 6; সেয়ে 210।"
+      "en": "The places take 7, then 6, then 5 digits: 7 x 6 x 5 = 210. 343 is 7 cubed, which allows repetition, 35 is 7C3 and 420 doubles the answer. Check: 7 distinct digits give 210 three-digit numbers without repetition.",
+      "as": "ঠাইবোৰে 7, তাৰ পিছত 6, তাৰ পিছত 5 টা অংক লয়: 7 x 6 x 5 = 210। 343 হ'ল 7 ৰ ঘন, যি পুনৰাবৃত্তি দিয়ে, 35 হ'ল 7C3, আৰু 420 উত্তৰৰ দুগুণ। পৰীক্ষা: 7 টা ভিন্ন অংকৰ পৰা পুনৰাবৃত্তি নোহোৱাকৈ 210 টা তিনিঅংকৰ সংখ্যা হয়।"
     }
   },
   {
@@ -1109,8 +1109,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Each place has 4 choices, so the count is 4^3 = 64.",
-      "as": "প্ৰতিটো স্থানত 4 টা বিকল্প, সেয়ে 64।"
+      "en": "When repetition is allowed each of the three places can take any of the four digits, so the count is 4 x 4 x 4 = 64. 24 is 4!, the count without repetition, 128 doubles it, and 4 is the number of digits. Check: 4 digits with repetition allowed give 64 three-digit numbers.",
+      "as": "পুনৰাবৃত্তি অনুমতি থাকিলে তিনিও ঠাইত চাৰিটা অংকৰ যিকোনো এটা বহিব পাৰে, গতিকে গণনা 4 x 4 x 4 = 64। 24 হ'ল 4!, পুনৰাবৃত্তি নোহোৱা গণনা, 128 তাৰ দুগুণ, আৰু 4 অংকৰ সংখ্যা। পৰীক্ষা: পুনৰাবৃত্তিৰে 4 টা অংকৰ পৰা 64 টা তিনিঅংকৰ সংখ্যা হয়।"
     }
   },
   {
@@ -1140,8 +1140,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Each place has 3 choices, so the count is 3^2 = 9.",
-      "as": "প্ৰতিটো স্থানত 3 টা বিকল্প, সেয়ে 9।"
+      "en": "With repetition allowed both places take any of the three digits, so the count is 3 x 3 = 9. 6 is 3!, the count without repetition, 18 doubles it, and 3 is the number of digits. Check: 3 digits with repetition allowed give 9 two-digit numbers.",
+      "as": "পুনৰাবৃত্তি অনুমতি থাকিলে দুয়ো ঠাইত তিনিটা অংকৰ যিকোনো এটা বহে, গতিকে গণনা 3 x 3 = 9। 6 হ'ল 3!, পুনৰাবৃত্তি নোহোৱা গণনা, 18 তাৰ দুগুণ, আৰু 3 অংকৰ সংখ্যা। পৰীক্ষা: পুনৰাবৃত্তিৰে 3 টা অংকৰ পৰা 9 টা দুঅংকৰ সংখ্যা হয়।"
     }
   },
   {
@@ -1171,8 +1171,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Each place has 5 choices, so the count is 5^2 = 25.",
-      "as": "প্ৰতিটো স্থানত 5 টা বিকল্প, সেয়ে 25।"
+      "en": "Each place can take any of the five digits, so the count is 5 x 5 = 25. 20 is 5 x 4, the count without repetition, 10 is 5 + 5, and 50 doubles the answer. Check: 5 digits with repetition allowed give 25 two-digit numbers.",
+      "as": "প্ৰতিটো ঠাইত পাঁচটা অংকৰ যিকোনো এটা বহে, গতিকে গণনা 5 x 5 = 25। 20 হ'ল 5 x 4, পুনৰাবৃত্তি নোহোৱা গণনা, 10 হ'ল 5 + 5, আৰু 50 উত্তৰৰ দুগুণ। পৰীক্ষা: পুনৰাবৃত্তিৰে 5 টা অংকৰ পৰা 25 টা দুঅংকৰ সংখ্যা হয়।"
     }
   },
   {
@@ -1202,8 +1202,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Choose 1 man from 5 and 2 women from 4: 5C1 × 4C2 = 30.",
-      "as": "1 জন পুৰুষ আৰু 2 জন মহিলা বাছনি: 30 ধৰণ।"
+      "en": "The single man is chosen from 5 men and the two women from 4 women: 5C1 x 4C2 = 5 x 6 = 30. 84 is 9C3, the count if the gender condition were dropped, 60 is 5 x 12 and 20 is 5 x 4. Check: exactly one man and two women can be chosen in 30 ways.",
+      "as": "এজন মানুহ 5 জনৰ পৰা আৰু দুগৰাকী মহিলা 4 গৰাকীৰ পৰা বাছনি কৰা হয়: 5C1 x 4C2 = 5 x 6 = 30। 84 হ'ল 9C3, লিংগৰ চৰ্ত বাদ দিলে যি গণনা হয়, 60 হ'ল 5 x 12, আৰু 20 হ'ল 5 x 4। পৰীক্ষা: ঠিক এজন মানুহ আৰু দুগৰাকী মহিলা 30 পদ্ধতিত বাছনি কৰিব পাৰি।"
     }
   },
   {
@@ -1233,8 +1233,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Choose 1 man from 6 and 1 women from 3: 6C1 × 3C1 = 18.",
-      "as": "1 জন পুৰুষ আৰু 1 জন মহিলা বাছনি: 18 ধৰণ।"
+      "en": "One man comes from 6 and one woman from 3: 6C1 x 3C1 = 6 x 3 = 18. 36 is 9C2 with the condition dropped, 28 is 8C2, and 19 is a wrong sum. Check: exactly one man and one woman can be chosen in 18 ways.",
+      "as": "এজন মানুহ 6 জনৰ পৰা আৰু এগৰাকী মহিলা 3 গৰাকীৰ পৰা: 6C1 x 3C1 = 6 x 3 = 18। 36 হ'ল 9C2, চৰ্ত বাদ দিলে যি হয়, 28 হ'ল 8C2, আৰু 19 ভুল যোগ। পৰীক্ষা: ঠিক এজন মানুহ আৰু এগৰাকী মহিলা 18 পদ্ধতিত বাছনি কৰিব পাৰি।"
     }
   },
   {
@@ -1264,8 +1264,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Choose 1 man from 4 and 1 women from 4: 4C1 × 4C1 = 16.",
-      "as": "1 জন পুৰুষ আৰু 1 জন মহিলা বাছনি: 16 ধৰণ।"
+      "en": "One man from 4 and one woman from 4 gives 4C1 x 4C1 = 4 x 4 = 16. 28 is 8C2 without the condition, 32 doubles the answer, and 24 is 4 x 6. Check: the committee can be formed in 16 ways.",
+      "as": "4 জনৰ পৰা এজন মানুহ আৰু 4 গৰাকীৰ পৰা এগৰাকী মহিলা: 4C1 x 4C1 = 4 x 4 = 16। 28 হ'ল চৰ্ত নোহোৱা 8C2, 32 উত্তৰৰ দুগুণ, আৰু 24 হ'ল 4 x 6। পৰীক্ষা: সমিতিখন 16 পদ্ধতিত গঠন কৰিব পাৰি।"
     }
   },
   {
@@ -1295,8 +1295,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Total committees = 10C3 = 120; all-men committees = 6C3 = 20. At least one woman = 100.",
-      "as": "মুঠ 120, সকলো পুৰুষ 20; সেয়ে 100।"
+      "en": "It is quicker to subtract the all-men committees from the total: 10C3 - 6C3 = 120 - 20 = 100. 120 is every committee of three, 20 is the all-men count that must be removed, and 140 adds the two instead of subtracting. Check: of the 120 committees of three, 100 contain at least one woman.",
+      "as": "মুঠৰ পৰা অকল মানুহৰ সমিতি বাদ দিলে সহজ: 10C3 - 6C3 = 120 - 20 = 100। 120 হ'ল তিনিৰ প্ৰতিখন সমিতি, 20 হ'ল বাদ দিবলগীয়া অকল মানুহৰ গণনা, আৰু 140 এ বিয়োগৰ পৰিৱৰ্তে যোগ কৰে। পৰীক্ষা: 120 খন সমিতিৰ 100 খনত অন্ততঃ এগৰাকী মহিলা আছে।"
     }
   },
   {
@@ -1326,8 +1326,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Total committees = 12C3 = 220; all-men committees = 7C3 = 35. At least one woman = 185.",
-      "as": "মুঠ 220, সকলো পুৰুষ 35; সেয়ে 185।"
+      "en": "Total committees minus all-men committees: 12C3 - 7C3 = 220 - 35 = 185. 220 is all committees, 35 is the all-men count, and 255 adds them. Check: 185 of the 220 committees contain at least one woman.",
+      "as": "মুঠ সমিতিৰ পৰা অকল মানুহৰ সমিতি বাদ: 12C3 - 7C3 = 220 - 35 = 185। 220 হ'ল আটাইকেইখন সমিতি, 35 অকল মানুহৰ গণনা, আৰু 255 এ সিহঁত যোগ কৰে। পৰীক্ষা: 220 খনৰ 185 খনত অন্ততঃ এগৰাকী মহিলা আছে।"
     }
   },
   {
@@ -1357,8 +1357,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Total committees = 9C3 = 84; all-men committees = 5C3 = 10. At least one woman = 74.",
-      "as": "মুঠ 84, সকলো পুৰুষ 10; সেয়ে 74।"
+      "en": "Subtracting the all-men committees: 9C3 - 5C3 = 84 - 10 = 74. 84 is all committees, 10 is the all-men count, and 94 adds them. Check: 74 of the 84 committees contain at least one woman.",
+      "as": "অকল মানুহৰ সমিতি বাদ দি: 9C3 - 5C3 = 84 - 10 = 74। 84 হ'ল আটাইকেইখন সমিতি, 10 অকল মানুহৰ গণনা, আৰু 94 এ যোগ কৰে। পৰীক্ষা: 84 খনৰ 74 খনত অন্ততঃ এগৰাকী মহিলা আছে।"
     }
   },
   {
@@ -1388,8 +1388,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Diagonals = n(n-3)/2 = 6(6-3)/2 = 9.",
-      "as": "কৰ্ণ = 9।"
+      "en": "A hexagon has six vertices, and the segments joining them number 6C2 = 15; six of those are the sides, so the diagonals are 15 - 6 = 9. 15 is every joining segment, 18 is twice the answer, and 6 is the number of sides. Check: a six-sided polygon has 9 diagonals.",
+      "as": "ষড়ভুজত ছটা শীৰ্ষবিন্দু, আৰু সিহঁতক জোৰা ৰেখাখণ্ড 6C2 = 15; তাৰ ছটা বাহু, গতিকে কৰ্ণ 15 - 6 = 9। 15 হ'ল আটাইকেইটা জোৰা ৰেখাখণ্ড, 18 উত্তৰৰ দুগুণ, আৰু 6 বাহুৰ সংখ্যা। পৰীক্ষা: ছয়বাহু বহুভুজৰ 9 টা কৰ্ণ থাকে।"
     }
   },
   {
@@ -1419,8 +1419,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Diagonals = n(n-3)/2 = 8(8-3)/2 = 20.",
-      "as": "কৰ্ণ = 20।"
+      "en": "The vertices give 8C2 = 28 joining segments, and eight of them are sides, so the diagonals are 28 - 8 = 20. 28 is all segments, 40 doubles the answer, and 8 is the number of sides. Check: an eight-sided polygon has 20 diagonals.",
+      "as": "শীৰ্ষবিন্দুৱে 8C2 = 28 টা জোৰা ৰেখাখণ্ড দিয়ে, তাৰ আঠটা বাহু, গতিকে কৰ্ণ 28 - 8 = 20। 28 হ'ল আটাইকেইটা ৰেখাখণ্ড, 40 উত্তৰৰ দুগুণ, আৰু 8 বাহুৰ সংখ্যা। পৰীক্ষা: আঠবাহু বহুভুজৰ 20 টা কৰ্ণ থাকে।"
     }
   },
   {
@@ -1450,8 +1450,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Diagonals = n(n-3)/2 = 10(10-3)/2 = 35.",
-      "as": "কৰ্ণ = 35।"
+      "en": "Ten vertices give 10C2 = 45 segments, and ten are sides, so the diagonals are 45 - 10 = 35. 45 is all segments, 70 doubles the answer, and 10 is the number of sides. Check: a ten-sided polygon has 35 diagonals.",
+      "as": "দহটা শীৰ্ষবিন্দুৱে 10C2 = 45 টা ৰেখাখণ্ড দিয়ে, তাৰ দহটা বাহু, গতিকে কৰ্ণ 45 - 10 = 35। 45 হ'ল আটাইকেইটা ৰেখাখণ্ড, 70 উত্তৰৰ দুগুণ, আৰু 10 বাহুৰ সংখ্যা। পৰীক্ষা: দহবাহু বহুভুজৰ 35 টা কৰ্ণ থাকে।"
     }
   },
   {
@@ -1481,8 +1481,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Diagonals = n(n-3)/2 = 12(12-3)/2 = 54.",
-      "as": "কৰ্ণ = 54।"
+      "en": "Twelve vertices give 12C2 = 66 segments, and twelve are sides, so the diagonals are 66 - 12 = 54. 66 is all segments, 108 doubles the answer, and 12 is the number of sides. Check: a twelve-sided polygon has 54 diagonals.",
+      "as": "বাৰটা শীৰ্ষবিন্দুৱে 12C2 = 66 টা ৰেখাখণ্ড দিয়ে, তাৰ বাৰটা বাহু, গতিকে কৰ্ণ 66 - 12 = 54। 66 হ'ল আটাইকেইটা ৰেখাখণ্ড, 108 উত্তৰৰ দুগুণ, আৰু 12 বাহুৰ সংখ্যা। পৰীক্ষা: বাৰবাহু বহুভুজৰ 54 টা কৰ্ণ থাকে।"
     }
   },
   {
@@ -1512,8 +1512,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Diagonals = n(n-3)/2 = 15(15-3)/2 = 90.",
-      "as": "কৰ্ণ = 90।"
+      "en": "Fifteen vertices give 15C2 = 105 segments, and fifteen are sides, so the diagonals are 105 - 15 = 90. 105 is all segments, 180 doubles the answer, and 15 is the number of sides. Check: a fifteen-sided polygon has 90 diagonals.",
+      "as": "পোন্ধৰটা শীৰ্ষবিন্দুৱে 15C2 = 105 টা ৰেখাখণ্ড দিয়ে, তাৰ পোন্ধৰটা বাহু, গতিকে কৰ্ণ 105 - 15 = 90। 105 হ'ল আটাইকেইটা ৰেখাখণ্ড, 180 উত্তৰৰ দুগুণ, আৰু 15 বাহুৰ সংখ্যা। পৰীক্ষা: পোন্ধৰবাহু বহুভুজৰ 90 টা কৰ্ণ থাকে।"
     }
   },
   {
@@ -1543,8 +1543,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Each ball has 2 choices, so the count is 2^3 = 8.",
-      "as": "প্ৰতিটো বলৰ 2 টা বিকল্প, সেয়ে 8।"
+      "en": "Each ball independently goes to one of two boxes, so the count is 2^3 = 8. 16 is 2^4, the count for four balls, 3 is the number of balls, and 0 would mean no distribution is possible. Check: three distinct balls fall into two boxes in 8 ways.",
+      "as": "প্ৰতিটো বল স্বতন্ত্ৰভাৱে দুটা বাকচৰ এটালৈ যায়, গতিকে গণনা 2^3 = 8। 16 হ'ল 2^4, চাৰিটা বলৰ গণনা, 3 বলৰ সংখ্যা, আৰু 0 ৰ অৰ্থ কোনো বিতৰণ সম্ভৱ নহয়। পৰীক্ষা: তিনিটা ভিন্ন বল দুটা বাকচত 8 পদ্ধতিত পৰে।"
     }
   },
   {
@@ -1574,8 +1574,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Each ball has 3 choices, so the count is 3^4 = 81.",
-      "as": "প্ৰতিটো বলৰ 3 টা বিকল্প, সেয়ে 81।"
+      "en": "Every ball has three choices, so the count is 3^4 = 81. 162 doubles the answer, 4 is the number of balls, and 0 would mean no distribution exists. Check: four distinct balls fall into three boxes in 81 ways.",
+      "as": "প্ৰতিটো বলৰ তিনিটা বাছনি, গতিকে গণনা 3^4 = 81। 162 উত্তৰৰ দুগুণ, 4 বলৰ সংখ্যা, আৰু 0 ৰ অৰ্থ কোনো বিতৰণ নাই। পৰীক্ষা: চাৰিটা ভিন্ন বল তিনি বাকচত 81 পদ্ধতিত পৰে। অৰ্থাৎ 81 টা ভিন্ন বিতৰণ সম্ভৱ, য'ত কোনো বাকচ খালী থাকিলেও সমস্যা নাই।"
     }
   },
   {
@@ -1605,8 +1605,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Each ball has 2 choices, so the count is 2^5 = 32.",
-      "as": "প্ৰতিটো বলৰ 2 টা বিকল্প, সেয়ে 32।"
+      "en": "Each of the five balls picks one of two boxes, so the count is 2^5 = 32. 64 is 2^6, the count for six balls, 10 is 5 x 2, and 0 would mean no distribution. Check: five distinct balls fall into two boxes in 32 ways.",
+      "as": "পাঁচোটা বলৰ প্ৰতিটোৱে দুটা বাকচৰ এটা বাছে, গতিকে গণনা 2^5 = 32। 64 হ'ল 2^6, ছটা বলৰ গণনা, 10 হ'ল 5 x 2, আৰু 0 ৰ অৰ্থ কোনো বিতৰণ নাই। পৰীক্ষা: পাঁচটা ভিন্ন বল দুটা বাকচত 32 পদ্ধতিত পৰে।"
     }
   },
   {
@@ -1636,8 +1636,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Arranging 2 out of 6 respects order, so use 6P2 = 6!/(6−2)! = 6 × 5 = 30.",
-      "as": "6 ৰপৰা 2 সজোৱাত ক্ৰম গুৰুত্বপূৰ্ণ, সেয়ে 6P2 = 6!/(6−2)! = 6 × 5 = 30।"
+      "en": "6P2 = 6 x 5 = 30. 15 is 6C2, which counts each pair once instead of twice, 60 doubles the answer, and 720 is 6!. Check: 6P2 equals 30 ordered pairs. The product has two factors because two items are taken, and each factor is one less than the one before.",
+      "as": "6P2 = 6 x 5 = 30। 15 হ'ল 6C2, যি প্ৰতিটো যোৰ এবাৰহে গণে, 60 উত্তৰৰ দুগুণ, আৰু 720 হ'ল 6!। পৰীক্ষা: 6P2 = 30 ক্ৰমযুক্ত যোৰ। দুটা উৎপাদক আছে কাৰণ দুটা বস্তু লোৱা হয়, আৰু প্ৰতিটো উৎপাদক আগৰটোতকৈ এটা কম।"
     }
   },
   {
@@ -1667,8 +1667,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Arranging 4 out of 7 respects order, so use 7P4 = 7!/(7−4)! = 7 × 6 × 5 × 4 = 840.",
-      "as": "7 ৰপৰা 4 সজোৱাত ক্ৰম গুৰুত্বপূৰ্ণ, সেয়ে 7P4 = 7!/(7−4)! = 7 × 6 × 5 × 4 = 840।"
+      "en": "7P4 = 7 x 6 x 5 x 4 = 840. 35 is 7C4, 420 is half the permutation, and 1680 doubles it. Check: 7P4, four items in order from seven, is 840. Four factors are multiplied because four of the seven items are taken, one fewer at each step.",
+      "as": "7P4 = 7 x 6 x 5 x 4 = 840। 35 হ'ল 7C4, 420 বিন্যাসৰ আধা, আৰু 1680 তাৰ দুগুণ। পৰীক্ষা: সাতটাৰ পৰা চাৰিটা ক্ৰমত ল'লে 7P4 = 840। চাৰিটা উৎপাদক গুণ কৰা হয়, কাৰণ সাতটাৰ পৰা চাৰিটা লোৱা হয়, প্ৰতি পদক্ষেপতে এটা কমি যায়।"
     }
   },
   {
@@ -1698,8 +1698,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Arranging 3 out of 8 respects order, so use 8P3 = 8!/(8−3)! = 8 × 7 × 6 = 336.",
-      "as": "8 ৰপৰা 3 সজোৱাত ক্ৰম গুৰুত্বপূৰ্ণ, সেয়ে 8P3 = 8!/(8−3)! = 8 × 7 × 6 = 336।"
+      "en": "8P3 = 8 x 7 x 6 = 336. 56 is 8C3, 168 is half the permutation, and 672 doubles it. Check: 8P3 equals 336 ordered selections. Three factors appear because three of the eight items are taken, each one lower than the last.",
+      "as": "8P3 = 8 x 7 x 6 = 336। 56 হ'ল 8C3, 168 বিন্যাসৰ আধা, আৰু 672 তাৰ দুগুণ। পৰীক্ষা: 8P3 = 336 ক্ৰমযুক্ত বাছনি। তিনিটা উৎপাদক, কাৰণ আঠটাৰ পৰা তিনিটা লোৱা হয়, নাই নাই কমি যায়।"
     }
   },
   {
@@ -1729,8 +1729,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Arranging 3 out of 9 respects order, so use 9P3 = 9!/(9−3)! = 9 × 8 × 7 = 504.",
-      "as": "9 ৰপৰা 3 সজোৱাত ক্ৰম গুৰুত্বপূৰ্ণ, সেয়ে 9P3 = 9!/(9−3)! = 9 × 8 × 7 = 504।"
+      "en": "9P3 = 9 x 8 x 7 = 504. 84 is 9C3, 252 is half the permutation, and 1008 doubles it. Check: 9P3 equals 504 ordered selections. Three factors appear because three of the nine items are taken, counting down from nine.",
+      "as": "9P3 = 9 x 8 x 7 = 504। 84 হ'ল 9C3, 252 বিন্যাসৰ আধা, আৰু 1008 তাৰ দুগুণ। পৰীক্ষা: 9P3 = 504 ক্ৰমযুক্ত বাছনি। তিনিটা উৎপাদক, কাৰণ নটাৰ পৰা তিনিটা লোৱা হয়, নটৰ পৰা আৰম্ভ কৰি।"
     }
   },
   {
@@ -1760,8 +1760,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Choosing 2 from 11 ignores order, so use 11C2 = 11!/(2!×9!) = (11 × 10)/(2 × 1) = 55.",
-      "as": "11 ৰপৰা 2 বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে 11C2 = 11!/(2!×9!) = 55।"
+      "en": "11C2 = (11 x 10)/2 = 55. 110 is 11P2, which counts each pair twice, 27 is a wrong division, and 11 is the number itself. Check: 11C2, the number of pairs from eleven items, is 55.",
+      "as": "11C2 = (11 x 10)/2 = 55। 110 হ'ল 11P2, যি প্ৰতিটো যোৰ দুবাৰ গণে, 27 ভুল হৰণ, আৰু 11 সংখ্যাটো নিজেই। পৰীক্ষা: এঘাৰটা বস্তুৰ পৰা যোৰৰ সংখ্যা 11C2 = 55। গতিকে হৰ 2! = 2, যি প্ৰতিটো যোৰৰ দুয়ো ক্ৰমক এটা কৰি দিয়ে।"
     }
   },
   {
@@ -1791,8 +1791,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Choosing 3 from 13 ignores order, so use 13C3 = 13!/(3!×10!) = (13 × 12 × 11)/(3 × 2 × 1) = 286.",
-      "as": "13 ৰপৰা 3 বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে 13C3 = 13!/(3!×10!) = 286।"
+      "en": "13C3 = (13 x 12 x 11)/6 = 1716/6 = 286. 1716 is 13P3 before dividing by 3!, 572 doubles the answer, and 143 halves it. Check: 13C3 equals 286. The numerator is 13P3 and the denominator is 3!, the number of orders in which three chosen items can appear.",
+      "as": "13C3 = (13 x 12 x 11)/6 = 1716/6 = 286। 1716 হ'ল 3! ৰে হৰণৰ আগৰ 13P3, 572 উত্তৰৰ দুগুণ, আৰু 143 তাৰ আধা। পৰীক্ষা: 13C3 = 286। লৱ 13P3 আৰু হৰ 3!, অৰ্থাৎ বাছনি কৰা তিনিটা বস্তুৰ ক্ৰমৰ সংখ্যা।"
     }
   },
   {
@@ -1822,8 +1822,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Choosing 3 from 7 ignores order, so use 7C3 = 7!/(3!×4!) = (7 × 6 × 5)/(3 × 2 × 1) = 35.",
-      "as": "7 ৰপৰা 3 বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে 7C3 = 7!/(3!×4!) = 35।"
+      "en": "7C3 = (7 x 6 x 5)/6 = 35. 210 is 7P3, which orders the three items, 70 doubles the answer, and 17 is a wrong division. Check: 7C3, choosing three from seven without order, is 35.",
+      "as": "7C3 = (7 x 6 x 5)/6 = 35। 210 হ'ল 7P3, যি তিনিটা বস্তুক ক্ৰমত ৰাখে, 70 উত্তৰৰ দুগুণ, আৰু 17 ভুল হৰণ। পৰীক্ষা: সাতটাৰ পৰা তিনিটা ক্ৰম নধৰাকৈ বাছনি 7C3 = 35। গতিকে 3! = 6 ৰে হৰণ কৰিলে ক্ৰম বাদ পৰে আৰু কেৱল বাছনিখিনি থাকে।"
     }
   },
   {
@@ -1853,8 +1853,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Choosing 4 from 10 ignores order, so use 10C4 = 10!/(4!×6!) = (10 × 9 × 8 × 7)/(4 × 3 × 2 × 1) = 210.",
-      "as": "10 ৰপৰা 4 বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে 10C4 = 10!/(4!×6!) = 210।"
+      "en": "10C4 = (10 x 9 x 8 x 7)/(4 x 3 x 2 x 1) = 5040/24 = 210. 5040 is 10P4 before dividing by 4!, 420 doubles the answer, and 105 halves it. Check: 10C4 equals 210.",
+      "as": "10C4 = (10 x 9 x 8 x 7)/(4 x 3 x 2 x 1) = 5040/24 = 210। 5040 হ'ল 4! ৰে হৰণৰ আগৰ 10P4, 420 উত্তৰৰ দুগুণ, আৰু 105 তাৰ আধা। পৰীক্ষা: 10C4 = 210।"
     }
   },
   {
@@ -1884,8 +1884,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Choosing 2 from 6 ignores order, so use 6C2 = 6!/(2!×4!) = (6 × 5)/(2 × 1) = 15.",
-      "as": "6 ৰপৰা 2 বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে 6C2 = 6!/(2!×4!) = 15।"
+      "en": "6C2 = (6 x 5)/2 = 15. 30 is 6P2, which counts each pair in both orders, 7 is one more than the number itself, and 6 is the number itself. Check: 6C2, the number of pairs from six items, is 15.",
+      "as": "6C2 = (6 x 5)/2 = 15। 30 হ'ল 6P2, যি প্ৰতিটো যোৰ দুয়ো ক্ৰমত গণে, 7 সংখ্যাটোতকৈ এটা বেছি, আৰু 6 সংখ্যাটো নিজেই। পৰীক্ষা: ছটা বস্তুৰ পৰা যোৰৰ সংখ্যা 6C2 = 15। গতিকে 2! = 2 ৰে হৰণ কৰিলে যোৰৰ ক্ৰম বাদ পৰে, কাৰণ AB আৰু BA একেই যোৰ।"
     }
   },
   {
@@ -1915,8 +1915,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Arrangements = 11!/(product of repeated factorials) = 34650.",
-      "as": "বিন্যাস = 34650।"
+      "en": "MISSISSIPPI has eleven letters: M once, I four times, S four times and P twice, so the arrangements are 11!/(4! x 4! x 2!) = 39916800/1152 = 34650. 39916800 is 11! with no division, 69300 divides by 4! only once, and 17325 halves the answer. Check: MISSISSIPPI can be arranged in 34650 distinct ways.",
+      "as": "MISSISSIPPI শব্দত এঘাৰটা আখৰ: M এবাৰ, I চাৰিবাৰ, S চাৰিবাৰ আৰু P দুবাৰ, গতিকে বিন্যাস 11!/(4! x 4! x 2!) = 39916800/1152 = 34650। 39916800 কোনো হৰণ নকৰা 11!, 69300 এ কেৱল এবাৰ 4! ৰে হৰণ কৰে, আৰু 17325 এ উত্তৰ আধা কৰে। পৰীক্ষা: MISSISSIPPI 34650 ভিন্ন পদ্ধতিত সজাব পাৰি।"
     }
   },
   {
@@ -1946,16 +1946,16 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Arrangements = 6!/(product of repeated factorials) = 180.",
-      "as": "বিন্যাস = 180।"
+      "en": "LETTER has six letters with T twice and E twice, so the arrangements are 6!/(2! x 2!) = 720/4 = 180. 720 is 6! with no division, 360 divides by only one repeat, and 90 halves the answer again. Check: LETTER can be arranged in 180 distinct ways.",
+      "as": "LETTER শব্দত ছটা আখৰ, T দুবাৰ আৰু E দুবাৰ, গতিকে বিন্যাস 6!/(2! x 2!) = 720/4 = 180। 720 কোনো হৰণ নকৰা 6!, 360 এ কেৱল এটা পুনৰাবৃত্তিৰে হৰণ কৰে, আৰু 90 এ উত্তৰক পুনৰ আধা কৰে। পৰীক্ষা: LETTER 180 ভিন্ন পদ্ধতিত সজাব পাৰি।"
     }
   },
   {
     "id": "num-permutation-combination-062",
     "leaf": "permutation-combination",
     "q": {
-      "en": "Find the number of distinct arrangements of the letters of the word APPLE.",
-      "as": "APPLE শব্দৰ আখৰবোৰৰ পৰা পোৱা বিভিন্ন বিন্যাসৰ সংখ্যা নিৰ্ণয় কৰা।"
+      "en": "Find the number of distinct arrangements of the letters of the word HAPPY.",
+      "as": "HAPPY শব্দটোৰ আখৰবোৰেৰে গঠন কৰিব পৰা ভিন্ন বিন্যাসৰ সংখ্যা নিৰ্ণয় কৰা।"
     },
     "options": [
       {
@@ -1977,8 +1977,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Arrangements = 5!/(product of repeated factorials) = 60.",
-      "as": "বিন্যাস = 60।"
+      "en": "HAPPY has five letters with P twice, so the arrangements are 5!/2! = 120/2 = 60. 120 is 5! with no division, 30 divides by 2! twice, and 24 is 4!. Check: HAPPY can be arranged in 60 distinct ways.",
+      "as": "HAPPY শব্দত পাঁচটা আখৰ, P দুবাৰ, গতিকে বিন্যাস 5!/2! = 120/2 = 60। 120 কোনো হৰণ নকৰা 5!, 30 এ 2! ৰে দুবাৰ হৰণ কৰে, আৰু 24 হ'ল 4!। পৰীক্ষা: HAPPY 60 ভিন্ন পদ্ধতিত সজাব পাৰি।"
     }
   },
   {
@@ -2008,8 +2008,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Arrangements = 7!/(product of repeated factorials) = 1260.",
-      "as": "বিন্যাস = 1260।"
+      "en": "BALLOON has seven letters with L twice and O twice, so the arrangements are 7!/(2! x 2!) = 5040/4 = 1260. 5040 is 7! with no division, 2520 divides by only one repeat, and 630 halves the answer again. Check: BALLOON can be arranged in 1260 distinct ways.",
+      "as": "BALLOON শব্দত সাতটা আখৰ, L দুবাৰ আৰু O দুবাৰ, গতিকে বিন্যাস 7!/(2! x 2!) = 5040/4 = 1260। 5040 কোনো হৰণ নকৰা 7!, 2520 এ কেৱল এটা পুনৰাবৃত্তিৰে হৰণ কৰে, আৰু 630 এ উত্তৰক পুনৰ আধা কৰে। পৰীক্ষা: BALLOON 1260 ভিন্ন পদ্ধতিত সজাব পাৰি।"
     }
   },
   {
@@ -2039,8 +2039,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Choosing 2 from 14 ignores order, so use 14C2 = 14!/(2!×12!) = (14 × 13)/(2 × 1) = 91.",
-      "as": "14 ৰপৰা 2 বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে 14C2 = 14!/(2!×12!) = 91।"
+      "en": "The number of pairs is 14C2 = (14 x 13)/2 = 91. 182 is 14P2, which counts each pair twice, 45 is 10C2, and 14 is the number of people. Check: two members can be chosen from fourteen people in 91 ways.",
+      "as": "যোৰৰ সংখ্যা 14C2 = (14 x 13)/2 = 91। 182 হ'ল 14P2, যি প্ৰতিটো যোৰ দুবাৰ গণে, 45 হ'ল 10C2, আৰু 14 মানুহৰ সংখ্যা। পৰীক্ষা: চৈধ্যজনৰ পৰা দুজন সদস্য 91 পদ্ধতিত বাছনি কৰিব পাৰি। গতিকে হৰ 2! = 2, যি প্ৰতিটো যোৰৰ দুয়ো ক্ৰমক এটা কৰি দিয়ে।"
     }
   },
   {
@@ -2070,8 +2070,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Choosing 3 from 20 ignores order, so use 20C3 = 20!/(3!×17!) = (20 × 19 × 18)/(3 × 2 × 1) = 1,140.",
-      "as": "20 ৰপৰা 3 বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে 20C3 = 20!/(3!×17!) = 1,140।"
+      "en": "The count is 20C3 = (20 x 19 x 18)/6 = 6840/6 = 1140. 6840 is 20P3 before dividing by 3!, 2280 doubles the answer, and 570 halves it. Check: three members can be chosen from twenty people in 1140 ways.",
+      "as": "গণনা 20C3 = (20 x 19 x 18)/6 = 6840/6 = 1140। 6840 হ'ল 3! ৰে হৰণৰ আগৰ 20P3, 2280 উত্তৰৰ দুগুণ, আৰু 570 তাৰ আধা। পৰীক্ষা: বিশজনৰ পৰা তিনি সদস্য 1140 পদ্ধতিত বাছনি কৰিব পাৰি।"
     }
   },
   {
@@ -2101,8 +2101,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Choosing 4 from 11 ignores order, so use 11C4 = 11!/(4!×7!) = (11 × 10 × 9 × 8)/(4 × 3 × 2 × 1) = 330.",
-      "as": "11 ৰপৰা 4 বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে 11C4 = 11!/(4!×7!) = 330।"
+      "en": "The count is 11C4 = (11 x 10 x 9 x 8)/24 = 7920/24 = 330. 7920 is 11P4 before dividing by 4!, 660 doubles the answer, and 165 halves it. Check: four members can be chosen from eleven people in 330 ways.",
+      "as": "গণনা 11C4 = (11 x 10 x 9 x 8)/24 = 7920/24 = 330। 7920 হ'ল 4! ৰে হৰণৰ আগৰ 11P4, 660 উত্তৰৰ দুগুণ, আৰু 165 তাৰ আধা। পৰীক্ষা: এঘাৰজনৰ পৰা চাৰিজন সদস্য 330 পদ্ধতিত বাছনি কৰিব পাৰি।"
     }
   },
   {
@@ -2132,8 +2132,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Circular arrangements = (n-1)! = 40320.",
-      "as": "বৃত্তীয় বিন্যাস = 40320।"
+      "en": "The circular count is (9 - 1)! = 8! = 40320. 362880 is 9!, the row arrangement, 80640 doubles the answer, and 20160 halves it. Check: nine people can sit round a circular table in 40320 ways.",
+      "as": "বৃত্তাকাৰ গণনা (9 - 1)! = 8! = 40320। 362880 হ'ল 9!, শাৰীৰ বিন্যাস, 80640 উত্তৰৰ দুগুণ, আৰু 20160 তাৰ আধা। পৰীক্ষা: নজনে বৃত্তাকাৰ মেজত 40320 পদ্ধতিত বহিব পাৰে। আটাইকেইটা আসন একে, গতিকে এজনক স্থিৰ কৰি বাকী আঠজনক সজালেই হয়।"
     }
   },
   {
@@ -2163,8 +2163,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Circular arrangements = (n-1)! = 362880.",
-      "as": "বৃত্তীয় বিন্যাস = 362880।"
+      "en": "The count is (10 - 1)! = 9! = 362880. 3628800 is 10!, which counts the ten rotations as different, 725760 doubles the answer, and 181440 halves it. Check: ten people can sit round a circular table in 362880 ways.",
+      "as": "গণনা (10 - 1)! = 9! = 362880। 3628800 হ'ল 10!, যি দহটা ঘূৰ্ণনক বেলেগ বুলি গণে, 725760 উত্তৰৰ দুগুণ, আৰু 181440 তাৰ আধা। পৰীক্ষা: দহজনে বৃত্তাকাৰ মেজত 362880 পদ্ধতিত বহিব পাৰে। মেজ ঘূৰালে কাৰো স্থান সলনি নহয়, গতিকে দহটা ঘূৰ্ণন বাদ দিব লাগে।"
     }
   },
   {
@@ -2194,8 +2194,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Circular arrangements = (n-1)! = 39916800.",
-      "as": "বৃত্তীয় বিন্যাস = 39916800।"
+      "en": "The count is (12 - 1)! = 11! = 39916800. 479001600 is 12!, the row arrangement, 79833600 doubles the answer, and 19958400 halves it. Check: twelve people can sit round a circular table in 39916800 ways.",
+      "as": "গণনা (12 - 1)! = 11! = 39916800। 479001600 হ'ল 12!, শাৰীৰ বিন্যাস, 79833600 উত্তৰৰ দুগুণ, আৰু 19958400 তাৰ আধা। পৰীক্ষা: বাৰজনে বৃত্তাকাৰ মেজত 39916800 পদ্ধতিত বহিব পাৰে। এজনক স্থিৰ কৰিলে বাকী এঘাৰজনৰ ক্ৰমহে গণ্য, গতিকে 11! = 39916800।"
     }
   },
   {
@@ -2225,8 +2225,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Each pair of the 6 people shakes hands once, so count the pairs: 6C2 = 6×5/2 = 15.",
-      "as": "6 জনৰ প্ৰতিজোৰে এবাৰ হাত মিলায়, সেয়ে যোৰ গণনা কৰা: 6C2 = 6×5/2 = 15।"
+      "en": "The handshakes are the pairs of six people: 6C2 = (6 x 5)/2 = 15. 30 is 6P2, which counts each handshake twice, 36 is the square of 6, and 7 is one more than the number of people. Check: six people shake hands 15 times.",
+      "as": "হাত মিলোৱা মানে ছজনৰ যোৰ: 6C2 = (6 x 5)/2 = 15। 30 হ'ল 6P2, যি প্ৰতিটো মিলন দুবাৰ গণে, 36 ছৰ বৰ্গ, আৰু 7 মানুহৰ সংখ্যাতকৈ এটা বেছি। পৰীক্ষা: ছজনে 15 বাৰ হাত মিলায়।"
     }
   },
   {
@@ -2256,8 +2256,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Each pair of the 9 people shakes hands once, so count the pairs: 9C2 = 9×8/2 = 36.",
-      "as": "9 জনৰ প্ৰতিজোৰে এবাৰ হাত মিলায়, সেয়ে যোৰ গণনা কৰা: 9C2 = 9×8/2 = 36।"
+      "en": "The count is 9C2 = (9 x 8)/2 = 36. 72 is 9P2 with the double count, 81 is the square of 9, and 10 is one more than the number of people. Check: nine people shake hands 36 times.",
+      "as": "গণনা 9C2 = (9 x 8)/2 = 36। 72 হ'ল দুবাৰ গণা 9P2, 81 নটৰ বৰ্গ, আৰু 10 মানুহৰ সংখ্যাতকৈ এটা বেছি। পৰীক্ষা: নজনে 36 বাৰ হাত মিলায়। প্ৰতিটো মিলন দুজনৰ মাজত হোৱা বাবে 72 ক আধা কৰিলে 36 হয়।"
     }
   },
   {
@@ -2287,8 +2287,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Each pair of the 11 people shakes hands once, so count the pairs: 11C2 = 11×10/2 = 55.",
-      "as": "11 জনৰ প্ৰতিজোৰে এবাৰ হাত মিলায়, সেয়ে যোৰ গণনা কৰা: 11C2 = 11×10/2 = 55।"
+      "en": "The count is 11C2 = (11 x 10)/2 = 55. 110 is 11P2, which counts each pair twice, 121 is the square of 11, and 12 is one more than the number of people. Check: eleven people shake hands 55 times.",
+      "as": "গণনা 11C2 = (11 x 10)/2 = 55। 110 হ'ল 11P2, যি প্ৰতিটো যোৰ দুবাৰ গণে, 121 এঘাৰৰ বৰ্গ, আৰু 12 মানুহৰ সংখ্যাতকৈ এটা বেছি। পৰীক্ষা: এঘাৰজনে 55 বাৰ হাত মিলায়। এঘাৰজনে দহজনৰ লগত হাত মিলালে 110 হয়, কিন্তু প্ৰতিটো মিলন দুবাৰ গণা হয়।"
     }
   },
   {
@@ -2318,8 +2318,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Each pair of the 25 people shakes hands once, so count the pairs: 25C2 = 25×24/2 = 300.",
-      "as": "25 জনৰ প্ৰতিজোৰে এবাৰ হাত মিলায়, সেয়ে যোৰ গণনা কৰা: 25C2 = 25×24/2 = 300।"
+      "en": "The count is 25C2 = (25 x 24)/2 = 300. 600 is 25P2 with the double count, 625 is the square of 25, and 26 is one more than the number of people. Check: twenty-five people shake hands 300 times.",
+      "as": "গণনা 25C2 = (25 x 24)/2 = 300। 600 হ'ল দুবাৰ গণা 25P2, 625 পঁচিশৰ বৰ্গ, আৰু 26 মানুহৰ সংখ্যাতকৈ এটা বেছি। পৰীক্ষা: পঁচিশজনে 300 বাৰ হাত মিলায়। পঁচিশজনে চৌবিশজনৰ লগত হাত মিলালে 600 হয়, কিন্তু প্ৰতিটো মিলন দুবাৰ গণা হয়।"
     }
   },
   {
@@ -2349,8 +2349,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Arranging 2 out of 8 respects order, so use 8P2 = 8!/(8−2)! = 8 × 7 = 56.",
-      "as": "8 ৰপৰা 2 সজোৱাত ক্ৰম গুৰুত্বপূৰ্ণ, সেয়ে 8P2 = 8!/(8−2)! = 8 × 7 = 56।"
+      "en": "The tens place takes any of 8 digits and the units any of the 7 left, so the count is 8 x 7 = 56. 64 is 8 squared, which allows repetition, 28 is 8C2, and 112 doubles the answer. Check: 8 distinct digits give 56 two-digit numbers without repetition.",
+      "as": "দহকৰ ঠাইত 8 টা অংকৰ যিকোনো এটা আৰু এককত বাকী 7 ৰ এটা, গতিকে গণনা 8 x 7 = 56। 64 হ'ল 8 ৰ বৰ্গ, যি পুনৰাবৃত্তি দিয়ে, 28 হ'ল 8C2, আৰু 112 উত্তৰৰ দুগুণ। পৰীক্ষা: 8 টা ভিন্ন অংকৰ পৰা পুনৰাবৃত্তি নোহোৱাকৈ 56 টা দুঅংকৰ সংখ্যা হয়।"
     }
   },
   {
@@ -2380,8 +2380,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "A polygon with 7 sides has n(n−3)/2 diagonals = 7(7−3)/2 = 7×4/2 = 14.",
-      "as": "7 বাহুযুক্ত বহুভুজৰ কৰ্ণৰ সংখ্যা n(n−3)/2 = 7(7−3)/2 = 14।"
+      "en": "Seven vertices give 7C2 = 21 segments, and seven are sides, so the diagonals are 21 - 7 = 14. 21 is all segments, 28 doubles the answer, and 7 is the number of sides. Check: a seven-sided polygon has 14 diagonals.",
+      "as": "সাতটা শীৰ্ষবিন্দুৱে 7C2 = 21 টা ৰেখাখণ্ড দিয়ে, তাৰ সাতটা বাহু, গতিকে কৰ্ণ 21 - 7 = 14। 21 হ'ল আটাইকেইটা ৰেখাখণ্ড, 28 উত্তৰৰ দুগুণ, আৰু 7 বাহুৰ সংখ্যা। পৰীক্ষা: সাতবাহু বহুভুজৰ 14 টা কৰ্ণ থাকে।"
     }
   },
   {
@@ -2411,8 +2411,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "A polygon with 9 sides has n(n−3)/2 diagonals = 9(9−3)/2 = 9×6/2 = 27.",
-      "as": "9 বাহুযুক্ত বহুভুজৰ কৰ্ণৰ সংখ্যা n(n−3)/2 = 9(9−3)/2 = 27।"
+      "en": "Nine vertices give 9C2 = 36 segments, and nine are sides, so the diagonals are 36 - 9 = 27. 36 is all segments, 54 doubles the answer, and 9 is the number of sides. Check: a nine-sided polygon has 27 diagonals.",
+      "as": "নটা শীৰ্ষবিন্দুৱে 9C2 = 36 টা ৰেখাখণ্ড দিয়ে, তাৰ নটা বাহু, গতিকে কৰ্ণ 36 - 9 = 27। 36 হ'ল আটাইকেইটা ৰেখাখণ্ড, 54 উত্তৰৰ দুগুণ, আৰু 9 বাহুৰ সংখ্যা। পৰীক্ষা: নববাহু বহুভুজৰ 27 টা কৰ্ণ থাকে।"
     }
   },
   {
@@ -2442,8 +2442,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "A polygon with 11 sides has n(n−3)/2 diagonals = 11(11−3)/2 = 11×8/2 = 44.",
-      "as": "11 বাহুযুক্ত বহুভুজৰ কৰ্ণৰ সংখ্যা n(n−3)/2 = 11(11−3)/2 = 44।"
+      "en": "Eleven vertices give 11C2 = 55 segments, and eleven are sides, so the diagonals are 55 - 11 = 44. 55 is all segments, 88 doubles the answer, and 11 is the number of sides. Check: an eleven-sided polygon has 44 diagonals.",
+      "as": "এঘাৰটা শীৰ্ষবিন্দুৱে 11C2 = 55 টা ৰেখাখণ্ড দিয়ে, তাৰ এঘাৰটা বাহু, গতিকে কৰ্ণ 55 - 11 = 44। 55 হ'ল আটাইকেইটা ৰেখাখণ্ড, 88 উত্তৰৰ দুগুণ, আৰু 11 বাহুৰ সংখ্যা। পৰীক্ষা: এঘাৰবাহু বহুভুজৰ 44 টা কৰ্ণ থাকে।"
     }
   },
   {
@@ -2473,8 +2473,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Each of the 2 distinct balls has 3 boxes to choose from, so the choices multiply: 3^2 = 9.",
-      "as": "2 টা সুকীয়া বলৰ প্ৰতিটোৰে 3 টা বাকচ বাছনি কৰিব পাৰি, সেয়ে গুণ কৰা: 3^2 = 9।"
+      "en": "Each of the two balls picks one of three boxes, so the count is 3^2 = 9. 6 is 3!, the arrangements of three objects, 18 doubles the answer, and 0 would mean no distribution is possible. Check: two distinct balls fall into three boxes in 9 ways.",
+      "as": "দুয়োটা বলৰ প্ৰতিটোৱে তিনি বাকচৰ এটা বাছে, গতিকে গণনা 3^2 = 9। 6 হ'ল 3!, তিনিটা বস্তুৰ বিন্যাস, 18 উত্তৰৰ দুগুণ, আৰু 0 ৰ অৰ্থ কোনো বিতৰণ সম্ভৱ নহয়। পৰীক্ষা: দুটা ভিন্ন বল তিনি বাকচত 9 পদ্ধতিত পৰে।"
     }
   },
   {
@@ -2504,8 +2504,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Each of the 3 distinct balls has 3 boxes to choose from, so the choices multiply: 3^3 = 27.",
-      "as": "3 টা সুকীয়া বলৰ প্ৰতিটোৰে 3 টা বাকচ বাছনি কৰিব পাৰি, সেয়ে গুণ কৰা: 3^3 = 27।"
+      "en": "Each of the three balls has three choices, so the count is 3^3 = 27. 6 is 3!, 54 doubles the answer, and 1 would mean every ball is forced into one box. Check: three distinct balls fall into three boxes in 27 ways.",
+      "as": "তিনিওটা বলৰ প্ৰতিটোৰ তিনিটা বাছনি, গতিকে গণনা 3^3 = 27। 6 হ'ল 3!, 54 উত্তৰৰ দুগুণ, আৰু 1 ৰ অৰ্থ প্ৰতিটো বল এটা বাকচলৈ বাধ্য। পৰীক্ষা: তিনিটা ভিন্ন বল তিনি বাকচত 27 পদ্ধতিত পৰে। অৰ্থাৎ 27 টা ভিন্ন বিতৰণ সম্ভৱ, য'ত কোনো বাকচ খালী থাকিলেও সমস্যা নাই।"
     }
   },
   {
@@ -2535,8 +2535,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Choose the required number from each group and multiply: 4C1 × 5C2 = 4 × 10 = 40.",
-      "as": "প্ৰতিটো গোটৰপৰা প্ৰয়োজনীয় সংখ্যা বাছি গুণ কৰা: 4C1 × 5C2 = 4 × 10 = 40।"
+      "en": "One man is chosen from 4 and two women from 5: 4C1 x 5C2 = 4 x 10 = 40. 84 is 9C3 with the condition dropped, 80 doubles the answer, and 50 is a wrong product. Check: exactly one man and two women can be chosen in 40 ways.",
+      "as": "এজন মানুহ 4 জনৰ পৰা আৰু দুগৰাকী মহিলা 5 গৰাকীৰ পৰা: 4C1 x 5C2 = 4 x 10 = 40। 84 হ'ল চৰ্ত বাদ দিয়া 9C3, 80 উত্তৰৰ দুগুণ, আৰু 50 ভুল গুণফল। পৰীক্ষা: ঠিক এজন মানুহ আৰু দুগৰাকী মহিলা 40 পদ্ধতিত বাছনি কৰিব পাৰি।"
     }
   },
   {
@@ -2566,8 +2566,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Choose the required number from each group and multiply: 5C1 × 5C1 = 5 × 5 = 25.",
-      "as": "প্ৰতিটো গোটৰপৰা প্ৰয়োজনীয় সংখ্যা বাছি গুণ কৰা: 5C1 × 5C1 = 5 × 5 = 25।"
+      "en": "One man from 5 and one woman from 5 gives 5C1 x 5C1 = 5 x 5 = 25. 45 is 10C2 without the condition, 50 doubles the answer, and 35 is a wrong product. Check: the committee can be formed in 25 ways.",
+      "as": "5 জনৰ পৰা এজন মানুহ আৰু 5 গৰাকীৰ পৰা এগৰাকী মহিলা: 5C1 x 5C1 = 5 x 5 = 25। 45 হ'ল চৰ্ত নোহোৱা 10C2, 50 উত্তৰৰ দুগুণ, আৰু 35 ভুল গুণফল। পৰীক্ষা: সমিতিখন 25 পদ্ধতিত গঠন কৰিব পাৰি।"
     }
   },
   {
@@ -2597,8 +2597,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Arranging 3 out of 10 respects order, so use 10P3 = 10!/(10−3)! = 10 × 9 × 8 = 720.",
-      "as": "10 ৰপৰা 3 সজোৱাত ক্ৰম গুৰুত্বপূৰ্ণ, সেয়ে 10P3 = 10!/(10−3)! = 10 × 9 × 8 = 720।"
+      "en": "10P3 = 10 x 9 x 8 = 720. 120 is 10C3, 360 is half the permutation, and 1440 doubles it. Check: 10P3 equals 720 ordered selections. Three factors are used because three of the ten items are taken, counting down from ten.",
+      "as": "10P3 = 10 x 9 x 8 = 720। 120 হ'ল 10C3, 360 বিন্যাসৰ আধা, আৰু 1440 তাৰ দুগুণ। পৰীক্ষা: 10P3 = 720 ক্ৰমযুক্ত বাছনি। তিনিটা উৎপাদক, কাৰণ দহটাৰ পৰা তিনিটা লোৱা হয়, দহৰ পৰা আৰম্ভ কৰি।"
     }
   },
   {
@@ -2628,8 +2628,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Arranging 2 out of 9 respects order, so use 9P2 = 9!/(9−2)! = 9 × 8 = 72.",
-      "as": "9 ৰপৰা 2 সজোৱাত ক্ৰম গুৰুত্বপূৰ্ণ, সেয়ে 9P2 = 9!/(9−2)! = 9 × 8 = 72।"
+      "en": "9P2 = 9 x 8 = 72. 36 is 9C2, which counts each pair once, 144 doubles the answer, and 362880 is 9!. Check: 9P2 equals 72 ordered pairs. Two factors appear because two items are taken, and the second is one less than the first.",
+      "as": "9P2 = 9 x 8 = 72। 36 হ'ল 9C2, যি প্ৰতিটো যোৰ এবাৰহে গণে, 144 উত্তৰৰ দুগুণ, আৰু 362880 হ'ল 9!। পৰীক্ষা: 9P2 = 72 ক্ৰমযুক্ত যোৰ। দুটা উৎপাদক, কাৰণ দুটা বস্তু লোৱা হয়, আৰু দ্বিতীয়টো প্ৰথমটোতকৈ এটা কম।"
     }
   },
   {
@@ -2659,8 +2659,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Arranging 3 out of 11 respects order, so use 11P3 = 11!/(11−3)! = 11 × 10 × 9 = 990.",
-      "as": "11 ৰপৰা 3 সজোৱাত ক্ৰম গুৰুত্বপূৰ্ণ, সেয়ে 11P3 = 11!/(11−3)! = 11 × 10 × 9 = 990।"
+      "en": "11P3 = 11 x 10 x 9 = 990. 165 is 11C3, 495 is half the permutation, and 1980 doubles it. Check: 11P3 equals 990 ordered selections. Three factors are multiplied because three of the eleven items are taken, one fewer at each step.",
+      "as": "11P3 = 11 x 10 x 9 = 990। 165 হ'ল 11C3, 495 বিন্যাসৰ আধা, আৰু 1980 তাৰ দুগুণ। পৰীক্ষা: 11P3 = 990 ক্ৰমযুক্ত বাছনি। তিনিটা উৎপাদক গুণ কৰা হয়, কাৰণ এঘাৰটাৰ পৰা তিনিটা লোৱা হয়।"
     }
   },
   {
@@ -2690,8 +2690,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Choosing 2 from 12 ignores order, so use 12C2 = 12!/(2!×10!) = (12 × 11)/(2 × 1) = 66.",
-      "as": "12 ৰপৰা 2 বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে 12C2 = 12!/(2!×10!) = 66।"
+      "en": "12C2 = (12 x 11)/2 = 66. 132 is 12P2, which counts each pair twice, 33 halves the answer, and 12 is the number itself. Check: 12C2, the number of pairs from twelve items, is 66.",
+      "as": "12C2 = (12 x 11)/2 = 66। 132 হ'ল 12P2, যি প্ৰতিটো যোৰ দুবাৰ গণে, 33 উত্তৰৰ আধা, আৰু 12 সংখ্যাটো নিজেই। পৰীক্ষা: বাৰটা বস্তুৰ পৰা যোৰৰ সংখ্যা 12C2 = 66। গতিকে হৰ 2! = 2, যি প্ৰতিটো যোৰৰ দুয়ো ক্ৰমক এটা কৰি দিয়ে।"
     }
   },
   {
@@ -2721,8 +2721,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Choosing 3 from 14 ignores order, so use 14C3 = 14!/(3!×11!) = (14 × 13 × 12)/(3 × 2 × 1) = 364.",
-      "as": "14 ৰপৰা 3 বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে 14C3 = 14!/(3!×11!) = 364।"
+      "en": "14C3 = (14 x 13 x 12)/6 = 2184/6 = 364. 2184 is 14P3 before dividing by 3!, 728 doubles the answer, and 182 halves it. Check: 14C3 equals 364. The numerator is 14P3 and the denominator is 3!, the number of orders of the three chosen items.",
+      "as": "14C3 = (14 x 13 x 12)/6 = 2184/6 = 364। 2184 হ'ল 3! ৰে হৰণৰ আগৰ 14P3, 728 উত্তৰৰ দুগুণ, আৰু 182 তাৰ আধা। পৰীক্ষা: 14C3 = 364। লৱ 14P3 আৰু হৰ 3!, অৰ্থাৎ বাছনি কৰা তিনিটা বস্তুৰ ক্ৰমৰ সংখ্যা।"
     }
   },
   {
@@ -2752,8 +2752,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Choosing 4 from 9 ignores order, so use 9C4 = 9!/(4!×5!) = (9 × 8 × 7 × 6)/(4 × 3 × 2 × 1) = 126.",
-      "as": "9 ৰপৰা 4 বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে 9C4 = 9!/(4!×5!) = 126।"
+      "en": "9C4 = (9 x 8 x 7 x 6)/24 = 3024/24 = 126. 3024 is 9P4 before dividing by 4!, 252 doubles the answer, and 63 halves it. Check: 9C4 equals 126. The numerator is 9P4 and the denominator is 4!, the number of orders of the four chosen items.",
+      "as": "9C4 = (9 x 8 x 7 x 6)/24 = 3024/24 = 126। 3024 হ'ল 4! ৰে হৰণৰ আগৰ 9P4, 252 উত্তৰৰ দুগুণ, আৰু 63 তাৰ আধা। পৰীক্ষা: 9C4 = 126। লৱ 9P4 আৰু হৰ 4!, অৰ্থাৎ বাছনি কৰা চাৰিটা বস্তুৰ ক্ৰমৰ সংখ্যা।"
     }
   },
   {
@@ -2783,8 +2783,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The word STATISTICS has 10 letters with repeats S × 3, T × 3, I × 2, so the number of distinct arrangements is 10!/(3! × 3! × 2!) = 50,400.",
-      "as": "STATISTICS শব্দটোত 10 টা আখৰ, পুনৰাবৃত্তি S × 3, T × 3, I × 2; সেয়ে সুকীয়া বিন্যাস 50,400 টা।"
+      "en": "STATISTICS has ten letters with S three times, T three times and I twice, so the arrangements are 10!/(3! x 3! x 2!) = 3628800/72 = 50400. 3628800 is 10! with no division, 100800 divides by only one 3!, and 25200 halves the answer. Check: STATISTICS can be arranged in 50400 distinct ways.",
+      "as": "STATISTICS শব্দত দহটা আখৰ, S তিনিবাৰ, T তিনিবাৰ আৰু I দুবাৰ, গতিকে বিন্যাস 10!/(3! x 3! x 2!) = 3628800/72 = 50400। 3628800 কোনো হৰণ নকৰা 10!, 100800 এ কেৱল এটা 3! ৰে হৰণ কৰে, আৰু 25200 এ উত্তৰ আধা কৰে। পৰীক্ষা: STATISTICS 50400 ভিন্ন পদ্ধতিত সজাব পাৰি।"
     }
   },
   {
@@ -2814,8 +2814,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The word SUCCESS has 7 letters with repeats S × 3, C × 2, so the number of distinct arrangements is 7!/(3! × 2!) = 420.",
-      "as": "SUCCESS শব্দটোত 7 টা আখৰ, পুনৰাবৃত্তি S × 3, C × 2; সেয়ে সুকীয়া বিন্যাস 420 টা।"
+      "en": "SUCCESS has seven letters with S three times and C twice, so the arrangements are 7!/(3! x 2!) = 5040/12 = 420. 5040 is 7! with no division, 840 divides by 3! only, and 210 halves the answer. Check: SUCCESS can be arranged in 420 distinct ways.",
+      "as": "SUCCESS শব্দত সাতটা আখৰ, S তিনিবাৰ আৰু C দুবাৰ, গতিকে বিন্যাস 7!/(3! x 2!) = 5040/12 = 420। 5040 কোনো হৰণ নকৰা 7!, 840 এ কেৱল 3! ৰে হৰণ কৰে, আৰু 210 এ উত্তৰ আধা কৰে। পৰীক্ষা: SUCCESS 420 ভিন্ন পদ্ধতিত সজাব পাৰি।"
     }
   },
   {
@@ -2845,8 +2845,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Choosing 3 from 16 ignores order, so use 16C3 = 16!/(3!×13!) = (16 × 15 × 14)/(3 × 2 × 1) = 560.",
-      "as": "16 ৰপৰা 3 বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে 16C3 = 16!/(3!×13!) = 560।"
+      "en": "The count is 16C3 = (16 x 15 x 14)/6 = 3360/6 = 560. 3360 is 16P3 before dividing by 3!, 1120 doubles the answer, and 280 halves it. Check: three members can be chosen from sixteen people in 560 ways.",
+      "as": "গণনা 16C3 = (16 x 15 x 14)/6 = 3360/6 = 560। 3360 হ'ল 3! ৰে হৰণৰ আগৰ 16P3, 1120 উত্তৰৰ দুগুণ, আৰু 280 তাৰ আধা। পৰীক্ষা: ষোল্লজনৰ পৰা তিনি সদস্য 560 পদ্ধতিত বাছনি কৰিব পাৰি।"
     }
   },
   {
@@ -2876,8 +2876,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Choosing 4 from 13 ignores order, so use 13C4 = 13!/(4!×9!) = (13 × 12 × 11 × 10)/(4 × 3 × 2 × 1) = 715.",
-      "as": "13 ৰপৰা 4 বাছনি কৰোঁতে ক্ৰম নধৰা হয়, সেয়ে 13C4 = 13!/(4!×9!) = 715।"
+      "en": "The count is 13C4 = (13 x 12 x 11 x 10)/24 = 17160/24 = 715. 17160 is 13P4 before dividing by 4!, 1430 doubles the answer, and 357 is a wrong division. Check: four members can be chosen from thirteen people in 715 ways.",
+      "as": "গণনা 13C4 = (13 x 12 x 11 x 10)/24 = 17160/24 = 715। 17160 হ'ল 4! ৰে হৰণৰ আগৰ 13P4, 1430 উত্তৰৰ দুগুণ, আৰু 357 ভুল হৰণ। পৰীক্ষা: তেৰজনৰ পৰা চাৰিজন সদস্য 715 পদ্ধতিত বাছনি কৰিব পাৰি।"
     }
   },
   {
@@ -2907,8 +2907,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Fix one person to break the circle, then arrange the remaining 10: (11−1)! = 3,628,800 ways.",
-      "as": "এজনক স্থিৰ কৰি বৃত্তটো ভাঙা, তাৰপিছত বাকী 10 জন সজোৱা: (11−1)! = 3,628,800 ধৰণ।"
+      "en": "The count is (11 - 1)! = 10! = 3628800. 39916800 is 11!, the row arrangement, 7257600 doubles the answer, and 1814400 halves it. Check: eleven people can sit round a circular table in 3628800 ways.",
+      "as": "গণনা (11 - 1)! = 10! = 3628800। 39916800 হ'ল 11!, শাৰীৰ বিন্যাস, 7257600 উত্তৰৰ দুগুণ, আৰু 1814400 তাৰ আধা। পৰীক্ষা: এঘাৰজনে বৃত্তাকাৰ মেজত 3628800 পদ্ধতিত বহিব পাৰে। মেজ ঘূৰালে কাৰো স্থান সলনি নহয়, গতিকে এঘাৰটা ঘূৰ্ণন বাদ দিব লাগে।"
     }
   },
   {
@@ -2938,8 +2938,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "A polygon with 20 sides has n(n−3)/2 diagonals = 20(20−3)/2 = 20×17/2 = 170.",
-      "as": "20 বাহুযুক্ত বহুভুজৰ কৰ্ণৰ সংখ্যা n(n−3)/2 = 20(20−3)/2 = 170।"
+      "en": "Twenty vertices give 20C2 = 190 segments, and twenty are sides, so the diagonals are 190 - 20 = 170. 190 is all segments, 340 doubles the answer, and 20 is the number of sides. Check: a twenty-sided polygon has 170 diagonals.",
+      "as": "বিশটা শীৰ্ষবিন্দুৱে 20C2 = 190 টা ৰেখাখণ্ড দিয়ে, তাৰ বিশটা বাহু, গতিকে কৰ্ণ 190 - 20 = 170। 190 হ'ল আটাইকেইটা ৰেখাখণ্ড, 340 উত্তৰৰ দুগুণ, আৰু 20 বাহুৰ সংখ্যা। পৰীক্ষা: বিশবাহু বহুভুজৰ 170 টা কৰ্ণ থাকে।"
     }
   }
 ]

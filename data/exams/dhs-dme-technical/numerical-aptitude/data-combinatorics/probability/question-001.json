@@ -25,8 +25,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Sums of 9 come from (3,6), (4,5), (5,4) and (6,3), which is 4 outcomes out of 36. So the probability is 4/36 = 1/9.",
-      "as": "9 ৰ যোগফল (3,6), (4,5), (5,4) আৰু (6,3) ৰপৰা হয়, অৰ্থাৎ 36 ৰ ভিতৰত 4 টা ফল। সেয়ে সম্ভাৱিতা 4/36 = 1/9।"
+      "en": "Two dice give 6 x 6 = 36 ordered pairs, all equally likely. A sum of 9 comes from (3,6), (4,5), (5,4), (6,3), which is 4 pairs, so the probability is 1/9. The pairs are counted as ordered pairs, because (3,6) and (6,3) are two different throws of the two dice. The other options fail the same test: 1/6 would need 6 of the 36 outcomes, and only 4 fit; 1/12 would need 3 of the 36 outcomes, and only 4 fit; 5/36 would need 5 of the 36 outcomes, and only 4 fit. Check: 4 favourable out of 36 equally likely outcomes is 1/9, and the other options count a set that does not fit this row.",
+      "as": "দুটা লাটিয়ে 6 x 6 = 36 টা ক্ৰমিক যোৰ দিয়ে, সকলো সমান সম্ভাব্য। যোগফল 9 পোৱা যায় (3,6), (4,5), (5,4), (6,3) ৰ পৰা, অৰ্থাৎ 4 টা যোৰ, গতিকে সম্ভাৱিতা 1/9। যোৰবোৰ ক্ৰমিক যোৰ হিচাপে গণা হৈছে, কাৰণ (3,6) আৰু (6,3) দুটা বেলেগ পতন। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/6 ৰ বাবে 6 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 4 খন; 1/12 ৰ বাবে 3 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 4 খন; 5/36 ৰ বাবে 5 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 4 খন। পৰীক্ষা: 4 টা অনুকূল ফল 36 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/9, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -55,8 +55,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "There are 4 kings in 52 cards, so the probability is 4/52 = 1/13.",
-      "as": "52 খন তাচত 4 জন ৰজা আছে, সেয়ে সম্ভাৱিতা 4/52 = 1/13।"
+      "en": "A pack has 52 cards and every card is equally likely, so the sample space is 52. The cards that answer this row are the four kings, one in each suit, which is 4 of the 52, so the probability is 1/13. The count is taken from a full pack, not from the number of suits alone. The other options fail the same test: 1/4 would need 13 of the 52 outcomes, and only 4 fit; 4/13 would need 16 of the 52 outcomes, and only 4 fit; 1/52 would need 1 of the 52 outcomes, and only 4 fit. Check: 4 favourable out of 52 equally likely outcomes is 1/13, and the other options count a set that does not fit this row.",
+      "as": "পতৰ তাচত 52 খন পত আছে আৰু প্ৰতিখনেই সমান সম্ভাব্য, গতিকে নমুনা ক্ষেত্ৰ 52। এই শাৰীৰ চৰ্ত পূৰণ কৰা পতবোৰ চাৰিখন ৰজা, প্ৰতিটো চুটত এখন, অৰ্থাৎ 52 ৰ ভিতৰত 4 খন, গতিকে সম্ভাৱিতা 1/13। গণনাটো সম্পূৰ্ণ তাচৰ পৰা লোৱা হৈছে, কেৱল চুটৰ সংখ্যাৰ পৰা নহয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/4 ৰ বাবে 13 খন 52 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 4 খন; 4/13 ৰ বাবে 16 খন 52 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 4 খন; 1/52 ৰ বাবে 1 খন 52 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 4 খন। পৰীক্ষা: 4 টা অনুকূল ফল 52 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/13, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -86,8 +86,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Favourable outcomes = 1, total = 6, so probability = 1/6 = 1/6.",
-      "as": "অনুকূল ফল 1, মুঠ 6; সম্ভাৱনা = 1/6।"
+      "en": "A die has six equally likely faces, so the sample space has 6 outcomes. The faces that satisfy this row are 3, which is 1 of the 6, so the probability is 1/6. The favourable outcomes are counted one by one rather than estimated, because each face carries the same weight. The other options fail the same test: 5/6 is the complement, the chance the event does not happen; 1/12 is not a count out of 6 at all; 1/3 would need 2 of the 6 outcomes, and only 1 fit. Check: 1 favourable out of 6 equally likely outcomes is 1/6, and the other options count a set that does not fit this row.",
+      "as": "এটা লাটিত ছটা সমান সম্ভাব্য ফল, গতিকে নমুনা ক্ষেত্ৰত 6 টা ফল। এই শাৰীৰ চৰ্ত পূৰণ কৰা ফল 3, অৰ্থাৎ 6 টাৰ ভিতৰত 1 টা, গতিকে সম্ভাৱিতা 1/6। প্ৰতিটো ফলৰ ওজন সমান, সেয়ে অনুমান নকৰি এটা এটাকৈ গণা হৈছে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 5/6 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/12 6 ৰ ভিতৰত কোনো গণনাই নহয়; 1/3 ৰ বাবে 2 খন 6 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 1 খন। পৰীক্ষা: 1 টা অনুকূল ফল 6 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/6, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -115,10 +115,10 @@
         "as": "1/2"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Favourable outcomes = 2, total = 6, so probability = 2/6 = 1/3.",
-      "as": "অনুকূল ফল 2, মুঠ 6; সম্ভাৱনা = 1/3।"
+      "en": "A die has six equally likely faces, so the sample space has 6 outcomes. The faces that satisfy this row are 2, 4, 6, which is 3 of the 6, so the probability is 1/2. The favourable outcomes are counted one by one rather than estimated, because each face carries the same weight. The other options fail the same test: 2/3 would need 4 of the 6 outcomes, and only 3 fit; 1/6 would need 1 of the 6 outcomes, and only 3 fit; 1/3 would need 2 of the 6 outcomes, and only 3 fit. Check: 3 favourable out of 6 equally likely outcomes is 1/2, and the other options count a set that does not fit this row.",
+      "as": "এটা লাটিত ছটা সমান সম্ভাব্য ফল, গতিকে নমুনা ক্ষেত্ৰত 6 টা ফল। এই শাৰীৰ চৰ্ত পূৰণ কৰা ফল 2, 4, 6, অৰ্থাৎ 6 টাৰ ভিতৰত 3 টা, গতিকে সম্ভাৱিতা 1/2। প্ৰতিটো ফলৰ ওজন সমান, সেয়ে অনুমান নকৰি এটা এটাকৈ গণা হৈছে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 2/3 ৰ বাবে 4 খন 6 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 3 খন; 1/6 ৰ বাবে 1 খন 6 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 3 খন; 1/3 ৰ বাবে 2 খন 6 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 3 খন। পৰীক্ষা: 3 টা অনুকূল ফল 6 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/2, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -148,8 +148,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Favourable outcomes = 3, total = 6, so probability = 3/6 = 1/2.",
-      "as": "অনুকূল ফল 3, মুঠ 6; সম্ভাৱনা = 1/2।"
+      "en": "A die has six equally likely faces, so the sample space has 6 outcomes. The faces that satisfy this row are 4, 5, 6, which is 3 of the 6, so the probability is 1/2. The favourable outcomes are counted one by one rather than estimated, because each face carries the same weight. The other options fail the same test: 1/6 would need 1 of the 6 outcomes, and only 3 fit; 1/4 is not a count out of 6 at all; 2/3 would need 4 of the 6 outcomes, and only 3 fit. Check: 3 favourable out of 6 equally likely outcomes is 1/2, and the other options count a set that does not fit this row.",
+      "as": "এটা লাটিত ছটা সমান সম্ভাব্য ফল, গতিকে নমুনা ক্ষেত্ৰত 6 টা ফল। এই শাৰীৰ চৰ্ত পূৰণ কৰা ফল 4, 5, 6, অৰ্থাৎ 6 টাৰ ভিতৰত 3 টা, গতিকে সম্ভাৱিতা 1/2। প্ৰতিটো ফলৰ ওজন সমান, সেয়ে অনুমান নকৰি এটা এটাকৈ গণা হৈছে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/6 ৰ বাবে 1 খন 6 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 3 খন; 1/4 6 ৰ ভিতৰত কোনো গণনাই নহয়; 2/3 ৰ বাবে 4 খন 6 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 3 খন। পৰীক্ষা: 3 টা অনুকূল ফল 6 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/2, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -179,8 +179,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Favourable outcomes = 1, total = 6, so probability = 1/6 = 1/6.",
-      "as": "অনুকূল ফল 1, মুঠ 6; সম্ভাৱনা = 1/6।"
+      "en": "A die has six equally likely faces, so the sample space has 6 outcomes. The faces that satisfy this row are 6, which is 1 of the 6, so the probability is 1/6. The favourable outcomes are counted one by one rather than estimated, because each face carries the same weight. The other options fail the same test: 5/6 is the complement, the chance the event does not happen; 1/12 is not a count out of 6 at all; 1/3 would need 2 of the 6 outcomes, and only 1 fit. Check: 1 favourable out of 6 equally likely outcomes is 1/6, and the other options count a set that does not fit this row.",
+      "as": "এটা লাটিত ছটা সমান সম্ভাব্য ফল, গতিকে নমুনা ক্ষেত্ৰত 6 টা ফল। এই শাৰীৰ চৰ্ত পূৰণ কৰা ফল 6, অৰ্থাৎ 6 টাৰ ভিতৰত 1 টা, গতিকে সম্ভাৱিতা 1/6। প্ৰতিটো ফলৰ ওজন সমান, সেয়ে অনুমান নকৰি এটা এটাকৈ গণা হৈছে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 5/6 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/12 6 ৰ ভিতৰত কোনো গণনাই নহয়; 1/3 ৰ বাবে 2 খন 6 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 1 খন। পৰীক্ষা: 1 টা অনুকূল ফল 6 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/6, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -210,8 +210,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Favourable outcomes = 3, total = 6, so probability = 3/6 = 1/2.",
-      "as": "অনুকূল ফল 3, মুঠ 6; সম্ভাৱনা = 1/2।"
+      "en": "A die has six equally likely faces, so the sample space has 6 outcomes. The faces that satisfy this row are 2, 3, 5, which is 3 of the 6, so the probability is 1/2. The favourable outcomes are counted one by one rather than estimated, because each face carries the same weight. The other options fail the same test: 1/6 would need 1 of the 6 outcomes, and only 3 fit; 1/4 is not a count out of 6 at all; 2/3 would need 4 of the 6 outcomes, and only 3 fit. Check: 3 favourable out of 6 equally likely outcomes is 1/2, and the other options count a set that does not fit this row.",
+      "as": "এটা লাটিত ছটা সমান সম্ভাব্য ফল, গতিকে নমুনা ক্ষেত্ৰত 6 টা ফল। এই শাৰীৰ চৰ্ত পূৰণ কৰা ফল 2, 3, 5, অৰ্থাৎ 6 টাৰ ভিতৰত 3 টা, গতিকে সম্ভাৱিতা 1/2। প্ৰতিটো ফলৰ ওজন সমান, সেয়ে অনুমান নকৰি এটা এটাকৈ গণা হৈছে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/6 ৰ বাবে 1 খন 6 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 3 খন; 1/4 6 ৰ ভিতৰত কোনো গণনাই নহয়; 2/3 ৰ বাবে 4 খন 6 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 3 খন। পৰীক্ষা: 3 টা অনুকূল ফল 6 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/2, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -235,14 +235,14 @@
         "as": "5/6"
       },
       {
-        "en": "1/6 1",
-        "as": "1/6 1"
+        "en": "7/36",
+        "as": "7/36"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "There are 6 favourable pairs out of 36, so probability = 6/36 = 1/6.",
-      "as": "36 টা ফলৰ 6 টা অনুকূল; সম্ভাৱনা = 1/6।"
+      "en": "Two dice give 6 x 6 = 36 ordered pairs, all equally likely. A sum of 7 comes from (1,6), (2,5), (3,4), (4,3), (5,2), (6,1), which is 6 pairs, so the probability is 1/6. The pairs are counted as ordered pairs, because (3,6) and (6,3) are two different throws of the two dice. The other options fail the same test: 1/2 would need 18 of the 36 outcomes, and only 6 fit; 5/6 is the complement, the chance the event does not happen; 7/36 would need 7 of the 36 outcomes, and only 6 fit. Check: 6 favourable out of 36 equally likely outcomes is 1/6, and the other options count a set that does not fit this row.",
+      "as": "দুটা লাটিয়ে 6 x 6 = 36 টা ক্ৰমিক যোৰ দিয়ে, সকলো সমান সম্ভাব্য। যোগফল 7 পোৱা যায় (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) ৰ পৰা, অৰ্থাৎ 6 টা যোৰ, গতিকে সম্ভাৱিতা 1/6। যোৰবোৰ ক্ৰমিক যোৰ হিচাপে গণা হৈছে, কাৰণ (3,6) আৰু (6,3) দুটা বেলেগ পতন। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/2 ৰ বাবে 18 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 6 খন; 5/6 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 7/36 ৰ বাবে 7 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 6 খন। পৰীক্ষা: 6 টা অনুকূল ফল 36 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/6, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -272,8 +272,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "There are 4 favourable pairs out of 36, so probability = 4/36 = 1/9.",
-      "as": "36 টা ফলৰ 4 টা অনুকূল; সম্ভাৱনা = 1/9।"
+      "en": "Two dice give 6 x 6 = 36 ordered pairs, all equally likely. A sum of 5 comes from (1,4), (2,3), (3,2), (4,1), which is 4 pairs, so the probability is 1/9. The pairs are counted as ordered pairs, because (3,6) and (6,3) are two different throws of the two dice. The other options fail the same test: 1/6 would need 6 of the 36 outcomes, and only 4 fit; 1/3 would need 12 of the 36 outcomes, and only 4 fit; 8/9 is the complement, the chance the event does not happen. Check: 4 favourable out of 36 equally likely outcomes is 1/9, and the other options count a set that does not fit this row.",
+      "as": "দুটা লাটিয়ে 6 x 6 = 36 টা ক্ৰমিক যোৰ দিয়ে, সকলো সমান সম্ভাব্য। যোগফল 5 পোৱা যায় (1,4), (2,3), (3,2), (4,1) ৰ পৰা, অৰ্থাৎ 4 টা যোৰ, গতিকে সম্ভাৱিতা 1/9। যোৰবোৰ ক্ৰমিক যোৰ হিচাপে গণা হৈছে, কাৰণ (3,6) আৰু (6,3) দুটা বেলেগ পতন। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/6 ৰ বাবে 6 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 4 খন; 1/3 ৰ বাবে 12 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 4 খন; 8/9 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা। পৰীক্ষা: 4 টা অনুকূল ফল 36 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/9, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -303,8 +303,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "There are 4 favourable pairs out of 36, so probability = 4/36 = 1/9.",
-      "as": "36 টা ফলৰ 4 টা অনুকূল; সম্ভাৱনা = 1/9।"
+      "en": "Two dice give 6 x 6 = 36 ordered pairs, all equally likely. A sum of 9 comes from (3,6), (4,5), (5,4), (6,3), which is 4 pairs, so the probability is 1/9. The pairs are counted as ordered pairs, because (3,6) and (6,3) are two different throws of the two dice. The other options fail the same test: 1/6 would need 6 of the 36 outcomes, and only 4 fit; 1/3 would need 12 of the 36 outcomes, and only 4 fit; 8/9 is the complement, the chance the event does not happen. Check: 4 favourable out of 36 equally likely outcomes is 1/9, and the other options count a set that does not fit this row.",
+      "as": "দুটা লাটিয়ে 6 x 6 = 36 টা ক্ৰমিক যোৰ দিয়ে, সকলো সমান সম্ভাব্য। যোগফল 9 পোৱা যায় (3,6), (4,5), (5,4), (6,3) ৰ পৰা, অৰ্থাৎ 4 টা যোৰ, গতিকে সম্ভাৱিতা 1/9। যোৰবোৰ ক্ৰমিক যোৰ হিচাপে গণা হৈছে, কাৰণ (3,6) আৰু (6,3) দুটা বেলেগ পতন। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/6 ৰ বাবে 6 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 4 খন; 1/3 ৰ বাবে 12 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 4 খন; 8/9 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা। পৰীক্ষা: 4 টা অনুকূল ফল 36 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/9, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -328,14 +328,14 @@
         "as": "1/18"
       },
       {
-        "en": "1/18 1",
-        "as": "1/18 1"
+        "en": "7/36",
+        "as": "7/36"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "There are 2 favourable pairs out of 36, so probability = 2/36 = 1/18.",
-      "as": "36 টা ফলৰ 2 টা অনুকূল; সম্ভাৱনা = 1/18।"
+      "en": "Two dice give 6 x 6 = 36 ordered pairs, all equally likely. A sum of 11 comes from (5,6), (6,5), which is 2 pairs, so the probability is 1/18. The pairs are counted as ordered pairs, because (3,6) and (6,3) are two different throws of the two dice. The other options fail the same test: 1/6 would need 6 of the 36 outcomes, and only 2 fit; 17/18 is the complement, the chance the event does not happen; 7/36 would need 7 of the 36 outcomes, and only 2 fit. Check: 2 favourable out of 36 equally likely outcomes is 1/18, and the other options count a set that does not fit this row.",
+      "as": "দুটা লাটিয়ে 6 x 6 = 36 টা ক্ৰমিক যোৰ দিয়ে, সকলো সমান সম্ভাব্য। যোগফল 11 পোৱা যায় (5,6), (6,5) ৰ পৰা, অৰ্থাৎ 2 টা যোৰ, গতিকে সম্ভাৱিতা 1/18। যোৰবোৰ ক্ৰমিক যোৰ হিচাপে গণা হৈছে, কাৰণ (3,6) আৰু (6,3) দুটা বেলেগ পতন। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/6 ৰ বাবে 6 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 2 খন; 17/18 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 7/36 ৰ বাবে 7 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 2 খন। পৰীক্ষা: 2 টা অনুকূল ফল 36 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/18, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -365,8 +365,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "There are 3 favourable pairs out of 36, so probability = 3/36 = 1/12.",
-      "as": "36 টা ফলৰ 3 টা অনুকূল; সম্ভাৱনা = 1/12।"
+      "en": "Two dice give 6 x 6 = 36 ordered pairs, all equally likely. A sum of 4 comes from (1,3), (2,2), (3,1), which is 3 pairs, so the probability is 1/12. The pairs are counted as ordered pairs, because (3,6) and (6,3) are two different throws of the two dice. The other options fail the same test: 1/6 would need 6 of the 36 outcomes, and only 3 fit; 1/4 would need 9 of the 36 outcomes, and only 3 fit; 11/12 is the complement, the chance the event does not happen. Check: 3 favourable out of 36 equally likely outcomes is 1/12, and the other options count a set that does not fit this row.",
+      "as": "দুটা লাটিয়ে 6 x 6 = 36 টা ক্ৰমিক যোৰ দিয়ে, সকলো সমান সম্ভাব্য। যোগফল 4 পোৱা যায় (1,3), (2,2), (3,1) ৰ পৰা, অৰ্থাৎ 3 টা যোৰ, গতিকে সম্ভাৱিতা 1/12। যোৰবোৰ ক্ৰমিক যোৰ হিচাপে গণা হৈছে, কাৰণ (3,6) আৰু (6,3) দুটা বেলেগ পতন। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/6 ৰ বাবে 6 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 3 খন; 1/4 ৰ বাবে 9 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 3 খন; 11/12 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা। পৰীক্ষা: 3 টা অনুকূল ফল 36 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/12, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -396,8 +396,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "There are 1 favourable pairs out of 36, so probability = 1/36 = 1/36.",
-      "as": "36 টা ফলৰ 1 টা অনুকূল; সম্ভাৱনা = 1/36।"
+      "en": "Two dice give 6 x 6 = 36 ordered pairs, all equally likely. A sum of 12 comes from (6,6), which is 1 pairs, so the probability is 1/36. The pairs are counted as ordered pairs, because (3,6) and (6,3) are two different throws of the two dice. The other options fail the same test: 1/6 would need 6 of the 36 outcomes, and only 1 fit; 1/12 would need 3 of the 36 outcomes, and only 1 fit; 35/36 is the complement, the chance the event does not happen. Check: 1 favourable out of 36 equally likely outcomes is 1/36, and the other options count a set that does not fit this row.",
+      "as": "দুটা লাটিয়ে 6 x 6 = 36 টা ক্ৰমিক যোৰ দিয়ে, সকলো সমান সম্ভাব্য। যোগফল 12 পোৱা যায় (6,6) ৰ পৰা, অৰ্থাৎ 1 টা যোৰ, গতিকে সম্ভাৱিতা 1/36। যোৰবোৰ ক্ৰমিক যোৰ হিচাপে গণা হৈছে, কাৰণ (3,6) আৰু (6,3) দুটা বেলেগ পতন। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/6 ৰ বাবে 6 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 1 খন; 1/12 ৰ বাবে 3 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 1 খন; 35/36 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা। পৰীক্ষা: 1 টা অনুকূল ফল 36 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/36, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -427,8 +427,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Favourable cards = 4 out of 52, so probability = 4/52 = 1/13.",
-      "as": "অনুকূল 4, মুঠ 52; সম্ভাৱনা = 1/13।"
+      "en": "A pack has 52 cards and every card is equally likely, so the sample space is 52. The cards that answer this row are the four aces, one in each suit, which is 4 of the 52, so the probability is 1/13. The count is taken from a full pack, not from the number of suits alone. The other options fail the same test: 4/13 would need 16 of the 52 outcomes, and only 4 fit; 12/13 is the complement, the chance the event does not happen; 1/52 would need 1 of the 52 outcomes, and only 4 fit. Check: 4 favourable out of 52 equally likely outcomes is 1/13, and the other options count a set that does not fit this row.",
+      "as": "পতৰ তাচত 52 খন পত আছে আৰু প্ৰতিখনেই সমান সম্ভাব্য, গতিকে নমুনা ক্ষেত্ৰ 52। এই শাৰীৰ চৰ্ত পূৰণ কৰা পতবোৰ চাৰিখন টেক্কা, প্ৰতিটো চুটত এখন, অৰ্থাৎ 52 ৰ ভিতৰত 4 খন, গতিকে সম্ভাৱিতা 1/13। গণনাটো সম্পূৰ্ণ তাচৰ পৰা লোৱা হৈছে, কেৱল চুটৰ সংখ্যাৰ পৰা নহয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 4/13 ৰ বাবে 16 খন 52 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 4 খন; 12/13 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/52 ৰ বাবে 1 খন 52 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 4 খন। পৰীক্ষা: 4 টা অনুকূল ফল 52 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/13, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -458,8 +458,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Favourable cards = 13 out of 52, so probability = 13/52 = 1/4.",
-      "as": "অনুকূল 13, মুঠ 52; সম্ভাৱনা = 1/4।"
+      "en": "A pack has 52 cards and every card is equally likely, so the sample space is 52. The cards that answer this row are the thirteen spades, which is 13 of the 52, so the probability is 1/4. The count is taken from a full pack, not from the number of suits alone. The other options fail the same test: 1 would make the event certain, but it is not; 3/4 is the complement, the chance the event does not happen; 1/52 would need 1 of the 52 outcomes, and only 13 fit. Check: 13 favourable out of 52 equally likely outcomes is 1/4, and the other options count a set that does not fit this row.",
+      "as": "পতৰ তাচত 52 খন পত আছে আৰু প্ৰতিখনেই সমান সম্ভাব্য, গতিকে নমুনা ক্ষেত্ৰ 52। এই শাৰীৰ চৰ্ত পূৰণ কৰা পতবোৰ তেৰখন ইস্কাপন, অৰ্থাৎ 52 ৰ ভিতৰত 13 খন, গতিকে সম্ভাৱিতা 1/4। গণনাটো সম্পূৰ্ণ তাচৰ পৰা লোৱা হৈছে, কেৱল চুটৰ সংখ্যাৰ পৰা নহয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1 হ'লে ঘটনাটো নিশ্চিত হ'লহেঁতেন, কিন্তু নহয়; 3/4 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/52 ৰ বাবে 1 খন 52 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 13 খন। পৰীক্ষা: 13 টা অনুকূল ফল 52 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/4, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -489,8 +489,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Favourable cards = 26 out of 52, so probability = 26/52 = 1/2.",
-      "as": "অনুকূল 26, মুঠ 52; সম্ভাৱনা = 1/2।"
+      "en": "A pack has 52 cards and every card is equally likely, so the sample space is 52. The cards that answer this row are the twenty-six red cards, the hearts and the diamonds, which is 26 of the 52, so the probability is 1/2. The count is taken from a full pack, not from the number of suits alone. The other options fail the same test: 2 is not a count out of 52 at all; 1/52 would need 1 of the 52 outcomes, and only 26 fit; 1 would make the event certain, but it is not. Check: 26 favourable out of 52 equally likely outcomes is 1/2, and the other options count a set that does not fit this row.",
+      "as": "পতৰ তাচত 52 খন পত আছে আৰু প্ৰতিখনেই সমান সম্ভাব্য, গতিকে নমুনা ক্ষেত্ৰ 52। এই শাৰীৰ চৰ্ত পূৰণ কৰা পতবোৰ ঢেৰছখন ৰঙা পত, হৰতন আৰু চিঁড়ি, অৰ্থাৎ 52 ৰ ভিতৰত 26 খন, গতিকে সম্ভাৱিতা 1/2। গণনাটো সম্পূৰ্ণ তাচৰ পৰা লোৱা হৈছে, কেৱল চুটৰ সংখ্যাৰ পৰা নহয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 2 52 ৰ ভিতৰত কোনো গণনাই নহয়; 1/52 ৰ বাবে 1 খন 52 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 26 খন; 1 হ'লে ঘটনাটো নিশ্চিত হ'লহেঁতেন, কিন্তু নহয়। পৰীক্ষা: 26 টা অনুকূল ফল 52 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/2, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -520,8 +520,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Favourable cards = 12 out of 52, so probability = 12/52 = 3/13.",
-      "as": "অনুকূল 12, মুঠ 52; সম্ভাৱনা = 3/13।"
+      "en": "A pack has 52 cards and every card is equally likely, so the sample space is 52. The cards that answer this row are the twelve face cards, four each of jack, queen and king, which is 12 of the 52, so the probability is 3/13. The count is taken from a full pack, not from the number of suits alone. The other options fail the same test: 12/13 would need 48 of the 52 outcomes, and only 12 fit; 10/13 is the complement, the chance the event does not happen; 1/52 would need 1 of the 52 outcomes, and only 12 fit. Check: 12 favourable out of 52 equally likely outcomes is 3/13, and the other options count a set that does not fit this row.",
+      "as": "পতৰ তাচত 52 খন পত আছে আৰু প্ৰতিখনেই সমান সম্ভাব্য, গতিকে নমুনা ক্ষেত্ৰ 52। এই শাৰীৰ চৰ্ত পূৰণ কৰা পতবোৰ বাৰখন মুখৰ পত, গোলাম, ৰাণী আৰু ৰজা চাৰিকৈ, অৰ্থাৎ 52 ৰ ভিতৰত 12 খন, গতিকে সম্ভাৱিতা 3/13। গণনাটো সম্পূৰ্ণ তাচৰ পৰা লোৱা হৈছে, কেৱল চুটৰ সংখ্যাৰ পৰা নহয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 12/13 ৰ বাবে 48 খন 52 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 12 খন; 10/13 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/52 ৰ বাবে 1 খন 52 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 12 খন। পৰীক্ষা: 12 টা অনুকূল ফল 52 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 3/13, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -551,8 +551,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Favourable cards = 4 out of 52, so probability = 4/52 = 1/13.",
-      "as": "অনুকূল 4, মুঠ 52; সম্ভাৱনা = 1/13।"
+      "en": "A pack has 52 cards and every card is equally likely, so the sample space is 52. The cards that answer this row are the four kings, one in each suit, which is 4 of the 52, so the probability is 1/13. The count is taken from a full pack, not from the number of suits alone. The other options fail the same test: 4/13 would need 16 of the 52 outcomes, and only 4 fit; 12/13 is the complement, the chance the event does not happen; 1/52 would need 1 of the 52 outcomes, and only 4 fit. Check: 4 favourable out of 52 equally likely outcomes is 1/13, and the other options count a set that does not fit this row.",
+      "as": "পতৰ তাচত 52 খন পত আছে আৰু প্ৰতিখনেই সমান সম্ভাব্য, গতিকে নমুনা ক্ষেত্ৰ 52। এই শাৰীৰ চৰ্ত পূৰণ কৰা পতবোৰ চাৰিখন ৰজা, প্ৰতিটো চুটত এখন, অৰ্থাৎ 52 ৰ ভিতৰত 4 খন, গতিকে সম্ভাৱিতা 1/13। গণনাটো সম্পূৰ্ণ তাচৰ পৰা লোৱা হৈছে, কেৱল চুটৰ সংখ্যাৰ পৰা নহয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 4/13 ৰ বাবে 16 খন 52 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 4 খন; 12/13 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/52 ৰ বাবে 1 খন 52 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 4 খন। পৰীক্ষা: 4 টা অনুকূল ফল 52 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/13, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -576,14 +576,14 @@
         "as": "1/2"
       },
       {
-        "en": "1/4 1",
-        "as": "1/4 1"
+        "en": "1/3",
+        "as": "1/3"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Total outcomes = 2^2 = 4; favourable = 1; probability = 1/4 = 1/4.",
-      "as": "মুঠ ফল 4, অনুকূল 1; সম্ভাৱনা = 1/4।"
+      "en": "2 coins give 2^2 = 4 equally likely outcomes. The outcomes that show two heads are 1 in number, so the probability is 1/4. The outcomes are counted as sequences of heads and tails, so HHT and HTH are two different outcomes even though both hold two heads. The other options fail the same test: 3/4 is the complement, the chance the event does not happen; 1/2 would need 2 of the 4 outcomes, and only 1 fit; 1/3 is not a count out of 4 at all. Check: 1 favourable out of 4 equally likely outcomes is 1/4, and the other options count a set that does not fit this row.",
+      "as": "2 টা মুদ্ৰাই 2^2 = 4 টা সমান সম্ভাব্য ফলাফল দিয়ে। দুটা মূৰ থকা ফলাফল 1 টা, গতিকে সম্ভাৱিতা 1/4। ফলাফলবোৰ মূৰ-নেজৰ ক্ৰম হিচাপে গণা হৈছে, সেয়ে HHT আৰু HTH বেলেগ যদিও দুয়োটাতে দুটা মূৰ। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 3/4 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/2 ৰ বাবে 2 খন 4 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 1 খন; 1/3 4 ৰ ভিতৰত কোনো গণনাই নহয়। পৰীক্ষা: 1 টা অনুকূল ফল 4 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/4, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -613,8 +613,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Total outcomes = 2^2 = 4; favourable = 3; probability = 3/4 = 3/4.",
-      "as": "মুঠ ফল 4, অনুকূল 3; সম্ভাৱনা = 3/4।"
+      "en": "2 coins give 2^2 = 4 equally likely outcomes. The outcomes with at least one head are 3 in number, so the probability is 3/4. The outcomes are counted as sequences of heads and tails, so HHT and HTH are two different outcomes even though both hold two heads. The other options fail the same test: 1/4 is the complement, the chance the event does not happen; 3/2 is not a count out of 4 at all; 1/2 would need 2 of the 4 outcomes, and only 3 fit. Check: 3 favourable out of 4 equally likely outcomes is 3/4, and the other options count a set that does not fit this row.",
+      "as": "2 টা মুদ্ৰাই 2^2 = 4 টা সমান সম্ভাব্য ফলাফল দিয়ে। অন্তত এটা মূৰ থকা ফলাফল 3 টা, গতিকে সম্ভাৱিতা 3/4। ফলাফলবোৰ মূৰ-নেজৰ ক্ৰম হিচাপে গণা হৈছে, সেয়ে HHT আৰু HTH বেলেগ যদিও দুয়োটাতে দুটা মূৰ। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/4 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 3/2 4 ৰ ভিতৰত কোনো গণনাই নহয়; 1/2 ৰ বাবে 2 খন 4 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 3 খন। পৰীক্ষা: 3 টা অনুকূল ফল 4 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 3/4, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -644,8 +644,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Total outcomes = 2^3 = 8; favourable = 1; probability = 1/8 = 1/8.",
-      "as": "মুঠ ফল 8, অনুকূল 1; সম্ভাৱনা = 1/8।"
+      "en": "3 coins give 2^3 = 8 equally likely outcomes. The outcomes that show three heads are 1 in number, so the probability is 1/8. The outcomes are counted as sequences of heads and tails, so HHT and HTH are two different outcomes even though both hold two heads. The other options fail the same test: 7/8 is the complement, the chance the event does not happen; 1/3 is not a count out of 8 at all; 1/2 would need 4 of the 8 outcomes, and only 1 fit. Check: 1 favourable out of 8 equally likely outcomes is 1/8, and the other options count a set that does not fit this row.",
+      "as": "3 টা মুদ্ৰাই 2^3 = 8 টা সমান সম্ভাব্য ফলাফল দিয়ে। তিনিটা মূৰ থকা ফলাফল 1 টা, গতিকে সম্ভাৱিতা 1/8। ফলাফলবোৰ মূৰ-নেজৰ ক্ৰম হিচাপে গণা হৈছে, সেয়ে HHT আৰু HTH বেলেগ যদিও দুয়োটাতে দুটা মূৰ। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 7/8 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/3 8 ৰ ভিতৰত কোনো গণনাই নহয়; 1/2 ৰ বাবে 4 খন 8 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 1 খন। পৰীক্ষা: 1 টা অনুকূল ফল 8 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/8, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -675,8 +675,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Total outcomes = 2^3 = 8; favourable = 7; probability = 7/8 = 7/8.",
-      "as": "মুঠ ফল 8, অনুকূল 7; সম্ভাৱনা = 7/8।"
+      "en": "3 coins give 2^3 = 8 equally likely outcomes. The outcomes with at least one head are 7 in number, so the probability is 7/8. The outcomes are counted as sequences of heads and tails, so HHT and HTH are two different outcomes even though both hold two heads. The other options fail the same test: 1/8 is the complement, the chance the event does not happen; 7/3 is not a count out of 8 at all; 1/2 would need 4 of the 8 outcomes, and only 7 fit. Check: 7 favourable out of 8 equally likely outcomes is 7/8, and the other options count a set that does not fit this row.",
+      "as": "3 টা মুদ্ৰাই 2^3 = 8 টা সমান সম্ভাব্য ফলাফল দিয়ে। অন্তত এটা মূৰ থকা ফলাফল 7 টা, গতিকে সম্ভাৱিতা 7/8। ফলাফলবোৰ মূৰ-নেজৰ ক্ৰম হিচাপে গণা হৈছে, সেয়ে HHT আৰু HTH বেলেগ যদিও দুয়োটাতে দুটা মূৰ। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/8 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 7/3 8 ৰ ভিতৰত কোনো গণনাই নহয়; 1/2 ৰ বাবে 4 খন 8 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 7 খন। পৰীক্ষা: 7 টা অনুকূল ফল 8 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 7/8, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -700,14 +700,14 @@
         "as": "1/2"
       },
       {
-        "en": "1/2 1",
-        "as": "1/2 1"
+        "en": "3/4",
+        "as": "3/4"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Total outcomes = 2^2 = 4; favourable = 2; probability = 2/4 = 1/2.",
-      "as": "মুঠ ফল 4, অনুকূল 2; সম্ভাৱনা = 1/2।"
+      "en": "2 coins give 2^2 = 4 equally likely outcomes. The outcomes with exactly one head are 2 in number, so the probability is 1/2. The outcomes are counted as sequences of heads and tails, so HHT and HTH are two different outcomes even though both hold two heads. The other options fail the same test: 1/4 would need 1 of the 4 outcomes, and only 2 fit; 1 would make the event certain, but it is not; 3/4 would need 3 of the 4 outcomes, and only 2 fit. Check: 2 favourable out of 4 equally likely outcomes is 1/2, and the other options count a set that does not fit this row.",
+      "as": "2 টা মুদ্ৰাই 2^2 = 4 টা সমান সম্ভাব্য ফলাফল দিয়ে। ঠিক এটা মূৰ থকা ফলাফল 2 টা, গতিকে সম্ভাৱিতা 1/2। ফলাফলবোৰ মূৰ-নেজৰ ক্ৰম হিচাপে গণা হৈছে, সেয়ে HHT আৰু HTH বেলেগ যদিও দুয়োটাতে দুটা মূৰ। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/4 ৰ বাবে 1 খন 4 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 2 খন; 1 হ'লে ঘটনাটো নিশ্চিত হ'লহেঁতেন, কিন্তু নহয়; 3/4 ৰ বাবে 3 খন 4 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 2 খন। পৰীক্ষা: 2 টা অনুকূল ফল 4 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/2, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -737,8 +737,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Total balls = 5; favourable = 3; probability = 3/5 = 3/5.",
-      "as": "মুঠ বল 5, অনুকূল 3; সম্ভাৱনা = 3/5।"
+      "en": "The bag holds 3 red and 2 blue balls, 5 in all, and every ball is equally likely to be drawn. The balls that answer this row are the 3 red balls, so the probability is 3/5. The other colour is the complement, and the two probabilities must add to one. The other options fail the same test: 2/5 is the complement, the chance the event does not happen; 1/5 would need 1 of the 5 outcomes, and only 3 fit; 3/2 is not a count out of 5 at all. Check: 3 favourable out of 5 equally likely outcomes is 3/5, and the other options count a set that does not fit this row.",
+      "as": "মোনাত 3 টা ৰঙা আৰু 2 টা নীলা বল, মুঠ 5 টা, আৰু প্ৰতিটো বল সমান সম্ভাব্য। এই শাৰীৰ চৰ্ত পূৰণ কৰা 3 টা red বল, গতিকে সম্ভাৱিতা 3/5। আনটো ৰং হৈছে পৰিপূৰক, আৰু দুয়োৰে যোগফল এক হ'ব লাগে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 2/5 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/5 ৰ বাবে 1 খন 5 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 3 খন; 3/2 5 ৰ ভিতৰত কোনো গণনাই নহয়। পৰীক্ষা: 3 টা অনুকূল ফল 5 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 3/5, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -768,8 +768,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "There are 5 equally likely outcomes and 2 of them are favourable, so the probability is 2/5.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 5 টা আৰু তাৰে 2 টা অনুকূল, সেয়ে সম্ভাৱনা = 2/5।"
+      "en": "The bag holds 3 red and 2 blue balls, 5 in all, and every ball is equally likely to be drawn. The balls that answer this row are the 2 blue balls, so the probability is 2/5. The other colour is the complement, and the two probabilities must add to one. The other options fail the same test: 3/5 is the complement, the chance the event does not happen; 1/5 would need 1 of the 5 outcomes, and only 2 fit; 2/3 is not a count out of 5 at all. Check: 2 favourable out of 5 equally likely outcomes is 2/5, and the other options count a set that does not fit this row.",
+      "as": "মোনাত 3 টা ৰঙা আৰু 2 টা নীলা বল, মুঠ 5 টা, আৰু প্ৰতিটো বল সমান সম্ভাব্য। এই শাৰীৰ চৰ্ত পূৰণ কৰা 2 টা blue বল, গতিকে সম্ভাৱিতা 2/5। আনটো ৰং হৈছে পৰিপূৰক, আৰু দুয়োৰে যোগফল এক হ'ব লাগে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 3/5 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/5 ৰ বাবে 1 খন 5 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 2 খন; 2/3 5 ৰ ভিতৰত কোনো গণনাই নহয়। পৰীক্ষা: 2 টা অনুকূল ফল 5 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 2/5, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -799,8 +799,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Total balls = 10; favourable = 4; probability = 4/10 = 2/5.",
-      "as": "মুঠ বল 10, অনুকূল 4; সম্ভাৱনা = 2/5।"
+      "en": "The bag holds 4 red and 6 blue balls, 10 in all, and every ball is equally likely to be drawn. The balls that answer this row are the 4 red balls, so the probability is 2/5. The other colour is the complement, and the two probabilities must add to one. The other options fail the same test: 3/5 is the complement, the chance the event does not happen; 1/10 would need 1 of the 10 outcomes, and only 4 fit; 2/3 is not a count out of 10 at all. Check: 4 favourable out of 10 equally likely outcomes is 2/5, and the other options count a set that does not fit this row.",
+      "as": "মোনাত 4 টা ৰঙা আৰু 6 টা নীলা বল, মুঠ 10 টা, আৰু প্ৰতিটো বল সমান সম্ভাব্য। এই শাৰীৰ চৰ্ত পূৰণ কৰা 4 টা red বল, গতিকে সম্ভাৱিতা 2/5। আনটো ৰং হৈছে পৰিপূৰক, আৰু দুয়োৰে যোগফল এক হ'ব লাগে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 3/5 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/10 ৰ বাবে 1 খন 10 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 4 খন; 2/3 10 ৰ ভিতৰত কোনো গণনাই নহয়। পৰীক্ষা: 4 টা অনুকূল ফল 10 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 2/5, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -830,8 +830,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "There are 10 equally likely outcomes and 6 of them are favourable, so the probability is 6/10 = 3/5.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 10 টা আৰু তাৰে 6 টা অনুকূল, সেয়ে সম্ভাৱনা = 6/10 = 3/5।"
+      "en": "The bag holds 4 red and 6 blue balls, 10 in all, and every ball is equally likely to be drawn. The balls that answer this row are the 6 blue balls, so the probability is 3/5. The other colour is the complement, and the two probabilities must add to one. The other options fail the same test: 2/5 is the complement, the chance the event does not happen; 1/10 would need 1 of the 10 outcomes, and only 6 fit; 3/2 is not a count out of 10 at all. Check: 6 favourable out of 10 equally likely outcomes is 3/5, and the other options count a set that does not fit this row.",
+      "as": "মোনাত 4 টা ৰঙা আৰু 6 টা নীলা বল, মুঠ 10 টা, আৰু প্ৰতিটো বল সমান সম্ভাব্য। এই শাৰীৰ চৰ্ত পূৰণ কৰা 6 টা blue বল, গতিকে সম্ভাৱিতা 3/5। আনটো ৰং হৈছে পৰিপূৰক, আৰু দুয়োৰে যোগফল এক হ'ব লাগে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 2/5 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/10 ৰ বাবে 1 খন 10 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 6 খন; 3/2 10 ৰ ভিতৰত কোনো গণনাই নহয়। পৰীক্ষা: 6 টা অনুকূল ফল 10 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 3/5, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -861,8 +861,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Total balls = 8; favourable = 5; probability = 5/8 = 5/8.",
-      "as": "মুঠ বল 8, অনুকূল 5; সম্ভাৱনা = 5/8।"
+      "en": "The bag holds 5 red and 3 blue balls, 8 in all, and every ball is equally likely to be drawn. The balls that answer this row are the 5 red balls, so the probability is 5/8. The other colour is the complement, and the two probabilities must add to one. The other options fail the same test: 3/8 is the complement, the chance the event does not happen; 1/8 would need 1 of the 8 outcomes, and only 5 fit; 5/3 is not a count out of 8 at all. Check: 5 favourable out of 8 equally likely outcomes is 5/8, and the other options count a set that does not fit this row.",
+      "as": "মোনাত 5 টা ৰঙা আৰু 3 টা নীলা বল, মুঠ 8 টা, আৰু প্ৰতিটো বল সমান সম্ভাব্য। এই শাৰীৰ চৰ্ত পূৰণ কৰা 5 টা red বল, গতিকে সম্ভাৱিতা 5/8। আনটো ৰং হৈছে পৰিপূৰক, আৰু দুয়োৰে যোগফল এক হ'ব লাগে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 3/8 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/8 ৰ বাবে 1 খন 8 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 5 খন; 5/3 8 ৰ ভিতৰত কোনো গণনাই নহয়। পৰীক্ষা: 5 টা অনুকূল ফল 8 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 5/8, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -892,8 +892,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "There are 8 equally likely outcomes and 3 of them are favourable, so the probability is 3/8.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 8 টা আৰু তাৰে 3 টা অনুকূল, সেয়ে সম্ভাৱনা = 3/8।"
+      "en": "The bag holds 5 red and 3 blue balls, 8 in all, and every ball is equally likely to be drawn. The balls that answer this row are the 3 blue balls, so the probability is 3/8. The other colour is the complement, and the two probabilities must add to one. The other options fail the same test: 5/8 is the complement, the chance the event does not happen; 1/8 would need 1 of the 8 outcomes, and only 3 fit; 3/5 is not a count out of 8 at all. Check: 3 favourable out of 8 equally likely outcomes is 3/8, and the other options count a set that does not fit this row.",
+      "as": "মোনাত 5 টা ৰঙা আৰু 3 টা নীলা বল, মুঠ 8 টা, আৰু প্ৰতিটো বল সমান সম্ভাব্য। এই শাৰীৰ চৰ্ত পূৰণ কৰা 3 টা blue বল, গতিকে সম্ভাৱিতা 3/8। আনটো ৰং হৈছে পৰিপূৰক, আৰু দুয়োৰে যোগফল এক হ'ব লাগে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 5/8 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/8 ৰ বাবে 1 খন 8 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 3 খন; 3/5 8 ৰ ভিতৰত কোনো গণনাই নহয়। পৰীক্ষা: 3 টা অনুকূল ফল 8 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 3/8, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -923,8 +923,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Total balls = 10; favourable = 2; probability = 2/10 = 1/5.",
-      "as": "মুঠ বল 10, অনুকূল 2; সম্ভাৱনা = 1/5।"
+      "en": "The bag holds 2 red and 8 blue balls, 10 in all, and every ball is equally likely to be drawn. The balls that answer this row are the 2 red balls, so the probability is 1/5. The other colour is the complement, and the two probabilities must add to one. The other options fail the same test: 4/5 is the complement, the chance the event does not happen; 1/10 would need 1 of the 10 outcomes, and only 2 fit; 1/4 is not a count out of 10 at all. Check: 2 favourable out of 10 equally likely outcomes is 1/5, and the other options count a set that does not fit this row.",
+      "as": "মোনাত 2 টা ৰঙা আৰু 8 টা নীলা বল, মুঠ 10 টা, আৰু প্ৰতিটো বল সমান সম্ভাব্য। এই শাৰীৰ চৰ্ত পূৰণ কৰা 2 টা red বল, গতিকে সম্ভাৱিতা 1/5। আনটো ৰং হৈছে পৰিপূৰক, আৰু দুয়োৰে যোগফল এক হ'ব লাগে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 4/5 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/10 ৰ বাবে 1 খন 10 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 2 খন; 1/4 10 ৰ ভিতৰত কোনো গণনাই নহয়। পৰীক্ষা: 2 টা অনুকূল ফল 10 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/5, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -954,8 +954,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "There are 10 equally likely outcomes and 8 of them are favourable, so the probability is 8/10 = 4/5.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 10 টা আৰু তাৰে 8 টা অনুকূল, সেয়ে সম্ভাৱনা = 8/10 = 4/5।"
+      "en": "The bag holds 2 red and 8 blue balls, 10 in all, and every ball is equally likely to be drawn. The balls that answer this row are the 8 blue balls, so the probability is 4/5. The other colour is the complement, and the two probabilities must add to one. The other options fail the same test: 1/5 is the complement, the chance the event does not happen; 1/10 would need 1 of the 10 outcomes, and only 8 fit; 4 is not a count out of 10 at all. Check: 8 favourable out of 10 equally likely outcomes is 4/5, and the other options count a set that does not fit this row.",
+      "as": "মোনাত 2 টা ৰঙা আৰু 8 টা নীলা বল, মুঠ 10 টা, আৰু প্ৰতিটো বল সমান সম্ভাব্য। এই শাৰীৰ চৰ্ত পূৰণ কৰা 8 টা blue বল, গতিকে সম্ভাৱিতা 4/5। আনটো ৰং হৈছে পৰিপূৰক, আৰু দুয়োৰে যোগফল এক হ'ব লাগে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/5 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/10 ৰ বাবে 1 খন 10 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 8 খন; 4 10 ৰ ভিতৰত কোনো গণনাই নহয়। পৰীক্ষা: 8 টা অনুকূল ফল 10 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 4/5, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -985,8 +985,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "P(not A) = 1 - 1/4 = 3/4.",
-      "as": "P(not A) = 1 - 1/4 = 3/4।"
+      "en": "An event and its complement cover the whole sample space between them and cannot both happen, so their probabilities add to one. With P(A) = 1/4 the complement is 1 - 1/4 = 3/4. Anything above one, or the event's own probability repeated, cannot be a complement. The other options fail the same test: 1/4 is the event itself; 4 is the probability turned upside down; 3 is above one, so it cannot be a probability. Check: the answer and its opposite must add to one, and 3/4 does that with 1/4.",
+      "as": "এটা ঘটনা আৰু তাৰ পৰিপূৰকে মিলি গোটেই নমুনা ক্ষেত্ৰ সামৰে আৰু দুয়ো একেলগে ঘটা নোৱাৰে, সেয়ে দুয়োৰে সম্ভাৱিতাৰ যোগফল এক। P(A) = 1/4 হ'লে পৰিপূৰক 1 - 1/4 = 3/4। একতকৈ বেছি যিকোনো মান, বা ঘটনাটোৰ নিজৰ সম্ভাৱিতা, পৰিপূৰক হ'ব নোৱাৰে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/4 হৈছে ঘটনাটোৱেই; 4 হৈছে সম্ভাৱিতাটো ওলোটা কৰি; 3 হৈছে একতকৈ বেছি, গতিকে সম্ভাৱিতা হ'ব নোৱাৰে। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 3/4 ৰ লগত 1/4 ৰ যোগফল এক।"
     }
   },
   {
@@ -1016,8 +1016,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "P(not A) = 1 - 2/5 = 3/5.",
-      "as": "P(not A) = 1 - 2/5 = 3/5।"
+      "en": "An event and its complement cover the whole sample space between them and cannot both happen, so their probabilities add to one. With P(A) = 2/5 the complement is 1 - 2/5 = 3/5. Anything above one, or the event's own probability repeated, cannot be a complement. The other options fail the same test: 2/5 is the event itself; 1/5 is a value these probabilities never give; 5/2 is the probability turned upside down. Check: the answer and its opposite must add to one, and 3/5 does that with 2/5.",
+      "as": "এটা ঘটনা আৰু তাৰ পৰিপূৰকে মিলি গোটেই নমুনা ক্ষেত্ৰ সামৰে আৰু দুয়ো একেলগে ঘটা নোৱাৰে, সেয়ে দুয়োৰে সম্ভাৱিতাৰ যোগফল এক। P(A) = 2/5 হ'লে পৰিপূৰক 1 - 2/5 = 3/5। একতকৈ বেছি যিকোনো মান, বা ঘটনাটোৰ নিজৰ সম্ভাৱিতা, পৰিপূৰক হ'ব নোৱাৰে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 2/5 হৈছে ঘটনাটোৱেই; 1/5 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়; 5/2 হৈছে সম্ভাৱিতাটো ওলোটা কৰি। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 3/5 ৰ লগত 2/5 ৰ যোগফল এক।"
     }
   },
   {
@@ -1047,8 +1047,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "P(not A) = 1 - 3/7 = 4/7.",
-      "as": "P(not A) = 1 - 3/7 = 4/7।"
+      "en": "An event and its complement cover the whole sample space between them and cannot both happen, so their probabilities add to one. With P(A) = 3/7 the complement is 1 - 3/7 = 4/7. Anything above one, or the event's own probability repeated, cannot be a complement. The other options fail the same test: 3/7 is the event itself; 1/7 is a value these probabilities never give; 7/3 is the probability turned upside down. Check: the answer and its opposite must add to one, and 4/7 does that with 3/7.",
+      "as": "এটা ঘটনা আৰু তাৰ পৰিপূৰকে মিলি গোটেই নমুনা ক্ষেত্ৰ সামৰে আৰু দুয়ো একেলগে ঘটা নোৱাৰে, সেয়ে দুয়োৰে সম্ভাৱিতাৰ যোগফল এক। P(A) = 3/7 হ'লে পৰিপূৰক 1 - 3/7 = 4/7। একতকৈ বেছি যিকোনো মান, বা ঘটনাটোৰ নিজৰ সম্ভাৱিতা, পৰিপূৰক হ'ব নোৱাৰে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 3/7 হৈছে ঘটনাটোৱেই; 1/7 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়; 7/3 হৈছে সম্ভাৱিতাটো ওলোটা কৰি। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 4/7 ৰ লগত 3/7 ৰ যোগফল এক।"
     }
   },
   {
@@ -1078,8 +1078,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "P(not A) = 1 - 5/8 = 3/8.",
-      "as": "P(not A) = 1 - 5/8 = 3/8।"
+      "en": "An event and its complement cover the whole sample space between them and cannot both happen, so their probabilities add to one. With P(A) = 5/8 the complement is 1 - 5/8 = 3/8. Anything above one, or the event's own probability repeated, cannot be a complement. The other options fail the same test: 5/8 is the event itself; 1/8 is a value these probabilities never give; 8/5 is the probability turned upside down. Check: the answer and its opposite must add to one, and 3/8 does that with 5/8.",
+      "as": "এটা ঘটনা আৰু তাৰ পৰিপূৰকে মিলি গোটেই নমুনা ক্ষেত্ৰ সামৰে আৰু দুয়ো একেলগে ঘটা নোৱাৰে, সেয়ে দুয়োৰে সম্ভাৱিতাৰ যোগফল এক। P(A) = 5/8 হ'লে পৰিপূৰক 1 - 5/8 = 3/8। একতকৈ বেছি যিকোনো মান, বা ঘটনাটোৰ নিজৰ সম্ভাৱিতা, পৰিপূৰক হ'ব নোৱাৰে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 5/8 হৈছে ঘটনাটোৱেই; 1/8 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়; 8/5 হৈছে সম্ভাৱিতাটো ওলোটা কৰি। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 3/8 ৰ লগত 5/8 ৰ যোগফল এক।"
     }
   },
   {
@@ -1109,8 +1109,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "P(not A) = 1 - 2/3 = 1/3.",
-      "as": "P(not A) = 1 - 2/3 = 1/3।"
+      "en": "An event and its complement cover the whole sample space between them and cannot both happen, so their probabilities add to one. With P(A) = 2/3 the complement is 1 - 2/3 = 1/3. Anything above one, or the event's own probability repeated, cannot be a complement. The other options fail the same test: 2/3 is the event itself; 3/2 is the probability turned upside down; 1/2 is a value these probabilities never give. Check: the answer and its opposite must add to one, and 1/3 does that with 2/3.",
+      "as": "এটা ঘটনা আৰু তাৰ পৰিপূৰকে মিলি গোটেই নমুনা ক্ষেত্ৰ সামৰে আৰু দুয়ো একেলগে ঘটা নোৱাৰে, সেয়ে দুয়োৰে সম্ভাৱিতাৰ যোগফল এক। P(A) = 2/3 হ'লে পৰিপূৰক 1 - 2/3 = 1/3। একতকৈ বেছি যিকোনো মান, বা ঘটনাটোৰ নিজৰ সম্ভাৱিতা, পৰিপূৰক হ'ব নোৱাৰে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 2/3 হৈছে ঘটনাটোৱেই; 3/2 হৈছে সম্ভাৱিতাটো ওলোটা কৰি; 1/2 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 1/3 ৰ লগত 2/3 ৰ যোগফল এক।"
     }
   },
   {
@@ -1140,8 +1140,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For independent events, P(A and B) = P(A) × P(B) = 1/2 × 1/3 = 1/6.",
-      "as": "স্বাধীন ঘটনাৰ বাবে P(A and B) = 1/6।"
+      "en": "For independent events the chance that both happen is the product of the two probabilities, because each event happens regardless of the other. Here 1/2 x 1/3 = 1/6. Adding them instead would describe a single combined event, and the sum can pass one, which a probability cannot. The other options fail the same test: 5/6 is the two probabilities added; 1/3 is one of the two events alone; 1/2 is one of the two events alone. Check: the answer and its opposite must add to one, and 1/6 does that with 5/6.",
+      "as": "স্বতন্ত্ৰ ঘটনাৰ ক্ষেত্ৰত দুয়ো ঘটাৰ সম্ভাৱিতা দুয়োৰে সম্ভাৱিতাৰ পূৰণফল, কাৰণ এটা ঘটনা আনটোৰ ওপৰত নিৰ্ভৰ নকৰে। ইয়াত 1/2 x 1/3 = 1/6। যোগ কৰিলে এটা মিলিত ঘটনাৰ কথা হ'লহেঁতেন, আৰু যোগফলে এক পাৰ হ'ব পাৰে, যি সম্ভাৱিতা হ'ব নোৱাৰে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 5/6 হৈছে দুটা সম্ভাৱিতা যোগ কৰি; 1/3 হৈছে এটা ঘটনাৰ সম্ভাৱিতাহে; 1/2 হৈছে এটা ঘটনাৰ সম্ভাৱিতাহে। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 1/6 ৰ লগত 5/6 ৰ যোগফল এক।"
     }
   },
   {
@@ -1171,8 +1171,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For independent events, P(A and B) = P(A) × P(B) = 1/4 × 1/2 = 1/8.",
-      "as": "স্বাধীন ঘটনাৰ বাবে P(A and B) = 1/8।"
+      "en": "For independent events the chance that both happen is the product of the two probabilities, because each event happens regardless of the other. Here 1/4 x 1/2 = 1/8. Adding them instead would describe a single combined event, and the sum can pass one, which a probability cannot. The other options fail the same test: 3/4 is the two probabilities added; 1/4 is one of the two events alone; 1/2 is one of the two events alone. Check: the answer and its opposite must add to one, and 1/8 does that with 7/8.",
+      "as": "স্বতন্ত্ৰ ঘটনাৰ ক্ষেত্ৰত দুয়ো ঘটাৰ সম্ভাৱিতা দুয়োৰে সম্ভাৱিতাৰ পূৰণফল, কাৰণ এটা ঘটনা আনটোৰ ওপৰত নিৰ্ভৰ নকৰে। ইয়াত 1/4 x 1/2 = 1/8। যোগ কৰিলে এটা মিলিত ঘটনাৰ কথা হ'লহেঁতেন, আৰু যোগফলে এক পাৰ হ'ব পাৰে, যি সম্ভাৱিতা হ'ব নোৱাৰে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 3/4 হৈছে দুটা সম্ভাৱিতা যোগ কৰি; 1/4 হৈছে এটা ঘটনাৰ সম্ভাৱিতাহে; 1/2 হৈছে এটা ঘটনাৰ সম্ভাৱিতাহে। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 1/8 ৰ লগত 7/8 ৰ যোগফল এক।"
     }
   },
   {
@@ -1202,8 +1202,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For independent events, P(A and B) = P(A) × P(B) = 2/5 × 1/2 = 1/5.",
-      "as": "স্বাধীন ঘটনাৰ বাবে P(A and B) = 1/5।"
+      "en": "For independent events the chance that both happen is the product of the two probabilities, because each event happens regardless of the other. Here 2/5 x 1/2 = 1/5. Adding them instead would describe a single combined event, and the sum can pass one, which a probability cannot. The other options fail the same test: 9/10 is the two probabilities added; 2/5 is one of the two events alone; 1/2 is one of the two events alone. Check: the answer and its opposite must add to one, and 1/5 does that with 4/5.",
+      "as": "স্বতন্ত্ৰ ঘটনাৰ ক্ষেত্ৰত দুয়ো ঘটাৰ সম্ভাৱিতা দুয়োৰে সম্ভাৱিতাৰ পূৰণফল, কাৰণ এটা ঘটনা আনটোৰ ওপৰত নিৰ্ভৰ নকৰে। ইয়াত 2/5 x 1/2 = 1/5। যোগ কৰিলে এটা মিলিত ঘটনাৰ কথা হ'লহেঁতেন, আৰু যোগফলে এক পাৰ হ'ব পাৰে, যি সম্ভাৱিতা হ'ব নোৱাৰে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 9/10 হৈছে দুটা সম্ভাৱিতা যোগ কৰি; 2/5 হৈছে এটা ঘটনাৰ সম্ভাৱিতাহে; 1/2 হৈছে এটা ঘটনাৰ সম্ভাৱিতাহে। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 1/5 ৰ লগত 4/5 ৰ যোগফল এক।"
     }
   },
   {
@@ -1233,8 +1233,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For independent events, P(A and B) = P(A) × P(B) = 1/3 × 1/4 = 1/12.",
-      "as": "স্বাধীন ঘটনাৰ বাবে P(A and B) = 1/12।"
+      "en": "For independent events the chance that both happen is the product of the two probabilities, because each event happens regardless of the other. Here 1/3 x 1/4 = 1/12. Adding them instead would describe a single combined event, and the sum can pass one, which a probability cannot. The other options fail the same test: 7/12 is the two probabilities added; 1/6 is a value these probabilities never give; 1/2 is a value these probabilities never give. Check: the answer and its opposite must add to one, and 1/12 does that with 11/12.",
+      "as": "স্বতন্ত্ৰ ঘটনাৰ ক্ষেত্ৰত দুয়ো ঘটাৰ সম্ভাৱিতা দুয়োৰে সম্ভাৱিতাৰ পূৰণফল, কাৰণ এটা ঘটনা আনটোৰ ওপৰত নিৰ্ভৰ নকৰে। ইয়াত 1/3 x 1/4 = 1/12। যোগ কৰিলে এটা মিলিত ঘটনাৰ কথা হ'লহেঁতেন, আৰু যোগফলে এক পাৰ হ'ব পাৰে, যি সম্ভাৱিতা হ'ব নোৱাৰে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 7/12 হৈছে দুটা সম্ভাৱিতা যোগ কৰি; 1/6 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়; 1/2 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 1/12 ৰ লগত 11/12 ৰ যোগফল এক।"
     }
   },
   {
@@ -1264,8 +1264,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "For mutually exclusive events, P(A or B) = P(A) + P(B) = 7/12.",
-      "as": "বৰ্জনকাৰী ঘটনাৰ বাবে P(A or B) = 7/12।"
+      "en": "Mutually exclusive events cannot happen together, so the chance of one or the other is the sum of the two probabilities: 1/4 + 1/3 = 7/12. No overlap is subtracted because there is none to subtract. Multiplying the two instead would answer a different question, the chance of both. The other options fail the same test: 1/12 is the two probabilities multiplied; 7/6 is above one, so it cannot be a probability; 1/2 is a value these probabilities never give. Check: the answer and its opposite must add to one, and 7/12 does that with 5/12.",
+      "as": "পাৰস্পৰিকভাৱে বাদশূন্য ঘটনা একেলগে ঘটা নোৱাৰে, গতিকে এটা বা আনটো ঘটাৰ সম্ভাৱিতা দুয়োৰে যোগফল: 1/4 + 1/3 = 7/12। ওপৰত লেখা নাই কাৰণ বিয়োগ কৰিবলৈ একো নাই। পূৰণ কৰিলে আন এটা প্ৰশ্নৰ উত্তৰ হ'লহেঁতেন, দুয়ো ঘটাৰ সম্ভাৱিতা। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/12 হৈছে দুটা সম্ভাৱিতা পূৰণ কৰি; 7/6 হৈছে একতকৈ বেছি, গতিকে সম্ভাৱিতা হ'ব নোৱাৰে; 1/2 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 7/12 ৰ লগত 5/12 ৰ যোগফল এক।"
     }
   },
   {
@@ -1295,8 +1295,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "For mutually exclusive events, P(A or B) = P(A) + P(B) = 3/4.",
-      "as": "বৰ্জনকাৰী ঘটনাৰ বাবে P(A or B) = 3/4।"
+      "en": "Mutually exclusive events cannot happen together, so the chance of one or the other is the sum of the two probabilities: 1/2 + 1/4 = 3/4. No overlap is subtracted because there is none to subtract. Multiplying the two instead would answer a different question, the chance of both. The other options fail the same test: 1/8 is the two probabilities multiplied; 3/2 is above one, so it cannot be a probability; 1/2 is a value these probabilities never give. Check: the answer and its opposite must add to one, and 3/4 does that with 1/4.",
+      "as": "পাৰস্পৰিকভাৱে বাদশূন্য ঘটনা একেলগে ঘটা নোৱাৰে, গতিকে এটা বা আনটো ঘটাৰ সম্ভাৱিতা দুয়োৰে যোগফল: 1/2 + 1/4 = 3/4। ওপৰত লেখা নাই কাৰণ বিয়োগ কৰিবলৈ একো নাই। পূৰণ কৰিলে আন এটা প্ৰশ্নৰ উত্তৰ হ'লহেঁতেন, দুয়ো ঘটাৰ সম্ভাৱিতা। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/8 হৈছে দুটা সম্ভাৱিতা পূৰণ কৰি; 3/2 হৈছে একতকৈ বেছি, গতিকে সম্ভাৱিতা হ'ব নোৱাৰে; 1/2 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 3/4 ৰ লগত 1/4 ৰ যোগফল এক।"
     }
   },
   {
@@ -1326,8 +1326,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "For mutually exclusive events, P(A or B) = P(A) + P(B) = 5/7.",
-      "as": "বৰ্জনকাৰী ঘটনাৰ বাবে P(A or B) = 5/7।"
+      "en": "Mutually exclusive events cannot happen together, so the chance of one or the other is the sum of the two probabilities: 2/7 + 3/7 = 5/7. No overlap is subtracted because there is none to subtract. Multiplying the two instead would answer a different question, the chance of both. The other options fail the same test: 6/49 is the two probabilities multiplied; 10/7 is above one, so it cannot be a probability; 1/2 is a value these probabilities never give. Check: the answer and its opposite must add to one, and 5/7 does that with 2/7.",
+      "as": "পাৰস্পৰিকভাৱে বাদশূন্য ঘটনা একেলগে ঘটা নোৱাৰে, গতিকে এটা বা আনটো ঘটাৰ সম্ভাৱিতা দুয়োৰে যোগফল: 2/7 + 3/7 = 5/7। ওপৰত লেখা নাই কাৰণ বিয়োগ কৰিবলৈ একো নাই। পূৰণ কৰিলে আন এটা প্ৰশ্নৰ উত্তৰ হ'লহেঁতেন, দুয়ো ঘটাৰ সম্ভাৱিতা। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 6/49 হৈছে দুটা সম্ভাৱিতা পূৰণ কৰি; 10/7 হৈছে একতকৈ বেছি, গতিকে সম্ভাৱিতা হ'ব নোৱাৰে; 1/2 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 5/7 ৰ লগত 2/7 ৰ যোগফল এক।"
     }
   },
   {
@@ -1357,8 +1357,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For mutually exclusive events, P(A or B) = P(A) + P(B) = 3/5.",
-      "as": "বৰ্জনকাৰী ঘটনাৰ বাবে P(A or B) = 3/5।"
+      "en": "Mutually exclusive events cannot happen together, so the chance of one or the other is the sum of the two probabilities: 1/5 + 2/5 = 3/5. No overlap is subtracted because there is none to subtract. Multiplying the two instead would answer a different question, the chance of both. The other options fail the same test: 2/25 is the two probabilities multiplied; 6/5 is above one, so it cannot be a probability; 1/2 is a value these probabilities never give. Check: the answer and its opposite must add to one, and 3/5 does that with 2/5.",
+      "as": "পাৰস্পৰিকভাৱে বাদশূন্য ঘটনা একেলগে ঘটা নোৱাৰে, গতিকে এটা বা আনটো ঘটাৰ সম্ভাৱিতা দুয়োৰে যোগফল: 1/5 + 2/5 = 3/5। ওপৰত লেখা নাই কাৰণ বিয়োগ কৰিবলৈ একো নাই। পূৰণ কৰিলে আন এটা প্ৰশ্নৰ উত্তৰ হ'লহেঁতেন, দুয়ো ঘটাৰ সম্ভাৱিতা। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 2/25 হৈছে দুটা সম্ভাৱিতা পূৰণ কৰি; 6/5 হৈছে একতকৈ বেছি, গতিকে সম্ভাৱিতা হ'ব নোৱাৰে; 1/2 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 3/5 ৰ লগত 2/5 ৰ যোগফল এক।"
     }
   },
   {
@@ -1388,8 +1388,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "P(at least once) = 1 - P(none) = 1 - (1 - 1/2)^2 = 3/4.",
-      "as": "P(কমেও এবাৰ) = 1 - (1 - 1/2)^2 = 3/4।"
+      "en": "It is shorter to count the opposite: the event fails in every one of the 2 trials, and that has probability (1/2)^2 = 1/4. At least one success is the complement of that, so 1 - 1/4 = 3/4. Raising the success probability to the 2 instead would answer the chance of 2 successes in a row. The other options fail the same test: 1/4 is the chance of it never happening; 1/2 is the chance in a single trial; 3/8 is a value these probabilities never give. Check: the answer and its opposite must add to one, and 3/4 does that with 1/4.",
+      "as": "বিপৰীতটো গণাটো চুটি: 2 টা প্ৰচেষ্টাৰ প্ৰতিটোতে ঘটনাটো নঘটে, যাৰ সম্ভাৱিতা (1/2)^2 = 1/4। অন্তত এটা সফলতা তাৰ পৰিপূৰক, গতিকে 1 - 1/4 = 3/4। সফলতাৰ সম্ভাৱিতাক 2 ৰ ঘাত কৰিলে 2 বাৰ ক্ৰমিকভাৱে ঘটাৰ সম্ভাৱিতা হ'লহেঁতেন। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/4 হৈছে কেতিয়াও নঘটাৰ সম্ভাৱিতা; 1/2 হৈছে এটা প্ৰচেষ্টাৰ সম্ভাৱিতা; 3/8 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 3/4 ৰ লগত 1/4 ৰ যোগফল এক।"
     }
   },
   {
@@ -1419,8 +1419,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "P(at least once) = 1 - P(none) = 1 - (1 - 1/3)^2 = 5/9.",
-      "as": "P(কমেও এবাৰ) = 1 - (1 - 1/3)^2 = 5/9।"
+      "en": "It is shorter to count the opposite: the event fails in every one of the 2 trials, and that has probability (2/3)^2 = 4/9. At least one success is the complement of that, so 1 - 4/9 = 5/9. Raising the success probability to the 2 instead would answer the chance of 2 successes in a row. The other options fail the same test: 1/9 is the chance of it happening every time; 2/3 is a value these probabilities never give; 5/18 is a value these probabilities never give. Check: the answer and its opposite must add to one, and 5/9 does that with 4/9.",
+      "as": "বিপৰীতটো গণাটো চুটি: 2 টা প্ৰচেষ্টাৰ প্ৰতিটোতে ঘটনাটো নঘটে, যাৰ সম্ভাৱিতা (2/3)^2 = 4/9। অন্তত এটা সফলতা তাৰ পৰিপূৰক, গতিকে 1 - 4/9 = 5/9। সফলতাৰ সম্ভাৱিতাক 2 ৰ ঘাত কৰিলে 2 বাৰ ক্ৰমিকভাৱে ঘটাৰ সম্ভাৱিতা হ'লহেঁতেন। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/9 হৈছে প্ৰতিবাৰেই ঘটাৰ সম্ভাৱিতা; 2/3 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়; 5/18 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 5/9 ৰ লগত 4/9 ৰ যোগফল এক।"
     }
   },
   {
@@ -1450,8 +1450,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "P(at least once) = 1 - P(none) = 1 - (1 - 1/4)^3 = 37/64.",
-      "as": "P(কমেও এবাৰ) = 1 - (1 - 1/4)^3 = 37/64।"
+      "en": "It is shorter to count the opposite: the event fails in every one of the 3 trials, and that has probability (3/4)^3 = 27/64. At least one success is the complement of that, so 1 - 27/64 = 37/64. Raising the success probability to the 3 instead would answer the chance of 3 successes in a row. The other options fail the same test: 1/64 is the chance of it happening every time; 3/4 is a value these probabilities never give; 37/128 is a value these probabilities never give. Check: the answer and its opposite must add to one, and 37/64 does that with 27/64.",
+      "as": "বিপৰীতটো গণাটো চুটি: 3 টা প্ৰচেষ্টাৰ প্ৰতিটোতে ঘটনাটো নঘটে, যাৰ সম্ভাৱিতা (3/4)^3 = 27/64। অন্তত এটা সফলতা তাৰ পৰিপূৰক, গতিকে 1 - 27/64 = 37/64। সফলতাৰ সম্ভাৱিতাক 3 ৰ ঘাত কৰিলে 3 বাৰ ক্ৰমিকভাৱে ঘটাৰ সম্ভাৱিতা হ'লহেঁতেন। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/64 হৈছে প্ৰতিবাৰেই ঘটাৰ সম্ভাৱিতা; 3/4 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়; 37/128 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 37/64 ৰ লগত 27/64 ৰ যোগফল এক।"
     }
   },
   {
@@ -1481,8 +1481,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "P(at least once) = 1 - P(none) = 1 - (1 - 2/3)^2 = 8/9.",
-      "as": "P(কমেও এবাৰ) = 1 - (1 - 2/3)^2 = 8/9।"
+      "en": "It is shorter to count the opposite: the event fails in every one of the 2 trials, and that has probability (1/3)^2 = 1/9. At least one success is the complement of that, so 1 - 1/9 = 8/9. Raising the success probability to the 2 instead would answer the chance of 2 successes in a row. The other options fail the same test: 4/9 is the chance of it happening every time; 1/3 is a value these probabilities never give; 4/3 is above one, so it cannot be a probability. Check: the answer and its opposite must add to one, and 8/9 does that with 1/9.",
+      "as": "বিপৰীতটো গণাটো চুটি: 2 টা প্ৰচেষ্টাৰ প্ৰতিটোতে ঘটনাটো নঘটে, যাৰ সম্ভাৱিতা (1/3)^2 = 1/9। অন্তত এটা সফলতা তাৰ পৰিপূৰক, গতিকে 1 - 1/9 = 8/9। সফলতাৰ সম্ভাৱিতাক 2 ৰ ঘাত কৰিলে 2 বাৰ ক্ৰমিকভাৱে ঘটাৰ সম্ভাৱিতা হ'লহেঁতেন। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 4/9 হৈছে প্ৰতিবাৰেই ঘটাৰ সম্ভাৱিতা; 1/3 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়; 4/3 হৈছে একতকৈ বেছি, গতিকে সম্ভাৱিতা হ'ব নোৱাৰে। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 8/9 ৰ লগত 1/9 ৰ যোগফল এক।"
     }
   },
   {
@@ -1512,8 +1512,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "P(neither) = (1 - P(A))(1 - P(B)) = 1/3.",
-      "as": "P(দুয়োটা নঘটা) = 1/3।"
+      "en": "Neither event happening means both fail, and for independent events the chance of that is the product of the two failure probabilities: (1 - 1/2)(1 - 1/3) = 1/2 x 2/3 = 1/3. The product of the two successes answers the opposite question, the chance that both happen. The other options fail the same test: 1/6 is the chance that both happen; 2/3 is the chance that one of the two fails; 5/6 is the chance that at least one happens. Check: the answer and its opposite must add to one, and 1/3 does that with 2/3.",
+      "as": "দুয়োটা নঘটা মানে দুয়ো বিফল, আৰু স্বতন্ত্ৰ ঘটনাৰ ক্ষেত্ৰত তাৰ সম্ভাৱিতা দুয়োৰে বিফলতাৰ সম্ভাৱিতাৰ পূৰণফল: (1 - 1/2)(1 - 1/3) = 1/2 x 2/3 = 1/3। দুয়ো সফলতাৰ পূৰণফলে ওলোটা প্ৰশ্নৰ উত্তৰ দিয়ে, দুয়ো ঘটাৰ সম্ভাৱিতা। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/6 হৈছে দুয়ো ঘটাৰ সম্ভাৱিতা; 2/3 হৈছে এটা ঘটনা বিফল হোৱাৰ সম্ভাৱিতা; 5/6 হৈছে অন্তত এটা ঘটাৰ সম্ভাৱিতা। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 1/3 ৰ লগত 2/3 ৰ যোগফল এক।"
     }
   },
   {
@@ -1543,39 +1543,39 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "P(neither) = (1 - P(A))(1 - P(B)) = 9/16.",
-      "as": "P(দুয়োটা নঘটা) = 9/16।"
+      "en": "Neither event happening means both fail, and for independent events the chance of that is the product of the two failure probabilities: (1 - 1/4)(1 - 1/4) = 3/4 x 3/4 = 9/16. The product of the two successes answers the opposite question, the chance that both happen. The other options fail the same test: 1/16 is the chance that both happen; 7/16 is a value these probabilities never give; 9/32 is a value these probabilities never give. Check: the answer and its opposite must add to one, and 9/16 does that with 7/16.",
+      "as": "দুয়োটা নঘটা মানে দুয়ো বিফল, আৰু স্বতন্ত্ৰ ঘটনাৰ ক্ষেত্ৰত তাৰ সম্ভাৱিতা দুয়োৰে বিফলতাৰ সম্ভাৱিতাৰ পূৰণফল: (1 - 1/4)(1 - 1/4) = 3/4 x 3/4 = 9/16। দুয়ো সফলতাৰ পূৰণফলে ওলোটা প্ৰশ্নৰ উত্তৰ দিয়ে, দুয়ো ঘটাৰ সম্ভাৱিতা। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/16 হৈছে দুয়ো ঘটাৰ সম্ভাৱিতা; 7/16 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়; 9/32 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 9/16 ৰ লগত 7/16 ৰ যোগফল এক।"
     }
   },
   {
     "id": "num-probability-049",
     "leaf": "probability",
     "q": {
-      "en": "The probabilities of two independent events A and B are 1/3 and 1/2. Find the probability that neither occurs.",
-      "as": "দুটা স্বাধীন ঘটনা A আৰু B ৰ সম্ভাৱনা 1/3 আৰু 1/2। দুয়োটা নঘটাৰ সম্ভাৱনা নিৰ্ণয় কৰা।"
+      "en": "The probabilities of two independent events A and B are 1/4 and 2/3. Find the probability that neither occurs.",
+      "as": "দুটা স্বতন্ত্ৰ ঘটনা A আৰু B ৰ সম্ভাৱিতা 1/4 আৰু 2/3। দুয়োটা নঘটাৰ সম্ভাৱিতা উলিয়াওক।"
     },
     "options": [
       {
-        "en": "1/6",
-        "as": "1/6"
+        "en": "1/4",
+        "as": "1/4"
       },
       {
-        "en": "1/3",
-        "as": "1/3"
+        "en": "3/4",
+        "as": "3/4"
       },
       {
-        "en": "2/3",
-        "as": "2/3"
+        "en": "1/12",
+        "as": "1/12"
       },
       {
-        "en": "5/6",
-        "as": "5/6"
+        "en": "7/12",
+        "as": "7/12"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "P(neither) = (1 - P(A))(1 - P(B)) = 1/3.",
-      "as": "P(দুয়োটা নঘটা) = 1/3।"
+      "en": "Neither event happening means both fail, and for independent events the chance of that is the product of the two failure probabilities: (1 - 1/4)(1 - 2/3) = 3/4 x 1/3 = 1/4. The product of the two successes answers the opposite question, the chance that both happen. The other options fail the same test: 3/4 is the chance that one of the two fails; 1/12 is a value these probabilities never give; 7/12 is a value these probabilities never give. Check: the answer and its opposite must add to one, and 1/4 does that with 3/4.",
+      "as": "দুয়োটা নঘটা মানে দুয়ো বিফল, আৰু স্বতন্ত্ৰ ঘটনাৰ ক্ষেত্ৰত তাৰ সম্ভাৱিতা দুয়োৰে বিফলতাৰ সম্ভাৱিতাৰ পূৰণফল: (1 - 1/4)(1 - 2/3) = 3/4 x 1/3 = 1/4। দুয়ো সফলতাৰ পূৰণফলে ওলোটা প্ৰশ্নৰ উত্তৰ দিয়ে, দুয়ো ঘটাৰ সম্ভাৱিতা। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 3/4 হৈছে এটা ঘটনা বিফল হোৱাৰ সম্ভাৱিতা; 1/12 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়; 7/12 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 1/4 ৰ লগত 3/4 ৰ যোগফল এক।"
     }
   },
   {
@@ -1605,8 +1605,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "There are 6 equally likely outcomes and 2 of them are favourable, so the probability is 2/6 = 1/3.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 6 টা আৰু তাৰে 2 টা অনুকূল, সেয়ে সম্ভাৱনা = 2/6 = 1/3।"
+      "en": "A die has six equally likely faces, so the sample space has 6 outcomes. The faces that satisfy this row are 1, 2, which is 2 of the 6, so the probability is 1/3. The favourable outcomes are counted one by one rather than estimated, because each face carries the same weight. The other options fail the same test: 2/3 is the complement, the chance the event does not happen; 1/6 would need 1 of the 6 outcomes, and only 2 fit; 1/2 would need 3 of the 6 outcomes, and only 2 fit. Check: 2 favourable out of 6 equally likely outcomes is 1/3, and the other options count a set that does not fit this row.",
+      "as": "এটা লাটিত ছটা সমান সম্ভাব্য ফল, গতিকে নমুনা ক্ষেত্ৰত 6 টা ফল। এই শাৰীৰ চৰ্ত পূৰণ কৰা ফল 1, 2, অৰ্থাৎ 6 টাৰ ভিতৰত 2 টা, গতিকে সম্ভাৱিতা 1/3। প্ৰতিটো ফলৰ ওজন সমান, সেয়ে অনুমান নকৰি এটা এটাকৈ গণা হৈছে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 2/3 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/6 ৰ বাবে 1 খন 6 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 2 খন; 1/2 ৰ বাবে 3 খন 6 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 2 খন। পৰীক্ষা: 2 টা অনুকূল ফল 6 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/3, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -1636,8 +1636,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "There are 6 equally likely outcomes and 4 of them are favourable, so the probability is 4/6 = 2/3.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 6 টা আৰু তাৰে 4 টা অনুকূল, সেয়ে সম্ভাৱনা = 4/6 = 2/3।"
+      "en": "A die has six equally likely faces, so the sample space has 6 outcomes. The faces that satisfy this row are 1, 2, 3, 4, which is 4 of the 6, so the probability is 2/3. The favourable outcomes are counted one by one rather than estimated, because each face carries the same weight. The other options fail the same test: 1/3 is the complement, the chance the event does not happen; 1/6 would need 1 of the 6 outcomes, and only 4 fit; 5/6 would need 5 of the 6 outcomes, and only 4 fit. Check: 4 favourable out of 6 equally likely outcomes is 2/3, and the other options count a set that does not fit this row.",
+      "as": "এটা লাটিত ছটা সমান সম্ভাব্য ফল, গতিকে নমুনা ক্ষেত্ৰত 6 টা ফল। এই শাৰীৰ চৰ্ত পূৰণ কৰা ফল 1, 2, 3, 4, অৰ্থাৎ 6 টাৰ ভিতৰত 4 টা, গতিকে সম্ভাৱিতা 2/3। প্ৰতিটো ফলৰ ওজন সমান, সেয়ে অনুমান নকৰি এটা এটাকৈ গণা হৈছে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/3 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/6 ৰ বাবে 1 খন 6 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 4 খন; 5/6 ৰ বাবে 5 খন 6 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 4 খন। পৰীক্ষা: 4 টা অনুকূল ফল 6 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 2/3, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -1667,8 +1667,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "There are 6 equally likely outcomes and 2 of them are favourable, so the probability is 2/6 = 1/3.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 6 টা আৰু তাৰে 2 টা অনুকূল, সেয়ে সম্ভাৱনা = 2/6 = 1/3।"
+      "en": "A die has six equally likely faces, so the sample space has 6 outcomes. The faces that satisfy this row are 3, 5, which is 2 of the 6, so the probability is 1/3. The favourable outcomes are counted one by one rather than estimated, because each face carries the same weight. The other options fail the same test: 2/3 is the complement, the chance the event does not happen; 1/6 would need 1 of the 6 outcomes, and only 2 fit; 1/2 would need 3 of the 6 outcomes, and only 2 fit. Check: 2 favourable out of 6 equally likely outcomes is 1/3, and the other options count a set that does not fit this row.",
+      "as": "এটা লাটিত ছটা সমান সম্ভাব্য ফল, গতিকে নমুনা ক্ষেত্ৰত 6 টা ফল। এই শাৰীৰ চৰ্ত পূৰণ কৰা ফল 3, 5, অৰ্থাৎ 6 টাৰ ভিতৰত 2 টা, গতিকে সম্ভাৱিতা 1/3। প্ৰতিটো ফলৰ ওজন সমান, সেয়ে অনুমান নকৰি এটা এটাকৈ গণা হৈছে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 2/3 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/6 ৰ বাবে 1 খন 6 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 2 খন; 1/2 ৰ বাবে 3 খন 6 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 2 খন। পৰীক্ষা: 2 টা অনুকূল ফল 6 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/3, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -1698,8 +1698,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "There are 36 equally likely outcomes and 5 of them are favourable, so the probability is 5/36.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 36 টা আৰু তাৰে 5 টা অনুকূল, সেয়ে সম্ভাৱনা = 5/36।"
+      "en": "Two dice give 6 x 6 = 36 ordered pairs, all equally likely. A sum of 6 comes from (1,5), (2,4), (3,3), (4,2), (5,1), which is 5 pairs, so the probability is 5/36. The pairs are counted as ordered pairs, because (3,6) and (6,3) are two different throws of the two dice. The other options fail the same test: 1/6 would need 6 of the 36 outcomes, and only 5 fit; 5/12 would need 15 of the 36 outcomes, and only 5 fit; 31/36 is the complement, the chance the event does not happen. Check: 5 favourable out of 36 equally likely outcomes is 5/36, and the other options count a set that does not fit this row.",
+      "as": "দুটা লাটিয়ে 6 x 6 = 36 টা ক্ৰমিক যোৰ দিয়ে, সকলো সমান সম্ভাব্য। যোগফল 6 পোৱা যায় (1,5), (2,4), (3,3), (4,2), (5,1) ৰ পৰা, অৰ্থাৎ 5 টা যোৰ, গতিকে সম্ভাৱিতা 5/36। যোৰবোৰ ক্ৰমিক যোৰ হিচাপে গণা হৈছে, কাৰণ (3,6) আৰু (6,3) দুটা বেলেগ পতন। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/6 ৰ বাবে 6 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 5 খন; 5/12 ৰ বাবে 15 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 5 খন; 31/36 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা। পৰীক্ষা: 5 টা অনুকূল ফল 36 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 5/36, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -1729,8 +1729,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "There are 36 equally likely outcomes and 5 of them are favourable, so the probability is 5/36.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 36 টা আৰু তাৰে 5 টা অনুকূল, সেয়ে সম্ভাৱনা = 5/36।"
+      "en": "Two dice give 6 x 6 = 36 ordered pairs, all equally likely. A sum of 8 comes from (2,6), (3,5), (4,4), (5,3), (6,2), which is 5 pairs, so the probability is 5/36. The pairs are counted as ordered pairs, because (3,6) and (6,3) are two different throws of the two dice. The other options fail the same test: 1/6 would need 6 of the 36 outcomes, and only 5 fit; 5/12 would need 15 of the 36 outcomes, and only 5 fit; 31/36 is the complement, the chance the event does not happen. Check: 5 favourable out of 36 equally likely outcomes is 5/36, and the other options count a set that does not fit this row.",
+      "as": "দুটা লাটিয়ে 6 x 6 = 36 টা ক্ৰমিক যোৰ দিয়ে, সকলো সমান সম্ভাব্য। যোগফল 8 পোৱা যায় (2,6), (3,5), (4,4), (5,3), (6,2) ৰ পৰা, অৰ্থাৎ 5 টা যোৰ, গতিকে সম্ভাৱিতা 5/36। যোৰবোৰ ক্ৰমিক যোৰ হিচাপে গণা হৈছে, কাৰণ (3,6) আৰু (6,3) দুটা বেলেগ পতন। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/6 ৰ বাবে 6 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 5 খন; 5/12 ৰ বাবে 15 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 5 খন; 31/36 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা। পৰীক্ষা: 5 টা অনুকূল ফল 36 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 5/36, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -1760,8 +1760,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "There are 36 equally likely outcomes and 3 of them are favourable, so the probability is 3/36 = 1/12.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 36 টা আৰু তাৰে 3 টা অনুকূল, সেয়ে সম্ভাৱনা = 3/36 = 1/12।"
+      "en": "Two dice give 6 x 6 = 36 ordered pairs, all equally likely. A sum of 10 comes from (4,6), (5,5), (6,4), which is 3 pairs, so the probability is 1/12. The pairs are counted as ordered pairs, because (3,6) and (6,3) are two different throws of the two dice. The other options fail the same test: 1/6 would need 6 of the 36 outcomes, and only 3 fit; 1/4 would need 9 of the 36 outcomes, and only 3 fit; 11/12 is the complement, the chance the event does not happen. Check: 3 favourable out of 36 equally likely outcomes is 1/12, and the other options count a set that does not fit this row.",
+      "as": "দুটা লাটিয়ে 6 x 6 = 36 টা ক্ৰমিক যোৰ দিয়ে, সকলো সমান সম্ভাব্য। যোগফল 10 পোৱা যায় (4,6), (5,5), (6,4) ৰ পৰা, অৰ্থাৎ 3 টা যোৰ, গতিকে সম্ভাৱিতা 1/12। যোৰবোৰ ক্ৰমিক যোৰ হিচাপে গণা হৈছে, কাৰণ (3,6) আৰু (6,3) দুটা বেলেগ পতন। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/6 ৰ বাবে 6 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 3 খন; 1/4 ৰ বাবে 9 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 3 খন; 11/12 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা। পৰীক্ষা: 3 টা অনুকূল ফল 36 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/12, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -1785,14 +1785,14 @@
         "as": "17/18"
       },
       {
-        "en": "1/18 1",
-        "as": "1/18 1"
+        "en": "5/36",
+        "as": "5/36"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "There are 36 equally likely outcomes and 2 of them are favourable, so the probability is 2/36 = 1/18.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 36 টা আৰু তাৰে 2 টা অনুকূল, সেয়ে সম্ভাৱনা = 2/36 = 1/18।"
+      "en": "Two dice give 6 x 6 = 36 ordered pairs, all equally likely. A sum of 3 comes from (1,2), (2,1), which is 2 pairs, so the probability is 1/18. The pairs are counted as ordered pairs, because (3,6) and (6,3) are two different throws of the two dice. The other options fail the same test: 1/6 would need 6 of the 36 outcomes, and only 2 fit; 17/18 is the complement, the chance the event does not happen; 5/36 would need 5 of the 36 outcomes, and only 2 fit. Check: 2 favourable out of 36 equally likely outcomes is 1/18, and the other options count a set that does not fit this row.",
+      "as": "দুটা লাটিয়ে 6 x 6 = 36 টা ক্ৰমিক যোৰ দিয়ে, সকলো সমান সম্ভাব্য। যোগফল 3 পোৱা যায় (1,2), (2,1) ৰ পৰা, অৰ্থাৎ 2 টা যোৰ, গতিকে সম্ভাৱিতা 1/18। যোৰবোৰ ক্ৰমিক যোৰ হিচাপে গণা হৈছে, কাৰণ (3,6) আৰু (6,3) দুটা বেলেগ পতন। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/6 ৰ বাবে 6 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 2 খন; 17/18 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 5/36 ৰ বাবে 5 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 2 খন। পৰীক্ষা: 2 টা অনুকূল ফল 36 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/18, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -1822,8 +1822,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "There are 52 equally likely outcomes and 13 of them are favourable, so the probability is 13/52 = 1/4.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 52 টা আৰু তাৰে 13 টা অনুকূল, সেয়ে সম্ভাৱনা = 13/52 = 1/4।"
+      "en": "A pack has 52 cards and every card is equally likely, so the sample space is 52. The cards that answer this row are the thirteen hearts, which is 13 of the 52, so the probability is 1/4. The count is taken from a full pack, not from the number of suits alone. The other options fail the same test: 1 would make the event certain, but it is not; 3/4 is the complement, the chance the event does not happen; 1/52 would need 1 of the 52 outcomes, and only 13 fit. Check: 13 favourable out of 52 equally likely outcomes is 1/4, and the other options count a set that does not fit this row.",
+      "as": "পতৰ তাচত 52 খন পত আছে আৰু প্ৰতিখনেই সমান সম্ভাব্য, গতিকে নমুনা ক্ষেত্ৰ 52। এই শাৰীৰ চৰ্ত পূৰণ কৰা পতবোৰ তেৰখন হৰতন, অৰ্থাৎ 52 ৰ ভিতৰত 13 খন, গতিকে সম্ভাৱিতা 1/4। গণনাটো সম্পূৰ্ণ তাচৰ পৰা লোৱা হৈছে, কেৱল চুটৰ সংখ্যাৰ পৰা নহয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1 হ'লে ঘটনাটো নিশ্চিত হ'লহেঁতেন, কিন্তু নহয়; 3/4 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/52 ৰ বাবে 1 খন 52 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 13 খন। পৰীক্ষা: 13 টা অনুকূল ফল 52 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/4, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -1853,8 +1853,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "There are 52 equally likely outcomes and 26 of them are favourable, so the probability is 26/52 = 1/2.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 52 টা আৰু তাৰে 26 টা অনুকূল, সেয়ে সম্ভাৱনা = 26/52 = 1/2।"
+      "en": "A pack has 52 cards and every card is equally likely, so the sample space is 52. The cards that answer this row are the twenty-six black cards, the spades and the clubs, which is 26 of the 52, so the probability is 1/2. The count is taken from a full pack, not from the number of suits alone. The other options fail the same test: 2 is not a count out of 52 at all; 1/52 would need 1 of the 52 outcomes, and only 26 fit; 1 would make the event certain, but it is not. Check: 26 favourable out of 52 equally likely outcomes is 1/2, and the other options count a set that does not fit this row.",
+      "as": "পতৰ তাচত 52 খন পত আছে আৰু প্ৰতিখনেই সমান সম্ভাব্য, গতিকে নমুনা ক্ষেত্ৰ 52। এই শাৰীৰ চৰ্ত পূৰণ কৰা পতবোৰ ঢেৰছখন ক'লা পত, ইস্কাপন আৰু ক্লাব, অৰ্থাৎ 52 ৰ ভিতৰত 26 খন, গতিকে সম্ভাৱিতা 1/2। গণনাটো সম্পূৰ্ণ তাচৰ পৰা লোৱা হৈছে, কেৱল চুটৰ সংখ্যাৰ পৰা নহয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 2 52 ৰ ভিতৰত কোনো গণনাই নহয়; 1/52 ৰ বাবে 1 খন 52 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 26 খন; 1 হ'লে ঘটনাটো নিশ্চিত হ'লহেঁতেন, কিন্তু নহয়। পৰীক্ষা: 26 টা অনুকূল ফল 52 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/2, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -1884,8 +1884,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "There are 52 equally likely outcomes and 4 of them are favourable, so the probability is 4/52 = 1/13.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 52 টা আৰু তাৰে 4 টা অনুকূল, সেয়ে সম্ভাৱনা = 4/52 = 1/13।"
+      "en": "A pack has 52 cards and every card is equally likely, so the sample space is 52. The cards that answer this row are the four jacks, one in each suit, which is 4 of the 52, so the probability is 1/13. The count is taken from a full pack, not from the number of suits alone. The other options fail the same test: 4/13 would need 16 of the 52 outcomes, and only 4 fit; 12/13 is the complement, the chance the event does not happen; 1/52 would need 1 of the 52 outcomes, and only 4 fit. Check: 4 favourable out of 52 equally likely outcomes is 1/13, and the other options count a set that does not fit this row.",
+      "as": "পতৰ তাচত 52 খন পত আছে আৰু প্ৰতিখনেই সমান সম্ভাব্য, গতিকে নমুনা ক্ষেত্ৰ 52। এই শাৰীৰ চৰ্ত পূৰণ কৰা পতবোৰ চাৰিখন গোলাম, প্ৰতিটো চুটত এখন, অৰ্থাৎ 52 ৰ ভিতৰত 4 খন, গতিকে সম্ভাৱিতা 1/13। গণনাটো সম্পূৰ্ণ তাচৰ পৰা লোৱা হৈছে, কেৱল চুটৰ সংখ্যাৰ পৰা নহয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 4/13 ৰ বাবে 16 খন 52 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 4 খন; 12/13 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/52 ৰ বাবে 1 খন 52 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 4 খন। পৰীক্ষা: 4 টা অনুকূল ফল 52 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/13, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -1915,8 +1915,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "There are 52 equally likely outcomes and 2 of them are favourable, so the probability is 2/52 = 1/26.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 52 টা আৰু তাৰে 2 টা অনুকূল, সেয়ে সম্ভাৱনা = 2/52 = 1/26।"
+      "en": "A pack has 52 cards and every card is equally likely, so the sample space is 52. The cards that answer this row are the two red kings, the king of hearts and the king of diamonds, which is 2 of the 52, so the probability is 1/26. The count is taken from a full pack, not from the number of suits alone. The other options fail the same test: 2/13 would need 8 of the 52 outcomes, and only 2 fit; 25/26 is the complement, the chance the event does not happen; 1/52 would need 1 of the 52 outcomes, and only 2 fit. Check: 2 favourable out of 52 equally likely outcomes is 1/26, and the other options count a set that does not fit this row.",
+      "as": "পতৰ তাচত 52 খন পত আছে আৰু প্ৰতিখনেই সমান সম্ভাব্য, গতিকে নমুনা ক্ষেত্ৰ 52। এই শাৰীৰ চৰ্ত পূৰণ কৰা পতবোৰ দুখন ৰঙা ৰজা, হৰতনৰ ৰজা আৰু চিঁড়িৰ ৰজা, অৰ্থাৎ 52 ৰ ভিতৰত 2 খন, গতিকে সম্ভাৱিতা 1/26। গণনাটো সম্পূৰ্ণ তাচৰ পৰা লোৱা হৈছে, কেৱল চুটৰ সংখ্যাৰ পৰা নহয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 2/13 ৰ বাবে 8 খন 52 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 2 খন; 25/26 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/52 ৰ বাবে 1 খন 52 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 2 খন। পৰীক্ষা: 2 টা অনুকূল ফল 52 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/26, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -1946,8 +1946,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "There are 8 equally likely outcomes and 3 of them are favourable, so the probability is 3/8.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 8 টা আৰু তাৰে 3 টা অনুকূল, সেয়ে সম্ভাৱনা = 3/8।"
+      "en": "3 coins give 2^3 = 8 equally likely outcomes. The outcomes with exactly two heads are 3 in number, so the probability is 3/8. The outcomes are counted as sequences of heads and tails, so HHT and HTH are two different outcomes even though both hold two heads. The other options fail the same test: 1/8 would need 1 of the 8 outcomes, and only 3 fit; 5/8 is the complement, the chance the event does not happen; 1 would make the event certain, but it is not. Check: 3 favourable out of 8 equally likely outcomes is 3/8, and the other options count a set that does not fit this row.",
+      "as": "3 টা মুদ্ৰাই 2^3 = 8 টা সমান সম্ভাব্য ফলাফল দিয়ে। ঠিক দুটা মূৰ থকা ফলাফল 3 টা, গতিকে সম্ভাৱিতা 3/8। ফলাফলবোৰ মূৰ-নেজৰ ক্ৰম হিচাপে গণা হৈছে, সেয়ে HHT আৰু HTH বেলেগ যদিও দুয়োটাতে দুটা মূৰ। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/8 ৰ বাবে 1 খন 8 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 3 খন; 5/8 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1 হ'লে ঘটনাটো নিশ্চিত হ'লহেঁতেন, কিন্তু নহয়। পৰীক্ষা: 3 টা অনুকূল ফল 8 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 3/8, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -1977,8 +1977,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "There are 16 equally likely outcomes and 1 of them are favourable, so the probability is 1/16.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 16 টা আৰু তাৰে 1 টা অনুকূল, সেয়ে সম্ভাৱনা = 1/16।"
+      "en": "4 coins give 2^4 = 16 equally likely outcomes. The outcomes that show all heads are 1 in number, so the probability is 1/16. The outcomes are counted as sequences of heads and tails, so HHT and HTH are two different outcomes even though both hold two heads. The other options fail the same test: 15/16 is the complement, the chance the event does not happen; 1/4 would need 4 of the 16 outcomes, and only 1 fit; 1/2 would need 8 of the 16 outcomes, and only 1 fit. Check: 1 favourable out of 16 equally likely outcomes is 1/16, and the other options count a set that does not fit this row.",
+      "as": "4 টা মুদ্ৰাই 2^4 = 16 টা সমান সম্ভাব্য ফলাফল দিয়ে। সকলো মূৰ থকা ফলাফল 1 টা, গতিকে সম্ভাৱিতা 1/16। ফলাফলবোৰ মূৰ-নেজৰ ক্ৰম হিচাপে গণা হৈছে, সেয়ে HHT আৰু HTH বেলেগ যদিও দুয়োটাতে দুটা মূৰ। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 15/16 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/4 ৰ বাবে 4 খন 16 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 1 খন; 1/2 ৰ বাবে 8 খন 16 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 1 খন। পৰীক্ষা: 1 টা অনুকূল ফল 16 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/16, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -1998,8 +1998,8 @@
         "as": "4/3"
       },
       {
-        "en": "1/2 1",
-        "as": "1/2 1"
+        "en": "1/4",
+        "as": "1/4"
       },
       {
         "en": "1/2",
@@ -2008,39 +2008,39 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "There are 8 equally likely outcomes and 4 of them are favourable, so the probability is 4/8 = 1/2.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 8 টা আৰু তাৰে 4 টা অনুকূল, সেয়ে সম্ভাৱনা = 4/8 = 1/2।"
+      "en": "3 coins give 2^3 = 8 equally likely outcomes. The outcomes with at least two heads are 4 in number, so the probability is 1/2. The outcomes are counted as sequences of heads and tails, so HHT and HTH are two different outcomes even though both hold two heads. The other options fail the same test: 1/8 would need 1 of the 8 outcomes, and only 4 fit; 4/3 is not a count out of 8 at all; 1/4 would need 2 of the 8 outcomes, and only 4 fit. Check: 4 favourable out of 8 equally likely outcomes is 1/2, and the other options count a set that does not fit this row.",
+      "as": "3 টা মুদ্ৰাই 2^3 = 8 টা সমান সম্ভাব্য ফলাফল দিয়ে। অন্তত দুটা মূৰ থকা ফলাফল 4 টা, গতিকে সম্ভাৱিতা 1/2। ফলাফলবোৰ মূৰ-নেজৰ ক্ৰম হিচাপে গণা হৈছে, সেয়ে HHT আৰু HTH বেলেগ যদিও দুয়োটাতে দুটা মূৰ। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/8 ৰ বাবে 1 খন 8 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 4 খন; 4/3 8 ৰ ভিতৰত কোনো গণনাই নহয়; 1/4 ৰ বাবে 2 খন 8 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 4 খন। পৰীক্ষা: 4 টা অনুকূল ফল 8 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/2, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
     "id": "num-probability-064",
     "leaf": "probability",
     "q": {
-      "en": "A bag contains 6 red and 4 blue balls. One ball is drawn at random. Find the probability that it is red.",
-      "as": "এটা মোনাত 6 টা ৰঙা আৰু 4 টা নীলা বল। এটা বল টনা হয়। ৰঙা হোৱাৰ সম্ভাৱনা নিৰ্ণয় কৰা।"
+      "en": "A bag contains 7 red and 3 blue balls. One ball is drawn at random. Find the probability that it is red.",
+      "as": "এটা মোনাত 7 টা ৰঙা আৰু 3 টা নীলা বল আছে। এলোমেলোভাৱে এটা বল উলিয়ালে সেয়া ৰঙা হোৱাৰ সম্ভাৱিতা কিমান?"
     },
     "options": [
       {
-        "en": "2/5",
-        "as": "2/5"
+        "en": "3/10",
+        "as": "3/10"
+      },
+      {
+        "en": "7/10",
+        "as": "7/10"
       },
       {
         "en": "1/10",
         "as": "1/10"
       },
       {
-        "en": "3/5",
-        "as": "3/5"
-      },
-      {
-        "en": "3/2",
-        "as": "3/2"
+        "en": "7/3",
+        "as": "7/3"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "There are 10 equally likely outcomes and 6 of them are favourable, so the probability is 6/10 = 3/5.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 10 টা আৰু তাৰে 6 টা অনুকূল, সেয়ে সম্ভাৱনা = 6/10 = 3/5।"
+      "en": "The bag holds 7 red and 3 blue balls, 10 in all, and every ball is equally likely to be drawn. The balls that answer this row are the 7 red balls, so the probability is 7/10. The other colour is the complement, and the two probabilities must add to one. The other options fail the same test: 3/10 is the complement, the chance the event does not happen; 1/10 would need 1 of the 10 outcomes, and only 7 fit; 7/3 is not a count out of 10 at all. Check: 7 favourable out of 10 equally likely outcomes is 7/10, and the other options count a set that does not fit this row.",
+      "as": "মোনাত 7 টা ৰঙা আৰু 3 টা নীলা বল, মুঠ 10 টা, আৰু প্ৰতিটো বল সমান সম্ভাব্য। এই শাৰীৰ চৰ্ত পূৰণ কৰা 7 টা red বল, গতিকে সম্ভাৱিতা 7/10। আনটো ৰং হৈছে পৰিপূৰক, আৰু দুয়োৰে যোগফল এক হ'ব লাগে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 3/10 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/10 ৰ বাবে 1 খন 10 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 7 খন; 7/3 10 ৰ ভিতৰত কোনো গণনাই নহয়। পৰীক্ষা: 7 টা অনুকূল ফল 10 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 7/10, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -2070,8 +2070,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "There are 12 equally likely outcomes and 7 of them are favourable, so the probability is 7/12.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 12 টা আৰু তাৰে 7 টা অনুকূল, সেয়ে সম্ভাৱনা = 7/12।"
+      "en": "The bag holds 7 red and 5 blue balls, 12 in all, and every ball is equally likely to be drawn. The balls that answer this row are the 7 red balls, so the probability is 7/12. The other colour is the complement, and the two probabilities must add to one. The other options fail the same test: 5/12 is the complement, the chance the event does not happen; 1/12 would need 1 of the 12 outcomes, and only 7 fit; 7/5 is not a count out of 12 at all. Check: 7 favourable out of 12 equally likely outcomes is 7/12, and the other options count a set that does not fit this row.",
+      "as": "মোনাত 7 টা ৰঙা আৰু 5 টা নীলা বল, মুঠ 12 টা, আৰু প্ৰতিটো বল সমান সম্ভাব্য। এই শাৰীৰ চৰ্ত পূৰণ কৰা 7 টা red বল, গতিকে সম্ভাৱিতা 7/12। আনটো ৰং হৈছে পৰিপূৰক, আৰু দুয়োৰে যোগফল এক হ'ব লাগে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 5/12 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/12 ৰ বাবে 1 খন 12 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 7 খন; 7/5 12 ৰ ভিতৰত কোনো গণনাই নহয়। পৰীক্ষা: 7 টা অনুকূল ফল 12 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 7/12, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -2101,8 +2101,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "There are 12 equally likely outcomes and 3 of them are favourable, so the probability is 3/12 = 1/4.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 12 টা আৰু তাৰে 3 টা অনুকূল, সেয়ে সম্ভাৱনা = 3/12 = 1/4।"
+      "en": "The bag holds 3 red and 9 blue balls, 12 in all, and every ball is equally likely to be drawn. The balls that answer this row are the 3 red balls, so the probability is 1/4. The other colour is the complement, and the two probabilities must add to one. The other options fail the same test: 3/4 is the complement, the chance the event does not happen; 1/12 would need 1 of the 12 outcomes, and only 3 fit; 1/3 would need 4 of the 12 outcomes, and only 3 fit. Check: 3 favourable out of 12 equally likely outcomes is 1/4, and the other options count a set that does not fit this row.",
+      "as": "মোনাত 3 টা ৰঙা আৰু 9 টা নীলা বল, মুঠ 12 টা, আৰু প্ৰতিটো বল সমান সম্ভাব্য। এই শাৰীৰ চৰ্ত পূৰণ কৰা 3 টা red বল, গতিকে সম্ভাৱিতা 1/4। আনটো ৰং হৈছে পৰিপূৰক, আৰু দুয়োৰে যোগফল এক হ'ব লাগে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 3/4 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/12 ৰ বাবে 1 খন 12 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 3 খন; 1/3 ৰ বাবে 4 খন 12 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 3 খন। পৰীক্ষা: 3 টা অনুকূল ফল 12 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/4, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -2132,8 +2132,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "P(A) = 1/5, so P(not A) = 1 − 1/5 = 4/5.",
-      "as": "P(A) = 1/5, সেয়ে P(not A) = 1 − 1/5 = 4/5।"
+      "en": "An event and its complement cover the whole sample space between them and cannot both happen, so their probabilities add to one. With P(A) = 1/5 the complement is 1 - 1/5 = 4/5. Anything above one, or the event's own probability repeated, cannot be a complement. The other options fail the same test: 1/5 is the event itself; 5 is the probability turned upside down; 4 is above one, so it cannot be a probability. Check: the answer and its opposite must add to one, and 4/5 does that with 1/5.",
+      "as": "এটা ঘটনা আৰু তাৰ পৰিপূৰকে মিলি গোটেই নমুনা ক্ষেত্ৰ সামৰে আৰু দুয়ো একেলগে ঘটা নোৱাৰে, সেয়ে দুয়োৰে সম্ভাৱিতাৰ যোগফল এক। P(A) = 1/5 হ'লে পৰিপূৰক 1 - 1/5 = 4/5। একতকৈ বেছি যিকোনো মান, বা ঘটনাটোৰ নিজৰ সম্ভাৱিতা, পৰিপূৰক হ'ব নোৱাৰে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/5 হৈছে ঘটনাটোৱেই; 5 হৈছে সম্ভাৱিতাটো ওলোটা কৰি; 4 হৈছে একতকৈ বেছি, গতিকে সম্ভাৱিতা হ'ব নোৱাৰে। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 4/5 ৰ লগত 1/5 ৰ যোগফল এক।"
     }
   },
   {
@@ -2163,8 +2163,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "P(A) = 3/4, so P(not A) = 1 − 3/4 = 1/4.",
-      "as": "P(A) = 3/4, সেয়ে P(not A) = 1 − 3/4 = 1/4।"
+      "en": "An event and its complement cover the whole sample space between them and cannot both happen, so their probabilities add to one. With P(A) = 3/4 the complement is 1 - 3/4 = 1/4. Anything above one, or the event's own probability repeated, cannot be a complement. The other options fail the same test: 3/4 is the event itself; 4/3 is the probability turned upside down; 1/3 is a value these probabilities never give. Check: the answer and its opposite must add to one, and 1/4 does that with 3/4.",
+      "as": "এটা ঘটনা আৰু তাৰ পৰিপূৰকে মিলি গোটেই নমুনা ক্ষেত্ৰ সামৰে আৰু দুয়ো একেলগে ঘটা নোৱাৰে, সেয়ে দুয়োৰে সম্ভাৱিতাৰ যোগফল এক। P(A) = 3/4 হ'লে পৰিপূৰক 1 - 3/4 = 1/4। একতকৈ বেছি যিকোনো মান, বা ঘটনাটোৰ নিজৰ সম্ভাৱিতা, পৰিপূৰক হ'ব নোৱাৰে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 3/4 হৈছে ঘটনাটোৱেই; 4/3 হৈছে সম্ভাৱিতাটো ওলোটা কৰি; 1/3 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 1/4 ৰ লগত 3/4 ৰ যোগফল এক।"
     }
   },
   {
@@ -2194,8 +2194,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "P(A) = 5/6, so P(not A) = 1 − 5/6 = 1/6.",
-      "as": "P(A) = 5/6, সেয়ে P(not A) = 1 − 5/6 = 1/6।"
+      "en": "An event and its complement cover the whole sample space between them and cannot both happen, so their probabilities add to one. With P(A) = 5/6 the complement is 1 - 5/6 = 1/6. Anything above one, or the event's own probability repeated, cannot be a complement. The other options fail the same test: 5/6 is the event itself; 6/5 is the probability turned upside down; 1/5 is a value these probabilities never give. Check: the answer and its opposite must add to one, and 1/6 does that with 5/6.",
+      "as": "এটা ঘটনা আৰু তাৰ পৰিপূৰকে মিলি গোটেই নমুনা ক্ষেত্ৰ সামৰে আৰু দুয়ো একেলগে ঘটা নোৱাৰে, সেয়ে দুয়োৰে সম্ভাৱিতাৰ যোগফল এক। P(A) = 5/6 হ'লে পৰিপূৰক 1 - 5/6 = 1/6। একতকৈ বেছি যিকোনো মান, বা ঘটনাটোৰ নিজৰ সম্ভাৱিতা, পৰিপূৰক হ'ব নোৱাৰে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 5/6 হৈছে ঘটনাটোৱেই; 6/5 হৈছে সম্ভাৱিতাটো ওলোটা কৰি; 1/5 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 1/6 ৰ লগত 5/6 ৰ যোগফল এক।"
     }
   },
   {
@@ -2225,8 +2225,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The events are independent, so multiply: P(A and B) = 1/2 × 2/3 = 1/3.",
-      "as": "ঘটনাবোৰ স্বতন্ত্ৰ, সেয়ে পূৰণ কৰা: P(A and B) = 1/2 × 2/3 = 1/3।"
+      "en": "For independent events the chance that both happen is the product of the two probabilities, because each event happens regardless of the other. Here 1/2 x 2/3 = 1/3. Adding them instead would describe a single combined event, and the sum can pass one, which a probability cannot. The other options fail the same test: 7/6 is the two probabilities added; 2/3 is one of the two events alone; 1/2 is one of the two events alone. Check: the answer and its opposite must add to one, and 1/3 does that with 2/3.",
+      "as": "স্বতন্ত্ৰ ঘটনাৰ ক্ষেত্ৰত দুয়ো ঘটাৰ সম্ভাৱিতা দুয়োৰে সম্ভাৱিতাৰ পূৰণফল, কাৰণ এটা ঘটনা আনটোৰ ওপৰত নিৰ্ভৰ নকৰে। ইয়াত 1/2 x 2/3 = 1/3। যোগ কৰিলে এটা মিলিত ঘটনাৰ কথা হ'লহেঁতেন, আৰু যোগফলে এক পাৰ হ'ব পাৰে, যি সম্ভাৱিতা হ'ব নোৱাৰে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 7/6 হৈছে দুটা সম্ভাৱিতা যোগ কৰি; 2/3 হৈছে এটা ঘটনাৰ সম্ভাৱিতাহে; 1/2 হৈছে এটা ঘটনাৰ সম্ভাৱিতাহে। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 1/3 ৰ লগত 2/3 ৰ যোগফল এক।"
     }
   },
   {
@@ -2256,8 +2256,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The events are independent, so multiply: P(A and B) = 1/3 × 3/5 = 1/5.",
-      "as": "ঘটনাবোৰ স্বতন্ত্ৰ, সেয়ে পূৰণ কৰা: P(A and B) = 1/3 × 3/5 = 1/5।"
+      "en": "For independent events the chance that both happen is the product of the two probabilities, because each event happens regardless of the other. Here 1/3 x 3/5 = 1/5. Adding them instead would describe a single combined event, and the sum can pass one, which a probability cannot. The other options fail the same test: 14/15 is the two probabilities added; 2/5 is a value these probabilities never give; 1/2 is a value these probabilities never give. Check: the answer and its opposite must add to one, and 1/5 does that with 4/5.",
+      "as": "স্বতন্ত্ৰ ঘটনাৰ ক্ষেত্ৰত দুয়ো ঘটাৰ সম্ভাৱিতা দুয়োৰে সম্ভাৱিতাৰ পূৰণফল, কাৰণ এটা ঘটনা আনটোৰ ওপৰত নিৰ্ভৰ নকৰে। ইয়াত 1/3 x 3/5 = 1/5। যোগ কৰিলে এটা মিলিত ঘটনাৰ কথা হ'লহেঁতেন, আৰু যোগফলে এক পাৰ হ'ব পাৰে, যি সম্ভাৱিতা হ'ব নোৱাৰে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 14/15 হৈছে দুটা সম্ভাৱিতা যোগ কৰি; 2/5 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়; 1/2 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 1/5 ৰ লগত 4/5 ৰ যোগফল এক।"
     }
   },
   {
@@ -2287,39 +2287,39 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The events are mutually exclusive, so add: P(A or B) = 1/6 + 1/6 = 1/3.",
-      "as": "ঘটনাবোৰ পৰস্পৰ বৰ্জিত, সেয়ে যোগ কৰা: P(A or B) = 1/6 + 1/6 = 1/3।"
+      "en": "Mutually exclusive events cannot happen together, so the chance of one or the other is the sum of the two probabilities: 1/6 + 1/6 = 1/3. No overlap is subtracted because there is none to subtract. Multiplying the two instead would answer a different question, the chance of both. The other options fail the same test: 1/36 is the two probabilities multiplied; 2/3 is one minus the sum, which is the chance of neither; 1/2 is a value these probabilities never give. Check: the answer and its opposite must add to one, and 1/3 does that with 2/3.",
+      "as": "পাৰস্পৰিকভাৱে বাদশূন্য ঘটনা একেলগে ঘটা নোৱাৰে, গতিকে এটা বা আনটো ঘটাৰ সম্ভাৱিতা দুয়োৰে যোগফল: 1/6 + 1/6 = 1/3। ওপৰত লেখা নাই কাৰণ বিয়োগ কৰিবলৈ একো নাই। পূৰণ কৰিলে আন এটা প্ৰশ্নৰ উত্তৰ হ'লহেঁতেন, দুয়ো ঘটাৰ সম্ভাৱিতা। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/36 হৈছে দুটা সম্ভাৱিতা পূৰণ কৰি; 2/3 হৈছে একৰ পৰা যোগফল বাদ দি, অৰ্থাৎ দুয়ো নঘটাৰ সম্ভাৱিতা; 1/2 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 1/3 ৰ লগত 2/3 ৰ যোগফল এক।"
     }
   },
   {
     "id": "num-probability-073",
     "leaf": "probability",
     "q": {
-      "en": "The probabilities of two mutually exclusive events A and B are 2/5 and 1/5. Find P(A or B).",
-      "as": "দুটা বৰ্জনকাৰী ঘটনা A আৰু B ৰ সম্ভাৱনা 2/5 আৰু 1/5। P(A or B) নিৰ্ণয় কৰা।"
+      "en": "The probabilities of two mutually exclusive events A and B are 1/6 and 1/3. Find P(A or B).",
+      "as": "দুটা পাৰস্পৰিকভাৱে বাদশূন্য ঘটনা A আৰু B ৰ সম্ভাৱিতা 1/6 আৰু 1/3। P(A or B) উলিয়াওক।"
     },
     "options": [
       {
-        "en": "2/25",
-        "as": "2/25"
-      },
-      {
-        "en": "3/5",
-        "as": "3/5"
-      },
-      {
-        "en": "6/5",
-        "as": "6/5"
+        "en": "1/18",
+        "as": "1/18"
       },
       {
         "en": "1/2",
         "as": "1/2"
+      },
+      {
+        "en": "1/9",
+        "as": "1/9"
+      },
+      {
+        "en": "2/9",
+        "as": "2/9"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "The events are mutually exclusive, so add: P(A or B) = 2/5 + 1/5 = 3/5.",
-      "as": "ঘটনাবোৰ পৰস্পৰ বৰ্জিত, সেয়ে যোগ কৰা: P(A or B) = 2/5 + 1/5 = 3/5।"
+      "en": "Mutually exclusive events cannot happen together, so the chance of one or the other is the sum of the two probabilities: 1/6 + 1/3 = 1/2. No overlap is subtracted because there is none to subtract. Multiplying the two instead would answer a different question, the chance of both. The other options fail the same test: 1/18 is the two probabilities multiplied; 1/9 is a value these probabilities never give; 2/9 is a value these probabilities never give. Check: the answer and its opposite must add to one, and 1/2 does that with 1/2.",
+      "as": "পাৰস্পৰিকভাৱে বাদশূন্য ঘটনা একেলগে ঘটা নোৱাৰে, গতিকে এটা বা আনটো ঘটাৰ সম্ভাৱিতা দুয়োৰে যোগফল: 1/6 + 1/3 = 1/2। ওপৰত লেখা নাই কাৰণ বিয়োগ কৰিবলৈ একো নাই। পূৰণ কৰিলে আন এটা প্ৰশ্নৰ উত্তৰ হ'লহেঁতেন, দুয়ো ঘটাৰ সম্ভাৱিতা। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/18 হৈছে দুটা সম্ভাৱিতা পূৰণ কৰি; 1/9 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়; 2/9 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 1/2 ৰ লগত 1/2 ৰ যোগফল এক।"
     }
   },
   {
@@ -2349,8 +2349,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "P(at least once) = 11/36.",
-      "as": "P(কমেও এবাৰ) = 11/36।"
+      "en": "It is shorter to count the opposite: the event fails in every one of the 2 trials, and that has probability (5/6)^2 = 25/36. At least one success is the complement of that, so 1 - 25/36 = 11/36. Raising the success probability to the 2 instead would answer the chance of 2 successes in a row. The other options fail the same test: 1/36 is the chance of it happening every time; 5/6 is a value these probabilities never give; 11/72 is a value these probabilities never give. Check: the answer and its opposite must add to one, and 11/36 does that with 25/36.",
+      "as": "বিপৰীতটো গণাটো চুটি: 2 টা প্ৰচেষ্টাৰ প্ৰতিটোতে ঘটনাটো নঘটে, যাৰ সম্ভাৱিতা (5/6)^2 = 25/36। অন্তত এটা সফলতা তাৰ পৰিপূৰক, গতিকে 1 - 25/36 = 11/36। সফলতাৰ সম্ভাৱিতাক 2 ৰ ঘাত কৰিলে 2 বাৰ ক্ৰমিকভাৱে ঘটাৰ সম্ভাৱিতা হ'লহেঁতেন। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/36 হৈছে প্ৰতিবাৰেই ঘটাৰ সম্ভাৱিতা; 5/6 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়; 11/72 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 11/36 ৰ লগত 25/36 ৰ যোগফল এক।"
     }
   },
   {
@@ -2380,8 +2380,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "P(at least once) = 7/8.",
-      "as": "P(কমেও এবাৰ) = 7/8।"
+      "en": "It is shorter to count the opposite: the event fails in every one of the 3 trials, and that has probability (1/2)^3 = 1/8. At least one success is the complement of that, so 1 - 1/8 = 7/8. Raising the success probability to the 3 instead would answer the chance of 3 successes in a row. The other options fail the same test: 1/8 is the chance of it never happening; 1/2 is the chance in a single trial; 7/16 is a value these probabilities never give. Check: the answer and its opposite must add to one, and 7/8 does that with 1/8.",
+      "as": "বিপৰীতটো গণাটো চুটি: 3 টা প্ৰচেষ্টাৰ প্ৰতিটোতে ঘটনাটো নঘটে, যাৰ সম্ভাৱিতা (1/2)^3 = 1/8। অন্তত এটা সফলতা তাৰ পৰিপূৰক, গতিকে 1 - 1/8 = 7/8। সফলতাৰ সম্ভাৱিতাক 3 ৰ ঘাত কৰিলে 3 বাৰ ক্ৰমিকভাৱে ঘটাৰ সম্ভাৱিতা হ'লহেঁতেন। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/8 হৈছে কেতিয়াও নঘটাৰ সম্ভাৱিতা; 1/2 হৈছে এটা প্ৰচেষ্টাৰ সম্ভাৱিতা; 7/16 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 7/8 ৰ লগত 1/8 ৰ যোগফল এক।"
     }
   },
   {
@@ -2411,8 +2411,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "P(neither) = 3/8.",
-      "as": "P(দুয়োটা নঘটা) = 3/8।"
+      "en": "Neither event happening means both fail, and for independent events the chance of that is the product of the two failure probabilities: (1 - 1/2)(1 - 1/4) = 1/2 x 3/4 = 3/8. The product of the two successes answers the opposite question, the chance that both happen. The other options fail the same test: 1/8 is the chance that both happen; 5/8 is a value these probabilities never give; 3/16 is a value these probabilities never give. Check: the answer and its opposite must add to one, and 3/8 does that with 5/8.",
+      "as": "দুয়োটা নঘটা মানে দুয়ো বিফল, আৰু স্বতন্ত্ৰ ঘটনাৰ ক্ষেত্ৰত তাৰ সম্ভাৱিতা দুয়োৰে বিফলতাৰ সম্ভাৱিতাৰ পূৰণফল: (1 - 1/2)(1 - 1/4) = 1/2 x 3/4 = 3/8। দুয়ো সফলতাৰ পূৰণফলে ওলোটা প্ৰশ্নৰ উত্তৰ দিয়ে, দুয়ো ঘটাৰ সম্ভাৱিতা। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/8 হৈছে দুয়ো ঘটাৰ সম্ভাৱিতা; 5/8 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়; 3/16 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 3/8 ৰ লগত 5/8 ৰ যোগফল এক।"
     }
   },
   {
@@ -2442,8 +2442,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "P(neither) = 2/9.",
-      "as": "P(দুয়োটা নঘটা) = 2/9।"
+      "en": "Neither event happening means both fail, and for independent events the chance of that is the product of the two failure probabilities: (1 - 2/3)(1 - 1/3) = 1/3 x 2/3 = 2/9. The product of the two successes answers the opposite question, the chance that both happen. The other options fail the same test: 7/9 is the chance that at least one happens; 1/9 is a value these probabilities never give; 1 is certainty, which no single outcome of this row is. Check: the answer and its opposite must add to one, and 2/9 does that with 7/9.",
+      "as": "দুয়োটা নঘটা মানে দুয়ো বিফল, আৰু স্বতন্ত্ৰ ঘটনাৰ ক্ষেত্ৰত তাৰ সম্ভাৱিতা দুয়োৰে বিফলতাৰ সম্ভাৱিতাৰ পূৰণফল: (1 - 2/3)(1 - 1/3) = 1/3 x 2/3 = 2/9। দুয়ো সফলতাৰ পূৰণফলে ওলোটা প্ৰশ্নৰ উত্তৰ দিয়ে, দুয়ো ঘটাৰ সম্ভাৱিতা। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 7/9 হৈছে অন্তত এটা ঘটাৰ সম্ভাৱিতা; 1/9 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়; 1 হৈছে নিশ্চয়তা, যি এই শাৰীৰ কোনো এটা ফল নহয়। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 2/9 ৰ লগত 7/9 ৰ যোগফল এক।"
     }
   },
   {
@@ -2473,8 +2473,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "There are 6 equally likely outcomes and 1 of them are favourable, so the probability is 1/6.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 6 টা আৰু তাৰে 1 টা অনুকূল, সেয়ে সম্ভাৱনা = 1/6।"
+      "en": "A die has six equally likely faces, so the sample space has 6 outcomes. The faces that satisfy this row are 2, which is 1 of the 6, so the probability is 1/6. The favourable outcomes are counted one by one rather than estimated, because each face carries the same weight. The other options fail the same test: 5/6 is the complement, the chance the event does not happen; 1/12 is not a count out of 6 at all; 1/3 would need 2 of the 6 outcomes, and only 1 fit. Check: 1 favourable out of 6 equally likely outcomes is 1/6, and the other options count a set that does not fit this row.",
+      "as": "এটা লাটিত ছটা সমান সম্ভাব্য ফল, গতিকে নমুনা ক্ষেত্ৰত 6 টা ফল। এই শাৰীৰ চৰ্ত পূৰণ কৰা ফল 2, অৰ্থাৎ 6 টাৰ ভিতৰত 1 টা, গতিকে সম্ভাৱিতা 1/6। প্ৰতিটো ফলৰ ওজন সমান, সেয়ে অনুমান নকৰি এটা এটাকৈ গণা হৈছে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 5/6 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/12 6 ৰ ভিতৰত কোনো গণনাই নহয়; 1/3 ৰ বাবে 2 খন 6 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 1 খন। পৰীক্ষা: 1 টা অনুকূল ফল 6 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/6, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -2504,8 +2504,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "There are 6 equally likely outcomes and 2 of them are favourable, so the probability is 2/6 = 1/3.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 6 টা আৰু তাৰে 2 টা অনুকূল, সেয়ে সম্ভাৱনা = 2/6 = 1/3।"
+      "en": "Two dice give 36 ordered pairs and the sums that are multiples of three are the twelve pairs whose sum is 3, 6, 9 or 12, which is 12 pairs, so the probability is 12/36 = 1/3. The multiples in range are 3, 6, 9 and 12, and every third sum belongs to that set, which is why exactly one third of the pairs qualify. The other options fail the same test: 2/3 is the complement, the chance the event does not happen; 1/6 would need 6 of the 36 outcomes, and only 12 fit; 1/2 would need 18 of the 36 outcomes, and only 12 fit. Check: 12 favourable out of 36 equally likely outcomes is 1/3, and the other options count a set that does not fit this row.",
+      "as": "দুটা লাটিয়ে 36 টা ক্ৰমিক যোৰ দিয়ে, তিনিৰ গুণিতক যোগফল দিয়া যোৰ the twelve pairs whose sum is 3, 6, 9 or 12, অৰ্থাৎ 12 টা, গতিকে সম্ভাৱিতা 12/36 = 1/3। পৰিসৰৰ ভিতৰত গুণিতক 3, 6, 9 আৰু 12, আৰু প্ৰতি তৃতীয়টো যোগফল সেই তালিকাত পৰে, সেয়ে ঠিক এক তৃতীয়াংশ যোৰে চৰ্ত পূৰায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 2/3 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/6 ৰ বাবে 6 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 12 খন; 1/2 ৰ বাবে 18 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 12 খন। পৰীক্ষা: 12 টা অনুকূল ফল 36 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/3, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -2535,8 +2535,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "There are 6 equally likely outcomes and 2 of them are favourable, so the probability is 2/6 = 1/3.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 6 টা আৰু তাৰে 2 টা অনুকূল, সেয়ে সম্ভাৱনা = 2/6 = 1/3।"
+      "en": "A die has six equally likely faces, so the sample space has 6 outcomes. The faces that satisfy this row are 5, 6, which is 2 of the 6, so the probability is 1/3. The favourable outcomes are counted one by one rather than estimated, because each face carries the same weight. The other options fail the same test: 2/3 is the complement, the chance the event does not happen; 1/6 would need 1 of the 6 outcomes, and only 2 fit; 1/2 would need 3 of the 6 outcomes, and only 2 fit. Check: 2 favourable out of 6 equally likely outcomes is 1/3, and the other options count a set that does not fit this row.",
+      "as": "এটা লাটিত ছটা সমান সম্ভাব্য ফল, গতিকে নমুনা ক্ষেত্ৰত 6 টা ফল। এই শাৰীৰ চৰ্ত পূৰণ কৰা ফল 5, 6, অৰ্থাৎ 6 টাৰ ভিতৰত 2 টা, গতিকে সম্ভাৱিতা 1/3। প্ৰতিটো ফলৰ ওজন সমান, সেয়ে অনুমান নকৰি এটা এটাকৈ গণা হৈছে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 2/3 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/6 ৰ বাবে 1 খন 6 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 2 খন; 1/2 ৰ বাবে 3 খন 6 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 2 খন। পৰীক্ষা: 2 টা অনুকূল ফল 6 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/3, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -2560,14 +2560,14 @@
         "as": "1/6"
       },
       {
-        "en": "1/6 1",
-        "as": "1/6 1"
+        "en": "7/36",
+        "as": "7/36"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Favourable outcomes = 6 out of 36, so probability = 1/6.",
-      "as": "অনুকূল ফল 6/36, সেয়ে সম্ভাৱনা = 1/6।"
+      "en": "Two dice give 36 ordered pairs and a double is any of (1,1), (2,2), (3,3), (4,4), (5,5), (6,6), which is 6 pairs, so the probability is 6/36 = 1/6. Six doubles out of thirty-six is the same as one face out of six, which is the short check on the answer. The other options fail the same test: 1/2 would need 18 of the 36 outcomes, and only 6 fit; 5/6 is the complement, the chance the event does not happen; 7/36 would need 7 of the 36 outcomes, and only 6 fit. Check: 6 favourable out of 36 equally likely outcomes is 1/6, and the other options count a set that does not fit this row.",
+      "as": "দুটা লাটিয়ে 36 টা ক্ৰমিক যোৰ দিয়ে, যোৰ সংখ্যা হৈছে (1,1), (2,2), (3,3), (4,4), (5,5), (6,6), অৰ্থাৎ 6 টা যোৰ, গতিকে সম্ভাৱিতা 6/36 = 1/6। ছত্রিশৰ ভিতৰত ছটা যোৰ, অৰ্থাৎ ছয়ৰ ভিতৰত এটা, এইয়া উত্তৰৰ চুটি পৰীক্ষা। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/2 ৰ বাবে 18 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 6 খন; 5/6 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 7/36 ৰ বাবে 7 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 6 খন। পৰীক্ষা: 6 টা অনুকূল ফল 36 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/6, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -2597,8 +2597,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Favourable outcomes = 11 out of 36, so probability = 11/36.",
-      "as": "অনুকূল ফল 11/36, সেয়ে সম্ভাৱনা = 11/36।"
+      "en": "Two dice give 36 ordered pairs. The throws with no six at all are 5 x 5 = 25, so the rest, 36 - 25 = 11, hold at least one six and the probability is 11/36 = 11/36. Counting the complement first is the safe route here, because the direct count of 11 pairs is easy to get wrong. The other options fail the same test: 1/6 would need 6 of the 36 outcomes, and only 11 fit; 11/12 would need 33 of the 36 outcomes, and only 11 fit; 25/36 is the complement, the chance the event does not happen. Check: 11 favourable out of 36 equally likely outcomes is 11/36, and the other options count a set that does not fit this row.",
+      "as": "দুটা লাটিয়ে 36 টা ক্ৰমিক যোৰ দিয়ে। এটাও ছক্কা নথকা পতন 5 x 5 = 25, গতিকে বাকী 36 - 25 = 11 টাত অন্তত এটা ছক্কা থাকে, সম্ভাৱিতা 11/36 = 11/36। ইয়াত প্ৰথমে পৰিপূৰক গণাটোৱেই নিৰাপদ, কাৰণ 11 টা যোৰ পোনপটীয়াকৈ গণিলে ভুল হোৱা সহজ। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/6 ৰ বাবে 6 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 11 খন; 11/12 ৰ বাবে 33 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 11 খন; 25/36 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা। পৰীক্ষা: 11 টা অনুকূল ফল 36 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 11/36, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -2628,8 +2628,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Favourable outcomes = 12 out of 36, so probability = 1/3.",
-      "as": "অনুকূল ফল 12/36, সেয়ে সম্ভাৱনা = 1/3।"
+      "en": "Two dice give 36 ordered pairs and the sums that are multiples of three are the twelve pairs whose sum is 3, 6, 9 or 12, which is 12 pairs, so the probability is 12/36 = 1/3. The multiples in range are 3, 6, 9 and 12, and every third sum belongs to that set, which is why exactly one third of the pairs qualify. The other options fail the same test: 1/6 would need 6 of the 36 outcomes, and only 12 fit; 1 would make the event certain, but it is not; 2/3 is the complement, the chance the event does not happen. Check: 12 favourable out of 36 equally likely outcomes is 1/3, and the other options count a set that does not fit this row.",
+      "as": "দুটা লাটিয়ে 36 টা ক্ৰমিক যোৰ দিয়ে, তিনিৰ গুণিতক যোগফল দিয়া যোৰ the twelve pairs whose sum is 3, 6, 9 or 12, অৰ্থাৎ 12 টা, গতিকে সম্ভাৱিতা 12/36 = 1/3। পৰিসৰৰ ভিতৰত গুণিতক 3, 6, 9 আৰু 12, আৰু প্ৰতি তৃতীয়টো যোগফল সেই তালিকাত পৰে, সেয়ে ঠিক এক তৃতীয়াংশ যোৰে চৰ্ত পূৰায়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/6 ৰ বাবে 6 খন 36 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 12 খন; 1 হ'লে ঘটনাটো নিশ্চিত হ'লহেঁতেন, কিন্তু নহয়; 2/3 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা। পৰীক্ষা: 12 টা অনুকূল ফল 36 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/3, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -2659,8 +2659,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "There are 52 equally likely outcomes and 4 of them are favourable, so the probability is 4/52 = 1/13.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 52 টা আৰু তাৰে 4 টা অনুকূল, সেয়ে সম্ভাৱনা = 4/52 = 1/13।"
+      "en": "A pack has 52 cards and every card is equally likely, so the sample space is 52. The cards that answer this row are the four queens, one in each suit, which is 4 of the 52, so the probability is 1/13. The count is taken from a full pack, not from the number of suits alone. The other options fail the same test: 4/13 would need 16 of the 52 outcomes, and only 4 fit; 12/13 is the complement, the chance the event does not happen; 1/52 would need 1 of the 52 outcomes, and only 4 fit. Check: 4 favourable out of 52 equally likely outcomes is 1/13, and the other options count a set that does not fit this row.",
+      "as": "পতৰ তাচত 52 খন পত আছে আৰু প্ৰতিখনেই সমান সম্ভাব্য, গতিকে নমুনা ক্ষেত্ৰ 52। এই শাৰীৰ চৰ্ত পূৰণ কৰা পতবোৰ চাৰিখন ৰাণী, প্ৰতিটো চুটত এখন, অৰ্থাৎ 52 ৰ ভিতৰত 4 খন, গতিকে সম্ভাৱিতা 1/13। গণনাটো সম্পূৰ্ণ তাচৰ পৰা লোৱা হৈছে, কেৱল চুটৰ সংখ্যাৰ পৰা নহয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 4/13 ৰ বাবে 16 খন 52 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 4 খন; 12/13 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/52 ৰ বাবে 1 খন 52 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 4 খন। পৰীক্ষা: 4 টা অনুকূল ফল 52 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/13, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -2690,8 +2690,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "There are 52 equally likely outcomes and 2 of them are favourable, so the probability is 2/52 = 1/26.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 52 টা আৰু তাৰে 2 টা অনুকূল, সেয়ে সম্ভাৱনা = 2/52 = 1/26।"
+      "en": "A pack has 52 cards and every card is equally likely, so the sample space is 52. The cards that answer this row are the two black aces, the ace of spades and the ace of clubs, which is 2 of the 52, so the probability is 1/26. The count is taken from a full pack, not from the number of suits alone. The other options fail the same test: 2/13 would need 8 of the 52 outcomes, and only 2 fit; 25/26 is the complement, the chance the event does not happen; 1/52 would need 1 of the 52 outcomes, and only 2 fit. Check: 2 favourable out of 52 equally likely outcomes is 1/26, and the other options count a set that does not fit this row.",
+      "as": "পতৰ তাচত 52 খন পত আছে আৰু প্ৰতিখনেই সমান সম্ভাব্য, গতিকে নমুনা ক্ষেত্ৰ 52। এই শাৰীৰ চৰ্ত পূৰণ কৰা পতবোৰ দুখন ক'লা টেক্কা, ইস্কাপনৰ টেক্কা আৰু ক্লাবৰ টেক্কা, অৰ্থাৎ 52 ৰ ভিতৰত 2 খন, গতিকে সম্ভাৱিতা 1/26। গণনাটো সম্পূৰ্ণ তাচৰ পৰা লোৱা হৈছে, কেৱল চুটৰ সংখ্যাৰ পৰা নহয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 2/13 ৰ বাবে 8 খন 52 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 2 খন; 25/26 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/52 ৰ বাবে 1 খন 52 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 2 খন। পৰীক্ষা: 2 টা অনুকূল ফল 52 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/26, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -2721,8 +2721,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "There are 52 equally likely outcomes and 13 of them are favourable, so the probability is 13/52 = 1/4.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 52 টা আৰু তাৰে 13 টা অনুকূল, সেয়ে সম্ভাৱনা = 13/52 = 1/4।"
+      "en": "A pack has 52 cards and every card is equally likely, so the sample space is 52. The cards that answer this row are the thirteen diamonds, which is 13 of the 52, so the probability is 1/4. The count is taken from a full pack, not from the number of suits alone. The other options fail the same test: 1 would make the event certain, but it is not; 3/4 is the complement, the chance the event does not happen; 1/52 would need 1 of the 52 outcomes, and only 13 fit. Check: 13 favourable out of 52 equally likely outcomes is 1/4, and the other options count a set that does not fit this row.",
+      "as": "পতৰ তাচত 52 খন পত আছে আৰু প্ৰতিখনেই সমান সম্ভাব্য, গতিকে নমুনা ক্ষেত্ৰ 52। এই শাৰীৰ চৰ্ত পূৰণ কৰা পতবোৰ তেৰখন চিঁড়ি, অৰ্থাৎ 52 ৰ ভিতৰত 13 খন, গতিকে সম্ভাৱিতা 1/4। গণনাটো সম্পূৰ্ণ তাচৰ পৰা লোৱা হৈছে, কেৱল চুটৰ সংখ্যাৰ পৰা নহয়। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1 হ'লে ঘটনাটো নিশ্চিত হ'লহেঁতেন, কিন্তু নহয়; 3/4 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/52 ৰ বাবে 1 খন 52 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 13 খন। পৰীক্ষা: 13 টা অনুকূল ফল 52 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/4, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -2752,8 +2752,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "There are 16 equally likely outcomes and 6 of them are favourable, so the probability is 6/16 = 3/8.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 16 টা আৰু তাৰে 6 টা অনুকূল, সেয়ে সম্ভাৱনা = 6/16 = 3/8।"
+      "en": "4 coins give 2^4 = 16 equally likely outcomes. The outcomes with exactly two heads are 6 in number, so the probability is 3/8. The outcomes are counted as sequences of heads and tails, so HHT and HTH are two different outcomes even though both hold two heads. The other options fail the same test: 1/16 would need 1 of the 16 outcomes, and only 6 fit; 5/8 is the complement, the chance the event does not happen; 3/2 is not a count out of 16 at all. Check: 6 favourable out of 16 equally likely outcomes is 3/8, and the other options count a set that does not fit this row.",
+      "as": "4 টা মুদ্ৰাই 2^4 = 16 টা সমান সম্ভাব্য ফলাফল দিয়ে। ঠিক দুটা মূৰ থকা ফলাফল 6 টা, গতিকে সম্ভাৱিতা 3/8। ফলাফলবোৰ মূৰ-নেজৰ ক্ৰম হিচাপে গণা হৈছে, সেয়ে HHT আৰু HTH বেলেগ যদিও দুয়োটাতে দুটা মূৰ। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/16 ৰ বাবে 1 খন 16 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 6 খন; 5/8 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 3/2 16 ৰ ভিতৰত কোনো গণনাই নহয়। পৰীক্ষা: 6 টা অনুকূল ফল 16 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 3/8, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -2777,14 +2777,14 @@
         "as": "1/4"
       },
       {
-        "en": "1/4 1",
-        "as": "1/4 1"
+        "en": "1/3",
+        "as": "1/3"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "There are 4 equally likely outcomes and 1 of them are favourable, so the probability is 1/4.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 4 টা আৰু তাৰে 1 টা অনুকূল, সেয়ে সম্ভাৱনা = 1/4।"
+      "en": "2 coins give 2^2 = 4 equally likely outcomes. The outcomes that show both tails are 1 in number, so the probability is 1/4. The outcomes are counted as sequences of heads and tails, so HHT and HTH are two different outcomes even though both hold two heads. The other options fail the same test: 3/4 is the complement, the chance the event does not happen; 1/2 would need 2 of the 4 outcomes, and only 1 fit; 1/3 is not a count out of 4 at all. Check: 1 favourable out of 4 equally likely outcomes is 1/4, and the other options count a set that does not fit this row.",
+      "as": "2 টা মুদ্ৰাই 2^2 = 4 টা সমান সম্ভাব্য ফলাফল দিয়ে। দুয়োটা নেজ থকা ফলাফল 1 টা, গতিকে সম্ভাৱিতা 1/4। ফলাফলবোৰ মূৰ-নেজৰ ক্ৰম হিচাপে গণা হৈছে, সেয়ে HHT আৰু HTH বেলেগ যদিও দুয়োটাতে দুটা মূৰ। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 3/4 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/2 ৰ বাবে 2 খন 4 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 1 খন; 1/3 4 ৰ ভিতৰত কোনো গণনাই নহয়। পৰীক্ষা: 1 টা অনুকূল ফল 4 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/4, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -2814,39 +2814,39 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "There are 10 equally likely outcomes and 5 of them are favourable, so the probability is 5/10 = 1/2.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 10 টা আৰু তাৰে 5 টা অনুকূল, সেয়ে সম্ভাৱনা = 5/10 = 1/2।"
+      "en": "The bag holds 5 red and 5 blue balls, 10 in all, and every ball is equally likely to be drawn. The balls that answer this row are the 5 red balls, so the probability is 1/2. The other colour is the complement, and the two probabilities must add to one. The other options fail the same test: 1/10 would need 1 of the 10 outcomes, and only 5 fit; 1 would make the event certain, but it is not; 1/4 is not a count out of 10 at all. Check: 5 favourable out of 10 equally likely outcomes is 1/2, and the other options count a set that does not fit this row.",
+      "as": "মোনাত 5 টা ৰঙা আৰু 5 টা নীলা বল, মুঠ 10 টা, আৰু প্ৰতিটো বল সমান সম্ভাব্য। এই শাৰীৰ চৰ্ত পূৰণ কৰা 5 টা red বল, গতিকে সম্ভাৱিতা 1/2। আনটো ৰং হৈছে পৰিপূৰক, আৰু দুয়োৰে যোগফল এক হ'ব লাগে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/10 ৰ বাবে 1 খন 10 ৰ ভিতৰত লাগিলহেঁতেন, কিন্তু মিলে মাত্ৰ 5 খন; 1 হ'লে ঘটনাটো নিশ্চিত হ'লহেঁতেন, কিন্তু নহয়; 1/4 10 ৰ ভিতৰত কোনো গণনাই নহয়। পৰীক্ষা: 5 টা অনুকূল ফল 10 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 1/2, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
     "id": "num-probability-090",
     "leaf": "probability",
     "q": {
-      "en": "A bag contains 8 red and 2 blue balls. One ball is drawn at random. Find the probability that it is red.",
-      "as": "এটা মোনাত 8 টা ৰঙা আৰু 2 টা নীলা বল। এটা বল টনা হয়। ৰঙা হোৱাৰ সম্ভাৱনা নিৰ্ণয় কৰা।"
+      "en": "A bag contains 9 red and 1 blue ball. One ball is drawn at random. Find the probability that it is red.",
+      "as": "এটা মোনাত 9 টা ৰঙা আৰু 1 টা নীলা বল আছে। এলোমেলোভাৱে এটা বল উলিয়ালে সেয়া ৰঙা হোৱাৰ সম্ভাৱিতা কিমান?"
     },
     "options": [
-      {
-        "en": "4/5",
-        "as": "4/5"
-      },
-      {
-        "en": "1/5",
-        "as": "1/5"
-      },
       {
         "en": "1/10",
         "as": "1/10"
       },
       {
-        "en": "4",
-        "as": "4"
+        "en": "9/10",
+        "as": "9/10"
+      },
+      {
+        "en": "1/9",
+        "as": "1/9"
+      },
+      {
+        "en": "9",
+        "as": "9"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "There are 10 equally likely outcomes and 8 of them are favourable, so the probability is 8/10 = 4/5.",
-      "as": "সামঞ্জস্যপূৰ্ণ ফল 10 টা আৰু তাৰে 8 টা অনুকূল, সেয়ে সম্ভাৱনা = 8/10 = 4/5।"
+      "en": "The bag holds 9 red and 1 blue balls, 10 in all, and every ball is equally likely to be drawn. The balls that answer this row are the 9 red balls, so the probability is 9/10. The other colour is the complement, and the two probabilities must add to one. The other options fail the same test: 1/10 is the complement, the chance the event does not happen; 1/9 is not a count out of 10 at all; 9 is not a count out of 10 at all. Check: 9 favourable out of 10 equally likely outcomes is 9/10, and the other options count a set that does not fit this row.",
+      "as": "মোনাত 9 টা ৰঙা আৰু 1 টা নীলা বল, মুঠ 10 টা, আৰু প্ৰতিটো বল সমান সম্ভাব্য। এই শাৰীৰ চৰ্ত পূৰণ কৰা 9 টা red বল, গতিকে সম্ভাৱিতা 9/10। আনটো ৰং হৈছে পৰিপূৰক, আৰু দুয়োৰে যোগফল এক হ'ব লাগে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/10 হৈছে পৰিপূৰক, অৰ্থাৎ ঘটনাটো নঘটাৰ সম্ভাৱিতা; 1/9 10 ৰ ভিতৰত কোনো গণনাই নহয়; 9 10 ৰ ভিতৰত কোনো গণনাই নহয়। পৰীক্ষা: 9 টা অনুকূল ফল 10 টা সমান সম্ভাব্য ফলৰ ভিতৰত, অৰ্থাৎ 9/10, আৰু বাকী বিকল্পবোৰে এই শাৰীত নমনা গণনা কৰে।"
     }
   },
   {
@@ -2876,8 +2876,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "P(A) = 1/8, so P(not A) = 1 − 1/8 = 7/8.",
-      "as": "P(A) = 1/8, সেয়ে P(not A) = 1 − 1/8 = 7/8।"
+      "en": "An event and its complement cover the whole sample space between them and cannot both happen, so their probabilities add to one. With P(A) = 1/8 the complement is 1 - 1/8 = 7/8. Anything above one, or the event's own probability repeated, cannot be a complement. The other options fail the same test: 1/8 is the event itself; 8 is the probability turned upside down; 7 is above one, so it cannot be a probability. Check: the answer and its opposite must add to one, and 7/8 does that with 1/8.",
+      "as": "এটা ঘটনা আৰু তাৰ পৰিপূৰকে মিলি গোটেই নমুনা ক্ষেত্ৰ সামৰে আৰু দুয়ো একেলগে ঘটা নোৱাৰে, সেয়ে দুয়োৰে সম্ভাৱিতাৰ যোগফল এক। P(A) = 1/8 হ'লে পৰিপূৰক 1 - 1/8 = 7/8। একতকৈ বেছি যিকোনো মান, বা ঘটনাটোৰ নিজৰ সম্ভাৱিতা, পৰিপূৰক হ'ব নোৱাৰে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/8 হৈছে ঘটনাটোৱেই; 8 হৈছে সম্ভাৱিতাটো ওলোটা কৰি; 7 হৈছে একতকৈ বেছি, গতিকে সম্ভাৱিতা হ'ব নোৱাৰে। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 7/8 ৰ লগত 1/8 ৰ যোগফল এক।"
     }
   },
   {
@@ -2907,8 +2907,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "P(A) = 7/10, so P(not A) = 1 − 7/10 = 3/10.",
-      "as": "P(A) = 7/10, সেয়ে P(not A) = 1 − 7/10 = 3/10।"
+      "en": "An event and its complement cover the whole sample space between them and cannot both happen, so their probabilities add to one. With P(A) = 7/10 the complement is 1 - 7/10 = 3/10. Anything above one, or the event's own probability repeated, cannot be a complement. The other options fail the same test: 7/10 is the event itself; 1/10 is a value these probabilities never give; 10/7 is the probability turned upside down. Check: the answer and its opposite must add to one, and 3/10 does that with 7/10.",
+      "as": "এটা ঘটনা আৰু তাৰ পৰিপূৰকে মিলি গোটেই নমুনা ক্ষেত্ৰ সামৰে আৰু দুয়ো একেলগে ঘটা নোৱাৰে, সেয়ে দুয়োৰে সম্ভাৱিতাৰ যোগফল এক। P(A) = 7/10 হ'লে পৰিপূৰক 1 - 7/10 = 3/10। একতকৈ বেছি যিকোনো মান, বা ঘটনাটোৰ নিজৰ সম্ভাৱিতা, পৰিপূৰক হ'ব নোৱাৰে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 7/10 হৈছে ঘটনাটোৱেই; 1/10 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়; 10/7 হৈছে সম্ভাৱিতাটো ওলোটা কৰি। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 3/10 ৰ লগত 7/10 ৰ যোগফল এক।"
     }
   },
   {
@@ -2938,8 +2938,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The events are independent, so multiply: P(A and B) = 1/2 × 1/2 = 1/4.",
-      "as": "ঘটনাবোৰ স্বতন্ত্ৰ, সেয়ে পূৰণ কৰা: P(A and B) = 1/2 × 1/2 = 1/4।"
+      "en": "For independent events the chance that both happen is the product of the two probabilities, because each event happens regardless of the other. Here 1/2 x 1/2 = 1/4. Adding them instead would describe a single combined event, and the sum can pass one, which a probability cannot. The other options fail the same test: 1 is the two probabilities added; 1/2 is one of the two events alone; 5/12 is a value these probabilities never give. Check: the answer and its opposite must add to one, and 1/4 does that with 3/4.",
+      "as": "স্বতন্ত্ৰ ঘটনাৰ ক্ষেত্ৰত দুয়ো ঘটাৰ সম্ভাৱিতা দুয়োৰে সম্ভাৱিতাৰ পূৰণফল, কাৰণ এটা ঘটনা আনটোৰ ওপৰত নিৰ্ভৰ নকৰে। ইয়াত 1/2 x 1/2 = 1/4। যোগ কৰিলে এটা মিলিত ঘটনাৰ কথা হ'লহেঁতেন, আৰু যোগফলে এক পাৰ হ'ব পাৰে, যি সম্ভাৱিতা হ'ব নোৱাৰে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1 হৈছে দুটা সম্ভাৱিতা যোগ কৰি; 1/2 হৈছে এটা ঘটনাৰ সম্ভাৱিতাহে; 5/12 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 1/4 ৰ লগত 3/4 ৰ যোগফল এক।"
     }
   },
   {
@@ -2969,8 +2969,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The events are independent, so multiply: P(A and B) = 2/3 × 3/4 = 1/2.",
-      "as": "ঘটনাবোৰ স্বতন্ত্ৰ, সেয়ে পূৰণ কৰা: P(A and B) = 2/3 × 3/4 = 1/2।"
+      "en": "For independent events the chance that both happen is the product of the two probabilities, because each event happens regardless of the other. Here 2/3 x 3/4 = 1/2. Adding them instead would describe a single combined event, and the sum can pass one, which a probability cannot. The other options fail the same test: 17/12 is the two probabilities added; 1 is certainty, which no single outcome of this row is; 2/3 is one of the two events alone. Check: the answer and its opposite must add to one, and 1/2 does that with 1/2.",
+      "as": "স্বতন্ত্ৰ ঘটনাৰ ক্ষেত্ৰত দুয়ো ঘটাৰ সম্ভাৱিতা দুয়োৰে সম্ভাৱিতাৰ পূৰণফল, কাৰণ এটা ঘটনা আনটোৰ ওপৰত নিৰ্ভৰ নকৰে। ইয়াত 2/3 x 3/4 = 1/2। যোগ কৰিলে এটা মিলিত ঘটনাৰ কথা হ'লহেঁতেন, আৰু যোগফলে এক পাৰ হ'ব পাৰে, যি সম্ভাৱিতা হ'ব নোৱাৰে। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 17/12 হৈছে দুটা সম্ভাৱিতা যোগ কৰি; 1 হৈছে নিশ্চয়তা, যি এই শাৰীৰ কোনো এটা ফল নহয়; 2/3 হৈছে এটা ঘটনাৰ সম্ভাৱিতাহে। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 1/2 ৰ লগত 1/2 ৰ যোগফল এক।"
     }
   },
   {
@@ -3000,8 +3000,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "P(at least once) = 15/16.",
-      "as": "P(কমেও এবাৰ) = 15/16।"
+      "en": "It is shorter to count the opposite: the event fails in every one of the 4 trials, and that has probability (1/2)^4 = 1/16. At least one success is the complement of that, so 1 - 1/16 = 15/16. Raising the success probability to the 4 instead would answer the chance of 4 successes in a row. The other options fail the same test: 1/16 is the chance of it never happening; 1/2 is the chance in a single trial; 15/32 is a value these probabilities never give. Check: the answer and its opposite must add to one, and 15/16 does that with 1/16.",
+      "as": "বিপৰীতটো গণাটো চুটি: 4 টা প্ৰচেষ্টাৰ প্ৰতিটোতে ঘটনাটো নঘটে, যাৰ সম্ভাৱিতা (1/2)^4 = 1/16। অন্তত এটা সফলতা তাৰ পৰিপূৰক, গতিকে 1 - 1/16 = 15/16। সফলতাৰ সম্ভাৱিতাক 4 ৰ ঘাত কৰিলে 4 বাৰ ক্ৰমিকভাৱে ঘটাৰ সম্ভাৱিতা হ'লহেঁতেন। বাকী বিকল্পবোৰো একে পৰীক্ষাত বিফল: 1/16 হৈছে কেতিয়াও নঘটাৰ সম্ভাৱিতা; 1/2 হৈছে এটা প্ৰচেষ্টাৰ সম্ভাৱিতা; 15/32 এই সম্ভাৱিতাৰ পৰা কেতিয়াও নোলায়। পৰীক্ষা: উত্তৰ আৰু তাৰ বিপৰীতৰ যোগফল এক হ'ব লাগে, আৰু 15/16 ৰ লগত 1/16 ৰ যোগফল এক।"
     }
   }
 ]
