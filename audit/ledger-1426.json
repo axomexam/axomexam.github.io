@@ -1,0 +1,48 @@
+{
+ "batch": 1426,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/rrb-ntpc/general-awareness/geography/indian-geography/question-001.json"
+ ],
+ "rows": 290,
+ "why": "first audit. Ten rows were defective before prose could start: six repeated a fact another row already asked, three named a record holder the facts no longer support, and one defined a consequent river as a river that reaches the sea.",
+ "rows_rewritten": 290,
+ "stems_rewritten": 10,
+ "keys_changed": 3,
+ "method": "Each row checked on the one fact it asks for: the range, river, dam, soil, forest belt, park, port or border. Duplicates were turned onto a different fact of the same subject, and record claims that time has overtaken were reworded to the claim that still holds.",
+ "stem_repairs": {
+  "note": "rows 39, 72, 106, 118 and 243 repeated rows 0, 41, 81, 89 and 185; row 63 said largest where the key needs longest; row 132 called Jharkhand the largest coal producer; row 146 called Tehri the largest hydro station; row 164 called Mumbai Port the busiest port; row 255 defined the wrong term",
+  "rows": [
+   39,
+   63,
+   72,
+   106,
+   118,
+   132,
+   146,
+   164,
+   243,
+   255
+  ]
+ },
+ "key_changes": {
+  "note": "row 72 moved to Krishna (second longest peninsular river), row 106 to Fohn (Alpine wind), row 243 kept Sri Lanka but on Adam's Bridge",
+  "rows": [
+   72,
+   106,
+   243
+  ]
+ },
+ "gates": {
+  "audit_file": "clean 290 / failing 0, no advisory",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=72 B=73 C=72 D=73, PASS",
+  "no_removal": "PASS 290 to 290",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS 0 reused cells",
+  "skeleton": "PASS"
+ },
+ "cross_file_repairs": {},
+ "notes": "rows 41 and 51 both key the Dakshin Ganga epithet, for the Godavari and the Kaveri; both usages exist and each explanation names the other river so the pair cannot be read as an error."
+}
