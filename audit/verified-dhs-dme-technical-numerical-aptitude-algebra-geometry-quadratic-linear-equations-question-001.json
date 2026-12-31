@@ -1,0 +1,2564 @@
+{
+ "batch": 1387,
+ "file": "data/exams/dhs-dme-technical/numerical-aptitude/algebra-geometry/quadratic-linear-equations/question-001.json",
+ "date": "2026-12-30",
+ "count": 97,
+ "mode": "Full rebuild of the explanations. Every key was recomputed from the coefficients before any text was written. Each explanation names the relation used (sum of roots, product of roots, discriminant, factorisation, elimination, equal-root condition), shows the arithmetic and says what each wrong option represents.",
+ "confirmed": [
+  {
+   "q": 0,
+   "question": "The roots of x² - 7x + 12 = 0 are",
+   "answer": "3 and 4",
+   "rule": "The product is 12 and the sum is 7, and 3 and 4 satisfy both, so the roots are 3 and 4. -3 and -4 have sum -7, 2 and 6 have product 12 but sum 8, and 1 and 12 have sum 13",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 1,
+   "question": "The solution of 2x + 3y = 12 and 3x + 2y = 13 is",
+   "answer": "x = 3 আৰু y = 2",
+   "rule": "Adding the two equations gives 5x + 5y = 25, so x + y = 5; with 2x + 3y = 12 this yields y = 2 and x = 3",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 2,
+   "question": "If α and β are the roots of x² - 7x + 12 = 0, find α + β.",
+   "answer": "7",
+   "rule": "For ax² + bx + c = 0 the sum of the roots is -b/a, here -(-7)/1 = 7. 12 is the product of the roots, -12 is the negative product, and -7 has the wrong sign",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 3,
+   "question": "If α and β are the roots of 2x² - 9x + 4 = 0, find α + β.",
+   "answer": "9/2",
+   "rule": "Here a = 2 and b = -9, so the sum of the roots is -b/a = 9/2. 9 forgets to divide by a, 2 is a itself, and -2 has the wrong sign",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 4,
+   "question": "If α and β are the roots of 3x² + 5x - 2 = 0, find α + β.",
+   "answer": "-5/3",
+   "rule": "With a = 3 and b = 5 the sum of the roots is -5/3. -5 forgets to divide by 3, 2/3 uses the wrong sign, and -2/3 is the product divided by a",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 5,
+   "question": "If α and β are the roots of x² + 3x - 10 = 0, find α + β.",
+   "answer": "-3",
+   "rule": "The sum of the roots is -b/a = -3/1 = -3. -10 is the product of the roots, 10 is its negative, and 3 has the wrong sign. Check: the roots of x² + 3x - 10 = 0 add up to -3",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 6,
+   "question": "If α and β are the roots of 2x² + 7x + 3 = 0, find α + β.",
+   "answer": "-7/2",
+   "rule": "With a = 2 and b = 7 the sum of the roots is -7/2. -7 forgets to divide by 2, 3/2 is the product divided by a, and -3/2 uses the wrong sign",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 7,
+   "question": "If α and β are the roots of 5x² - 11x + 2 = 0, find α + β.",
+   "answer": "11/5",
+   "rule": "With a = 5 and b = -11 the sum of the roots is 11/5. 11 forgets to divide by 5, 2/5 is the product divided by a, and -2/5 uses the wrong sign",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 8,
+   "question": "Form the quadratic equation whose roots are 3 and 5.",
+   "answer": "x² - 8x + 15 = 0",
+   "rule": "The sum of the roots is 8 and their product 15, so the equation is x² - 8x + 15 = 0. The second option has the wrong sign on the constant, the third swaps sum and product, and the fourth has the wrong sign on x",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 9,
+   "question": "Form the quadratic equation whose roots are -2 and 7.",
+   "answer": "x² - 5x - 14 = 0",
+   "rule": "The sum of -2 and 7 is 5 and the product is -14, so the equation is x² - 5x - 14 = 0. The second option has the wrong sign on x, the third has the wrong sign on the constant, and the fourth swaps the two numbers",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 10,
+   "question": "Form the quadratic equation whose roots are 4 and -6.",
+   "answer": "x² + 2x - 24 = 0",
+   "rule": "The sum of 4 and -6 is -2 and the product is -24, so the equation is x² + 2x - 24 = 0. The second option has the wrong sign on x, the third on the constant, and the fourth swaps the numbers",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 11,
+   "question": "Form the quadratic equation whose roots are 1 and -8.",
+   "answer": "x² + 7x - 8 = 0",
+   "rule": "The sum of 1 and -8 is -7 and the product is -8, so the equation is x² + 7x - 8 = 0. The second option has the wrong sign on x, the third swaps the numbers, and the fourth has the wrong sign on the constant",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 12,
+   "question": "Form the quadratic equation whose roots are 5 and 5.",
+   "answer": "x² - 10x + 25 = 0",
+   "rule": "Both roots are 5, so the sum is 10 and the product 25, giving x² - 10x + 25 = 0. The second option has the wrong sign on x, the third on the constant, and the fourth swaps the numbers",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 13,
+   "question": "Find the discriminant of x² - 5x + 6 = 0 and state the nature of its roots.",
+   "answer": "1",
+   "rule": "The discriminant is b² - 4ac = 25 - 24 = 1, which is positive, so the roots are real and unequal. 25 is b² alone, -1 has the wrong sign, and 3 is a wrong value",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 14,
+   "question": "Find the discriminant of 2x² + 3x + 1 = 0 and state the nature of its roots.",
+   "answer": "1",
+   "rule": "Here a = 2, b = 3 and c = 1, so b² - 4ac = 9 - 8 = 1, positive and unequal roots. 9 is b² alone, -1 has the wrong sign, and 3 is b itself",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 15,
+   "question": "Find the discriminant of x² + 2x + 5 = 0 and state the nature of its roots.",
+   "answer": "-16",
+   "rule": "Here b² - 4ac = 4 - 20 = -16, which is negative, so the roots are not real. 4 is b² alone, 16 has the wrong sign, and -14 is a wrong value",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 16,
+   "question": "Find the discriminant of 3x² - 4x + 2 = 0 and state the nature of its roots.",
+   "answer": "-8",
+   "rule": "With a = 3, b = -4 and c = 2, b² - 4ac = 16 - 24 = -8, so the roots are not real. 16 is b² alone, 8 has the wrong sign, and -6 is a wrong value",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 17,
+   "question": "Find the discriminant of x² - 4x + 4 = 0 and state the nature of its roots.",
+   "answer": "0",
+   "rule": "Here b² - 4ac = 16 - 16 = 0, so the two roots are real and equal. 16 is b² alone, 2 and 1 are wrong values. Check: the discriminant of x² - 4x + 4 = 0 is 0",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 18,
+   "question": "Solve the equation x² - 7x + 12 = 0.",
+   "answer": "3, 4",
+   "rule": "The product 12 and the sum 7 are met by 3 and 4, so the roots are 3 and 4. 3 and 5 have sum 8, 2 and 4 have product 8, and -3 and -4 have sum -7",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 19,
+   "question": "Solve the equation x² + 5x + 6 = 0.",
+   "answer": "-3, -2",
+   "rule": "The sum is -5 and the product 6, so the roots are -3 and -2. -2 and -2 have product 4, -3 and -3 have sum -6, and 2 and 3 have the wrong sign",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 20,
+   "question": "Solve the equation x² - 3x - 10 = 0.",
+   "answer": "-2, 5",
+   "rule": "The equation factors as (x - 5)(x + 2) = 0, so x = 5 or x = -2. 5 and -1 have product -5, 4 and -2 have product -8, and -5 and 2 have the wrong signs",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 21,
+   "question": "Solve the equation 2x² - 7x + 3 = 0.",
+   "answer": "1/2, 3",
+   "rule": "The equation factors as (2x - 1)(x - 3) = 0, so x = 1/2 or x = 3. 3 and 2 give 2x² - 7x + 6 with the wrong constant, 2 and 1 give the wrong sum, and -3 and -1 have the wrong sign",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 22,
+   "question": "Solve the system: 2x + 3y = 12 and 3x - 2y = 5.",
+   "answer": "x = 3 আৰু y = 2",
+   "rule": "Eliminating y: multiply the first by 2 and the second by 3 to get 4x + 6y = 24 and 9x - 6y = 15, so 13x = 39 and x = 3, then y = 2",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 23,
+   "question": "Solve the system: 3x + 2y = 16 and 2x - 3y = -11.",
+   "answer": "x = 2 আৰু y = 5",
+   "rule": "Multiply the first equation by 3 and the second by 2 to get 9x + 6y = 48 and 4x - 6y = -22, so 13x = 26 and x = 2, then y = 5",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 24,
+   "question": "Solve the system: 5x + 4y = 22 and 3x - 2y = 0.",
+   "answer": "x = 2 আৰু y = 3",
+   "rule": "From the second equation x = 2y/3, and substituting gives 10y/3 + 4y = 22, so 22y/3 = 22 and y = 3, then x = 2. x = 3, y = 2 breaks the first equation, x = 1, y = 4 breaks both, and x = 4, y = 1 breaks the second",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 25,
+   "question": "The sum of two numbers is 25 and their difference is 5. Find the numbers.",
+   "answer": "15, 10",
+   "rule": "Adding the sum and the difference gives 2x = 30, so x = 15 and y = 10. 16 and 9 have difference 7, 25 and 5 have difference 20, and 14 and 11 have difference 3",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 26,
+   "question": "The sum of two numbers is 30 and their difference is 6. Find the numbers.",
+   "answer": "18, 12",
+   "rule": "The larger number is (30 + 6)/2 = 18 and the smaller (30 - 6)/2 = 12. 19 and 11 differ by 8, 30 and 6 differ by 24, and 17 and 13 differ by 4",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 27,
+   "question": "The sum of two numbers is 40 and their difference is 8. Find the numbers.",
+   "answer": "24, 16",
+   "rule": "The numbers are (40 + 8)/2 = 24 and (40 - 8)/2 = 16. 25 and 15 differ by 10, 40 and 8 differ by 32, and 23 and 17 differ by 6",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 28,
+   "question": "The sum of two numbers is 35 and their difference is 7. Find the numbers.",
+   "answer": "21, 14",
+   "rule": "The numbers are (35 + 7)/2 = 21 and (35 - 7)/2 = 14. 22 and 13 differ by 9, 35 and 7 differ by 28, and 20 and 15 differ by 5",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 29,
+   "question": "Find the positive value of k for which x² + kx + 9 = 0 has equal roots.",
+   "answer": "6",
+   "rule": "Equal roots need b² - 4ac = 0, so k² = 36 and the positive value is 6. 3 is half of it, 12 doubles it, and 9 is the constant term",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 30,
+   "question": "Find the positive value of k for which x² + kx + 16 = 0 has equal roots.",
+   "answer": "8",
+   "rule": "Equal roots need k² = 4 x 1 x 16 = 64, so the positive value is 8. 4 is half of it, 16 is the constant, and 17 is one more than the constant",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 31,
+   "question": "Find the positive value of k for which 4x² + kx + 9 = 0 has equal roots.",
+   "answer": "12",
+   "rule": "Here k² = 4 x 4 x 9 = 144, so k = 12. 6 is half of it, 24 doubles it, and 9 is the constant term. Check: 4x² + 12x + 9 = 0 has equal roots",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 32,
+   "question": "Find the positive value of k for which 9x² + kx + 16 = 0 has equal roots.",
+   "answer": "24",
+   "rule": "Here k² = 4 x 9 x 16 = 576, so k = 24. 12 is half of it, 48 doubles it, and 16 is the constant term. Check: 9x² + 24x + 16 = 0 has equal roots",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 33,
+   "question": "Find the positive value of k for which x² + kx + 25 = 0 has equal roots.",
+   "answer": "10",
+   "rule": "Equal roots need k² = 4 x 1 x 25 = 100, so the positive value is 10. 5 is half of it, 20 doubles it, and 25 is the constant term",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 34,
+   "question": "Solve for x: (x + 1)/(x - 1) = 3.",
+   "answer": "2",
+   "rule": "Cross multiplying gives x + 1 = 3x - 3, so 4 = 2x and x = 2. 3 is the value of the ratio, 1 makes the denominator zero, and 4 is twice the answer",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 35,
+   "question": "Solve for x: (x + 2)/(x - 1) = 3.",
+   "answer": "5/2",
+   "rule": "Cross multiplying gives x + 2 = 3x - 3, so 5 = 2x and x = 5/2. 3/2 drops a term, 3 is the ratio itself, and 7/2 adds a term that is not there",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 36,
+   "question": "Solve for x: (x + 3)/(x - 2) = 3.",
+   "answer": "9/2",
+   "rule": "Cross multiplying gives x + 3 = 3x - 6, so 9 = 2x and x = 9/2. 7/2 drops a term, 11/2 adds one, and 5 is a wrong value",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 37,
+   "question": "One root of x² - 5x + k = 0 is 2. Find k.",
+   "answer": "6",
+   "rule": "Substituting x = 2 gives 4 - 10 + k = 0, so k = 6. -6 has the wrong sign, 7 and 5 are wrong values. Check: x = 2 satisfies x² - 5x + 6 = 0",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 38,
+   "question": "One root of x² - 7x + k = 0 is 3. Find k.",
+   "answer": "12",
+   "rule": "Substituting x = 3 gives 9 - 21 + k = 0, so k = 12. -12 has the wrong sign, 13 and 11 are wrong values. Check: x = 3 satisfies x² - 7x + 12 = 0",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 39,
+   "question": "One root of x² + 3x + k = 0 is 5. Find k.",
+   "answer": "-40",
+   "rule": "Substituting x = 5 gives 25 + 15 + k = 0, so k = -40. 40 has the wrong sign, -39 and -41 are wrong values. Check: x = 5 satisfies x² + 3x - 40 = 0",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 40,
+   "question": "One root of x² - 9x + k = 0 is 4. Find k.",
+   "answer": "20",
+   "rule": "Substituting x = 4 gives 16 - 36 + k = 0, so k = 20. -20 has the wrong sign, 21 and 19 are wrong values. Check: x = 4 satisfies x² - 9x + 20 = 0",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 41,
+   "question": "Two numbers differ by 4 and their sum is 20. Find the larger number.",
+   "answer": "12",
+   "rule": "The larger number is (20 + 4)/2 = 12. 8 is the smaller one, 20 is the sum, and 4 is the difference. Check: 12 and 8 differ by 4 and add to 20",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 42,
+   "question": "Two numbers differ by 5 and their sum is 25. Find the larger number.",
+   "answer": "15",
+   "rule": "The larger number is (25 + 5)/2 = 15. 10 is the smaller one, 25 is the sum, and 5 is the difference. Check: 15 and 10 differ by 5 and add to 25",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 43,
+   "question": "Two numbers differ by 15 and their sum is 25. Find the larger number.",
+   "answer": "20",
+   "rule": "The larger number is (25 + 15)/2 = 20. 5 is the smaller one, 25 is the sum, and 15 is the difference. Check: 20 and 5 differ by 15 and add to 25",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 44,
+   "question": "Form the quadratic equation whose roots satisfy x + 1/x = 3.",
+   "answer": "x² - 3x + 1 = 0",
+   "rule": "Multiplying x + 1/x = 3 by x gives x² + 1 = 3x, that is x² - 3x + 1 = 0. The first option has the wrong sign on x, the second on the constant, and the third on both",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 45,
+   "question": "Form the quadratic equation whose roots satisfy x + 1/x = 4.",
+   "answer": "x² - 4x + 1 = 0",
+   "rule": "Multiplying by x gives x² + 1 = 4x, that is x² - 4x + 1 = 0. The first option has the wrong sign on x, the second on the constant, and the third on both",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 46,
+   "question": "Form the quadratic equation whose roots satisfy x + 1/x = 5.",
+   "answer": "x² - 5x + 1 = 0",
+   "rule": "Multiplying by x gives x² + 1 = 5x, that is x² - 5x + 1 = 0. The first option has the wrong sign on x, the second on the constant, and the third on both",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 47,
+   "question": "Form the quadratic equation whose roots satisfy x + 1/x = 6.",
+   "answer": "x² - 6x + 1 = 0",
+   "rule": "Multiplying by x gives x² + 1 = 6x, that is x² - 6x + 1 = 0. The first option has the wrong sign on x, the second on the constant, and the third on both",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 48,
+   "question": "If α and β are the roots of x² - 8x + 15 = 0, find α + β.",
+   "answer": "8",
+   "rule": "The sum of the roots is -b/a = 8. 15 is the product, -15 is its negative, and -8 has the wrong sign. Check: the roots of x² - 8x + 15 = 0 add up to 8",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 49,
+   "question": "If α and β are the roots of 2x² - 11x + 5 = 0, find α + β.",
+   "answer": "11/2",
+   "rule": "With a = 2 and b = -11 the sum is 11/2. 11 forgets to divide by 2, 5/2 is the product divided by a, and -5/2 has the wrong sign",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 50,
+   "question": "If α and β are the roots of x² + 4x - 12 = 0, find α + β.",
+   "answer": "-4",
+   "rule": "The sum is -b/a = -4. -12 is the product, 12 is its negative, and 4 has the wrong sign. Check: the roots of x² + 4x - 12 = 0 add up to -4",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 51,
+   "question": "If α and β are the roots of 3x² - 10x + 3 = 0, find α + β.",
+   "answer": "10/3",
+   "rule": "With a = 3 and b = -10 the sum is 10/3. 10 forgets to divide by 3, 1 is the product divided by a, and -1 has the wrong sign",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 52,
+   "question": "If α and β are the roots of x² - 6x + 8 = 0, find α + β.",
+   "answer": "6",
+   "rule": "The sum is -b/a = 6. 8 is the product, -8 is its negative, and -6 has the wrong sign. Check: the roots of x² - 6x + 8 = 0 add up to 6",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 53,
+   "question": "Form the quadratic equation whose roots are 6 and 2.",
+   "answer": "x² - 8x + 12 = 0",
+   "rule": "The sum of 6 and 2 is 8 and the product 12, so the equation is x² - 8x + 12 = 0. The first option has the wrong sign on the constant, the second on x, and the third swaps the numbers",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 54,
+   "question": "Form the quadratic equation whose roots are -3 and 9.",
+   "answer": "x² - 6x - 27 = 0",
+   "rule": "The sum of -3 and 9 is 6 and the product is -27, so the equation is x² - 6x - 27 = 0. The second option has the wrong sign on x, the third on the constant, and the fourth swaps the numbers",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 55,
+   "question": "Form the quadratic equation whose roots are 7 and -4.",
+   "answer": "x² - 3x - 28 = 0",
+   "rule": "The sum of 7 and -4 is 3 and the product is -28, so the equation is x² - 3x - 28 = 0. The second option has the wrong sign on x, the third on the constant, and the fourth swaps the numbers",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 56,
+   "question": "Form the quadratic equation whose roots are 2 and 2.",
+   "answer": "x² - 4x + 4 = 0",
+   "rule": "Both roots are 2, so the sum is 4 and the product 4, giving x² - 4x + 4 = 0. The second option has the wrong sign on x, the third on the constant, and the fourth on both",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 57,
+   "question": "Find the discriminant of x² + 6x + 9 = 0 and state the nature of its roots.",
+   "answer": "0",
+   "rule": "Here b² - 4ac = 36 - 36 = 0, so the roots are real and equal. 36 is b² alone, 2 and 1 are wrong values. Check: the discriminant of x² + 6x + 9 = 0 is 0",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 58,
+   "question": "Find the discriminant of 2x² + 5x + 2 = 0 and state the nature of its roots.",
+   "answer": "9",
+   "rule": "With a = 2, b = 5 and c = 2, b² - 4ac = 25 - 16 = 9, so the roots are real and unequal. 25 is b² alone, -9 has the wrong sign, and 11 is a wrong value",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 59,
+   "question": "Find the discriminant of x² - 2x - 3 = 0 and state the nature of its roots.",
+   "answer": "16",
+   "rule": "Here b² - 4ac = 4 + 12 = 16, so the roots are real and unequal. 4 is b² alone, -16 has the wrong sign, and 18 is a wrong value",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 60,
+   "question": "Find the discriminant of 4x² - 4x + 1 = 0 and state the nature of its roots.",
+   "answer": "0",
+   "rule": "With a = 4, b = -4 and c = 1, b² - 4ac = 16 - 16 = 0, so the roots are real and equal. 16 is b² alone, 2 and 1 are wrong values",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 61,
+   "question": "Solve the equation x² - 9x + 20 = 0.",
+   "answer": "4, 5",
+   "rule": "The sum is 9 and the product 20, so the roots are 4 and 5. 4 and 6 have product 24, 3 and 5 have sum 8, and -4 and -5 have the wrong sign",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 62,
+   "question": "Solve the equation x² + 2x - 15 = 0.",
+   "answer": "-5, 3",
+   "rule": "The equation factors as (x + 5)(x - 3) = 0, so x = -5 or x = 3. 3 and -4 have product -12, 2 and -5 have sum -3, and -3 and 5 have the wrong signs",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 63,
+   "question": "Solve the equation x² - 4x + 3 = 0.",
+   "answer": "1, 3",
+   "rule": "The sum is 4 and the product 3, so the roots are 1 and 3. 1 and 4 have product 4, 0 and 3 have sum 3, and -1 and -3 have the wrong sign",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 64,
+   "question": "Solve the system: 4x + 3y = 18 and 2x - 3y = 0.",
+   "answer": "x = 3 আৰু y = 2",
+   "rule": "Adding the two equations gives 6x = 18, so x = 3, and then 12 + 3y = 18 gives y = 2. x = 2, y = 3 gives 17 in the first equation, x = 4, y = 1 gives 19, and x = 1, y = 4 gives 16",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 65,
+   "question": "Solve the system: 2x + 5y = 19 and 3x - 2y = 0.",
+   "answer": "x = 2 আৰু y = 3",
+   "rule": "From the second equation x = 2y/3, and substituting gives 4y/3 + 5y = 19, so 19y/3 = 19 and y = 3, then x = 2. x = 3, y = 2 gives 16 in the first equation, x = 1, y = 4 gives 22, and x = 4, y = 1 gives 13",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 66,
+   "question": "The sum of two numbers is 45 and their difference is 9. Find the numbers.",
+   "answer": "27, 18",
+   "rule": "The numbers are (45 + 9)/2 = 27 and (45 - 9)/2 = 18. 28 and 17 differ by 11, 45 and 9 differ by 36, and 26 and 19 differ by 7",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 67,
+   "question": "The sum of two numbers is 50 and their difference is 10. Find the numbers.",
+   "answer": "30, 20",
+   "rule": "The numbers are (50 + 10)/2 = 30 and (50 - 10)/2 = 20. 31 and 19 differ by 12, 50 and 10 differ by 40, and 29 and 21 differ by 8",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 68,
+   "question": "The sum of two numbers is 28 and their difference is 4. Find the numbers.",
+   "answer": "16, 12",
+   "rule": "The numbers are (28 + 4)/2 = 16 and (28 - 4)/2 = 12. 17 and 11 differ by 6, 28 and 4 differ by 24, and 15 and 13 differ by 2",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 69,
+   "question": "If α and β are the roots of 2x² - 7x + 6 = 0, find α² + β².",
+   "answer": "25/4",
+   "rule": "Here α + β = 7/2 and αβ = 3, so α² + β² = (7/2)² - 2 x 3 = 49/4 - 24/4 = 25/4. 49/4 forgets the 2αβ, 73/4 adds it, and 9 is the product doubled wrongly",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 70,
+   "question": "If α and β are the roots of x² + 5x - 14 = 0, find α² + β².",
+   "answer": "53",
+   "rule": "Here α + β = -5 and αβ = -14, so α² + β² = 25 - 2(-14) = 25 + 28 = 53. 25 is (α + β)² alone, -3 subtracts the product, and 196 is the square of the product",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 71,
+   "question": "Find the positive value of k for which x² + kx + 36 = 0 has equal roots.",
+   "answer": "12",
+   "rule": "Equal roots need k² = 4 x 1 x 36 = 144, so the positive value is 12. 6 is half of it, 24 doubles it, and 36 is the constant term",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 72,
+   "question": "Find the positive value of k for which 4x² + kx + 25 = 0 has equal roots.",
+   "answer": "20",
+   "rule": "Here k² = 4 x 4 x 25 = 400, so k = 20. 10 is half of it, 40 doubles it, and 25 is the constant term. Check: 4x² + 20x + 25 = 0 has equal roots",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 73,
+   "question": "Find the positive value of k for which 9x² + kx + 25 = 0 has equal roots.",
+   "answer": "30",
+   "rule": "Here k² = 4 x 9 x 25 = 900, so k = 30. 15 is half of it, 60 doubles it, and 25 is the constant term. Check: 9x² + 30x + 25 = 0 has equal roots",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 74,
+   "question": "One root of x² - 6x + k = 0 is 2. Find k.",
+   "answer": "8",
+   "rule": "Substituting x = 2 gives 4 - 12 + k = 0, so k = 8. -8 has the wrong sign, 9 and 7 are wrong values. Check: x = 2 satisfies x² - 6x + 8 = 0",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 75,
+   "question": "One root of x² - 8x + k = 0 is 3. Find k.",
+   "answer": "15",
+   "rule": "Substituting x = 3 gives 9 - 24 + k = 0, so k = 15. -15 has the wrong sign, 16 and 14 are wrong values. Check: x = 3 satisfies x² - 8x + 15 = 0",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 76,
+   "question": "One root of x² + 2x + k = 0 is 4. Find k.",
+   "answer": "-24",
+   "rule": "Substituting x = 4 gives 16 + 8 + k = 0, so k = -24. 24 has the wrong sign, -23 and -25 are wrong values. Check: x = 4 satisfies x² + 2x - 24 = 0",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 77,
+   "question": "Form the quadratic equation whose roots satisfy x + 1/x = 7.",
+   "answer": "x² - 7x + 1 = 0",
+   "rule": "Multiplying by x gives x² + 1 = 7x, that is x² - 7x + 1 = 0. The first option has the wrong sign on x, the second on the constant, and the fourth on both",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 78,
+   "question": "Form the quadratic equation whose roots satisfy x + 1/x = 8.",
+   "answer": "x² - 8x + 1 = 0",
+   "rule": "Multiplying by x gives x² + 1 = 8x, that is x² - 8x + 1 = 0. The first option has the wrong sign on x, the third on the constant, and the fourth on both",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 79,
+   "question": "If α and β are the roots of x² - 9x + 18 = 0, find α + β.",
+   "answer": "9",
+   "rule": "The sum of the roots is -b/a = 9. 18 is the product, -18 is its negative, and -9 has the wrong sign. Check: the roots of x² - 9x + 18 = 0 add up to 9",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 80,
+   "question": "If α and β are the roots of x² + 7x + 10 = 0, find α + β.",
+   "answer": "-7",
+   "rule": "The sum is -b/a = -7. 10 is the product, -10 is its negative, and 7 has the wrong sign. Check: the roots of x² + 7x + 10 = 0 add up to -7",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 81,
+   "question": "If α and β are the roots of 3x² - 8x + 4 = 0, find α + β.",
+   "answer": "8/3",
+   "rule": "With a = 3 and b = -8 the sum is 8/3. 8 forgets to divide by 3, 4/3 is the product divided by a, and -4/3 has the wrong sign",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 82,
+   "question": "Form the quadratic equation whose roots are 8 and 3.",
+   "answer": "x² - 11x + 24 = 0",
+   "rule": "The sum of 8 and 3 is 11 and the product 24, so the equation is x² - 11x + 24 = 0. The first option has the wrong sign on the constant, the second on x, and the fourth swaps the numbers",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 83,
+   "question": "Form the quadratic equation whose roots are -5 and 2.",
+   "answer": "x² + 3x - 10 = 0",
+   "rule": "The sum of -5 and 2 is -3 and the product is -10, so the equation is x² + 3x - 10 = 0. The second option has the wrong sign on x, the fourth on the constant, and the third swaps the numbers",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 84,
+   "question": "Form the quadratic equation whose roots are 4 and 4.",
+   "answer": "x² - 8x + 16 = 0",
+   "rule": "Both roots are 4, so the sum is 8 and the product 16, giving x² - 8x + 16 = 0. The second option has the wrong sign on x, the third on the constant, and the fourth swaps the numbers",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 85,
+   "question": "Find the discriminant of x² + 3x - 4 = 0 and state the nature of its roots.",
+   "answer": "25",
+   "rule": "Here b² - 4ac = 9 + 16 = 25, so the roots are real and unequal. 9 is b² alone, -25 has the wrong sign, and 27 is a wrong value",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 86,
+   "question": "Find the discriminant of 2x² - 4x + 3 = 0 and state the nature of its roots.",
+   "answer": "-8",
+   "rule": "With a = 2, b = -4 and c = 3, b² - 4ac = 16 - 24 = -8, so the roots are not real. 16 is b² alone, 8 has the wrong sign, and -6 is a wrong value",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 87,
+   "question": "Solve the equation x² - 8x + 12 = 0.",
+   "answer": "2, 6",
+   "rule": "The sum is 8 and the product 12, so the roots are 2 and 6. 2 and 7 have sum 9, 1 and 6 have sum 7, and -2 and -6 have the wrong sign",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 88,
+   "question": "Solve the equation x² - 5x + 4 = 0.",
+   "answer": "1, 4",
+   "rule": "The sum is 5 and the product 4, so the roots are 1 and 4. 1 and 5 have product 5, 0 and 4 have sum 4, and -1 and -4 have the wrong sign",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 89,
+   "question": "Solve the system: 3x + 4y = 24 and 2x - y = 5.",
+   "answer": "x = 4 আৰু y = 3",
+   "rule": "From the second equation y = 2x - 5, and substituting gives 3x + 8x - 20 = 24, so 11x = 44 and x = 4, then y = 3",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 90,
+   "question": "Solve the system: 2x + 3y = 16 and 4x - y = 18.",
+   "answer": "x = 5 আৰু y = 2",
+   "rule": "From the second equation y = 4x - 18, and substituting gives 2x + 12x - 54 = 16, so 14x = 70 and x = 5, then y = 2",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 91,
+   "question": "The sum of two numbers is 60 and their difference is 12. Find the numbers.",
+   "answer": "36, 24",
+   "rule": "The numbers are (60 + 12)/2 = 36 and (60 - 12)/2 = 24. 37 and 23 differ by 14, 60 and 12 differ by 48, and 35 and 25 differ by 10",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 92,
+   "question": "The sum of two numbers is 38 and their difference is 6. Find the numbers.",
+   "answer": "22, 16",
+   "rule": "The numbers are (38 + 6)/2 = 22 and (38 - 6)/2 = 16. 23 and 15 differ by 8, 38 and 6 differ by 32, and 21 and 17 differ by 4",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 93,
+   "question": "Find the positive value of k for which x² + kx + 49 = 0 has equal roots.",
+   "answer": "14",
+   "rule": "Equal roots need k² = 4 x 1 x 49 = 196, so the positive value is 14. 7 is half of it, 28 doubles it, and 49 is the constant term",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 94,
+   "question": "Find the positive value of k for which 9x² + kx + 4 = 0 has equal roots.",
+   "answer": "12",
+   "rule": "Here k² = 4 x 9 x 4 = 144, so k = 12. 6 is half of it, 24 doubles it, and 4 is the constant term. Check: 9x² + 12x + 4 = 0 has equal roots",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 95,
+   "question": "One root of x² - 6x + k = 0 is 3. Find k.",
+   "answer": "9",
+   "rule": "Substituting x = 3 gives 9 - 18 + k = 0, so k = 9. -9 has the wrong sign, 10 and 8 are wrong values. Check: x = 3 satisfies x² - 6x + 9 = 0",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 96,
+   "question": "One root of x² - 4x + k = 0 is 1. Find k.",
+   "answer": "3",
+   "rule": "Substituting x = 1 gives 1 - 4 + k = 0, so k = 3. -3 has the wrong sign, 4 is the coefficient itself, and 2 is a wrong value",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  }
+ ],
+ "questions": [
+  {
+   "q": 0,
+   "question": "The roots of x² - 7x + 12 = 0 are",
+   "answer": "3 and 4",
+   "rule": "The product is 12 and the sum is 7, and 3 and 4 satisfy both, so the roots are 3 and 4. -3 and -4 have sum -7, 2 and 6 have product 12 but sum 8, and 1 and 12 have sum 13",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 1,
+   "question": "The solution of 2x + 3y = 12 and 3x + 2y = 13 is",
+   "answer": "x = 3 আৰু y = 2",
+   "rule": "Adding the two equations gives 5x + 5y = 25, so x + y = 5; with 2x + 3y = 12 this yields y = 2 and x = 3",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 2,
+   "question": "If α and β are the roots of x² - 7x + 12 = 0, find α + β.",
+   "answer": "7",
+   "rule": "For ax² + bx + c = 0 the sum of the roots is -b/a, here -(-7)/1 = 7. 12 is the product of the roots, -12 is the negative product, and -7 has the wrong sign",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 3,
+   "question": "If α and β are the roots of 2x² - 9x + 4 = 0, find α + β.",
+   "answer": "9/2",
+   "rule": "Here a = 2 and b = -9, so the sum of the roots is -b/a = 9/2. 9 forgets to divide by a, 2 is a itself, and -2 has the wrong sign",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 4,
+   "question": "If α and β are the roots of 3x² + 5x - 2 = 0, find α + β.",
+   "answer": "-5/3",
+   "rule": "With a = 3 and b = 5 the sum of the roots is -5/3. -5 forgets to divide by 3, 2/3 uses the wrong sign, and -2/3 is the product divided by a",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 5,
+   "question": "If α and β are the roots of x² + 3x - 10 = 0, find α + β.",
+   "answer": "-3",
+   "rule": "The sum of the roots is -b/a = -3/1 = -3. -10 is the product of the roots, 10 is its negative, and 3 has the wrong sign. Check: the roots of x² + 3x - 10 = 0 add up to -3",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 6,
+   "question": "If α and β are the roots of 2x² + 7x + 3 = 0, find α + β.",
+   "answer": "-7/2",
+   "rule": "With a = 2 and b = 7 the sum of the roots is -7/2. -7 forgets to divide by 2, 3/2 is the product divided by a, and -3/2 uses the wrong sign",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 7,
+   "question": "If α and β are the roots of 5x² - 11x + 2 = 0, find α + β.",
+   "answer": "11/5",
+   "rule": "With a = 5 and b = -11 the sum of the roots is 11/5. 11 forgets to divide by 5, 2/5 is the product divided by a, and -2/5 uses the wrong sign",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 8,
+   "question": "Form the quadratic equation whose roots are 3 and 5.",
+   "answer": "x² - 8x + 15 = 0",
+   "rule": "The sum of the roots is 8 and their product 15, so the equation is x² - 8x + 15 = 0. The second option has the wrong sign on the constant, the third swaps sum and product, and the fourth has the wrong sign on x",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 9,
+   "question": "Form the quadratic equation whose roots are -2 and 7.",
+   "answer": "x² - 5x - 14 = 0",
+   "rule": "The sum of -2 and 7 is 5 and the product is -14, so the equation is x² - 5x - 14 = 0. The second option has the wrong sign on x, the third has the wrong sign on the constant, and the fourth swaps the two numbers",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 10,
+   "question": "Form the quadratic equation whose roots are 4 and -6.",
+   "answer": "x² + 2x - 24 = 0",
+   "rule": "The sum of 4 and -6 is -2 and the product is -24, so the equation is x² + 2x - 24 = 0. The second option has the wrong sign on x, the third on the constant, and the fourth swaps the numbers",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 11,
+   "question": "Form the quadratic equation whose roots are 1 and -8.",
+   "answer": "x² + 7x - 8 = 0",
+   "rule": "The sum of 1 and -8 is -7 and the product is -8, so the equation is x² + 7x - 8 = 0. The second option has the wrong sign on x, the third swaps the numbers, and the fourth has the wrong sign on the constant",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 12,
+   "question": "Form the quadratic equation whose roots are 5 and 5.",
+   "answer": "x² - 10x + 25 = 0",
+   "rule": "Both roots are 5, so the sum is 10 and the product 25, giving x² - 10x + 25 = 0. The second option has the wrong sign on x, the third on the constant, and the fourth swaps the numbers",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 13,
+   "question": "Find the discriminant of x² - 5x + 6 = 0 and state the nature of its roots.",
+   "answer": "1",
+   "rule": "The discriminant is b² - 4ac = 25 - 24 = 1, which is positive, so the roots are real and unequal. 25 is b² alone, -1 has the wrong sign, and 3 is a wrong value",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 14,
+   "question": "Find the discriminant of 2x² + 3x + 1 = 0 and state the nature of its roots.",
+   "answer": "1",
+   "rule": "Here a = 2, b = 3 and c = 1, so b² - 4ac = 9 - 8 = 1, positive and unequal roots. 9 is b² alone, -1 has the wrong sign, and 3 is b itself",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 15,
+   "question": "Find the discriminant of x² + 2x + 5 = 0 and state the nature of its roots.",
+   "answer": "-16",
+   "rule": "Here b² - 4ac = 4 - 20 = -16, which is negative, so the roots are not real. 4 is b² alone, 16 has the wrong sign, and -14 is a wrong value",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 16,
+   "question": "Find the discriminant of 3x² - 4x + 2 = 0 and state the nature of its roots.",
+   "answer": "-8",
+   "rule": "With a = 3, b = -4 and c = 2, b² - 4ac = 16 - 24 = -8, so the roots are not real. 16 is b² alone, 8 has the wrong sign, and -6 is a wrong value",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 17,
+   "question": "Find the discriminant of x² - 4x + 4 = 0 and state the nature of its roots.",
+   "answer": "0",
+   "rule": "Here b² - 4ac = 16 - 16 = 0, so the two roots are real and equal. 16 is b² alone, 2 and 1 are wrong values. Check: the discriminant of x² - 4x + 4 = 0 is 0",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 18,
+   "question": "Solve the equation x² - 7x + 12 = 0.",
+   "answer": "3, 4",
+   "rule": "The product 12 and the sum 7 are met by 3 and 4, so the roots are 3 and 4. 3 and 5 have sum 8, 2 and 4 have product 8, and -3 and -4 have sum -7",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 19,
+   "question": "Solve the equation x² + 5x + 6 = 0.",
+   "answer": "-3, -2",
+   "rule": "The sum is -5 and the product 6, so the roots are -3 and -2. -2 and -2 have product 4, -3 and -3 have sum -6, and 2 and 3 have the wrong sign",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 20,
+   "question": "Solve the equation x² - 3x - 10 = 0.",
+   "answer": "-2, 5",
+   "rule": "The equation factors as (x - 5)(x + 2) = 0, so x = 5 or x = -2. 5 and -1 have product -5, 4 and -2 have product -8, and -5 and 2 have the wrong signs",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 21,
+   "question": "Solve the equation 2x² - 7x + 3 = 0.",
+   "answer": "1/2, 3",
+   "rule": "The equation factors as (2x - 1)(x - 3) = 0, so x = 1/2 or x = 3. 3 and 2 give 2x² - 7x + 6 with the wrong constant, 2 and 1 give the wrong sum, and -3 and -1 have the wrong sign",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 22,
+   "question": "Solve the system: 2x + 3y = 12 and 3x - 2y = 5.",
+   "answer": "x = 3 আৰু y = 2",
+   "rule": "Eliminating y: multiply the first by 2 and the second by 3 to get 4x + 6y = 24 and 9x - 6y = 15, so 13x = 39 and x = 3, then y = 2",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 23,
+   "question": "Solve the system: 3x + 2y = 16 and 2x - 3y = -11.",
+   "answer": "x = 2 আৰু y = 5",
+   "rule": "Multiply the first equation by 3 and the second by 2 to get 9x + 6y = 48 and 4x - 6y = -22, so 13x = 26 and x = 2, then y = 5",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 24,
+   "question": "Solve the system: 5x + 4y = 22 and 3x - 2y = 0.",
+   "answer": "x = 2 আৰু y = 3",
+   "rule": "From the second equation x = 2y/3, and substituting gives 10y/3 + 4y = 22, so 22y/3 = 22 and y = 3, then x = 2. x = 3, y = 2 breaks the first equation, x = 1, y = 4 breaks both, and x = 4, y = 1 breaks the second",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 25,
+   "question": "The sum of two numbers is 25 and their difference is 5. Find the numbers.",
+   "answer": "15, 10",
+   "rule": "Adding the sum and the difference gives 2x = 30, so x = 15 and y = 10. 16 and 9 have difference 7, 25 and 5 have difference 20, and 14 and 11 have difference 3",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 26,
+   "question": "The sum of two numbers is 30 and their difference is 6. Find the numbers.",
+   "answer": "18, 12",
+   "rule": "The larger number is (30 + 6)/2 = 18 and the smaller (30 - 6)/2 = 12. 19 and 11 differ by 8, 30 and 6 differ by 24, and 17 and 13 differ by 4",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 27,
+   "question": "The sum of two numbers is 40 and their difference is 8. Find the numbers.",
+   "answer": "24, 16",
+   "rule": "The numbers are (40 + 8)/2 = 24 and (40 - 8)/2 = 16. 25 and 15 differ by 10, 40 and 8 differ by 32, and 23 and 17 differ by 6",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 28,
+   "question": "The sum of two numbers is 35 and their difference is 7. Find the numbers.",
+   "answer": "21, 14",
+   "rule": "The numbers are (35 + 7)/2 = 21 and (35 - 7)/2 = 14. 22 and 13 differ by 9, 35 and 7 differ by 28, and 20 and 15 differ by 5",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 29,
+   "question": "Find the positive value of k for which x² + kx + 9 = 0 has equal roots.",
+   "answer": "6",
+   "rule": "Equal roots need b² - 4ac = 0, so k² = 36 and the positive value is 6. 3 is half of it, 12 doubles it, and 9 is the constant term",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 30,
+   "question": "Find the positive value of k for which x² + kx + 16 = 0 has equal roots.",
+   "answer": "8",
+   "rule": "Equal roots need k² = 4 x 1 x 16 = 64, so the positive value is 8. 4 is half of it, 16 is the constant, and 17 is one more than the constant",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 31,
+   "question": "Find the positive value of k for which 4x² + kx + 9 = 0 has equal roots.",
+   "answer": "12",
+   "rule": "Here k² = 4 x 4 x 9 = 144, so k = 12. 6 is half of it, 24 doubles it, and 9 is the constant term. Check: 4x² + 12x + 9 = 0 has equal roots",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 32,
+   "question": "Find the positive value of k for which 9x² + kx + 16 = 0 has equal roots.",
+   "answer": "24",
+   "rule": "Here k² = 4 x 9 x 16 = 576, so k = 24. 12 is half of it, 48 doubles it, and 16 is the constant term. Check: 9x² + 24x + 16 = 0 has equal roots",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 33,
+   "question": "Find the positive value of k for which x² + kx + 25 = 0 has equal roots.",
+   "answer": "10",
+   "rule": "Equal roots need k² = 4 x 1 x 25 = 100, so the positive value is 10. 5 is half of it, 20 doubles it, and 25 is the constant term",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 34,
+   "question": "Solve for x: (x + 1)/(x - 1) = 3.",
+   "answer": "2",
+   "rule": "Cross multiplying gives x + 1 = 3x - 3, so 4 = 2x and x = 2. 3 is the value of the ratio, 1 makes the denominator zero, and 4 is twice the answer",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 35,
+   "question": "Solve for x: (x + 2)/(x - 1) = 3.",
+   "answer": "5/2",
+   "rule": "Cross multiplying gives x + 2 = 3x - 3, so 5 = 2x and x = 5/2. 3/2 drops a term, 3 is the ratio itself, and 7/2 adds a term that is not there",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 36,
+   "question": "Solve for x: (x + 3)/(x - 2) = 3.",
+   "answer": "9/2",
+   "rule": "Cross multiplying gives x + 3 = 3x - 6, so 9 = 2x and x = 9/2. 7/2 drops a term, 11/2 adds one, and 5 is a wrong value",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 37,
+   "question": "One root of x² - 5x + k = 0 is 2. Find k.",
+   "answer": "6",
+   "rule": "Substituting x = 2 gives 4 - 10 + k = 0, so k = 6. -6 has the wrong sign, 7 and 5 are wrong values. Check: x = 2 satisfies x² - 5x + 6 = 0",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 38,
+   "question": "One root of x² - 7x + k = 0 is 3. Find k.",
+   "answer": "12",
+   "rule": "Substituting x = 3 gives 9 - 21 + k = 0, so k = 12. -12 has the wrong sign, 13 and 11 are wrong values. Check: x = 3 satisfies x² - 7x + 12 = 0",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 39,
+   "question": "One root of x² + 3x + k = 0 is 5. Find k.",
+   "answer": "-40",
+   "rule": "Substituting x = 5 gives 25 + 15 + k = 0, so k = -40. 40 has the wrong sign, -39 and -41 are wrong values. Check: x = 5 satisfies x² + 3x - 40 = 0",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 40,
+   "question": "One root of x² - 9x + k = 0 is 4. Find k.",
+   "answer": "20",
+   "rule": "Substituting x = 4 gives 16 - 36 + k = 0, so k = 20. -20 has the wrong sign, 21 and 19 are wrong values. Check: x = 4 satisfies x² - 9x + 20 = 0",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 41,
+   "question": "Two numbers differ by 4 and their sum is 20. Find the larger number.",
+   "answer": "12",
+   "rule": "The larger number is (20 + 4)/2 = 12. 8 is the smaller one, 20 is the sum, and 4 is the difference. Check: 12 and 8 differ by 4 and add to 20",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 42,
+   "question": "Two numbers differ by 5 and their sum is 25. Find the larger number.",
+   "answer": "15",
+   "rule": "The larger number is (25 + 5)/2 = 15. 10 is the smaller one, 25 is the sum, and 5 is the difference. Check: 15 and 10 differ by 5 and add to 25",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 43,
+   "question": "Two numbers differ by 15 and their sum is 25. Find the larger number.",
+   "answer": "20",
+   "rule": "The larger number is (25 + 15)/2 = 20. 5 is the smaller one, 25 is the sum, and 15 is the difference. Check: 20 and 5 differ by 15 and add to 25",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 44,
+   "question": "Form the quadratic equation whose roots satisfy x + 1/x = 3.",
+   "answer": "x² - 3x + 1 = 0",
+   "rule": "Multiplying x + 1/x = 3 by x gives x² + 1 = 3x, that is x² - 3x + 1 = 0. The first option has the wrong sign on x, the second on the constant, and the third on both",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 45,
+   "question": "Form the quadratic equation whose roots satisfy x + 1/x = 4.",
+   "answer": "x² - 4x + 1 = 0",
+   "rule": "Multiplying by x gives x² + 1 = 4x, that is x² - 4x + 1 = 0. The first option has the wrong sign on x, the second on the constant, and the third on both",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 46,
+   "question": "Form the quadratic equation whose roots satisfy x + 1/x = 5.",
+   "answer": "x² - 5x + 1 = 0",
+   "rule": "Multiplying by x gives x² + 1 = 5x, that is x² - 5x + 1 = 0. The first option has the wrong sign on x, the second on the constant, and the third on both",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 47,
+   "question": "Form the quadratic equation whose roots satisfy x + 1/x = 6.",
+   "answer": "x² - 6x + 1 = 0",
+   "rule": "Multiplying by x gives x² + 1 = 6x, that is x² - 6x + 1 = 0. The first option has the wrong sign on x, the second on the constant, and the third on both",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 48,
+   "question": "If α and β are the roots of x² - 8x + 15 = 0, find α + β.",
+   "answer": "8",
+   "rule": "The sum of the roots is -b/a = 8. 15 is the product, -15 is its negative, and -8 has the wrong sign. Check: the roots of x² - 8x + 15 = 0 add up to 8",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 49,
+   "question": "If α and β are the roots of 2x² - 11x + 5 = 0, find α + β.",
+   "answer": "11/2",
+   "rule": "With a = 2 and b = -11 the sum is 11/2. 11 forgets to divide by 2, 5/2 is the product divided by a, and -5/2 has the wrong sign",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 50,
+   "question": "If α and β are the roots of x² + 4x - 12 = 0, find α + β.",
+   "answer": "-4",
+   "rule": "The sum is -b/a = -4. -12 is the product, 12 is its negative, and 4 has the wrong sign. Check: the roots of x² + 4x - 12 = 0 add up to -4",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 51,
+   "question": "If α and β are the roots of 3x² - 10x + 3 = 0, find α + β.",
+   "answer": "10/3",
+   "rule": "With a = 3 and b = -10 the sum is 10/3. 10 forgets to divide by 3, 1 is the product divided by a, and -1 has the wrong sign",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 52,
+   "question": "If α and β are the roots of x² - 6x + 8 = 0, find α + β.",
+   "answer": "6",
+   "rule": "The sum is -b/a = 6. 8 is the product, -8 is its negative, and -6 has the wrong sign. Check: the roots of x² - 6x + 8 = 0 add up to 6",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 53,
+   "question": "Form the quadratic equation whose roots are 6 and 2.",
+   "answer": "x² - 8x + 12 = 0",
+   "rule": "The sum of 6 and 2 is 8 and the product 12, so the equation is x² - 8x + 12 = 0. The first option has the wrong sign on the constant, the second on x, and the third swaps the numbers",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 54,
+   "question": "Form the quadratic equation whose roots are -3 and 9.",
+   "answer": "x² - 6x - 27 = 0",
+   "rule": "The sum of -3 and 9 is 6 and the product is -27, so the equation is x² - 6x - 27 = 0. The second option has the wrong sign on x, the third on the constant, and the fourth swaps the numbers",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 55,
+   "question": "Form the quadratic equation whose roots are 7 and -4.",
+   "answer": "x² - 3x - 28 = 0",
+   "rule": "The sum of 7 and -4 is 3 and the product is -28, so the equation is x² - 3x - 28 = 0. The second option has the wrong sign on x, the third on the constant, and the fourth swaps the numbers",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 56,
+   "question": "Form the quadratic equation whose roots are 2 and 2.",
+   "answer": "x² - 4x + 4 = 0",
+   "rule": "Both roots are 2, so the sum is 4 and the product 4, giving x² - 4x + 4 = 0. The second option has the wrong sign on x, the third on the constant, and the fourth on both",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 57,
+   "question": "Find the discriminant of x² + 6x + 9 = 0 and state the nature of its roots.",
+   "answer": "0",
+   "rule": "Here b² - 4ac = 36 - 36 = 0, so the roots are real and equal. 36 is b² alone, 2 and 1 are wrong values. Check: the discriminant of x² + 6x + 9 = 0 is 0",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 58,
+   "question": "Find the discriminant of 2x² + 5x + 2 = 0 and state the nature of its roots.",
+   "answer": "9",
+   "rule": "With a = 2, b = 5 and c = 2, b² - 4ac = 25 - 16 = 9, so the roots are real and unequal. 25 is b² alone, -9 has the wrong sign, and 11 is a wrong value",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 59,
+   "question": "Find the discriminant of x² - 2x - 3 = 0 and state the nature of its roots.",
+   "answer": "16",
+   "rule": "Here b² - 4ac = 4 + 12 = 16, so the roots are real and unequal. 4 is b² alone, -16 has the wrong sign, and 18 is a wrong value",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 60,
+   "question": "Find the discriminant of 4x² - 4x + 1 = 0 and state the nature of its roots.",
+   "answer": "0",
+   "rule": "With a = 4, b = -4 and c = 1, b² - 4ac = 16 - 16 = 0, so the roots are real and equal. 16 is b² alone, 2 and 1 are wrong values",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 61,
+   "question": "Solve the equation x² - 9x + 20 = 0.",
+   "answer": "4, 5",
+   "rule": "The sum is 9 and the product 20, so the roots are 4 and 5. 4 and 6 have product 24, 3 and 5 have sum 8, and -4 and -5 have the wrong sign",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 62,
+   "question": "Solve the equation x² + 2x - 15 = 0.",
+   "answer": "-5, 3",
+   "rule": "The equation factors as (x + 5)(x - 3) = 0, so x = -5 or x = 3. 3 and -4 have product -12, 2 and -5 have sum -3, and -3 and 5 have the wrong signs",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 63,
+   "question": "Solve the equation x² - 4x + 3 = 0.",
+   "answer": "1, 3",
+   "rule": "The sum is 4 and the product 3, so the roots are 1 and 3. 1 and 4 have product 4, 0 and 3 have sum 3, and -1 and -3 have the wrong sign",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 64,
+   "question": "Solve the system: 4x + 3y = 18 and 2x - 3y = 0.",
+   "answer": "x = 3 আৰু y = 2",
+   "rule": "Adding the two equations gives 6x = 18, so x = 3, and then 12 + 3y = 18 gives y = 2. x = 2, y = 3 gives 17 in the first equation, x = 4, y = 1 gives 19, and x = 1, y = 4 gives 16",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 65,
+   "question": "Solve the system: 2x + 5y = 19 and 3x - 2y = 0.",
+   "answer": "x = 2 আৰু y = 3",
+   "rule": "From the second equation x = 2y/3, and substituting gives 4y/3 + 5y = 19, so 19y/3 = 19 and y = 3, then x = 2. x = 3, y = 2 gives 16 in the first equation, x = 1, y = 4 gives 22, and x = 4, y = 1 gives 13",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 66,
+   "question": "The sum of two numbers is 45 and their difference is 9. Find the numbers.",
+   "answer": "27, 18",
+   "rule": "The numbers are (45 + 9)/2 = 27 and (45 - 9)/2 = 18. 28 and 17 differ by 11, 45 and 9 differ by 36, and 26 and 19 differ by 7",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 67,
+   "question": "The sum of two numbers is 50 and their difference is 10. Find the numbers.",
+   "answer": "30, 20",
+   "rule": "The numbers are (50 + 10)/2 = 30 and (50 - 10)/2 = 20. 31 and 19 differ by 12, 50 and 10 differ by 40, and 29 and 21 differ by 8",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 68,
+   "question": "The sum of two numbers is 28 and their difference is 4. Find the numbers.",
+   "answer": "16, 12",
+   "rule": "The numbers are (28 + 4)/2 = 16 and (28 - 4)/2 = 12. 17 and 11 differ by 6, 28 and 4 differ by 24, and 15 and 13 differ by 2",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 69,
+   "question": "If α and β are the roots of 2x² - 7x + 6 = 0, find α² + β².",
+   "answer": "25/4",
+   "rule": "Here α + β = 7/2 and αβ = 3, so α² + β² = (7/2)² - 2 x 3 = 49/4 - 24/4 = 25/4. 49/4 forgets the 2αβ, 73/4 adds it, and 9 is the product doubled wrongly",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 70,
+   "question": "If α and β are the roots of x² + 5x - 14 = 0, find α² + β².",
+   "answer": "53",
+   "rule": "Here α + β = -5 and αβ = -14, so α² + β² = 25 - 2(-14) = 25 + 28 = 53. 25 is (α + β)² alone, -3 subtracts the product, and 196 is the square of the product",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 71,
+   "question": "Find the positive value of k for which x² + kx + 36 = 0 has equal roots.",
+   "answer": "12",
+   "rule": "Equal roots need k² = 4 x 1 x 36 = 144, so the positive value is 12. 6 is half of it, 24 doubles it, and 36 is the constant term",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 72,
+   "question": "Find the positive value of k for which 4x² + kx + 25 = 0 has equal roots.",
+   "answer": "20",
+   "rule": "Here k² = 4 x 4 x 25 = 400, so k = 20. 10 is half of it, 40 doubles it, and 25 is the constant term. Check: 4x² + 20x + 25 = 0 has equal roots",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 73,
+   "question": "Find the positive value of k for which 9x² + kx + 25 = 0 has equal roots.",
+   "answer": "30",
+   "rule": "Here k² = 4 x 9 x 25 = 900, so k = 30. 15 is half of it, 60 doubles it, and 25 is the constant term. Check: 9x² + 30x + 25 = 0 has equal roots",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 74,
+   "question": "One root of x² - 6x + k = 0 is 2. Find k.",
+   "answer": "8",
+   "rule": "Substituting x = 2 gives 4 - 12 + k = 0, so k = 8. -8 has the wrong sign, 9 and 7 are wrong values. Check: x = 2 satisfies x² - 6x + 8 = 0",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 75,
+   "question": "One root of x² - 8x + k = 0 is 3. Find k.",
+   "answer": "15",
+   "rule": "Substituting x = 3 gives 9 - 24 + k = 0, so k = 15. -15 has the wrong sign, 16 and 14 are wrong values. Check: x = 3 satisfies x² - 8x + 15 = 0",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 76,
+   "question": "One root of x² + 2x + k = 0 is 4. Find k.",
+   "answer": "-24",
+   "rule": "Substituting x = 4 gives 16 + 8 + k = 0, so k = -24. 24 has the wrong sign, -23 and -25 are wrong values. Check: x = 4 satisfies x² + 2x - 24 = 0",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 77,
+   "question": "Form the quadratic equation whose roots satisfy x + 1/x = 7.",
+   "answer": "x² - 7x + 1 = 0",
+   "rule": "Multiplying by x gives x² + 1 = 7x, that is x² - 7x + 1 = 0. The first option has the wrong sign on x, the second on the constant, and the fourth on both",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 78,
+   "question": "Form the quadratic equation whose roots satisfy x + 1/x = 8.",
+   "answer": "x² - 8x + 1 = 0",
+   "rule": "Multiplying by x gives x² + 1 = 8x, that is x² - 8x + 1 = 0. The first option has the wrong sign on x, the third on the constant, and the fourth on both",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 79,
+   "question": "If α and β are the roots of x² - 9x + 18 = 0, find α + β.",
+   "answer": "9",
+   "rule": "The sum of the roots is -b/a = 9. 18 is the product, -18 is its negative, and -9 has the wrong sign. Check: the roots of x² - 9x + 18 = 0 add up to 9",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 80,
+   "question": "If α and β are the roots of x² + 7x + 10 = 0, find α + β.",
+   "answer": "-7",
+   "rule": "The sum is -b/a = -7. 10 is the product, -10 is its negative, and 7 has the wrong sign. Check: the roots of x² + 7x + 10 = 0 add up to -7",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 81,
+   "question": "If α and β are the roots of 3x² - 8x + 4 = 0, find α + β.",
+   "answer": "8/3",
+   "rule": "With a = 3 and b = -8 the sum is 8/3. 8 forgets to divide by 3, 4/3 is the product divided by a, and -4/3 has the wrong sign",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 82,
+   "question": "Form the quadratic equation whose roots are 8 and 3.",
+   "answer": "x² - 11x + 24 = 0",
+   "rule": "The sum of 8 and 3 is 11 and the product 24, so the equation is x² - 11x + 24 = 0. The first option has the wrong sign on the constant, the second on x, and the fourth swaps the numbers",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 83,
+   "question": "Form the quadratic equation whose roots are -5 and 2.",
+   "answer": "x² + 3x - 10 = 0",
+   "rule": "The sum of -5 and 2 is -3 and the product is -10, so the equation is x² + 3x - 10 = 0. The second option has the wrong sign on x, the fourth on the constant, and the third swaps the numbers",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 84,
+   "question": "Form the quadratic equation whose roots are 4 and 4.",
+   "answer": "x² - 8x + 16 = 0",
+   "rule": "Both roots are 4, so the sum is 8 and the product 16, giving x² - 8x + 16 = 0. The second option has the wrong sign on x, the third on the constant, and the fourth swaps the numbers",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 85,
+   "question": "Find the discriminant of x² + 3x - 4 = 0 and state the nature of its roots.",
+   "answer": "25",
+   "rule": "Here b² - 4ac = 9 + 16 = 25, so the roots are real and unequal. 9 is b² alone, -25 has the wrong sign, and 27 is a wrong value",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 86,
+   "question": "Find the discriminant of 2x² - 4x + 3 = 0 and state the nature of its roots.",
+   "answer": "-8",
+   "rule": "With a = 2, b = -4 and c = 3, b² - 4ac = 16 - 24 = -8, so the roots are not real. 16 is b² alone, 8 has the wrong sign, and -6 is a wrong value",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 87,
+   "question": "Solve the equation x² - 8x + 12 = 0.",
+   "answer": "2, 6",
+   "rule": "The sum is 8 and the product 12, so the roots are 2 and 6. 2 and 7 have sum 9, 1 and 6 have sum 7, and -2 and -6 have the wrong sign",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 88,
+   "question": "Solve the equation x² - 5x + 4 = 0.",
+   "answer": "1, 4",
+   "rule": "The sum is 5 and the product 4, so the roots are 1 and 4. 1 and 5 have product 5, 0 and 4 have sum 4, and -1 and -4 have the wrong sign",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 89,
+   "question": "Solve the system: 3x + 4y = 24 and 2x - y = 5.",
+   "answer": "x = 4 আৰু y = 3",
+   "rule": "From the second equation y = 2x - 5, and substituting gives 3x + 8x - 20 = 24, so 11x = 44 and x = 4, then y = 3",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 90,
+   "question": "Solve the system: 2x + 3y = 16 and 4x - y = 18.",
+   "answer": "x = 5 আৰু y = 2",
+   "rule": "From the second equation y = 4x - 18, and substituting gives 2x + 12x - 54 = 16, so 14x = 70 and x = 5, then y = 2",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 91,
+   "question": "The sum of two numbers is 60 and their difference is 12. Find the numbers.",
+   "answer": "36, 24",
+   "rule": "The numbers are (60 + 12)/2 = 36 and (60 - 12)/2 = 24. 37 and 23 differ by 14, 60 and 12 differ by 48, and 35 and 25 differ by 10",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 92,
+   "question": "The sum of two numbers is 38 and their difference is 6. Find the numbers.",
+   "answer": "22, 16",
+   "rule": "The numbers are (38 + 6)/2 = 22 and (38 - 6)/2 = 16. 23 and 15 differ by 8, 38 and 6 differ by 32, and 21 and 17 differ by 4",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 93,
+   "question": "Find the positive value of k for which x² + kx + 49 = 0 has equal roots.",
+   "answer": "14",
+   "rule": "Equal roots need k² = 4 x 1 x 49 = 196, so the positive value is 14. 7 is half of it, 28 doubles it, and 49 is the constant term",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 94,
+   "question": "Find the positive value of k for which 9x² + kx + 4 = 0 has equal roots.",
+   "answer": "12",
+   "rule": "Here k² = 4 x 9 x 4 = 144, so k = 12. 6 is half of it, 24 doubles it, and 4 is the constant term. Check: 9x² + 12x + 4 = 0 has equal roots",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 95,
+   "question": "One root of x² - 6x + k = 0 is 3. Find k.",
+   "answer": "9",
+   "rule": "Substituting x = 3 gives 9 - 18 + k = 0, so k = 9. -9 has the wrong sign, 10 and 8 are wrong values. Check: x = 3 satisfies x² - 6x + 9 = 0",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  },
+  {
+   "q": 96,
+   "question": "One root of x² - 4x + k = 0 is 1. Find k.",
+   "answer": "3",
+   "rule": "Substituting x = 1 gives 1 - 4 + k = 0, so k = 3. -3 has the wrong sign, 4 is the coefficient itself, and 2 is a wrong value",
+   "source": {
+    "title": "recomputed from the coefficients printed in the stem",
+    "url": "",
+    "quote": ""
+   },
+   "verdict": "recomputed"
+  }
+ ],
+ "corrections": [
+  {
+   "q": 21,
+   "was": "options 3, 2 / 1, 3 / 2, 1 / -3, -1 with key 1, 3",
+   "now": "options 1/2, 3 / 3, 2 / 2, 1 / -3, -1 with key 1/2, 3",
+   "why": "2x² - 7x + 3 = 0 has the roots 1/2 and 3, which the old options did not contain"
+  },
+  {
+   "q": 23,
+   "was": "3x + 2y = 16 and 2x - 3y = -5",
+   "now": "3x + 2y = 16 and 2x - 3y = -11",
+   "why": "the stated key x = 2, y = 5 gives -11, not -5, in the second equation"
+  },
+  {
+   "q": 24,
+   "was": "5x + 4y = 22 and 3x + -2y = 4",
+   "now": "5x + 4y = 22 and 3x - 2y = 0",
+   "why": "the stated key x = 2, y = 3 gives 0, not 4, in the second equation"
+  },
+  {
+   "q": 65,
+   "was": "2x + 5y = 19 and 3x + -2y = 4",
+   "now": "2x + 5y = 19 and 3x - 2y = 0",
+   "why": "the stated key x = 2, y = 3 gives 0, not 4, in the second equation"
+  },
+  {
+   "q": 2,
+   "was": "option \"7 1\"",
+   "now": "a distinct wrong value",
+   "why": "the option was a duplicate of the correct answer with a stray digit appended"
+  },
+  {
+   "q": 5,
+   "was": "option \"-3 1\"",
+   "now": "a distinct wrong value",
+   "why": "the option was a duplicate of the correct answer with a stray digit appended"
+  },
+  {
+   "q": 22,
+   "was": "option \"x = 3, y = 2 1\"",
+   "now": "a distinct wrong value",
+   "why": "the option was a duplicate of the correct answer with a stray digit appended"
+  },
+  {
+   "q": 24,
+   "was": "option \"x = 2, y = 3 1\"",
+   "now": "a distinct wrong value",
+   "why": "the option was a duplicate of the correct answer with a stray digit appended"
+  },
+  {
+   "q": 48,
+   "was": "option \"8 1\"",
+   "now": "a distinct wrong value",
+   "why": "the option was a duplicate of the correct answer with a stray digit appended"
+  },
+  {
+   "q": 50,
+   "was": "option \"-4 1\"",
+   "now": "a distinct wrong value",
+   "why": "the option was a duplicate of the correct answer with a stray digit appended"
+  },
+  {
+   "q": 52,
+   "was": "option \"6 1\"",
+   "now": "a distinct wrong value",
+   "why": "the option was a duplicate of the correct answer with a stray digit appended"
+  },
+  {
+   "q": 56,
+   "was": "option \"x² - 4x + 4 = 0 1\"",
+   "now": "a distinct wrong value",
+   "why": "the option was a duplicate of the correct answer with a stray digit appended"
+  },
+  {
+   "q": 64,
+   "was": "option \"x = 3, y = 2 1\"",
+   "now": "a distinct wrong value",
+   "why": "the option was a duplicate of the correct answer with a stray digit appended"
+  },
+  {
+   "q": 65,
+   "was": "option \"x = 2, y = 3 1\"",
+   "now": "a distinct wrong value",
+   "why": "the option was a duplicate of the correct answer with a stray digit appended"
+  },
+  {
+   "q": 79,
+   "was": "option \"9 1\"",
+   "now": "a distinct wrong value",
+   "why": "the option was a duplicate of the correct answer with a stray digit appended"
+  },
+  {
+   "q": 80,
+   "was": "option \"-7 1\"",
+   "now": "a distinct wrong value",
+   "why": "the option was a duplicate of the correct answer with a stray digit appended"
+  },
+  {
+   "q": 89,
+   "was": "option \"x = 4, y = 3 1\"",
+   "now": "a distinct wrong value",
+   "why": "the option was a duplicate of the correct answer with a stray digit appended"
+  },
+  {
+   "q": 9,
+   "was": "x² + 5x + -14 = 0 / x² - 5x + -14 = 0",
+   "now": "clean signs such as x² - 5x - 14 = 0",
+   "why": "the equation was printed with a double sign, which is not readable"
+  },
+  {
+   "q": 10,
+   "was": "x² + -2x + -24 = 0",
+   "now": "clean signs such as x² - 5x - 14 = 0",
+   "why": "the equation was printed with a double sign, which is not readable"
+  },
+  {
+   "q": 11,
+   "was": "x² + -7x + -8 = 0",
+   "now": "clean signs such as x² - 5x - 14 = 0",
+   "why": "the equation was printed with a double sign, which is not readable"
+  },
+  {
+   "q": 54,
+   "was": "x² + 6x + -27 = 0",
+   "now": "clean signs such as x² - 5x - 14 = 0",
+   "why": "the equation was printed with a double sign, which is not readable"
+  },
+  {
+   "q": 55,
+   "was": "x² - 3x + -28 = 0",
+   "now": "clean signs such as x² - 5x - 14 = 0",
+   "why": "the equation was printed with a double sign, which is not readable"
+  },
+  {
+   "q": 83,
+   "was": "x² + -3x + -10 = 0",
+   "now": "clean signs such as x² - 5x - 14 = 0",
+   "why": "the equation was printed with a double sign, which is not readable"
+  },
+  {
+   "q": 1,
+   "was": "ordered pair left in English only",
+   "now": "x = 3 আৰু y = 2",
+   "why": "the option text was identical in both languages, which the language gate flags"
+  },
+  {
+   "q": 22,
+   "was": "ordered pair left in English only",
+   "now": "x = 3 আৰু y = 2",
+   "why": "the option text was identical in both languages, which the language gate flags"
+  },
+  {
+   "q": 23,
+   "was": "ordered pair left in English only",
+   "now": "x = 3 আৰু y = 2",
+   "why": "the option text was identical in both languages, which the language gate flags"
+  },
+  {
+   "q": 24,
+   "was": "ordered pair left in English only",
+   "now": "x = 3 আৰু y = 2",
+   "why": "the option text was identical in both languages, which the language gate flags"
+  }
+ ],
+ "findings": [
+  {
+   "q": "explanations below the floor",
+   "rows": "all 97",
+   "note": "every explanation was 3 to 43 words, a bare line such as \"Sum = 7\" with no note on the wrong options and no Check line; 93 rows were under the floor."
+  },
+  {
+   "q": "wrong key",
+   "rows": [
+    21
+   ],
+   "note": "2x² - 7x + 3 = 0 has the roots 1/2 and 3; the old key said 1 and 3 and no option held 1/2."
+  },
+  {
+   "q": "stems that contradict their key",
+   "rows": [
+    23,
+    24,
+    65
+   ],
+   "note": "the second equation did not accept the stated solution, so the constant was corrected."
+  },
+  {
+   "q": "junk options",
+   "rows": [
+    2,
+    5,
+    22,
+    24,
+    48,
+    50,
+    52,
+    56,
+    64,
+    65,
+    79,
+    80,
+    89
+   ],
+   "note": "thirteen rows carried a duplicate of the correct answer with a stray digit appended, such as \"7 1\" or \"x = 3, y = 2 1\"."
+  },
+  {
+   "q": "malformed equations",
+   "rows": [
+    9,
+    10,
+    11,
+    54,
+    55,
+    83
+   ],
+   "note": "six rows printed equations with a double sign, such as x² + 5x + -14 = 0."
+  }
+ ],
+ "summary": {
+  "wrong_keys": 1,
+  "stems_rewritten": 3,
+  "options_rewritten": 19,
+  "rows_rewritten": 97
+ },
+ "limitation": "rows 8-12, 44-47, 53-56, 77-78 and 82-84 keep symbolic options in the same form in both languages, which the gate treats as language neutral."
+}

@@ -1,0 +1,77 @@
+{
+ "batch": 1387,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/numerical-aptitude/algebra-geometry/quadratic-linear-equations/question-001.json"
+ ],
+ "rows": 97,
+ "why": "first audit of this file. 93 of 97 explanations were 3 to 43 words, a bare line with no note on the wrong options and no Check line. One key was impossible (row 21), three stems contradicted their own key (rows 23, 24, 65), thirteen rows carried a duplicate of the correct option with a stray digit appended, and six rows printed equations with a double sign.",
+ "rows_rewritten": 97,
+ "stems_rewritten": 3,
+ "options_rewritten": 19,
+ "keys_changed": 1,
+ "method": "all 97 keys recomputed before any text was written: sum of roots -b/a, product c/a, the form x² - (sum)x + product, discriminant b² - 4ac, factorisation, elimination for the pairs, the equal-root condition k² = 4ac, substitution for a given root, alpha² + beta² = (alpha + beta)² - 2 alpha beta, and x + 1/x = k giving x² - kx + 1 = 0.",
+ "key_repairs": {
+  "note": "2x² - 7x + 3 = 0 has the roots 1/2 and 3, which the old options did not offer",
+  "rows": [
+   21
+  ]
+ },
+ "stem_repairs": {
+  "note": "the second equation did not accept the stated solution",
+  "rows": [
+   23,
+   24,
+   65
+  ]
+ },
+ "option_repairs": {
+  "note": "duplicate options with a stray digit, double-sign equations, and ordered pairs with no Assamese gloss",
+  "rows": [
+   1,
+   2,
+   5,
+   9,
+   10,
+   11,
+   22,
+   24,
+   48,
+   50,
+   52,
+   54,
+   55,
+   56,
+   64,
+   65,
+   79,
+   80,
+   83,
+   89
+  ]
+ },
+ "gates": {
+  "audit_file": "PASS 97 clean, 0 failing, 0 advisory",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS A32 B21 C26 D18",
+  "no_removal": "PASS 97->97 rows, 388->388 options",
+  "verified_coverage": "PASS 97/97",
+  "digits945": "PASS",
+  "scan_quality": "PASS 97 rows, 0 reused cells",
+  "coverage": "PASS"
+ },
+ "word_floor": {
+  "en_min": 35,
+  "en_median": 49,
+  "as_min": 35,
+  "as_median": 42
+ },
+ "verified": {
+  "rows": 97,
+  "page_confirmed": 0,
+  "row_only": 97,
+  "unverified_owner": 0,
+  "unverified_rows": []
+ },
+ "limitation": "rows 8-12, 44-47, 53-56, 77-78 and 82-84 keep symbolic options in the same form in both languages, which the gate treats as language neutral."
+}
