@@ -1,0 +1,43 @@
+{
+ "batch": 1393,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/dhs-dme-technical/numerical-aptitude/algebra-geometry/geometry/question-001.json"
+ ],
+ "rows": 98,
+ "why": "first audit of this file. Every row was solved from its own figure facts first, and 97 of 98 keys were right. Row 32 needed EF = 13.5 cm from AB = 4, DE = 6, BC = 9, but the options were whole numbers and the key sat on 13. Row 1 asked the same thing as row 42 (six sides). Row 18 carried 60° twice, the second copy written '60° 1'. Row 88 printed its own answer (AB = 12 cm, answer 12 cm). Seven rows offered negative or reflex angles (-20°, -35°, -45°, 235°, 250°, 290°, 305°, 315°). All 132 cm options were left in English on the Assamese side, so the Assamese question read '13 cm'. Explanations ran 6 to 24 words with no figure fact named and no Check line.",
+ "rows_rewritten": 98,
+ "options_rewritten": 22,
+ "assamese_options_fixed": 134,
+ "keys_changed": 6,
+ "stems_rewritten": 3,
+ "method": "angle sum of a triangle, (n - 2) x 180 for a polygon, co-interior and cyclic supplements, inscribed angle as half the central angle, tangent perpendicular to the radius, side ratio for similar triangles, Pythagoras, the angle bisector theorem, and the perpendicular from the centre bisecting a chord.",
+ "key_repairs": {
+  "note": "keys moved when the option sets were rebuilt",
+  "rows": [
+   1,
+   23,
+   32,
+   75,
+   76,
+   88
+  ]
+ },
+ "stem_repairs": {
+  "note": "a duplicate figure, an answer printed in the stem, and sides that gave a fraction",
+  "rows": [
+   1,
+   32,
+   88
+  ]
+ },
+ "gates": {
+  "audit_file": "clean 98 / failing 0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=25 B=31 C=21 D=21, PASS",
+  "no_removal": "PASS 98 to 98 and 392 to 392",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS, 0 reused cells"
+ }
+}
