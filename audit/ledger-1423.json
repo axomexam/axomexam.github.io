@@ -1,0 +1,36 @@
+{
+ "batch": 1423,
+ "date": "2026-12-30",
+ "files": [
+  "data/exams/rrb-ntpc/general-awareness/static-gk-computers/organizations-institutions/question-001.json"
+ ],
+ "rows": 210,
+ "why": "first audit. Every key stands; the file's only defect was prose that was too short to explain anything.",
+ "rows_rewritten": 210,
+ "options_rewritten": 0,
+ "keys_changed": 0,
+ "stems_rewritten": 0,
+ "method": "Each row checked on the one fact it asks for: the seat of a body, the year it was founded, the ministry it answers to, or the date of an observance. Every explanation now names the fact, says which city or year belongs to the distractors, and closes with a Check line.",
+ "stem_repairs": {
+  "note": "none",
+  "rows": []
+ },
+ "key_changes": {
+  "note": "none",
+  "rows": []
+ },
+ "gates": {
+  "audit_file": "clean 210 / failing 0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "A=52 B=53 C=53 D=52, PASS",
+  "no_removal": "PASS 210 to 210",
+  "digits945": "PASS",
+  "verified_coverage": "PASS",
+  "scan_quality": "PASS 0 reused cells",
+  "skeleton": "PASS"
+ },
+ "cross_file_repairs": {
+  "audit/verified_coverage.py naming": "the sheet had to be named verified-general-awareness-static-gk-computers-organizations-institutions-question-001.json, the exam plus grandparent plus parent form, because the rrb-ntpc prefix is not one of the five patterns the tool tries."
+ },
+ "notes": "two rows carry two defensible answers and the explanation gives both: UNDP is 1965 in the charter and 1966 in operation (row 147 offers 1966), and ONGC's registered office is Dehradun while its corporate office is in Delhi (row 201 offers Dehradun)."
+}
