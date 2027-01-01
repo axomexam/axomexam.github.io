@@ -1,0 +1,62 @@
+{
+ "file": "data/mock-test/computer/ms-office/set-1.json",
+ "base": "8186f7360cab2aad8674bfef316552f4a023200e",
+ "batch": "answer-language-4",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 25,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "1": "Disambiguate Assamese answer options and explain the correct choice."
+ },
+ "rows": [
+  {
+   "q": 1,
+   "change": "Disambiguate Assamese answer options and explain the correct choice.",
+   "old": {
+    "stem": "Ctrl + Z is used for?",
+    "options": [
+     "Undo",
+     "Redo",
+     "Zoom",
+     "Close"
+    ],
+    "key": "A",
+    "answer": "Undo",
+    "solution": "Ctrl + Z is listed in the Control key table against Undo, so the shortcut reverses whatever the user did last."
+   },
+   "new": {
+    "stem": "What does Ctrl + Z normally do in a Windows document editor?",
+    "options": [
+     "Undo",
+     "Redo",
+     "Zoom",
+     "Close"
+    ],
+    "key": "A",
+    "answer": "Undo",
+    "solution": "In a Windows document editor, pressing Ctrl + Z undoes the last action that the editor can reverse. If you accidentally delete a sentence, using Undo can restore it. Redo applies a change that you have just undone, and in many editors its shortcut is Ctrl + Y."
+   },
+   "assamese": {
+    "stem": "উইণ্ড’জত নথি সম্পাদনা কৰোঁতে সাধাৰণতে Ctrl + Z টিপিলে কি হয়?",
+    "options": [
+     "শেষৰ কামটো বাতিল কৰা",
+     "বাতিল কৰা কামটো পুনৰ কৰা",
+     "দৃশ্য ডাঙৰ বা সৰু কৰা",
+     "উইণ্ড’ বন্ধ কৰা"
+    ],
+    "key": "A",
+    "answer": "শেষৰ কামটো বাতিল কৰা",
+    "solution": "উইণ্ড’জত নথি সম্পাদনা কৰোঁতে ভুলতে এটা বাক্য মচি পেলালে লগে লগে Ctrl + Z টিপি বাক্যটো ঘূৰাই আনিব পাৰি। এই নিৰ্দেশে সম্পাদকে ওলোটা কৰিব পৰা শেষৰ কামটো বাতিল কৰে। বাতিল কৰা কামটো আকৌ কৰিবলৈ বহুতো সম্পাদনা প্ৰগ্ৰামত Ctrl + Y ব্যৱহাৰ কৰা হয়।"
+   },
+   "source": {
+    "url": "https://support.microsoft.com/en-gb/accessibility/windows/keyboard-shortcuts-in-windows",
+    "quote": "Undo the previous action."
+   },
+   "derivation": "In a Windows document editor, pressing Ctrl + Z undoes the last action that the editor can reverse. If you accidentally delete a sentence, using Undo can restore it. Redo applies a change that you have just undone, and in many editors its shortcut is Ctrl + Y."
+  }
+ ]
+}
