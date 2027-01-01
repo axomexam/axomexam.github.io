@@ -52,5 +52,43 @@
  "notes": [
   "No key was changed: all 185 answers match their fetched sentence or the stated rule."
  ],
- "final_state": "200 rows, every answer traced, every sentence rebuilt."
+ "final_state": "200 rows, every answer traced, every sentence rebuilt.",
+ "explanation_review": {
+  "base": "87555ca31404c1976bf04ec1d62b8adac974234e",
+  "target_count": 200,
+  "key_check": {
+   "compared_with_options": 200,
+   "position_changes": 0,
+   "method": "Compared keyed choices with the bilingual solution set and earlier material. Targeted source review for corrections. Positions and item numbers below start at one."
+  },
+  "wrong_keys": [],
+  "revised_options_or_key": [
+   62,
+   183
+  ],
+  "revised_stems": [
+   49,
+   58,
+   62,
+   170,
+   179,
+   183
+  ],
+  "revised_english_stems": [
+   49,
+   58,
+   62,
+   170,
+   179,
+   183
+  ],
+  "references": {
+   "49": "https://asdma.assam.gov.in/sites/default/files/swf_utility_folder/departments/asdma_revenue_uneecopscloud_com_oid_70/this_comm/asdmp_vol-_i.pdf#page=36",
+   "58": "https://asdma.assam.gov.in/sites/default/files/swf_utility_folder/departments/asdma_revenue_uneecopscloud_com_oid_70/this_comm/asdmp_vol-_i.pdf#page=36",
+   "62": "https://asdma.assam.gov.in/sites/default/files/swf_utility_folder/departments/asdma_revenue_uneecopscloud_com_oid_70/this_comm/asdmp_vol-_i.pdf#page=36",
+   "170": "https://asdma.assam.gov.in/sites/default/files/swf_utility_folder/departments/asdma_revenue_uneecopscloud_com_oid_70/this_comm/asdmp_vol-_i.pdf#page=36",
+   "179": "https://asdma.assam.gov.in/sites/default/files/swf_utility_folder/departments/asdma_revenue_uneecopscloud_com_oid_70/this_comm/asdmp_vol-_i.pdf#page=36",
+   "183": "https://asdma.assam.gov.in/sites/default/files/swf_utility_folder/departments/asdma_revenue_uneecopscloud_com_oid_70/this_comm/asdmp_vol-_i.pdf#page=36"
+  }
+ }
 }
