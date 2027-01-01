@@ -1,0 +1,62 @@
+{
+ "file": "data/exam-mock-sets/adre-grade-3/set-6.json",
+ "base": "82a6e54635439e42628aadfe47966d9424c9bf84",
+ "batch": "answer-evidence-9",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 150,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "47": "Correct answer and align both explanations with evidence."
+ },
+ "rows": [
+  {
+   "q": 47,
+   "change": "Correct answer and align both explanations with evidence.",
+   "old": {
+    "stem": "Which is the largest island of India in the Arabian Sea?",
+    "options": [
+     "Kavaratti",
+     "Lakshadweep",
+     "Minicoy",
+     "Bangaram"
+    ],
+    "key": "C",
+    "answer": "Minicoy",
+    "solution": "Minicoy is the largest single island of Lakshadweep in the Arabian Sea, so the keyed option Minicoy is correct. The explanation above settles the point, so Minicoy is the correct answer."
+   },
+   "new": {
+    "stem": "Which island of Lakshadweep covers about 4.90 square kilometres, making it the largest in the group by land area?",
+    "options": [
+     "Kavaratti",
+     "Lakshadweep",
+     "Andrott",
+     "Bangaram"
+    ],
+    "key": "C",
+    "answer": "Andrott",
+    "solution": "Andrott has the largest land area in this island group. Lakshadweep names the entire archipelago, while Kavaratti is its capital. Bangaram is a smaller island. Comparing individual islands requires measuring the exposed land of each island separately from the water enclosed by its reef."
+   },
+   "assamese": {
+    "stem": "প্ৰায় 4.90 বৰ্গ কিলোমিটাৰ মাটিকালিৰে লাক্ষাদ্বীপৰ কোনটো দ্বীপ মাটিকালিৰ ফালৰ পৰা দ্বীপপুঞ্জটোৰ ভিতৰত সৰ্ববৃহৎ?",
+    "options": [
+     "কাভাৰত্তী",
+     "লাক্ষাদ্বীপ",
+     "আন্দ্ৰোত্ত",
+     "বাংগাৰম"
+    ],
+    "key": "C",
+    "answer": "আন্দ্ৰোত্ত",
+    "solution": "আন্দ্ৰোত্তৰ মাটিকালি এই দ্বীপসমূহৰ ভিতৰত সৰ্বাধিক। লাক্ষাদ্বীপ সমগ্ৰ দ্বীপপুঞ্জৰ নাম আৰু কাভাৰত্তী ইয়াৰ ৰাজধানী। বাংগাৰম এখন সৰু দ্বীপ। একক দ্বীপৰ কালি তুলনা কৰিবলৈ প্ৰতিটো দ্বীপৰ শুকান ভূমিৰ কালি পৃথককৈ জুখিব লাগে। প্ৰবাল প্ৰাচীৰৰ ভিতৰৰ জলভাগ এই হিচাপত নপৰে।"
+   },
+   "source": {
+    "url": "https://lakshadweep.gov.in/islands/andrott/",
+    "quote": "The Andrott Island is the largest island"
+   },
+   "derivation": "Andrott has the largest land area in this island group. Lakshadweep names the entire archipelago, while Kavaratti is its capital. Bangaram is a smaller island. Comparing individual islands requires measuring the exposed land of each island separately from the water enclosed by its reef."
+  }
+ ]
+}
