@@ -1,0 +1,62 @@
+{
+ "file": "data/mock-test/reasoning/verbal-reasoning/set-5.json",
+ "base": "82a6e54635439e42628aadfe47966d9424c9bf84",
+ "batch": "answer-evidence-42",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 25,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "22": "State the criterion explicitly and derive the answer from the premises."
+ },
+ "rows": [
+  {
+   "q": 22,
+   "change": "State the criterion explicitly and derive the answer from the premises.",
+   "old": {
+    "stem": "Which of these four figures is the odd one out?",
+    "options": [
+     "Circle",
+     "Sphere",
+     "Square",
+     "Cylinder"
+    ],
+    "key": "C",
+    "answer": "Square",
+    "solution": "Circle, sphere and cylinder all have curved or round boundaries, whereas a square is bounded by straight lines. Hence Square is the odd one."
+   },
+   "new": {
+    "stem": "Which of these figures is bounded entirely by four straight line segments?",
+    "options": [
+     "Circle",
+     "Sphere",
+     "Square",
+     "Cylinder"
+    ],
+    "key": "C",
+    "answer": "Square",
+    "solution": "A square has four equal straight sides that meet at right angles. A circle has a curved boundary. A sphere and a cylinder are solids with curved surfaces. Even the two flat ends of a cylinder have circular edges, so neither end is a square."
+   },
+   "assamese": {
+    "stem": "তলৰ কোনটো আকৃতিৰ সম্পূৰ্ণ সীমা চাৰিডাল সৰলৰেখাখণ্ডৰে গঠিত?",
+    "options": [
+     "বৃত্ত",
+     "গোলক",
+     "বৰ্গ",
+     "চিলিণ্ডাৰ"
+    ],
+    "key": "C",
+    "answer": "বৰ্গ",
+    "solution": "বৰ্গক্ষেত্ৰৰ চাৰিওটা বাহু সমান দৈৰ্ঘ্যৰ সৰলৰেখাখণ্ড। কাষৰ দুটা বাহুৱে সমকোণ গঠন কৰে। বৃত্তৰ সীমা বক্ৰ। গোলক আৰু বেলন দুয়োটাই বক্ৰ পৃষ্ঠ থকা ঘন আকৃতি। বেলনৰ দুয়োটা মূৰ সমতল হ’লেও সিহঁতৰ সীমা বৃত্তাকাৰ। সেয়ে চাৰিডাল সৰলৰেখাখণ্ডৰ চৰ্তটো কেৱল বৰ্গক্ষেত্ৰই পূৰণ কৰে।"
+   },
+   "source": {
+    "url": "",
+    "quote": "Derived directly from the conditions in the question."
+   },
+   "derivation": "A square has four equal straight sides that meet at right angles. A circle has a curved boundary. A sphere and a cylinder are solids with curved surfaces. Even the two flat ends of a cylinder have circular edges, so neither end is a square."
+  }
+ ]
+}
