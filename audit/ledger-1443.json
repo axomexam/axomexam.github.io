@@ -1,0 +1,40 @@
+{
+ "batch": 1443,
+ "date": "2026-12-31",
+ "files": [
+  "data/exams/rrb-ntpc/general-awareness/economy/indian-economy/question-001.json"
+ ],
+ "rows": 402,
+ "rows_below_35_before": 402,
+ "rows_below_35_after": 0,
+ "method": "The economy file in ten stages: national income and its measures, the sectors and the mixed economy, planning and the Five Year Plans with NITI Aayog, banking and monetary policy, money, prices and unemployment, the budget, deficits and taxes with GST, agriculture, crops and the revolutions, industry, steel, ports and transport, poverty, human development and demography, and finally international trade, the IMF, the World Bank and the WTO.",
+ "key_check": "No row was confirmed against an outside page in this pass; every row is recorded unconfirmed in the verified sheet with a note and no quote.",
+ "fixes": {
+  "detail": "see report-batch-1443.md",
+  "stems": [
+   130,
+   161
+  ],
+  "keys": [],
+  "options_rebuilt": []
+ },
+ "verified": {
+  "rows": 402,
+  "page_confirmed": 0,
+  "row_only": 0,
+  "unverified_owner": 402,
+  "unverified_rows": "all rows, listed as unconfirmed in the verified sheet"
+ },
+ "gates": {
+  "audit_file": "PASS 402 clean 0 failing",
+  "advice": "PASS 402 clean 0 failing",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS",
+  "coverage": "PASS 1378 files audited, 1 pending"
+ },
+ "notes": "Two stems printed their own answers. Row 130 asked which tax is paid by the person on whom it is levied while 'Income tax' opened the stem, and row 161 asked for jute's popular name while 'Jute' was both stem word and key. Both were reworded to describe the property instead, with no key and no option changed. Four Assamese cells tripped EXPL.as_stub_of_en during the pass (rows 151, 190, 280 and one repair) and were lengthened with concrete detail. Row 87 also needed the exact option spelling 'The Bank of Hindostan' and a contrast with an option that is actually present."
+}
