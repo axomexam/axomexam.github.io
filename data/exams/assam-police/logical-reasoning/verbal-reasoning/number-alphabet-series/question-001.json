@@ -2102,31 +2102,31 @@
   {
     "id": "alphabet-series-011",
     "q": {
-      "en": "Find the next letter in the series: A, C, F, J, O, ?",
-      "as": "শ্ৰেণীটোৰ পৰৱৰ্তী আখৰটো নিৰ্ণয় কৰক: A, C, F, J, O, ?"
+      "en": "Using successive forward jumps of 2, 3, 4 and so on in the English alphabet, complete the series D, F, I, M, R, ___.",
+      "as": "ইংৰাজী বৰ্ণমালাত ক্ৰমে 2, 3, 4 আদি স্থানকৈ আগুৱাই শৃংখলাটো পূৰ কৰা। D, F, I, M, R, ___।"
     },
     "options": [
-      {
-        "en": "W",
-        "as": "W"
-      },
-      {
-        "en": "T",
-        "as": "T"
-      },
       {
         "en": "V",
         "as": "V"
       },
       {
-        "en": "U",
-        "as": "U"
+        "en": "W",
+        "as": "W"
+      },
+      {
+        "en": "Y",
+        "as": "Y"
+      },
+      {
+        "en": "X",
+        "as": "X"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "In this series the gaps themselves grow by the same amount. The letters stand at A = 1, C = 3, F = 6, J = 10, O = 15, and the next term follows the same rule, so the answer is U. So the answer is U. The other options fail: W stands at 23, which would need a jump of 8 from O instead of 6; T stands at 20, which would need a jump of 5 from O instead of 6; V stands at 22, which would need a jump of 7 from O instead of 6.",
-      "as": "এই শ্ৰেণীত ব্যৱধানবোৰ নিজেই একেই পৰিমাণে বাঢ়ে। আখৰবোৰৰ স্থান A = 1, C = 3, F = 6, J = 10, O = 15, আৰু পৰৱৰ্তী পদও একেই নিয়মেৰে যায়, সেয়ে উত্তৰ U। সেয়ে সঠিক বিকল্প U। আন বিকল্পবোৰ নিমিলে: W ৰ স্থান 23, তাত O ৰ পৰা 8 খোজ লাগিব, 6 নহয়, T ৰ স্থান 20, তাত O ৰ পৰা 5 খোজ লাগিব, 6 নহয়, V ৰ স্থান 22, তাত O ৰ পৰা 7 খোজ লাগিব, 6 নহয়।"
+      "en": "D, F, I, M and R occupy positions 4, 6, 9, 13 and 18. Their successive differences grow from 2 to 5. The next jump is 6, reaching position 24, or X. V, W and Y would require jumps of 4, 5 and 7 from R respectively.",
+      "as": "D, F, I, M আৰু R ৰ স্থান ক্ৰমে 4, 6, 9, 13 আৰু 18। কাষৰ দুটা স্থানৰ পাৰ্থক্য 2 ৰ পৰা বাঢ়ি 5 হয়। পিছৰ জাঁপ 6 স্থান হোৱা বাবে 24 নম্বৰ স্থানৰ X পাওঁ। R ৰ পৰা V, W বা Y পাবলৈ ক্ৰমে 4, 5 বা 7 স্থান আগুৱাব লাগিব।"
     }
   },
   {

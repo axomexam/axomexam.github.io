@@ -1,0 +1,62 @@
+{
+ "file": "data/exams/assam-police/logical-reasoning/verbal-reasoning/number-alphabet-series/question-001.json",
+ "base": "ae750ac83b0abd85b06e031df15434d00747a9e5",
+ "batch": "bilingual-review-14",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 85,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "71": "replaced repeat with a different exercise"
+ },
+ "rows": [
+  {
+   "q": 71,
+   "change": "replaced repeat with a different exercise",
+   "old": {
+    "stem": "Find the next letter in the series: A, C, F, J, O, ?",
+    "options": [
+     "W",
+     "T",
+     "V",
+     "U"
+    ],
+    "key": "D",
+    "answer": "U",
+    "solution": "In this series the gaps themselves grow by the same amount. The letters stand at A = 1, C = 3, F = 6, J = 10, O = 15, and the next term follows the same rule, so the answer is U. So the answer is U. The other options fail: W stands at 23, which would need a jump of 8 from O instead of 6; T stands at 20, which would need a jump of 5 from O instead of 6; V stands at 22, which would need a jump of 7 from O instead of 6."
+   },
+   "new": {
+    "stem": "Using successive forward jumps of 2, 3, 4 and so on in the English alphabet, complete the series D, F, I, M, R, ___.",
+    "options": [
+     "V",
+     "W",
+     "Y",
+     "X"
+    ],
+    "key": "D",
+    "answer": "X",
+    "solution": "D, F, I, M and R occupy positions 4, 6, 9, 13 and 18. Their successive differences grow from 2 to 5. The next jump is 6, reaching position 24, or X. V, W and Y would require jumps of 4, 5 and 7 from R respectively."
+   },
+   "assamese": {
+    "stem": "ইংৰাজী বৰ্ণমালাত ক্ৰমে 2, 3, 4 আদি স্থানকৈ আগুৱাই শৃংখলাটো পূৰ কৰা। D, F, I, M, R, ___।",
+    "options": [
+     "V",
+     "W",
+     "Y",
+     "X"
+    ],
+    "key": "D",
+    "answer": "X",
+    "solution": "D, F, I, M আৰু R ৰ স্থান ক্ৰমে 4, 6, 9, 13 আৰু 18। কাষৰ দুটা স্থানৰ পাৰ্থক্য 2 ৰ পৰা বাঢ়ি 5 হয়। পিছৰ জাঁপ 6 স্থান হোৱা বাবে 24 নম্বৰ স্থানৰ X পাওঁ। R ৰ পৰা V, W বা Y পাবলৈ ক্ৰমে 4, 5 বা 7 স্থান আগুৱাব লাগিব।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "D, F, I, M and R occupy positions 4, 6, 9, 13 and 18. Their successive differences grow from 2 to 5. The next jump is 6, reaching position 24, or X. V, W and Y would require jumps of 4, 5 and 7 from R respectively."
+  }
+ ]
+}
