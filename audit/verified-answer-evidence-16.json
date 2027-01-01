@@ -1,0 +1,62 @@
+{
+ "file": "data/exam-mock-sets/adre-grade-4/set-1.json",
+ "base": "82a6e54635439e42628aadfe47966d9424c9bf84",
+ "batch": "answer-evidence-16",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 135,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "63": "Clarify scope and verify the keyed answer in both languages."
+ },
+ "rows": [
+  {
+   "q": 63,
+   "change": "Clarify scope and verify the keyed answer in both languages.",
+   "old": {
+    "stem": "Which is the largest district of India by area?",
+    "options": [
+     "Leh",
+     "Kutch",
+     "Barmer",
+     "Jaisalmer"
+    ],
+    "key": "B",
+    "answer": "Kutch",
+    "solution": "Kutch covers 45,674 sq km and Leh 45,110 sq km, so Kutch is the largest district and the keyed option Kutch is correct."
+   },
+   "new": {
+    "stem": "Which district in Gujarat covers about 45,674 square kilometres and includes the Rann along India’s western frontier?",
+    "options": [
+     "Leh",
+     "Kutch",
+     "Barmer",
+     "Jaisalmer"
+    ],
+    "key": "B",
+    "answer": "Kutch",
+    "solution": "Kutch, also written Kachchh, covers a large tract of western Gujarat that includes the Rann. Leh lies in Ladakh. Barmer and Jaisalmer are desert districts of Rajasthan. Comparing their state or territory first resolves the location without mixing up districts whose boundaries have changed over time."
+   },
+   "assamese": {
+    "stem": "ভাৰতৰ পশ্চিম সীমাত ৰণ অঞ্চল থকা গুজৰাটৰ কোনখন জিলাৰ মাটিকালি প্ৰায় 45,674 বৰ্গ কিলোমিটাৰ?",
+    "options": [
+     "লেহ",
+     "কচ্ছ",
+     "বাৰমেৰ",
+     "জয়ছালমেৰ"
+    ],
+    "key": "B",
+    "answer": "কচ্ছ",
+    "solution": "কচ্ছ জিলাক ইংৰাজীত Kutch বা Kachchh বুলিও লিখা হয়। পশ্চিম গুজৰাটৰ এই বৃহৎ জিলাৰ ভিতৰত ৰণ অঞ্চল পৰে। লেহ লাডাখত অৱস্থিত। বাৰমেৰ আৰু জয়ছালমেৰ ৰাজস্থানৰ মৰুভূমি অঞ্চলৰ জিলা। জিলা সীমা সময়ে সময়ে সলনি হ’ব পাৰে বাবে প্ৰথমে ৰাজ্য বা অঞ্চলৰ নাম মিলাই ল’লে স্থানটো চিনাক্ত কৰিব পাৰি।"
+   },
+   "source": {
+    "url": "https://censusindia.gov.in/nada/index.php/catalog/374/download/1144/DH_2011_2401_PART_A_DCHB_KACHCHH.pdf#page=29",
+    "quote": "total area of the district is 45,674 sq.km"
+   },
+   "derivation": "Kutch, also written Kachchh, covers a large tract of western Gujarat that includes the Rann. Leh lies in Ladakh. Barmer and Jaisalmer are desert districts of Rajasthan. Comparing their state or territory first resolves the location without mixing up districts whose boundaries have changed over time."
+  }
+ ]
+}
