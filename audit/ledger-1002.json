@@ -52,5 +52,63 @@
  "notes": [
   "No key was changed: all 185 answers match their fetched sentence or the stated rule."
  ],
- "final_state": "200 rows, every answer traced, every sentence rebuilt."
+ "final_state": "200 rows, every answer traced, every sentence rebuilt.",
+ "explanation_review": {
+  "base": "87555ca31404c1976bf04ec1d62b8adac974234e",
+  "target_count": 200,
+  "key_check": {
+   "compared_with_options": 200,
+   "position_changes": 4,
+   "method": "Compared keyed choices with the bilingual solution set and earlier material. Targeted source review for corrections. Positions and item numbers below start at one."
+  },
+  "wrong_keys": [
+   8,
+   86,
+   87,
+   100
+  ],
+  "revised_options_or_key": [
+   8,
+   86,
+   87,
+   100,
+   156
+  ],
+  "revised_stems": [
+   8,
+   19,
+   37,
+   53,
+   86,
+   87,
+   100,
+   156,
+   172,
+   190
+  ],
+  "revised_english_stems": [
+   8,
+   19,
+   37,
+   53,
+   86,
+   87,
+   100,
+   156,
+   172,
+   190
+  ],
+  "references": {
+   "8": "https://acteast.assam.gov.in/sites/default/files/swf_utility_folder/departments/acteast_amtron_in_oid_5/menu/document/north_east_economic_corridor_report_of_adb.pdf#page=107",
+   "19": "https://des.assam.gov.in/sites/default/files/swf_utility_folder/departments/ecostat_medhassu_in_oid_3/menu/document/assam_at_a_glance_2022.pdf#page=31",
+   "37": "https://transdev.assam.gov.in/sites/default/files/swf1/dms97_statistical_handbook_assam_2025_0_0.pdf#page=78",
+   "53": "https://tcp.assam.gov.in/sites/default/files/swf_utility_folder/departments/dtcp_medhassu_in_oid_4/menu/schemes/guidebook_-_for_making_urban_planning_work_in_assam_compressed.pdf#page=35",
+   "86": "https://indiacinehub.gov.in/location/tezpur",
+   "87": "https://indiacinehub.gov.in/location/tezpur",
+   "100": "https://indiacinehub.gov.in/location/tezpur",
+   "156": "https://prsindia.org/files/bills_acts/acts_states/assam/1960/Act%20No.%2033%20of%201960%20Assam.pdf#page=7",
+   "172": "https://tcp.assam.gov.in/sites/default/files/swf_utility_folder/departments/dtcp_medhassu_in_oid_4/menu/schemes/guidebook_-_for_making_urban_planning_work_in_assam_compressed.pdf#page=35",
+   "190": "https://prsindia.org/files/bills_acts/acts_states/assam/1960/Act%20No.%2033%20of%201960%20Assam.pdf#page=7"
+  }
+ }
 }
