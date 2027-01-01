@@ -1,0 +1,62 @@
+{
+ "file": "data/exams/assam-police-combo/elementary-mathematics/problems-on-ages/question-001.json",
+ "base": "ae750ac83b0abd85b06e031df15434d00747a9e5",
+ "batch": "bilingual-review-10",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 120,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "101": "replaced repeat with a different exercise"
+ },
+ "rows": [
+  {
+   "q": 101,
+   "change": "replaced repeat with a different exercise",
+   "old": {
+    "stem": "A teacher is 4 times as old as a student. Their ages differ by 45 years. Find the student's age.",
+    "options": [
+     "16 years",
+     "14 years",
+     "15 years",
+     "17 years"
+    ],
+    "key": "C",
+    "answer": "15 years",
+    "solution": "The difference is the number of multiple parts taken away from the whole, so it splits by one less. 45 / (4 - 1) = 15. Dividing by 4 would count the difference as if it covered all the parts. Check: \"15 x 4 - 15 = 45\"."
+   },
+   "new": {
+    "stem": "A teacher is three times as old as a student. Their ages differ by 34 years. How old is the student?",
+    "options": [
+     "16 years",
+     "18 years",
+     "17 years",
+     "34 years"
+    ],
+    "key": "C",
+    "answer": "17 years",
+    "solution": "If the student is x years old, the teacher is 3x. Their difference is 2x, so 2x = 34 gives x = 17. Ages 16, 18 and 34 would give gaps of 32, 36 and 68 years respectively. A teacher aged 51 is exactly 34 years older than a student aged 17."
+   },
+   "assamese": {
+    "stem": "এগৰাকী শিক্ষকৰ বয়স এজন শিক্ষাৰ্থীৰ বয়সৰ তিনিগুণ। দুয়োৰে বয়সৰ পাৰ্থক্য 34 বছৰ। শিক্ষাৰ্থীৰ বয়স কিমান?",
+    "options": [
+     "16 বছৰ",
+     "18 বছৰ",
+     "17 বছৰ",
+     "34 বছৰ"
+    ],
+    "key": "C",
+    "answer": "17 বছৰ",
+    "solution": "শিক্ষাৰ্থীৰ বয়স x বছৰ হ’লে শিক্ষকৰ বয়স 3x বছৰ। পাৰ্থক্য 2x হোৱা বাবে 2x = 34 ৰ পৰা x = 17 পাওঁ। বয়স 16, 18 বা 34 হ’লে পাৰ্থক্য ক্ৰমে 32, 36 বা 68 বছৰ হ’ব। পৰীক্ষা কৰিলে দেখা যায় যে 51 বছৰীয়া শিক্ষকজন 17 বছৰীয়া শিক্ষাৰ্থীতকৈ 34 বছৰ ডাঙৰ।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "If the student is x years old, the teacher is 3x. Their difference is 2x, so 2x = 34 gives x = 17. Ages 16, 18 and 34 would give gaps of 32, 36 and 68 years respectively. A teacher aged 51 is exactly 34 years older than a student aged 17."
+  }
+ ]
+}
