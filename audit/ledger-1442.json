@@ -1,0 +1,39 @@
+{
+ "batch": 1442,
+ "date": "2026-12-31",
+ "files": [
+  "data/exams/rrb-ntpc/general-awareness/static-gk-computers/art-culture/question-001.json"
+ ],
+ "rows": 400,
+ "rows_below_35_before": 400,
+ "rows_below_35_after": 0,
+ "method": "The arts file in ten stages: the classical dance forms and the Natyashastra, the folk dances and folk theatre, the two music systems with their ragas, talas and instruments, the regional song forms, the music festivals, the rock-cut and temple architecture, the stupas and sculpture schools, the folk and miniature painting traditions, the World Heritage sites and festivals, and the textiles, crafts and academies.",
+ "key_check": "No row was confirmed against an outside page in this pass; every row is recorded unconfirmed in the verified sheet with a note and no quote.",
+ "fixes": {
+  "detail": "see report-batch-1442.md",
+  "stems": [
+   397
+  ],
+  "keys": [],
+  "options_rebuilt": []
+ },
+ "verified": {
+  "rows": 400,
+  "page_confirmed": 0,
+  "row_only": 0,
+  "unverified_owner": 400,
+  "unverified_rows": "all rows, listed as unconfirmed in the verified sheet"
+ },
+ "gates": {
+  "audit_file": "PASS 400 clean 0 failing",
+  "advice": "PASS 400 clean 0 failing",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS",
+  "coverage": "PASS 1378 files audited, 2 pending"
+ },
+ "notes": "One stem printed its own answer. Row 397 asked in which Assamese month the Magh Bihu is celebrated while Magh was the answer, so the stem became 'The Bhogali Bihu, the harvest feast of Assam, is celebrated in which Assamese month?'. No key and no option was changed. Three Assamese cells tripped EXPL.as_stub_of_en during the pass (rows 140, 209, 391) and were lengthened with concrete detail."
+}
