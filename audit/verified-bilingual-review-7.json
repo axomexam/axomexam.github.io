@@ -1,0 +1,62 @@
+{
+ "file": "data/exams/assam-police-combo/assam-history-geography-polity-economy/assam-geography/climate-soil-vegetation/question-001.json",
+ "base": "ae750ac83b0abd85b06e031df15434d00747a9e5",
+ "batch": "bilingual-review-7",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 200,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "151": "replaced repeat with a different exercise"
+ },
+ "rows": [
+  {
+   "q": 151,
+   "change": "replaced repeat with a different exercise",
+   "old": {
+    "stem": "Roughly what proportion of Assam’s land area was classified as flood prone by the Rashtriya Barh Ayog?",
+    "options": [
+     "About three quarters",
+     "Almost none",
+     "About two fifths",
+     "About one tenth"
+    ],
+    "key": "C",
+    "answer": "About two fifths",
+    "solution": "The commission estimated about 31.05 lakh hectares of flood-prone land, or 39.58 per cent of Assam. Dividing two by five gives 0.4, which is 40 per cent. The estimate refers to land at risk, while the area actually flooded varies from year to year."
+   },
+   "new": {
+    "stem": "Which figure does Assam’s Water Resources Department cite for the average area affected by floods each year in its flood management overview?",
+    "options": [
+     "31.05 lakh hectares",
+     "78.52 lakh hectares",
+     "9.31 lakh hectares",
+     "0.93 lakh hectares"
+    ],
+    "key": "C",
+    "answer": "9.31 lakh hectares",
+    "solution": "The department reports an annual average of 9.31 lakh hectares. The 31.05 lakh figure covers land classified as flood prone across different years. About 78.52 lakh hectares is the state area used in that estimate. Moving the decimal to 0.93 would reduce the average tenfold."
+   },
+   "assamese": {
+    "stem": "অসমৰ জলসম্পদ বিভাগৰ বান ব্যৱস্থাপনাৰ বিৱৰণত বছৰি গড়ে কিমান মাটিকালি বানত ক্ষতিগ্ৰস্ত হোৱা বুলি উল্লেখ আছে?",
+    "options": [
+     "31.05 লাখ হেক্টৰ",
+     "78.52 লাখ হেক্টৰ",
+     "9.31 লাখ হেক্টৰ",
+     "0.93 লাখ হেক্টৰ"
+    ],
+    "key": "C",
+    "answer": "9.31 লাখ হেক্টৰ",
+    "solution": "বিভাগৰ হিচাপ অনুসৰি বছৰি গড়ে 9.31 লাখ হেক্টৰ মাটি বানত ক্ষতিগ্ৰস্ত হয়। 31.05 লাখ হেক্টৰ হৈছে বিভিন্ন বছৰত বানৰ আশংকা থকা মুঠ এলেকা। সেই হিচাপত ৰাজ্যখনৰ মুঠ মাটিকালি প্ৰায় 78.52 লাখ হেক্টৰ ধৰা হৈছিল। দশমিক স্থান সলনি কৰি 0.93 লিখিলে গড় প্ৰায় দহগুণ কমি যাব।"
+   },
+   "source": {
+    "url": "https://waterresources.assam.gov.in/sites/default/files/swf_utility_folder/departments/wr_webcomindia_org_oid_3/menu/document/eoi_sdrf.pdf#page=5",
+    "quote": "average annual area affected by flood is 9.31"
+   },
+   "derivation": "The department reports an annual average of 9.31 lakh hectares. The 31.05 lakh figure covers land classified as flood prone across different years. About 78.52 lakh hectares is the state area used in that estimate. Moving the decimal to 0.93 would reduce the average tenfold."
+  }
+ ]
+}
