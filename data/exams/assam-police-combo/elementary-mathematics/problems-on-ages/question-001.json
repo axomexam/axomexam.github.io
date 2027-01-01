@@ -4228,8 +4228,8 @@
   {
     "id": "problems-on-ages-101",
     "q": {
-      "en": "A teacher is 4 times as old as a student. Their ages differ by 45 years. Find the student's age.",
-      "as": "শিক্ষক এজন ছাত্ৰতকৈ 4 গুণ ডাঙৰ। তেওঁলোকৰ বয়সৰ পাৰ্থক্য 45 বছৰ। ছাত্ৰজনৰ বয়স উলিয়াওক।"
+      "en": "A teacher is three times as old as a student. Their ages differ by 34 years. How old is the student?",
+      "as": "এগৰাকী শিক্ষকৰ বয়স এজন শিক্ষাৰ্থীৰ বয়সৰ তিনিগুণ। দুয়োৰে বয়সৰ পাৰ্থক্য 34 বছৰ। শিক্ষাৰ্থীৰ বয়স কিমান?"
     },
     "options": [
       {
@@ -4237,22 +4237,22 @@
         "as": "16 বছৰ"
       },
       {
-        "en": "14 years",
-        "as": "14 বছৰ"
-      },
-      {
-        "en": "15 years",
-        "as": "15 বছৰ"
+        "en": "18 years",
+        "as": "18 বছৰ"
       },
       {
         "en": "17 years",
         "as": "17 বছৰ"
+      },
+      {
+        "en": "34 years",
+        "as": "34 বছৰ"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "The difference is the number of multiple parts taken away from the whole, so it splits by one less. 45 / (4 - 1) = 15. Dividing by 4 would count the difference as if it covered all the parts. Check: \"15 x 4 - 15 = 45\".",
-      "as": "পাৰ্থক্য = গুণিতকৰ ভাগৰ পাৰ্থক্য, গতিকে এটা কমেৰে হৰণ কৰা হয়। 45 / (4 - 1) = 15। 4 ৰে হৰণ কৰিলে পাৰ্থক্যই আটাইবোৰ ভাগ ঢাকি দিয়া যেন হয়। পৰীক্ষা: \"15 x 4 - 15 = 45\" — এই গণনাটোৱে উত্তৰটো ঘূৰাই প্ৰশ্নৰ মানত লৈ যায়।"
+      "en": "If the student is x years old, the teacher is 3x. Their difference is 2x, so 2x = 34 gives x = 17. Ages 16, 18 and 34 would give gaps of 32, 36 and 68 years respectively. A teacher aged 51 is exactly 34 years older than a student aged 17.",
+      "as": "শিক্ষাৰ্থীৰ বয়স x বছৰ হ’লে শিক্ষকৰ বয়স 3x বছৰ। পাৰ্থক্য 2x হোৱা বাবে 2x = 34 ৰ পৰা x = 17 পাওঁ। বয়স 16, 18 বা 34 হ’লে পাৰ্থক্য ক্ৰমে 32, 36 বা 68 বছৰ হ’ব। পৰীক্ষা কৰিলে দেখা যায় যে 51 বছৰীয়া শিক্ষকজন 17 বছৰীয়া শিক্ষাৰ্থীতকৈ 34 বছৰ ডাঙৰ।"
     },
     "source": "https://en.wikipedia.org/wiki/Elementary_algebra",
     "difficulty": "hard",
@@ -4262,8 +4262,8 @@
     ],
     "_kind": "age_teacher_student",
     "_args": [
-      4,
-      45
+      3,
+      34
     ]
   },
   {
