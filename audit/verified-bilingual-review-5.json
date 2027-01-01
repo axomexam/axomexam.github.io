@@ -1,0 +1,62 @@
+{
+ "file": "data/exams/adre-grade-3/history/indian-history/indian-history-modern/question-001.json",
+ "base": "ae750ac83b0abd85b06e031df15434d00747a9e5",
+ "batch": "bilingual-review-5",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 350,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "324": "replaced repeat with a different exercise"
+ },
+ "rows": [
+  {
+   "q": 324,
+   "change": "replaced repeat with a different exercise",
+   "old": {
+    "stem": "Who renounced his knighthood to protest the Jallianwala Bagh massacre?",
+    "options": [
+     "Mahatma Gandhi",
+     "Jawaharlal Nehru",
+     "Sardar Patel",
+     "Rabindranath Tagore"
+    ],
+    "key": "D",
+    "answer": "Rabindranath Tagore",
+    "solution": "Rabindranath Tagore renounced his knighthood to protest the Jallianwala Bagh massacre. The other three options — Mahatma Gandhi, Jawaharlal Nehru and Sardar Patel — are different answers offered for the same question, and none of them carries this record, so Rabindranath Tagore is the answer."
+   },
+   "new": {
+    "stem": "At which session of the Indian National Congress was Jana Gana Mana first sung in December 1911?",
+    "options": [
+     "Surat",
+     "Lahore",
+     "Karachi",
+     "Calcutta"
+    ],
+    "key": "D",
+    "answer": "Calcutta",
+    "solution": "The first performance took place at the Calcutta session on 27 December 1911. The Constituent Assembly adopted the anthem much later, in January 1950. Surat is remembered for the 1907 split, Lahore for the 1929 independence resolution and Karachi for the 1931 resolution on fundamental rights."
+   },
+   "assamese": {
+    "stem": "1911 চনৰ ডিচেম্বৰত ভাৰতীয় জাতীয় কংগ্ৰেছৰ কোনখন অধিৱেশনত প্ৰথমবাৰৰ বাবে জন গণ মন গোৱা হৈছিল?",
+    "options": [
+     "ছুৰাট",
+     "লাহোৰ",
+     "কৰাচী",
+     "কলিকতা"
+    ],
+    "key": "D",
+    "answer": "কলিকতা",
+    "solution": "1911 চনৰ 27 ডিচেম্বৰত কলিকতা অধিৱেশনত প্ৰথমবাৰৰ বাবে গীতটো গোৱা হৈছিল। বহু পিছত 1950 চনৰ জানুৱাৰীত সংবিধান সভাই ইয়াক ৰাষ্ট্ৰীয় সংগীত হিচাপে গ্ৰহণ কৰে। ছুৰাট 1907 চনৰ বিভাজন, লাহোৰ 1929 চনৰ পূৰ্ণ স্বাধীনতাৰ প্ৰস্তাৱ আৰু কৰাচী 1931 চনৰ মৌলিক অধিকাৰৰ প্ৰস্তাৱৰ বাবে স্মৰণীয়।"
+   },
+   "source": {
+    "url": "https://www.indianembassyzagreb.gov.in/page/national-anthem/",
+    "quote": "It was first sung on 27 December 1911 at the Calcutta Session"
+   },
+   "derivation": "The first performance took place at the Calcutta session on 27 December 1911. The Constituent Assembly adopted the anthem much later, in January 1950. Surat is remembered for the 1907 split, Lahore for the 1929 independence resolution and Karachi for the 1931 resolution on fundamental rights."
+  }
+ ]
+}
