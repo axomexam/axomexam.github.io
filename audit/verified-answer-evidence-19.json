@@ -1,0 +1,62 @@
+{
+ "file": "data/exam-mock-sets/adre-grade-4/set-8.json",
+ "base": "82a6e54635439e42628aadfe47966d9424c9bf84",
+ "batch": "answer-evidence-19",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 135,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "51": "Clarify scope and verify the keyed answer in both languages."
+ },
+ "rows": [
+  {
+   "q": 51,
+   "change": "Clarify scope and verify the keyed answer in both languages.",
+   "old": {
+    "stem": "Which committee recommended reservation for women in Panchayats?",
+    "options": [
+     "Ashok Mehta Committee",
+     "Balwant Rai Mehta Committee",
+     "L.M. Singhvi Committee",
+     "G.V.K. Rao Committee"
+    ],
+    "key": "A",
+    "answer": "Ashok Mehta Committee",
+    "solution": "The Ashok Mehta Committee recommended reserving one-third of Panchayat seats for women, so the keyed option is correct."
+   },
+   "new": {
+    "stem": "Which committee recommended two levels of Panchayati Raj with a Zila Parishad and a Mandal Panchayat?",
+    "options": [
+     "Ashok Mehta Committee",
+     "Balwant Rai Mehta Committee",
+     "L.M. Singhvi Committee",
+     "G.V.K. Rao Committee"
+    ],
+    "key": "A",
+    "answer": "Ashok Mehta Committee",
+    "solution": "The Ashok Mehta proposal grouped villages into a Mandal Panchayat below a district council. The Balwant Rai Mehta model used three levels. The Singhvi Committee stressed constitutional recognition and the G. V. K. Rao Committee reviewed rural development administration. Counting the proposed tiers identifies the model."
+   },
+   "assamese": {
+    "stem": "জিলা পৰিষদ আৰু মণ্ডল পঞ্চায়ত থকা দ্বিস্তৰীয় পঞ্চায়তীৰাজ ব্যৱস্থাৰ পৰামৰ্শ কোনখন সমিতিয়ে দিছিল?",
+    "options": [
+     "অশোক মেহতা সমিতি",
+     "বলৱন্ত ৰায় মেহতা সমিতি",
+     "এল. এম. সিংভি সমিতি",
+     "জি. ভি. কে. ৰাও সমিতি"
+    ],
+    "key": "A",
+    "answer": "অশোক মেহতা সমিতি",
+    "solution": "অশোক মেহতা সমিতিৰ প্ৰস্তাৱত জিলা পৰিষদৰ তলত কেইবাখনো গাঁও মিলাই মণ্ডল পঞ্চায়ত গঠন কৰাৰ কথা আছিল। বলৱন্ত ৰায় মেহতা সমিতিয়ে তিনিটা স্তৰৰ কথা কৈছিল। সিংভি সমিতিয়ে সাংবিধানিক স্বীকৃতি আৰু জি ভি কে ৰাও সমিতিয়ে গ্ৰাম্য উন্নয়নৰ প্ৰশাসনত গুৰুত্ব দিছিল। প্ৰস্তাৱিত স্তৰৰ সংখ্যাই ব্যৱস্থাটো চিনাক্ত কৰে।"
+   },
+   "source": {
+    "url": "https://egyankosh.ac.in/bitstream/123456789/88933/2/Unit-15.pdf#page=4",
+    "quote": "Zila Parishad) and the other at the Mandal level"
+   },
+   "derivation": "The Ashok Mehta proposal grouped villages into a Mandal Panchayat below a district council. The Balwant Rai Mehta model used three levels. The Singhvi Committee stressed constitutional recognition and the G. V. K. Rao Committee reviewed rural development administration. Counting the proposed tiers identifies the model."
+  }
+ ]
+}
