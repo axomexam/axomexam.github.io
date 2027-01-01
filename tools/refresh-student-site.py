@@ -95,7 +95,11 @@ def dates(base, first):
             elif line.endswith('.html'):
                 dates.setdefault(line, day)
     else:
-        for route in sync.routes_for(sync.pending(base)):
+        # Linked banks fan out to many papers. The working-tree HTML diff
+        # above already identifies exactly which of those pages changed.
+        registry = sync.linked.mapping(ROOT)
+        direct = [p for p in sync.pending(base) if p not in registry]
+        for route in sync.routes_for(direct):
             for prefix in ('', 'as/'):
                 dates.setdefault(prefix + route + '/index.html', head)
     modified = re.compile(r'("dateModified"\s*:\s*")(\d{4}-\d\d-\d\d)(?=")')

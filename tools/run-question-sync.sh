@@ -4,6 +4,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 test -z "$(git status --porcelain --untracked-files=no)"
 python3 -B tools/test-question-sync.py
+python3 -B tools/test-linked-questions.py
 git config user.name "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
@@ -37,6 +38,10 @@ for attempt in 1 2 3; do
   while IFS= read -r -d '' path; do
     case "$path" in
       tools/question-sync-base.txt|data/counts.json|index.html|as/index.html|sitemap.xml|sw.js) ;;
+      data/exam-mock-sets/*|data/exams/*)
+        # Only pre-registered copies may be changed by the three-way merge.
+        python3 -B tools/question_links.py "$path"
+        git add -u -- "$path" ;;
       *.html) "$assets" || [[ "$path" =~ ^(as/)?(topic|exams|current-affairs|mock-test|exam-wise-mock-test)/.*/index.html$ ]] || exit 1 ;;
       *) echo "Unexpected file: $path" >&2; exit 1 ;;
     esac

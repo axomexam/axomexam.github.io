@@ -2,6 +2,7 @@
 """Rebuild only the Q&A portion of existing English and Assamese pages."""
 import argparse
 import html
+import importlib.util
 import json
 from pathlib import Path
 import re
@@ -11,6 +12,10 @@ from urllib.parse import urlsplit
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
+# Also loaded via importlib by the backfill and search-index tools.
+_spec = importlib.util.spec_from_file_location('question_links', Path(__file__).with_name('question_links.py'))
+linked = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(linked)
 CHECKPOINT = 'tools/question-sync-base.txt'
 FAMILIES = 'content|trending-topics|exams|current-affairs|mock-test|exam-mock-sets'
 
@@ -75,13 +80,16 @@ def practice():
 
 
 def routes_for(files):
-    """Return complete ordered source lists. Ignore notes, reserve pools and hub metadata."""
-    tasks = {}
+    """Resolve chapter, paper and extra-practice routes, including linked copies."""
+    tasks, files = linked.routes(files, linked.mapping(ROOT))
     topics = None
     for f in sorted(set(files)):
         if not re.fullmatch(r'data/(?:' + FAMILIES + r')/.*\.json', f):
             continue
-        if f.startswith(('data/content/articles/', 'data/exam-mock-sets/extra/')):
+        if f.startswith('data/exam-mock-sets/extra/'):
+            require(not re.search(r'/question-\d+\.json$', f), 'Register the extra bank in ' + linked.MANIFEST + ': ' + f)
+            continue
+        if f.startswith('data/content/articles/'):
             continue
         require(re.fullmatch(r'data/[\w/-]+\.json', f), f'Unexpected bank path {f}')
         family, rel = f[5:].split('/', 1)
@@ -198,12 +206,14 @@ def normalize(q, lang):
     return dict(stem=stem, options=options, answer=answer, label=label, explanation=explanation)
 
 
-def questions(sources):
+def questions(sources, documents=None, registry=None):
     rows = []
     for f in sources:
-        obj = load(f)
+        obj = documents[f] if documents and f in documents else load(f)
         values = obj if isinstance(obj, list) else obj.get('questions', [obj])
         require(isinstance(values, list) and values, f'Missing or empty question array in {f}')
+        if registry and f in registry:
+            values = linked.standalone(values, registry[f], f)
         for n, q in enumerate(values, 1):
             try:
                 row = {lang: normalize(q, lang) for lang in ('en', 'as')}
@@ -372,16 +382,22 @@ def render(h, rows, lang, path):
     return out
 
 
-def plan(tasks):
+def plan(tasks, documents=None):
     proposed = {}
+    registry = linked.mapping(ROOT)
     for route, sources in sorted(tasks.items()):
-        rows = questions(sources)
+        is_hub = bool(sources and sources[0] in registry)
+        rows = questions(sources, documents, registry)
         for lang in ('en', 'as'):
             page = ('as/' if lang == 'as' else '') + route + '/index.html'
             original = read(page)
             try:
-                out = render(original, rows, lang, page)
-                require(render(out, rows, lang, page) == out, 'Second render would change the page')
+                def build(text):
+                    if is_hub:
+                        return linked.render_hub(text, rows, lang, page, card, CARD)
+                    return render(text, rows, lang, page)
+                out = build(original)
+                require(build(out) == out, 'Second render would change the page')
             except ValueError as exc:
                 raise ValueError(f'{page}: {exc}') from exc
             if original != out:
@@ -393,7 +409,36 @@ def plan(tasks):
 def pending(base):
     require(re.fullmatch('[0-9a-f]{40}', base), 'Bad sync checkpoint')
     paths = git('diff', '--no-renames', '--name-only', base, 'HEAD', '--', 'data/').splitlines()
-    return [p for p in paths if re.fullmatch('data/(' + FAMILIES + r')/.+\.json', p)]
+    banks = {p for p in paths if re.fullmatch('data/(' + FAMILIES + r')/.+\.json', p)}
+    if git('diff', '--name-only', base, 'HEAD', '--', linked.MANIFEST):
+        banks.update(linked.mapping(ROOT))
+    return sorted(banks)
+
+
+def prepare(files, base=None):
+    """Validate both the merged bank data and its HTML before writing anything."""
+    registry = linked.mapping(ROOT)
+    revision = None
+
+    def previous(path):
+        nonlocal revision
+        if revision is None:
+            # The checkpoint names the input commit. The bot commit immediately
+            # after it contains the reconciled JSON, including the other side.
+            revision = base or 'HEAD'
+            if base:
+                last = git('log', '-1', '--format=%H %P', '--', CHECKPOINT).split()
+                if len(last) == 2 and last[1] == base:
+                    revision = last[0]
+        return json.loads(git('show', revision + ':' + path))
+
+    updates = linked.reconcile(files, registry, load, previous)
+    tasks = routes_for(files)
+    changes = plan(tasks, updates)
+    for path, obj in updates.items():
+        newline = '\n' if read(path).endswith('\n') else ''
+        changes[path] = json.dumps(obj, ensure_ascii=False, indent=2) + newline
+    return tasks, changes
 
 
 def main():
@@ -405,12 +450,12 @@ def main():
     parser.add_argument('--check', action='store_true', help='Report drift without writing')
     args = parser.parse_args()
     checkpoint = args.pending or not (args.file or args.since)
-    files = args.file or pending(args.since or read(CHECKPOINT).strip())
-    tasks = routes_for(files)
+    base = None if args.file else args.since or read(CHECKPOINT).strip()
+    files = args.file or pending(base)
+    tasks, changes = prepare(files, base)
     if args.file:
         require(tasks, 'No supported published question bank selected')
-    changes = plan(tasks)
-    print(f'{len(tasks)} page pairs checked, {len(changes)} HTML files to update')
+    print(f'{len(tasks)} route pairs checked, {len(changes)} files to update')
     if args.check:
         return 1 if changes else 0
     for name, text in changes.items():

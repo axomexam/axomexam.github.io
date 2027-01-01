@@ -106,10 +106,8 @@ function collectFingerprints(dir, opts) {
    (data/content) or exam-book (data/exams) banks. The mock banks are derived
    from those two, so a raw sum would double-count roughly two thirds of them.
 
-   Only the banks the site actually serves are counted: data/mock-test and the
-   published data/exam-mock-sets set-N.json files. The exam-mock-sets/extra
-   directory is build-time input (its questions already appear inside the
-   published sets), so counting it would inflate the total. */
+   Unassigned extra questions appear on the exam's practice hub. The
+   fingerprint set counts a question shared with a timed paper only once. */
 function mockQuestionsNotInCore(root) {
   const R = root || path.resolve(__dirname, "..", "..");
   const data = path.join(R, "data");
@@ -122,6 +120,7 @@ function mockQuestionsNotInCore(root) {
   for (const fp of collectFingerprints(path.join(data, "mock-test"))) mock.add(fp);
   for (const fp of collectFingerprints(path.join(data, "exam-mock-sets"), { setOnly: true, skipExtra: true })) mock.add(fp);
 
+  for (const fp of collectFingerprints(path.join(data, "exam-mock-sets", "extra"))) mock.add(fp);
   let n = 0;
   for (const fp of mock) if (!core.has(fp)) n++;
   return n;

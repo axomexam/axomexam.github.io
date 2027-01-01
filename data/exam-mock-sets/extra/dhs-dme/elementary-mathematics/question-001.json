@@ -7,6 +7,10 @@
     },
     "options": [
       {
+        "en": "Rs 660",
+        "as": "660 টকা"
+      },
+      {
         "en": "Rs 680",
         "as": "680 টকা"
       },
@@ -15,18 +19,14 @@
         "as": "720 টকা"
       },
       {
-        "en": "Rs 660",
-        "as": "660 টকা"
-      },
-      {
         "en": "Rs 700",
         "as": "700 টকা"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Profit and loss per cent are measured on the cost price, so divide the gain or loss by cost. A 15 per cent discount takes 15 per cent off Rs 800, so the selling price is 800 x 0.85 = 680; the answer is Rs 680.",
-      "as": "লাভ-লোকচানৰ শতাংশ ক্ৰয় মূল্যৰ ওপৰত মাপা হয়, সেয়ে লাভ বা লোকচান ক্ৰয় মূল্যৰে ভাগ কৰিব লাগে। 15 শতাংশ ৰেহাইত 800 টকাৰ 15 শতাংশ কমে, সেয়ে বিক্ৰী মূল্য 800 x 0.85 = 680; উত্তৰটো 680 টকা।"
+      "en": "15 per cent of 800 is 120, and 800 − 120 = Rs 680, the answer. The discount is taken off the marked price.",
+      "as": "800 ৰ 15 শতাংশ = 120, আৰু 800 − 120 = 680 টকা। ৰেহাই চিহ্নিত মূল্যৰ পৰা দিয়া হয়, আৰু 800 − 120 = 680 টকা থাকে।"
     }
   },
   {
@@ -41,22 +41,22 @@
         "as": "25 শতাংশ"
       },
       {
-        "en": "20 per cent",
-        "as": "20 শতাংশ"
+        "en": "15 per cent",
+        "as": "15 শতাংশ"
       },
       {
         "en": "30 per cent",
         "as": "30 শতাংশ"
       },
       {
-        "en": "15 per cent",
-        "as": "15 শতাংশ"
+        "en": "20 per cent",
+        "as": "20 শতাংশ"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "The new price is 1.25 times the old, so consumption must fall by 25/125 = 0.2, which is 20 per cent; the answer is 20 per cent.",
-      "as": "নতুন দাম পুৰণিৰ 1.25 গুণ, সেয়ে খৰচ একে ৰাখিবলৈ ব্যৱহাৰ 25/125 = 0.2 অৰ্থাৎ 20 শতাংশ কমাব লাগে; উত্তৰটো 20 শতাংশ।"
+      "en": "Reduction = 25/(100 + 25) × 100 = 20 per cent, so the answer is 20 per cent. A 25 per cent rise needs only a 20 per cent cut.",
+      "as": "হ্ৰাস = 25/(100 + 25) × 100 = 20 শতাংশ; সেয়ে উত্তৰটো 20 শতাংশ। 25 শতাংশ বৃদ্ধিত 20 শতাংশ হ্ৰাসেই যথেষ্ট; খৰচ একে থাকে।"
     }
   },
   {
@@ -67,10 +67,6 @@
     },
     "options": [
       {
-        "en": "6600",
-        "as": "6600"
-      },
-      {
         "en": "7200",
         "as": "7200"
       },
@@ -79,14 +75,18 @@
         "as": "6000"
       },
       {
+        "en": "6600",
+        "as": "6600"
+      },
+      {
         "en": "6500",
         "as": "6500"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "A percentage is a fraction out of 100, so convert it before multiplying. 5000 x 1.1 = 5500 after one year and 5500 x 1.2 = 6600 after the second; the answer is 6600.",
-      "as": "শতাংশ মানে 100 ৰ ভগ্নাংশ, সেয়ে পূৰণৰ আগতে ৰূপান্তৰ কৰিব লাগে। প্ৰথম বছৰত 5000 x 1.1 = 5500 আৰু দ্বিতীয় বছৰত 5500 x 1.2 = 6600; উত্তৰটো 6600।"
+      "en": "5000 × 1.10 × 1.20 = 6600, so the population after two years is 6600. Ten per cent then twenty per cent is not thirty.",
+      "as": "5000 × 1.10 × 1.20 = 6600; সেয়ে দুবছৰৰ পিছত জনসংখ্যা 6600। 10 শতাংশৰ পিছত 20 শতাংশ, মুঠ 30 নহয়; 1.10 × 1.20 = 1.32।"
     }
   },
   {
@@ -97,6 +97,10 @@
     },
     "options": [
       {
+        "en": "160",
+        "as": "160"
+      },
+      {
         "en": "200",
         "as": "200"
       },
@@ -105,18 +109,14 @@
         "as": "180"
       },
       {
-        "en": "160",
-        "as": "160"
-      },
-      {
         "en": "240",
         "as": "240"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "A percentage is a fraction out of 100, so convert it before multiplying. 37.5 per cent is 3/8, and 3/8 of 480 is 180; the answer is 180.",
-      "as": "শতাংশ মানে 100 ৰ ভগ্নাংশ, সেয়ে পূৰণৰ আগতে ৰূপান্তৰ কৰিব লাগে। 37.5 শতাংশ মানে 3/8, আৰু 480 ৰ 3/8 = 180; উত্তৰটো 180।"
+      "en": "37.5 per cent is 3/8, and 3/8 × 480 = 180, so the answer is 180. Three eighths of 480 is the same as 180.",
+      "as": "37.5 শতাংশ = 3/8, আৰু 3/8 × 480 = 180। 480 ৰ আঠ ভাগৰ তিনিভাগ লোৱা হয়; 480/8 = 60, 60 × 3 = 180। শতাংশক ভগ্নাংশলৈ ৰূপান্তৰ কৰি লোৱা হয়।"
     }
   },
   {
@@ -127,6 +127,10 @@
     },
     "options": [
       {
+        "en": "75 per cent",
+        "as": "75 শতাংশ"
+      },
+      {
         "en": "72 per cent",
         "as": "72 শতাংশ"
       },
@@ -135,18 +139,14 @@
         "as": "80 শতাংশ"
       },
       {
-        "en": "75 per cent",
-        "as": "75 শতাংশ"
-      },
-      {
         "en": "70 per cent",
         "as": "70 শতাংশ"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "A percentage is a fraction out of 100, so convert it before multiplying. The percentage is 450 / 600 x 100 = 75; the answer is 75 per cent.",
-      "as": "শতাংশ মানে 100 ৰ ভগ্নাংশ, সেয়ে পূৰণৰ আগতে ৰূপান্তৰ কৰিব লাগে। শতাংশ = 450 / 600 x 100 = 75; উত্তৰটো 75 শতাংশ।"
+      "en": "450/600 × 100 = 75 per cent, so the answer is 75 per cent. The remaining 150 marks were not scored. A score of 450 out of 600 is three quarters of the paper.",
+      "as": "450/600 × 100 = 75 শতাংশ; সেয়ে উত্তৰটো 75 শতাংশ। বাকী 150 নম্বৰ তেওঁ পোৱা নাই; 600 ৰ চাৰিভাগৰ তিনিভাগ।"
     }
   },
   {
@@ -157,26 +157,26 @@
     },
     "options": [
       {
-        "en": "30 per cent",
-        "as": "30 শতাংশ"
+        "en": "25 per cent",
+        "as": "25 শতাংশ"
       },
       {
-        "en": "15 per cent",
-        "as": "15 শতাংশ"
+        "en": "30 per cent",
+        "as": "30 শতাংশ"
       },
       {
         "en": "20 per cent",
         "as": "20 শতাংশ"
       },
       {
-        "en": "25 per cent",
-        "as": "25 শতাংশ"
+        "en": "15 per cent",
+        "as": "15 শতাংশ"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Profit and loss per cent are measured on the cost price, so divide the gain or loss by cost. Profit is 625 - 500 = 125 on a cost of 500, so the profit percentage is 125 / 500 x 100 = 25; the answer is 25 per cent.",
-      "as": "লাভ-লোকচানৰ শতাংশ ক্ৰয় মূল্যৰ ওপৰত মাপা হয়, সেয়ে লাভ বা লোকচান ক্ৰয় মূল্যৰে ভাগ কৰিব লাগে। লাভ = 625 - 500 = 125, ক্ৰয় মূল্য 500, সেয়ে লাভ শতাংশ = 125 / 500 x 100 = 25; উত্তৰটো 25 শতাংশ।"
+      "en": "Profit = 625 − 500 = 125, and 125/500 × 100 = 25 per cent, the answer. Profit is measured against the cost price.",
+      "as": "লাভ = 625 − 500 = 125, আৰু 125/500 × 100 = 25 শতাংশ। লাভ ক্ৰয়মূল্যৰ ওপৰত জোখা হয়; 125/500 = 1/4, চাৰি ভাগৰ এভাগ 25।"
     }
   },
   {
@@ -187,12 +187,12 @@
     },
     "options": [
       {
-        "en": "300",
-        "as": "300"
-      },
-      {
         "en": "340",
         "as": "340"
+      },
+      {
+        "en": "300",
+        "as": "300"
       },
       {
         "en": "280",
@@ -203,10 +203,10 @@
         "as": "320"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "A percentage is a fraction out of 100, so convert it before multiplying. If 1.2 times the number is 360, the number is 360 / 1.2 = 300; the answer is 300.",
-      "as": "শতাংশ মানে 100 ৰ ভগ্নাংশ, সেয়ে পূৰণৰ আগতে ৰূপান্তৰ কৰিব লাগে। সংখ্যাটোৰ 1.2 গুণ 360, সেয়ে সংখ্যাটো 360 / 1.2 = 300; উত্তৰটো 300।"
+      "en": "360/1.20 = 300, so the original number was 300. Twenty per cent more than 300 is 360, and dividing by 1.2 undoes the rise.",
+      "as": "360/1.20 = 300, গতিকে মূল সংখ্যাটো 300 আছিল। 300 ৰ 20 শতাংশ বেছি 360; 1.2 ৰে ভাগ কৰিলে ঘূৰি পোৱা যায়।"
     }
   },
   {
@@ -221,22 +221,22 @@
         "as": "20 শতাংশ"
       },
       {
-        "en": "25 per cent",
-        "as": "25 শতাংশ"
-      },
-      {
         "en": "30 per cent",
         "as": "30 শতাংশ"
+      },
+      {
+        "en": "25 per cent",
+        "as": "25 শতাংশ"
       },
       {
         "en": "33 per cent",
         "as": "33 শতাংশ"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "A percentage is a fraction out of 100, so convert it before multiplying. The fall is 1200 - 900 = 300 on 1200, so the decrease is 300 / 1200 x 100 = 25; the answer is 25 per cent.",
-      "as": "শতাংশ মানে 100 ৰ ভগ্নাংশ, সেয়ে পূৰণৰ আগতে ৰূপান্তৰ কৰিব লাগে। হ্ৰাস = 1200 - 900 = 300, 1200 ৰ ওপৰত, সেয়ে হ্ৰাস = 300 / 1200 x 100 = 25; উত্তৰটো 25 শতাংশ।"
+      "en": "The fall is 1200 − 900 = 300, and 300/1200 × 100 = 25 per cent, so the answer is 25 per cent and not 20 or 30.",
+      "as": "হ্ৰাস 1200 − 900 = 300, আৰু 300/1200 × 100 = 25 শতাংশ; 20 বা 30 শতাংশ নহয়, গতিকে উত্তৰটো 25 শতাংশ হয়।"
     }
   },
   {
@@ -251,22 +251,22 @@
         "as": "950"
       },
       {
-        "en": "1100",
-        "as": "1100"
-      },
-      {
         "en": "1000",
         "as": "1000"
+      },
+      {
+        "en": "1100",
+        "as": "1100"
       },
       {
         "en": "1200",
         "as": "1200"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "A percentage is a fraction out of 100, so convert it before multiplying. If 35 per cent failed then 65 per cent passed, so 650 / 0.65 = 1000 candidates appeared; the answer is 1000.",
-      "as": "শতাংশ মানে 100 ৰ ভগ্নাংশ, সেয়ে পূৰণৰ আগতে ৰূপান্তৰ কৰিব লাগে। 35 শতাংশ অনুত্তীৰ্ণ হ'লে 65 শতাংশ উত্তীৰ্ণ, সেয়ে 650 / 0.65 = 1000 পৰীক্ষাৰ্থী আছিল; উত্তৰটো 1000।"
+      "en": "35 per cent failed, so 65 per cent passed, and 650/0.65 = 1000 candidates appeared, not 950 or 1200.",
+      "as": "35 শতাংশ অনুত্তীৰ্ণ, গতিকে 65 শতাংশ উত্তীৰ্ণ; 650/0.65 = 1000 পৰীক্ষাৰ্থীয়ে পৰীক্ষা দিছিল, 950 বা 1200 নহয়।"
     }
   },
   {
@@ -295,8 +295,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The parts of a ratio share one total, so find the value of a single part first. Taking the third number as 100, the first is 120 and the second 150, so the ratio is 120 : 150 = 4 : 5; the answer is 4 : 5.",
-      "as": "অনুপাতৰ ভাগবোৰে এটা মুঠ ভাগ কৰে, সেয়ে প্ৰথমে এভাগৰ মূল্য উলিয়াব লাগে। তৃতীয় সংখ্যা 100 ধৰিলে প্ৰথম 120 আৰু দ্বিতীয় 150, সেয়ে অনুপাত 120 : 150 = 4 : 5; উত্তৰটো 4 : 5।"
+      "en": "The numbers are 1.2x and 1.5x, and 1.2 : 1.5 = 4 : 5, so the answer is 4 : 5 and not 3 : 5 or 5 : 4.",
+      "as": "সংখ্যা দুটা 1.2x আৰু 1.5x; 1.2 : 1.5 = 120 : 150 = 4 : 5, গতিকে 3 : 5 বা 5 : 4 নহয়, সেয়ে উত্তৰটো 4 : 5।"
     }
   },
   {
@@ -325,8 +325,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The parts of a ratio share one total, so find the value of a single part first. The parts are 2 + 3 + 5 = 10, so one part is 1200 / 10 = 120 and the largest share is 5 x 120 = 600; the answer is Rs 600.",
-      "as": "অনুপাতৰ ভাগবোৰে এটা মুঠ ভাগ কৰে, সেয়ে প্ৰথমে এভাগৰ মূল্য উলিয়াব লাগে। অংশ 2 + 3 + 5 = 10, সেয়ে এভাগ 1200 / 10 = 120 আৰু আটাইতকৈ ডাঙৰ অংশ 5 x 120 = 600; উত্তৰটো 600 টকা।"
+      "en": "Total parts = 2 + 3 + 5 = 10, so the largest share is 5/10 × 1200 = Rs 600. The three shares are Rs 240, Rs 360 and Rs 600.",
+      "as": "মুঠ ভাগ = 2 + 3 + 5 = 10, গতিকে আটাইতকৈ ডাঙৰ অংশ 5/10 × 1200 = 600 টকা। তিনিটা অংশ 240, 360 আৰু 600 টকা।"
     }
   },
   {
@@ -337,26 +337,26 @@
     },
     "options": [
       {
-        "en": "14",
-        "as": "14"
-      },
-      {
-        "en": "16",
-        "as": "16"
-      },
-      {
         "en": "18",
         "as": "18"
       },
       {
         "en": "20",
         "as": "20"
+      },
+      {
+        "en": "16",
+        "as": "16"
+      },
+      {
+        "en": "14",
+        "as": "14"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Work rates add, so the part finished in one day is 1 divided by the number of days. The job needs 8 x 12 = 96 worker-days, and 96 / 6 = 16 days for six workers; the answer is 16.",
-      "as": "কামৰ হাৰ যোগ হয়, সেয়ে এদিনত কৰা অংশ = 1 / দিনৰ সংখ্যা। কামটোত 8 x 12 = 96 শ্ৰমিক-দিন লাগে, সেয়ে 6 শ্ৰমিকৰ বাবে 96 / 6 = 16 দিন; উত্তৰটো 16।"
+      "en": "8 × 12 = 96 worker-days, and 96/6 = 16 days, so the answer is 16. The work is the same, so fewer workers need more days.",
+      "as": "8 × 12 = 96 শ্ৰমিক-দিন, আৰু 96/6 = 16 দিন; সেয়ে উত্তৰটো 16। একেই কাম, কম শ্ৰমিকে বেছি দিন লয়; 96/6 = 16।"
     }
   },
   {
@@ -371,22 +371,22 @@
         "as": "40 বছৰ"
       },
       {
-        "en": "35 years",
-        "as": "35 বছৰ"
-      },
-      {
         "en": "42 years",
         "as": "42 বছৰ"
       },
       {
         "en": "45 years",
         "as": "45 বছৰ"
+      },
+      {
+        "en": "35 years",
+        "as": "35 বছৰ"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "The parts of a ratio share one total, so find the value of a single part first. Each ratio unit is 12 / 2 = 6 years, so the father is 7 x 6 = 42 years; the answer is 42 years.",
-      "as": "অনুপাতৰ ভাগবোৰে এটা মুঠ ভাগ কৰে, সেয়ে প্ৰথমে এভাগৰ মূল্য উলিয়াব লাগে। অনুপাতৰ এভাগ = 12 / 2 = 6 বছৰ, সেয়ে দেউতাক 7 x 6 = 42 বছৰ; উত্তৰটো 42 বছৰ।"
+      "en": "12/2 = 6, and 7 × 6 = 42, so the father is 42 years old. The ratio 7 : 2 means seven parts to two, and the son has two parts.",
+      "as": "12/2 = 6, আৰু 7 × 6 = 42; গতিকে দেউতাকৰ বয়স 42 বছৰ। 7 : 2 মানে সাত ভাগ আৰু দুই ভাগ; পুত্ৰৰ দুই ভাগ 12 বছৰ।"
     }
   },
   {
@@ -415,8 +415,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The parts of a ratio share one total, so find the value of a single part first. B has 7 - 3 = 4 parts more than A, so one part is 280 / 4 = 70 and the total is 10 x 70 = 700; the answer is Rs 700.",
-      "as": "অনুপাতৰ ভাগবোৰে এটা মুঠ ভাগ কৰে, সেয়ে প্ৰথমে এভাগৰ মূল্য উলিয়াব লাগে। B ৰ ওচৰত A তকৈ 7 - 3 = 4 ভাগ বেছি, সেয়ে এভাগ 280 / 4 = 70 আৰু মুঠ 10 x 70 = 700; উত্তৰটো 700 টকা।"
+      "en": "The difference of 4 parts is Rs 280, so one part is Rs 70 and the total is Rs 700. Ten parts in all, so the total is ten times seventy.",
+      "as": "4 ভাগৰ পাৰ্থক্য 280 টকা, গতিকে এভাগ 70 আৰু মুঠ 700 টকা। মুঠ দহ ভাগ, গতিকে সাতোৰ দহ গুণ। 4 ভাগৰ পাৰ্থক্যই 280 টকা।"
     }
   },
   {
@@ -427,8 +427,8 @@
     },
     "options": [
       {
-        "en": "Rs 4000",
-        "as": "4000 টকা"
+        "en": "Rs 3600",
+        "as": "3600 টকা"
       },
       {
         "en": "Rs 4500",
@@ -439,14 +439,14 @@
         "as": "4200 টকা"
       },
       {
-        "en": "Rs 3600",
-        "as": "3600 টকা"
+        "en": "Rs 4000",
+        "as": "4000 টকা"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "One man earns 1500 / (5 x 6) = 50 rupees a day, so 8 men in 10 days earn 8 x 10 x 50 = 4000; the answer is Rs 4000.",
-      "as": "এজন মানুহে দিনে 1500 / (5 x 6) = 50 টকা পায়, সেয়ে 8 মানুহে 10 দিনত 8 x 10 x 50 = 4000 টকা; উত্তৰটো 4000 টকা।"
+      "en": "Per man per day the wage is 1500/(5 × 6) = 50, so 8 men in 10 days earn 8 × 10 × 50 = Rs 4000, not Rs 4500.",
+      "as": "প্ৰতি মানুহ প্ৰতি দিনে মজুৰি 1500/(5 × 6) = 50 টকা, গতিকে 8 জনে 10 দিনত 8 × 10 × 50 = 4000 টকা; 4500 নহয়।"
     }
   },
   {
@@ -457,12 +457,12 @@
     },
     "options": [
       {
-        "en": "30 km",
-        "as": "30 কিমি"
-      },
-      {
         "en": "35 km",
         "as": "35 কিমি"
+      },
+      {
+        "en": "30 km",
+        "as": "30 কিমি"
       },
       {
         "en": "25 km",
@@ -473,10 +473,10 @@
         "as": "40 কিমি"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "The parts of a ratio share one total, so find the value of a single part first. Each centimetre stands for 5 km, so 7 cm on the map is 7 x 5 = 35 km on the ground; the answer is 35 km.",
-      "as": "অনুপাতৰ ভাগবোৰে এটা মুঠ ভাগ কৰে, সেয়ে প্ৰথমে এভাগৰ মূল্য উলিয়াব লাগে। প্ৰতি ছেমিত 5 কিলোমিটাৰ, সেয়ে মেপত 7 ছেমি মানে ভূ-পৃষ্ঠত 7 x 5 = 35 কিলোমিটাৰ; উত্তৰটো 35 কিমি।"
+      "en": "Each centimetre stands for 5 km, so 7 cm on the map means 7 × 5 = 35 km, and 30, 25 or 40 km would need another scale.",
+      "as": "প্ৰতি ছেমিয়ে 5 কিমি বুজায়, গতিকে মেপত 7 ছেমি মানে 7 × 5 = 35 কিমি; 30, 25 বা 40 কিমি হ'লে স্কেল বেলেগ হ'ব।"
     }
   },
   {
@@ -491,22 +491,22 @@
         "as": "1"
       },
       {
-        "en": "3",
-        "as": "3"
-      },
-      {
         "en": "2",
         "as": "2"
       },
       {
         "en": "4",
         "as": "4"
+      },
+      {
+        "en": "3",
+        "as": "3"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "The parts of a ratio share one total, so find the value of a single part first. Cross multiplying 7(3 + x) = 5(5 + x) gives 21 + 7x = 25 + 5x, so 2x = 4 and x = 2; the answer is 2.",
-      "as": "অনুপাতৰ ভাগবোৰে এটা মুঠ ভাগ কৰে, সেয়ে প্ৰথমে এভাগৰ মূল্য উলিয়াব লাগে। 7(3 + x) = 5(5 + x) ক্ৰছ গুণ কৰিলে 21 + 7x = 25 + 5x, সেয়ে 2x = 4 আৰু x = 2; উত্তৰটো 2।"
+      "en": "(3 + x)/(5 + x) = 5/7 gives 21 + 7x = 25 + 5x, so x = 2. Check: 3 + 2 = 5 and 5 + 2 = 7, so the ratio is 5 : 7.",
+      "as": "(3 + x)/(5 + x) = 5/7 ৰ পৰা 21 + 7x = 25 + 5x, গতিকে x = 2। পৰীক্ষা: 3 + 2 = 5 আৰু 5 + 2 = 7, অনুপাত 5 : 7।"
     }
   },
   {
@@ -535,50 +535,54 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The parts of a ratio share one total, so find the value of a single part first. The parts are 4 + 5 = 9, so A's share is 2700 x 4 / 9 = 1200; the answer is Rs 1200.",
-      "as": "অনুপাতৰ ভাগবোৰে এটা মুঠ ভাগ কৰে, সেয়ে প্ৰথমে এভাগৰ মূল্য উলিয়াব লাগে। অংশ 4 + 5 = 9, সেয়ে A ৰ অংশ 2700 x 4 / 9 = 1200; উত্তৰটো 1200 টকা।"
+      "en": "A's share is 4 of 9 parts, and 4/9 × 2700 = Rs 1200. Nine parts in all, so each part is Rs 300 and A takes four.",
+      "as": "A ৰ অংশ 9 ভাগৰ 4, আৰু 4/9 × 2700 = 1200 টকা। মুঠ ন ভাগ, এভাগ 300 টকা; A লয় চাৰি ভাগ। মুঠ ন ভাগৰ চাৰি ভাগ A ৰ।"
     }
   },
   {
     "id": "elementary-mathematics-x019",
     "q": {
       "en": "The present ages of two persons are in the ratio 5 : 4. After 6 years the ratio becomes 6 : 5. What is the present age of the elder?",
-      "as": "দুইজন ব্যক্তিৰ বৰ্তমান বয়সৰ অনুপাত 5 : 4। 6 বছৰৰ পিছত অনুপাত 6 : 5 হয়। ডাঙৰজনৰ বৰ্তমান বয়স কিমান?"
+      "as": "দুজনৰ বৰ্তমান বয়সৰ অনুপাত 5 : 4। 6 বছৰৰ পিছত অনুপাত 6 : 5 হয়। ডাঙৰজনৰ বৰ্তমান বয়স কিমান?"
     },
     "options": [
       {
-        "en": "30 years",
-        "as": "30 বছৰ"
+        "en": "40 years",
+        "as": "40 বছৰ"
       },
       {
         "en": "25 years",
         "as": "25 বছৰ"
       },
       {
-        "en": "35 years",
-        "as": "35 বছৰ"
+        "en": "30 years",
+        "as": "30 বছৰ"
       },
       {
-        "en": "40 years",
-        "as": "40 বছৰ"
+        "en": "35 years",
+        "as": "35 বছৰ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Solving (5x + 6)/(4x + 6) = 6/5 gives 25x + 30 = 24x + 36, so x = 6 and the ages are 30 and 24; the answer is 30 years.",
-      "as": "(5x + 6)/(4x + 6) = 6/5 সমাধান কৰিলে 25x + 30 = 24x + 36, সেয়ে x = 6 আৰু বয়স 30 আৰু 24; উত্তৰটো 30 বছৰ।"
+      "en": "(5x+6)/(4x+6) = 6/5 gives x = 6, so the elder is 30 years old. Check: 36/30 is the same as 6/5, both having grown by six years.",
+      "as": "(5x+6)/(4x+6) = 6/5 ৰ পৰা x = 6, গতিকে ডাঙৰজনৰ বয়স 30 বছৰ। পৰীক্ষা: 36/30 = 6/5, দুয়োৰে বয়স ছয় বছৰে বাঢ়িছে।"
     }
   },
   {
     "id": "elementary-mathematics-x020",
     "q": {
-      "en": "The average of five numbers is 24. If four of them are 20, 22, 26 and 28, what is the fifth number?",
-      "as": "পাঁচটা সংখ্যাৰ গড় 24। চাৰিটা 20, 22, 26 আৰু 28 হ'লে পঞ্চমটো কিমান?"
+      "en": "The average of five numbers is 24. If four of them are 18, 22, 28 and 32, what is the fifth number?",
+      "as": "পাঁচটা সংখ্যাৰ গড় 24। তাৰে চাৰিটা 18, 22, 28 আৰু 32 হ'লে পঞ্চমটো কিমান?"
     },
     "options": [
       {
-        "en": "30",
-        "as": "30"
+        "en": "22",
+        "as": "22"
+      },
+      {
+        "en": "20",
+        "as": "20"
       },
       {
         "en": "24",
@@ -587,16 +591,12 @@
       {
         "en": "26",
         "as": "26"
-      },
-      {
-        "en": "22",
-        "as": "22"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "The average is the total divided by how many values there are, so find the total first. The five numbers total 5 x 24 = 120, and the four known ones add to 96, so the fifth is 120 - 96 = 24; the answer is 24.",
-      "as": "গড় মানে মুঠ যোগফলক মানৰ সংখ্যাৰে ভাগ কৰা, সেয়ে প্ৰথমে মুঠ উলিয়াব লাগে। পাঁচ সংখ্যাৰ মুঠ 5 x 24 = 120, জনা চাৰিটাৰ যোগফল 96, সেয়ে পঞ্চমটো 120 - 96 = 24; উত্তৰটো 24।"
+      "en": "Sum = 120; 18 + 22 + 28 + 32 = 100, so the fifth number is 20. The five numbers must add to 5 × 24 = 120.",
+      "as": "যোগফল = 120; 18 + 22 + 28 + 32 = 100, গতিকে পঞ্চম সংখ্যা 20। পাঁচটা সংখ্যাৰ যোগফল 5 × 24 = 120 হ'ব লাগে।"
     }
   },
   {
@@ -611,22 +611,22 @@
         "as": "32 বছৰ"
       },
       {
+        "en": "27 years",
+        "as": "27 বছৰ"
+      },
+      {
         "en": "30 years",
         "as": "30 বছৰ"
       },
       {
         "en": "28 years",
         "as": "28 বছৰ"
-      },
-      {
-        "en": "27 years",
-        "as": "27 বছৰ"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "The average is the total divided by how many values there are, so find the total first. Twelve students total 180 years and with the teacher thirteen people total 13 x 16 = 208, so the teacher is 28; the answer is 28 years.",
-      "as": "গড় মানে মুঠ যোগফলক মানৰ সংখ্যাৰে ভাগ কৰা, সেয়ে প্ৰথমে মুঠ উলিয়াব লাগে। বাৰজন ছাত্ৰৰ মুঠ 180 বছৰ, শিক্ষকসহ তেৰজনৰ মুঠ 13 x 16 = 208, সেয়ে শিক্ষকৰ বয়স 28; উত্তৰটো 28 বছৰ।"
+      "en": "The old total is 12 × 15 = 180 and the new total is 13 × 16 = 208, so the teacher is 208 − 180 = 28 years old.",
+      "as": "আগৰ মুঠ 12 × 15 = 180 আৰু নতুন মুঠ 13 × 16 = 208 হয়, গতিকে শিক্ষকৰ বয়স 208 − 180 = 28 বছৰ, সেয়ে 28 শুদ্ধ।"
     }
   },
   {
@@ -637,8 +637,8 @@
     },
     "options": [
       {
-        "en": "6.5",
-        "as": "6.5"
+        "en": "5.5",
+        "as": "5.5"
       },
       {
         "en": "5",
@@ -649,14 +649,14 @@
         "as": "6"
       },
       {
-        "en": "5.5",
-        "as": "5.5"
+        "en": "6.5",
+        "as": "6.5"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "The average is the total divided by how many values there are, so find the total first. The first ten natural numbers add to 55, so the average is 55 / 10 = 5.5; the answer is 5.5.",
-      "as": "গড় মানে মুঠ যোগফলক মানৰ সংখ্যাৰে ভাগ কৰা, সেয়ে প্ৰথমে মুঠ উলিয়াব লাগে। প্ৰথম দহ স্বাভাৱিক সংখ্যাৰ যোগফল 55, সেয়ে গড় 55 / 10 = 5.5; উত্তৰটো 5.5।"
+      "en": "The average of 1 to 10 is (1 + 10)/2 = 5.5. The pairs 1+10, 2+9 and so on each add to eleven, and there are ten.",
+      "as": "1 ৰ পৰা 10 লৈ গড় = (1 + 10)/2 = 5.5। 1+10, 2+9 আদি যোৰৰ যোগফল 11, এনে দহটা যোৰ আছে। 1 ৰ পৰা 10 লৈ দহটা সংখ্যাৰ মাজৰ মান।"
     }
   },
   {
@@ -667,26 +667,26 @@
     },
     "options": [
       {
-        "en": "20",
-        "as": "20"
+        "en": "19",
+        "as": "19"
       },
       {
-        "en": "22",
-        "as": "22"
+        "en": "20",
+        "as": "20"
       },
       {
         "en": "21",
         "as": "21"
       },
       {
-        "en": "19",
-        "as": "19"
+        "en": "22",
+        "as": "22"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "The average is the total divided by how many values there are, so find the total first. The first six observations total 6 x 18 = 108, and with 32 the total is 140 over 7 values, so the new average is 20; the answer is 20.",
-      "as": "গড় মানে মুঠ যোগফলক মানৰ সংখ্যাৰে ভাগ কৰা, সেয়ে প্ৰথমে মুঠ উলিয়াব লাগে। প্ৰথম ছয় নিৰীক্ষণৰ মুঠ 6 x 18 = 108, 32 যোগ দিলে 7 টাৰ মুঠ 140, সেয়ে নতুন গড় 20; উত্তৰটো 20।"
+      "en": "The first six total 6 × 18 = 108, and (108 + 32)/7 = 20, so the answer is 20. Adding a value above the mean raises the average.",
+      "as": "প্ৰথম ছটাৰ যোগফল 6 × 18 = 108, আৰু (108 + 32)/7 = 20; সেয়ে উত্তৰটো 20। গড়তকৈ বেছি মান যোগ কৰিলে গড় বাঢ়ে।"
     }
   },
   {
@@ -701,22 +701,22 @@
         "as": "48"
       },
       {
-        "en": "50",
-        "as": "50"
-      },
-      {
         "en": "52",
         "as": "52"
+      },
+      {
+        "en": "50",
+        "as": "50"
       },
       {
         "en": "55",
         "as": "55"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "The average is the total divided by how many values there are, so find the total first. The four scores add to 45 + 60 + 30 + 65 = 200, so the average is 200 / 4 = 50; the answer is 50.",
-      "as": "গড় মানে মুঠ যোগফলক মানৰ সংখ্যাৰে ভাগ কৰা, সেয়ে প্ৰথমে মুঠ উলিয়াব লাগে। চাৰি ইনিংছৰ যোগফল 45 + 60 + 30 + 65 = 200, সেয়ে গড় 200 / 4 = 50; উত্তৰটো 50।"
+      "en": "Sum = 45 + 60 + 30 + 65 = 200, and 200/4 = 50, so the average is 50. Four innings give a total of two hundred runs.",
+      "as": "যোগফল = 45 + 60 + 30 + 65 = 200, আৰু 200/4 = 50; সেয়ে গড় 50। চাৰি ইনিংছত মুঠ 200 ৰান; 200 ক 4 ৰে ভাগ কৰা হৈছে।"
     }
   },
   {
@@ -731,52 +731,52 @@
         "as": "37.5 কেজি"
       },
       {
+        "en": "39 kg",
+        "as": "39 কেজি"
+      },
+      {
         "en": "38 kg",
         "as": "38 কেজি"
       },
       {
         "en": "38.33 kg",
         "as": "38.33 কেজি"
-      },
-      {
-        "en": "39 kg",
-        "as": "39 কেজি"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "The ten boys weigh 400 kg, and after 55 kg leaves 345 kg is shared by nine boys, so the average is 38.33 kg; the answer is 38.33 kg.",
-      "as": "দহজন ল'ৰাৰ ওজন 400 কেজি, 55 কেজি যোৱাৰ পিছত 345 কেজি নজনত ভাগ হয়, সেয়ে গড় 38.33 কেজি; উত্তৰটো 38.33 কেজি।"
+      "en": "New sum = 400 - 55 = 345 over 9 boys, and 345/9 = 38.33 kg, the answer. Nine boys remain after the heaviest one leaves.",
+      "as": "নতুন যোগফল = 400 - 55 = 345, 9 জনৰ ওপৰত; 345/9 = 38.33 কেজি। গধুৰ লৰাটো যোৱাৰ পিছত নজন ৰয়; 345/9 = 38.33।"
     }
   },
   {
     "id": "elementary-mathematics-x026",
     "q": {
-      "en": "The average of 3 numbers is 20. If two of them are 15 and 25, what is the third?",
-      "as": "3 টা সংখ্যাৰ গড় 20। দুটা 15 আৰু 25 হ'লে তৃতীয়টো কিমান?"
+      "en": "What is the median of 3, 8, 4, 9 and 5?",
+      "as": "3, 8, 4, 9 আৰু 5 ৰ মধ্যমা কিমান?"
     },
     "options": [
       {
-        "en": "18",
-        "as": "18"
+        "en": "4",
+        "as": "4"
       },
       {
-        "en": "22",
-        "as": "22"
+        "en": "5",
+        "as": "5"
       },
       {
-        "en": "24",
-        "as": "24"
+        "en": "8",
+        "as": "8"
       },
       {
-        "en": "20",
-        "as": "20"
+        "en": "9",
+        "as": "9"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "The average is the total divided by how many values there are, so find the total first. The three numbers total 3 x 20 = 60 and the two known ones add to 40, so the third is 20; the answer is 20.",
-      "as": "গড় মানে মুঠ যোগফলক মানৰ সংখ্যাৰে ভাগ কৰা, সেয়ে প্ৰথমে মুঠ উলিয়াব লাগে। তিনিটা সংখ্যাৰ মুঠ 3 x 20 = 60, জনা দুটাৰ যোগফল 40, সেয়ে তৃতীয়টো 20; উত্তৰটো 20।"
+      "en": "Arranged in order the values are 3, 4, 5, 8 and 9, so the middle one is 5, the answer. The median needs the values arranged in order.",
+      "as": "ক্ৰমে সজালে 3, 4, 5, 8, 9 পোৱা যায়, গতিকে মধ্যমা 5। মধ্যমাৰ বাবে মানবোৰ ক্ৰমে সজাব লাগে; 3, 4, 5, 8, 9।"
     }
   },
   {
@@ -787,26 +787,26 @@
     },
     "options": [
       {
-        "en": "56",
-        "as": "56"
+        "en": "55",
+        "as": "55"
       },
       {
         "en": "60",
         "as": "60"
       },
       {
-        "en": "55",
-        "as": "55"
+        "en": "56",
+        "as": "56"
       },
       {
         "en": "58",
         "as": "58"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "The average is the total divided by how many values there are, so find the total first. The eleven results total 550, the first six total 294 and the last six 312, so the sixth is 294 + 312 - 550 = 56; the answer is 56.",
-      "as": "গড় মানে মুঠ যোগফলক মানৰ সংখ্যাৰে ভাগ কৰা, সেয়ে প্ৰথমে মুঠ উলিয়াব লাগে। এঘাৰ ফলৰ মুঠ 550, প্ৰথম ছয়ৰ 294 আৰু শেষ ছয়ৰ 312, সেয়ে ষষ্ঠটো 294 + 312 - 550 = 56; উত্তৰটো 56।"
+      "en": "6 × 49 + 6 × 52 − 11 × 50 = 294 + 312 − 550 = 56, the answer. The sixth result is counted in both halves.",
+      "as": "6 × 49 + 6 × 52 − 11 × 50 = 294 + 312 − 550 = 56। ষষ্ঠ ফলাফল দুয়ো অংশতে ধৰা পৰে, সেয়ে এবাৰহে গণিব; 294 + 312 − 550।"
     }
   },
   {
@@ -821,22 +821,22 @@
         "as": "12"
       },
       {
-        "en": "11",
-        "as": "11"
-      },
-      {
         "en": "13",
         "as": "13"
       },
       {
         "en": "10",
         "as": "10"
+      },
+      {
+        "en": "11",
+        "as": "11"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "The average is the total divided by how many values there are, so find the total first. The even numbers from 2 to 20 are ten values that average to (2 + 20) / 2 = 11; the answer is 11.",
-      "as": "গড় মানে মুঠ যোগফলক মানৰ সংখ্যাৰে ভাগ কৰা, সেয়ে প্ৰথমে মুঠ উলিয়াব লাগে। 2 ৰ পৰা 20 লৈ যুগ্ম সংখ্যা দহটা, যাৰ গড় (2 + 20) / 2 = 11; উত্তৰটো 11।"
+      "en": "The even numbers from 2 to 20 are ten terms whose average is 11, the middle value, so 12 and 13 are wrong.",
+      "as": "2 ৰ পৰা 20 লৈ সমান সংখ্যা দহটা, যাৰ গড় 11, অৰ্থাৎ মাজৰ মান; 12 আৰু 13 ভুল হয়, গতিকে উত্তৰটো 11, সেয়ে 11 শুদ্ধ।"
     }
   },
   {
@@ -851,22 +851,22 @@
         "as": "1300 টকা"
       },
       {
-        "en": "Rs 1000",
-        "as": "1000 টকা"
-      },
-      {
         "en": "Rs 1200",
         "as": "1200 টকা"
       },
       {
         "en": "Rs 1500",
         "as": "1500 টকা"
+      },
+      {
+        "en": "Rs 1000",
+        "as": "1000 টকা"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Simple interest is principal x rate x time / 100, with the rate per cent per annum. Simple interest is 5000 x 8 x 3 / 100 = 1200; the answer is Rs 1200.",
-      "as": "সৰল সুত = মূলধন x হাৰ x সময় / 100, য'ত হাৰ বছৰি শতাংশত। সৰল সুত = 5000 x 8 x 3 / 100 = 1200; উত্তৰটো 1200 টকা।"
+      "en": "SI = 5000 × 8 × 3/100 = Rs 1200, so the answer is Rs 1200. Interest is paid only on the principal each year.",
+      "as": "সৰল সুদ = 5000 × 8 × 3/100 = 1200 টকা। সুদ প্ৰতি বছৰে কেৱল মূলধনৰ ওপৰত দিয়া হয়। সেয়ে বছৰে বছৰে একেই সুদ।"
     }
   },
   {
@@ -881,22 +881,22 @@
         "as": "6000 টকা"
       },
       {
+        "en": "Rs 5500",
+        "as": "5500 টকা"
+      },
+      {
         "en": "Rs 5200",
         "as": "5200 টকা"
       },
       {
         "en": "Rs 5000",
         "as": "5000 টকা"
-      },
-      {
-        "en": "Rs 5500",
-        "as": "5500 টকা"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Simple interest is principal x rate x time / 100, with the rate per cent per annum. The amount is P x 1.2 = 6600, so the principal is 6600 / 1.2 = 5500; the answer is Rs 5500.",
-      "as": "সৰল সুত = মূলধন x হাৰ x সময় / 100, য'ত হাৰ বছৰি শতাংশত। মুঠ ধন P x 1.2 = 6600, সেয়ে মূলধন 6600 / 1.2 = 5500; উত্তৰটো 5500 টকা।"
+      "en": "P × 1.20 = 6600, so P = Rs 5500. Two years at ten per cent adds a fifth of the principal, so 6600 is six fifths of it.",
+      "as": "P × 1.20 = 6600, গতিকে P = 5500 টকা। 10 শতাংশত দুবছৰত মূলধনৰ পঞ্চমাংশ যোগ হয়; 6600 তাৰ ছয় পঞ্চমাংশ।"
     }
   },
   {
@@ -925,8 +925,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Simple interest is principal x rate x time / 100, with the rate per cent per annum. Using 800 = 4000 x r x 4 / 100 gives r = 800 x 100 / 16000 = 5; the answer is 5 per cent.",
-      "as": "সৰল সুত = মূলধন x হাৰ x সময় / 100, য'ত হাৰ বছৰি শতাংশত। 800 = 4000 x r x 4 / 100 ৰ পৰা r = 800 x 100 / 16000 = 5; উত্তৰটো 5 শতাংশ।"
+      "en": "Rate = 800 × 100/(4000 × 4) = 5 per cent, so the answer is 5 per cent. Simple interest is principal times rate times time.",
+      "as": "সুদৰ হাৰ = 800 × 100/(4000 × 4) = 5 শতাংশ। সৰল সুদ = মূলধন × হাৰ × সময়; 4000 × 5 × 4 / 100 = 800 টকা।"
     }
   },
   {
@@ -937,12 +937,12 @@
     },
     "options": [
       {
-        "en": "Rs 440",
-        "as": "440 টকা"
-      },
-      {
         "en": "Rs 420",
         "as": "420 টকা"
+      },
+      {
+        "en": "Rs 440",
+        "as": "440 টকা"
       },
       {
         "en": "Rs 400",
@@ -953,10 +953,10 @@
         "as": "380 টকা"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Compound interest multiplies the sum by (1 + r/100) once for every year. The amount is 2000 x 1.1 x 1.1 = 2420, so the compound interest is 2420 - 2000 = 420; the answer is Rs 420.",
-      "as": "চক্ৰবৃদ্ধি সুতত প্ৰতি বছৰে ধন (1 + r/100) ৰে পূৰণ হয়। মুঠ ধন 2000 x 1.1 x 1.1 = 2420, সেয়ে চক্ৰবৃদ্ধি সুত 2420 - 2000 = 420; উত্তৰটো 420 টকা।"
+      "en": "Amount = 2000 × 1.21 = 2420, so CI = 2420 - 2000 = Rs 420, the answer. Ten per cent for two years is 21 per cent of 2000.",
+      "as": "পৰিমাণ = 2000 × 1.21 = 2420, গতিকে CI = 2420 - 2000 = 420 টকা। দুই বছৰত 10 শতাংশ হাৰে 21 শতাংশ সুদ দিয়ে।"
     }
   },
   {
@@ -971,22 +971,22 @@
         "as": "5 শতাংশ লোকচান"
       },
       {
-        "en": "A profit of 6.25 per cent",
-        "as": "6.25 শতাংশ লাভ"
-      },
-      {
         "en": "A loss of 6.25 per cent",
         "as": "6.25 শতাংশ লোকচান"
+      },
+      {
+        "en": "A profit of 6.25 per cent",
+        "as": "6.25 শতাংশ লাভ"
       },
       {
         "en": "No profit no loss",
         "as": "লাভ-লোকচান নাই"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "The first article costs 500 / 1.25 = 400 and the second 500 / 0.75 = 666.67, so Rs 1000 buys Rs 1066.67 of goods and the loss is 6.25 per cent; the answer is A loss of 6.25 per cent.",
-      "as": "প্ৰথমটোৰ ক্ৰয় মূল্য 500 / 1.25 = 400 আৰু দ্বিতীয়টোৰ 500 / 0.75 = 666.67, সেয়ে 1000 টকাত 1066.67 টকাৰ বস্তু আৰু লোকচান 6.25 শতাংশ; উত্তৰটো 6.25 শতাংশ লোকচান।"
+      "en": "Equal gains and losses on equal selling prices always give a loss of x²/100, here 6.25 per cent.",
+      "as": "একে বিক্ৰয় মূল্যত সমান লাভ-লোকচান হ'লে x²/100 লোকচান হয়, ইয়াত 6.25 শতাংশ।"
     }
   },
   {
@@ -1001,82 +1001,82 @@
         "as": "20 শতাংশ"
       },
       {
-        "en": "30 per cent",
-        "as": "30 শতাংশ"
+        "en": "25 per cent",
+        "as": "25 শতাংশ"
       },
       {
         "en": "16 per cent",
         "as": "16 শতাংশ"
       },
       {
-        "en": "25 per cent",
-        "as": "25 শতাংশ"
+        "en": "30 per cent",
+        "as": "30 শতাংশ"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Cost of 20 equals selling price of 16, so the selling price of 20 is 20/16 = 1.25 times cost, a gain of 25 per cent; the answer is 25 per cent.",
-      "as": "20 ৰ ক্ৰয় মূল্য = 16 ৰ বিক্ৰী মূল্য, সেয়ে 20 ৰ বিক্ৰী মূল্য ক্ৰয় মূল্যৰ 20/16 = 1.25 গুণ, লাভ 25 শতাংশ; উত্তৰটো 25 শতাংশ।"
+      "en": "Selling 16 articles brings the cost of 20, so profit is 4 on 16, that is 25 per cent. Cost 20 = selling price 16 means 25 per cent gain.",
+      "as": "16 টা বিক্ৰী কৰি 20 টাৰ দাম পোৱা যায়, গতিকে 16 ত 4 লাভ, অৰ্থাৎ 25 শতাংশ। 20 টাৰ দাম 16 টাত পোৱা মানে 25 শতাংশ লাভ।"
     }
   },
   {
     "id": "elementary-mathematics-x035",
     "q": {
-      "en": "By selling a watch for Rs 950 a man loses 5 per cent. What was the cost price?",
-      "as": "এখন ঘড়ী 950 টকাত বিক্ৰী কৰি এজন মানুহে 5 শতাংশ লোকচান হয়। ক্ৰয় মূল্য কিমান আছিল?"
+      "en": "By selling a watch for Rs 475 a man loses 5 per cent. What was the cost price?",
+      "as": "এখন ঘড়ী 475 টকাত বেচি এজন লোকে 5 শতাংশ লোকচান হয়। ঘড়ীখনৰ ক্ৰয়মূল্য কিমান আছিল?"
     },
     "options": [
       {
-        "en": "Rs 1000",
-        "as": "1000 টকা"
+        "en": "Rs 500",
+        "as": "500 টকা"
       },
       {
-        "en": "Rs 1200",
-        "as": "1200 টকা"
+        "en": "Rs 525",
+        "as": "525 টকা"
       },
       {
-        "en": "Rs 1150",
-        "as": "1150 টকা"
+        "en": "Rs 480",
+        "as": "480 টকা"
       },
       {
-        "en": "Rs 1300",
-        "as": "1300 টকা"
+        "en": "Rs 450",
+        "as": "450 টকা"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "A 5 per cent loss means the selling price is 95 per cent of cost, so cost = 950 / 0.95 = 1000; the answer is Rs 1000.",
-      "as": "5 শতাংশ লোকচান মানে বিক্ৰী মূল্য ক্ৰয় মূল্যৰ 95 শতাংশ, সেয়ে ক্ৰয় মূল্য = 950 / 0.95 = 1000; উত্তৰটো 1000 টকা।"
+      "en": "Cost = 475/0.95 = Rs 500, since a 5 per cent loss leaves 95 per cent, the answer. A loss means the selling price is below cost.",
+      "as": "ক্ৰয়মূল্য = 475/0.95 = 500 টকা, কাৰণ 5 শতাংশ লোকচানত 95 শতাংশ থাকে। লোকচানত বিক্ৰয় মূল্য ক্ৰয়মূল্যতকৈ কম।"
     }
   },
   {
     "id": "elementary-mathematics-x036",
     "q": {
       "en": "What sum of money will amount to Rs 605 in 2 years at 10 per cent compound interest?",
-      "as": "কিমান টকা 2 বছৰত বছৰি 10 শতাংশ চক্ৰবৃদ্ধি সুতত 605 টকা হ'ব?"
+      "as": "10 শতাংশ চক্ৰবৃদ্ধি সুদত 2 বছৰত 605 টকা হ'বলৈ কিমান মূলধন লাগিব?"
     },
     "options": [
       {
-        "en": "Rs 1150",
-        "as": "1150 টকা"
+        "en": "Rs 525",
+        "as": "525 টকা"
+      },
+      {
+        "en": "Rs 550",
+        "as": "550 টকা"
+      },
+      {
+        "en": "Rs 480",
+        "as": "480 টকা"
       },
       {
         "en": "Rs 500",
         "as": "500 টকা"
-      },
-      {
-        "en": "Rs 1100",
-        "as": "1100 টকা"
-      },
-      {
-        "en": "Rs 1000",
-        "as": "1000 টকা"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Compound interest multiplies the sum by (1 + r/100) once for every year. The amount factor for 2 years at 10 per cent is 1.1 x 1.1 = 1.21, so the sum is 605 / 1.21 = 500; the answer is Rs 500.",
-      "as": "চক্ৰবৃদ্ধি সুতত প্ৰতি বছৰে ধন (1 + r/100) ৰে পূৰণ হয়। 2 বছৰত 10 শতাংশত বৃদ্ধি গুণক 1.1 x 1.1 = 1.21, সেয়ে মূলধন 605 / 1.21 = 500; উত্তৰটো 500 টকা।"
+      "en": "605 = P × 1.1 × 1.1 = 1.21P, so P = 605/1.21 = Rs 500, the answer. Interest of Rs 105 over two years confirms the rate.",
+      "as": "605 = P × 1.1 × 1.1 = 1.21P, গতিকে P = 605/1.21 = 500 টকা। দুই বছৰত সুদ 105 টকা হয়; 500 ৰ 10 শতাংশ = 50, দ্বিতীয় বছৰত 55।"
     }
   },
   {
@@ -1095,18 +1095,18 @@
         "as": "350 টকা"
       },
       {
-        "en": "Rs 300",
-        "as": "300 টকা"
-      },
-      {
         "en": "Rs 320",
         "as": "320 টকা"
+      },
+      {
+        "en": "Rs 300",
+        "as": "300 টকা"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "A 10 per cent discount makes the selling price 400 x 0.9 = 360, and a 20 per cent profit means cost is 360 / 1.2 = 300; the answer is Rs 300.",
-      "as": "10 শতাংশ ৰেহাইত বিক্ৰী মূল্য 400 x 0.9 = 360, আৰু 20 শতাংশ লাভ মানে ক্ৰয় মূল্য 360 / 1.2 = 300; উত্তৰটো 300 টকা।"
+      "en": "Selling price = 400 × 0.90 = 360, and cost = 360/1.20 = Rs 300, the answer. A discount of ten per cent leaves ninety per cent.",
+      "as": "বিক্ৰয় মূল্য = 400 × 0.90 = 360, ক্ৰয়মূল্য = 360/1.20 = 300 টকা। 10 শতাংশ ৰেহাইৰ পিছত 90 শতাংশ থাকে; 400 ৰ 90% = 360।"
     }
   },
   {
@@ -1125,18 +1125,18 @@
         "as": "5000 টকা"
       },
       {
-        "en": "Rs 8000",
-        "as": "8000 টকা"
-      },
-      {
         "en": "Rs 10000",
         "as": "10000 টকা"
+      },
+      {
+        "en": "Rs 8000",
+        "as": "8000 টকা"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Compound interest multiplies the sum by (1 + r/100) once for every year. For two years the gap is P x (r/100)^2, so P x 0.0025 = 25 and the sum is 10000; the answer is Rs 10000.",
-      "as": "চক্ৰবৃদ্ধি সুতত প্ৰতি বছৰে ধন (1 + r/100) ৰে পূৰণ হয়। দুই বছৰত পাৰ্থক্য P x (r/100)^2, সেয়ে P x 0.0025 = 25 আৰু মূলধন 10000; উত্তৰটো 10000 টকা।"
+      "en": "CI - SI = P(5/100)² = 25, so P = 25/0.0025 = Rs 10000, the answer. The gap grows with the square of the rate.",
+      "as": "CI - SI = P(5/100)² = 25, গতিকে P = 25/0.0025 = 10000 টকা। হাৰৰ বৰ্গৰ সৈতে পাৰ্থক্য বাঢ়ে; 5 ৰ বৰ্গ 0.0025।"
     }
   },
   {
@@ -1165,8 +1165,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Speed is distance divided by time, and 1 km/h is the same as 5/18 m/s. The speed is 360 / 4 = 90 km/h, and 90 x 5 / 18 = 25 m/s; the answer is 25 m/s.",
-      "as": "গতি = দূৰত্ব / সময়, আৰু 1 কিমি/ঘণ্টা = 5/18 মি/ছে। গতি = 360 / 4 = 90 কিমি/ঘণ্টা, আৰু 90 x 5 / 18 = 25 মি/ছে; উত্তৰটো 25 মি/ছে।"
+      "en": "90 km/h is 90 × 5/18 = 25 m/s. Four hours give 90 km/h, and multiplying by five and dividing by eighteen converts it.",
+      "as": "90 কিমি/ঘণ্টা = 90 × 5/18 = 25 মি/ছে। চাৰি ঘণ্টাত 90 কিমি/ঘণ্টা; পাঁচেৰে গুণি আঠেৰে ভাগ কৰা হয়। 360 কিমি 4 ঘণ্টাত।"
     }
   },
   {
@@ -1177,12 +1177,12 @@
     },
     "options": [
       {
-        "en": "7 days",
-        "as": "7 দিন"
-      },
-      {
         "en": "6 days",
         "as": "6 দিন"
+      },
+      {
+        "en": "7 days",
+        "as": "7 দিন"
       },
       {
         "en": "5 days",
@@ -1193,10 +1193,10 @@
         "as": "8 দিন"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Work rates add, so the part finished in one day is 1 divided by the number of days. In one day they do 1/10 + 1/15 = 1/6 of the work, so together they need 6 days; the answer is 6 days.",
-      "as": "কামৰ হাৰ যোগ হয়, সেয়ে এদিনত কৰা অংশ = 1 / দিনৰ সংখ্যা। এদিনত তেওঁলোকে 1/10 + 1/15 = 1/6 কাম কৰে, সেয়ে একেলগে 6 দিন লাগে; উত্তৰটো 6 দিন।"
+      "en": "1/10 + 1/15 = 3/30 + 2/30 = 5/30 = 1/6, so together they take 6 days. A's rate is 1/10 and B's 1/15 of the work each day.",
+      "as": "1/10 + 1/15 = 3/30 + 2/30 = 5/30 = 1/6, গতিকে দুয়ো মিলি 6 দিনত শেষ কৰে। A ৰ হাৰ 1/10 আৰু B ৰ 1/15, প্ৰতিদিনে।"
     }
   },
   {
@@ -1225,8 +1225,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The car covers 120 + 240 = 360 km in 5 hours, so the average speed is 360 / 5 = 72 km/h; the answer is 72 km/h.",
-      "as": "গাড়ীয়ে 5 ঘণ্টাত 120 + 240 = 360 কিমি যায়, সেয়ে গড় গতি 360 / 5 = 72 কিমি/ঘণ্টা; উত্তৰটো 72 কিমি/ঘণ্টা।"
+      "en": "Distance = 120 + 240 = 360 km over 5 hours, so the average is 72 km/h. A simple average of 60 and 80 would be wrong here.",
+      "as": "দুৰত্ব = 120 + 240 = 360 কিমি, 5 ঘণ্টাত; গড় 72 কিমি/ঘণ্টা। 60 আৰু 80 ৰ সৰল গড় ইয়াত ভুল হ'ব; সময় বেলেগ বেলেগ।"
     }
   },
   {
@@ -1237,26 +1237,26 @@
     },
     "options": [
       {
-        "en": "5 days",
-        "as": "5 দিন"
-      },
-      {
         "en": "3 days",
         "as": "3 দিন"
+      },
+      {
+        "en": "4 days",
+        "as": "4 দিন"
       },
       {
         "en": "6 days",
         "as": "6 দিন"
       },
       {
-        "en": "4 days",
-        "as": "4 দিন"
+        "en": "5 days",
+        "as": "5 দিন"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Ten days of 6 men and 8 boys give 60m + 80b = 1, and two days of 26 men and 48 boys give 52m + 96b = 1; solving gives m = 1/100 and b = 1/200, so 15 men and 20 boys do 0.25 of the job a day and need 4 days; the answer is 4 days.",
-      "as": "6 মানুহ 8 ল'ৰাৰ 10 দিনত 60m + 80b = 1, আৰু 26 মানুহ 48 ল'ৰাৰ 2 দিনত 52m + 96b = 1; সমাধানত m = 1/100 আৰু b = 1/200, সেয়ে 15 মানুহ 20 ল'ৰাই দিনে 0.25 কাম কৰি 4 দিনত শেষ কৰে; উত্তৰটো 4 দিন।"
+      "en": "From the two equations one man does the work of two boys, and the job is 200 boy-days, so 50 boy-days a day gives 4 days.",
+      "as": "দুয়ো সমীকৰণৰ পৰা এজন মানুহ = দুজন লৰা, আৰু কাম 200 লৰা-দিন; দিনে 50 লৰা-দিনেৰে 4 দিন লাগে। দুয়ো সমীকৰণ মিলাই এজন মানুহ = দুজন লৰা পোৱা যায়।"
     }
   },
   {
@@ -1285,8 +1285,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Speed is distance divided by time, and 1 km/h is the same as 5/18 m/s. The train covers 150 m in 15 s, which is 10 m/s, and 10 x 18 / 5 = 36 km/h; the answer is 36 km/h.",
-      "as": "গতি = দূৰত্ব / সময়, আৰু 1 কিমি/ঘণ্টা = 5/18 মি/ছে। ৰে'লে 15 ছেকেণ্ডত 150 মি যায়, অৰ্থাৎ 10 মি/ছে, আৰু 10 x 18 / 5 = 36 কিমি/ঘণ্টা; উত্তৰটো 36 কিমি/ঘণ্টা।"
+      "en": "The speed is 150/15 = 10 m/s, and converting to km/h gives 10 × 18/5 = 36, so 30 and 40 km/h are wrong.",
+      "as": "গতি = 150/15 = 10 মিটাৰ/ছেকেণ্ড; 10 × 18/5 = 36 কিমি/ঘণ্টা, গতিকে 30 আৰু 40 কিমি/ঘণ্টা ভুল, সেয়ে 36 শুদ্ধ।"
     }
   },
   {
@@ -1297,26 +1297,26 @@
     },
     "options": [
       {
-        "en": "8 hours",
-        "as": "8 ঘণ্টা"
+        "en": "6.5 hours",
+        "as": "6.5 ঘণ্টা"
       },
       {
-        "en": "7.2 hours",
-        "as": "7.2 ঘণ্টা"
+        "en": "8 hours",
+        "as": "8 ঘণ্টা"
       },
       {
         "en": "7 hours",
         "as": "7 ঘণ্টা"
       },
       {
-        "en": "6.5 hours",
-        "as": "6.5 ঘণ্টা"
+        "en": "7.2 hours",
+        "as": "7.2 ঘণ্টা"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Together the pipes fill 1/12 + 1/18 = 5/36 of the tank in an hour, so the tank is full in 36/5 = 7.2 hours; the answer is 7.2 hours.",
-      "as": "দুয়োটা পাইপে ঘণ্টাত 1/12 + 1/18 = 5/36 ভাগ ভৰায়, সেয়ে tank 36/5 = 7.2 ঘণ্টাত ভৰে; উত্তৰটো 7.2 ঘণ্টা।"
+      "en": "1/12 + 1/18 = 5/36, so the tank fills in 36/5 = 7.2 hours. Both pipes together do five thirty-sixths of the tank in an hour.",
+      "as": "1/12 + 1/18 = 5/36, গতিকে টেংকী 36/5 = 7.2 ঘণ্টাত ভৰে। দুয়ো নলে একেলগে ঘণ্টাত ছয়ত্ৰিশ ভাগৰ পাঁচ ভাগ কৰে।"
     }
   },
   {
@@ -1327,6 +1327,10 @@
     },
     "options": [
       {
+        "en": "2.5 hours",
+        "as": "2.5 ঘণ্টা"
+      },
+      {
         "en": "3 hours",
         "as": "3 ঘণ্টা"
       },
@@ -1335,18 +1339,14 @@
         "as": "2 ঘণ্টা"
       },
       {
-        "en": "2.5 hours",
-        "as": "2.5 ঘণ্টা"
-      },
-      {
         "en": "2.75 hours",
         "as": "2.75 ঘণ্টা"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Speed is distance divided by time, and 1 km/h is the same as 5/18 m/s. The distance is 5 x 3 = 15 km, and at 6 km/h the time is 15 / 6 = 2.5 hours; the answer is 2.5 hours.",
-      "as": "গতি = দূৰত্ব / সময়, আৰু 1 কিমি/ঘণ্টা = 5/18 মি/ছে। দূৰত্ব 5 x 3 = 15 কিমি, 6 কিমি/ঘণ্টাত সময় 15 / 6 = 2.5 ঘণ্টা; উত্তৰটো 2.5 ঘণ্টা।"
+      "en": "Distance = 5 × 3 = 15 km, and 15/6 = 2.5 hours, so the answer is 2.5 hours. Faster walking means less time for the same distance.",
+      "as": "দুৰত্ব = 5 × 3 = 15 কিমি, আৰু 15/6 = 2.5 ঘণ্টা; সেয়ে উত্তৰটো 2.5 ঘণ্টা। বেগী খোজেৰে একেই দুৰত্ব কম সময়ত যায়।"
     }
   },
   {
@@ -1357,8 +1357,8 @@
     },
     "options": [
       {
-        "en": "16 days",
-        "as": "16 দিন"
+        "en": "24 days",
+        "as": "24 দিন"
       },
       {
         "en": "18 days",
@@ -1369,14 +1369,14 @@
         "as": "20 দিন"
       },
       {
-        "en": "24 days",
-        "as": "24 দিন"
+        "en": "16 days",
+        "as": "16 দিন"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Work rates add, so the part finished in one day is 1 divided by the number of days. B does 1/8 - 1/12 = 1/24 of the work a day, so B alone needs 24 days; the answer is 24 days.",
-      "as": "কামৰ হাৰ যোগ হয়, সেয়ে এদিনত কৰা অংশ = 1 / দিনৰ সংখ্যা। B এ দিনে 1/8 - 1/12 = 1/24 কাম কৰে, সেয়ে অকলেই 24 দিন লাগে; উত্তৰটো 24 দিন।"
+      "en": "B's rate = 1/8 - 1/12 = 1/24, so B alone takes 24 days, the answer. Together they do one eighth and A alone one twelfth.",
+      "as": "B ৰ হাৰ = 1/8 - 1/12 = 1/24, গতিকে B অকলে 24 দিনত কৰে। দুয়ো মিলি 1/8, A অকলে 1/12 কৰে; বাকী 1/24 B ৰ।"
     }
   },
   {
@@ -1387,12 +1387,12 @@
     },
     "options": [
       {
-        "en": "1 km/h",
-        "as": "1 কিমি/ঘণ্টা"
-      },
-      {
         "en": "1.5 km/h",
         "as": "1.5 কিমি/ঘণ্টা"
+      },
+      {
+        "en": "1 km/h",
+        "as": "1 কিমি/ঘণ্টা"
       },
       {
         "en": "3 km/h",
@@ -1403,10 +1403,10 @@
         "as": "2 কিমি/ঘণ্টা"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Downstream speed is 24 / 3 = 8 km/h and upstream 24 / 4 = 6 km/h, so the stream is (8 - 6) / 2 = 1 km/h; the answer is 1 km/h.",
-      "as": "সোঁতৰ লগত গতি 24 / 3 = 8 কিমি/ঘণ্টা আৰু সোঁতৰ বিৰুদ্ধে 24 / 4 = 6, সেয়ে সোঁতৰ গতি (8 - 6) / 2 = 1 কিমি/ঘণ্টা; উত্তৰটো 1 কিমি/ঘণ্টা।"
+      "en": "Downstream 8 km/h and upstream 6 km/h, so the stream runs at 1 km/h. Half the difference of the two speeds is the stream speed.",
+      "as": "সোঁতে 8 কিমি/ঘণ্টা আৰু বিৰুদ্ধে 6; গতিকে সোঁতৰ বেগ 1 কিমি/ঘণ্টা। দুয়ো বেগৰ পাৰ্থক্যৰ আধাই সোঁতৰ বেগ।"
     }
   },
   {
@@ -1417,26 +1417,26 @@
     },
     "options": [
       {
-        "en": "45 seconds",
-        "as": "45 ছেকেণ্ড"
-      },
-      {
         "en": "60 seconds",
         "as": "60 ছেকেণ্ড"
+      },
+      {
+        "en": "72 seconds",
+        "as": "72 ছেকেণ্ড"
       },
       {
         "en": "50 seconds",
         "as": "50 ছেকেণ্ড"
       },
       {
-        "en": "72 seconds",
-        "as": "72 ছেকেণ্ড"
+        "en": "45 seconds",
+        "as": "45 ছেকেণ্ড"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "The relative speed is 50 - 32 = 18 km/h, that is 5 m/s, and the trains must clear 300 m, so 300 / 5 = 60 seconds; the answer is 60 seconds.",
-      "as": "আপেক্ষিক গতি 50 - 32 = 18 কিমি/ঘণ্টা অৰ্থাৎ 5 মি/ছে, আৰু 300 মি পাৰ হ'ব লাগে, সেয়ে 300 / 5 = 60 ছেকেণ্ড; উত্তৰটো 60 ছেকেণ্ড।"
+      "en": "Relative speed is 18 km/h = 5 m/s, and 300/5 = 60 seconds. The longer train adds 180 m to the 120 m, and both lengths must be crossed.",
+      "as": "আপেক্ষিক বেগ 18 কিমি/ঘণ্টা = 5 মি/ছে, আৰু 300/5 = 60 ছেকেণ্ড। 180 মি যোগ দিলে 300 মি হয়; দুয়ো দীঘ পাৰ হ'ব লাগে।"
     }
   },
   {
@@ -1451,22 +1451,22 @@
         "as": "13"
       },
       {
+        "en": "15",
+        "as": "15"
+      },
+      {
         "en": "14",
         "as": "14"
       },
       {
         "en": "16",
         "as": "16"
-      },
-      {
-        "en": "15",
-        "as": "15"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Factorise both numbers and take the highest common or lowest common power of each prime. 17 x 147 = 2499, which is one short of 2500, so 1 must be added; the answer is 1.",
-      "as": "দুয়োটা সংখ্যা উৎপাদকত ভাঙি প্ৰতি মৌলিকৰ সৰ্বোচ্চ বা সৰ্বনিম্ন ঘাত ল'ব লাগে। 17 x 147 = 2499, যি 2500 তকৈ এটা কম, সেয়ে 1 যোগ কৰিব লাগে; উত্তৰটো 1।"
+      "en": "2500 = 17 × 147 + 1, so 16 more is needed to reach 17 × 148 = 2516, the answer is 16. 2516 is the next multiple of 17 above 2500.",
+      "as": "2500 = 17 × 147 + 1, গতিকে 17 × 148 = 2516 লৈ যাবলৈ 16 যোগ কৰিব লাগে; উত্তৰটো 16। 2516 হ'ল 2500 ৰ পিছৰ 17 ৰ গুণিতক।"
     }
   },
   {
@@ -1477,8 +1477,8 @@
     },
     "options": [
       {
-        "en": "45",
-        "as": "45"
+        "en": "55",
+        "as": "55"
       },
       {
         "en": "50",
@@ -1489,14 +1489,14 @@
         "as": "60"
       },
       {
-        "en": "55",
-        "as": "55"
+        "en": "45",
+        "as": "45"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Work with the numbers as given and check the result against the options. The squares are 1, 4, 9, 16 and 25, and they add to 55; the answer is 55.",
-      "as": "দিয়া সংখ্যাৰে গণনা কৰি ফলাফল বিকল্পৰ সৈতে মিলাই চাব লাগে। বৰ্গবোৰ 1, 4, 9, 16 আৰু 25, যাৰ যোগফল 55; উত্তৰটো 55।"
+      "en": "1 + 4 + 9 + 16 + 25 = 55, so the answer is 55. 55 is also the sum of the first ten natural numbers. Squares of 1, 2, 3, 4 and 5 are added one by one.",
+      "as": "1 + 4 + 9 + 16 + 25 = 55; সেয়ে উত্তৰটো 55। পাঁচটা বৰ্গ যোগ কৰা হৈছে; এই যোগফল প্ৰথম দহ স্বাভাৱিক সংখ্যাৰ যোগফলো।"
     }
   },
   {
@@ -1507,26 +1507,26 @@
     },
     "options": [
       {
-        "en": "12",
-        "as": "12"
+        "en": "18",
+        "as": "18"
       },
       {
-        "en": "24",
-        "as": "24"
+        "en": "12",
+        "as": "12"
       },
       {
         "en": "6",
         "as": "6"
       },
       {
-        "en": "18",
-        "as": "18"
+        "en": "24",
+        "as": "24"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Factorise both numbers and take the highest common or lowest common power of each prime. 36 = 2^2 x 3^2 and 60 = 2^2 x 3 x 5, so the greatest common divisor is 2^2 x 3 = 12; the answer is 12.",
-      "as": "দুয়োটা সংখ্যা উৎপাদকত ভাঙি প্ৰতি মৌলিকৰ সৰ্বোচ্চ বা সৰ্বনিম্ন ঘাত ল'ব লাগে। 36 = 2^2 x 3^2 আৰু 60 = 2^2 x 3 x 5, সেয়ে গৰিষ্ঠ সাধাৰণ উৎপাদক 2^2 x 3 = 12; উত্তৰটো 12।"
+      "en": "The HCF of 36 and 60 is 12, since 36 = 12 × 3 and 60 = 12 × 5, so 18 and 24 do not divide both numbers.",
+      "as": "36 আৰু 60 ৰ গসাগু 12, কাৰণ 36 = 12 × 3 আৰু 60 = 12 × 5; 18 আৰু 24 য়ে দুয়োটাকে নাভাগে, সেয়ে উত্তৰটো 12।"
     }
   },
   {
@@ -1541,22 +1541,22 @@
         "as": "12"
       },
       {
-        "en": "24",
-        "as": "24"
+        "en": "36",
+        "as": "36"
       },
       {
         "en": "48",
         "as": "48"
       },
       {
-        "en": "36",
-        "as": "36"
+        "en": "24",
+        "as": "24"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Factorise both numbers and take the highest common or lowest common power of each prime. 4 = 2^2, 6 = 2 x 3 and 8 = 2^3, so the least common multiple is 2^3 x 3 = 24; the answer is 24.",
-      "as": "দুয়োটা সংখ্যা উৎপাদকত ভাঙি প্ৰতি মৌলিকৰ সৰ্বোচ্চ বা সৰ্বনিম্ন ঘাত ল'ব লাগে। 4 = 2^2, 6 = 2 x 3 আৰু 8 = 2^3, সেয়ে লঘিষ্ঠ সাধাৰণ গুণিতক 2^3 x 3 = 24; উত্তৰটো 24।"
+      "en": "The LCM of 4, 6 and 8 is 24, the smallest number that all three divide, so 12 and 36 do not qualify as the answer.",
+      "as": "4, 6 আৰু 8 ৰ লসাগু 24, যি তিনিওটাৰে বিভাজ্য আটাইতকৈ সৰু সংখ্যা; 12 আৰু 36 ৰে নহয়, গতিকে উত্তৰটো 24।"
     }
   },
   {
@@ -1571,22 +1571,22 @@
         "as": "87"
       },
       {
-        "en": "93",
-        "as": "93"
-      },
-      {
         "en": "97",
         "as": "97"
+      },
+      {
+        "en": "93",
+        "as": "93"
       },
       {
         "en": "91",
         "as": "91"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Factorise both numbers and take the highest common or lowest common power of each prime. 97 has no divisor up to 9, while 87 = 3 x 29, 91 = 7 x 13 and 93 = 3 x 31; the answer is 97.",
-      "as": "দুয়োটা সংখ্যা উৎপাদকত ভাঙি প্ৰতি মৌলিকৰ সৰ্বোচ্চ বা সৰ্বনিম্ন ঘাত ল'ব লাগে। 97 ৰ 9 লৈকে কোনো উৎপাদক নাই, আনহাতে 87 = 3 x 29, 91 = 7 x 13 আৰু 93 = 3 x 31; উত্তৰটো 97।"
+      "en": "97 has no divisor other than 1 and itself, while 91 = 7 × 13, so the answer is 97. 87 = 3 × 29 and 93 = 3 × 31.",
+      "as": "97 ক 1 আৰু নিজৰ বাহিৰে ভাগ নহয়, 91 = 7 × 13; সেয়ে উত্তৰটো 97। 87 = 3 × 29, 93 = 3 × 31 আৰু 91 = 7 × 13।"
     }
   },
   {
@@ -1597,26 +1597,26 @@
     },
     "options": [
       {
-        "en": "26",
-        "as": "26"
-      },
-      {
         "en": "28",
         "as": "28"
+      },
+      {
+        "en": "30",
+        "as": "30"
       },
       {
         "en": "32",
         "as": "32"
       },
       {
-        "en": "30",
-        "as": "30"
+        "en": "26",
+        "as": "26"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "The three numbers are x, x + 2 and x + 4, and 3x + 6 = 84 gives x = 26, so the largest is 30; the answer is 30.",
-      "as": "তিনিটা সংখ্যা x, x + 2 আৰু x + 4, আৰু 3x + 6 = 84 ৰ পৰা x = 26, সেয়ে আটাইতকৈ ডাঙৰটো 30; উত্তৰটো 30।"
+      "en": "The three numbers are 26, 28 and 30, which add to 84, so the largest of them is 30. Check: 26 + 28 + 30 = 84.",
+      "as": "তিনিটা সংখ্যা 26, 28 আৰু 30; যোগফল 84, গতিকে আটাইতকৈ ডাঙৰটো 30। পৰীক্ষা কৰিলে 26 + 28 + 30 = 84 হয়; সংখ্যাবোৰ সমান দূৰত্বত।"
     }
   },
   {
@@ -1627,8 +1627,8 @@
     },
     "options": [
       {
-        "en": "33.75",
-        "as": "33.75"
+        "en": "37.5",
+        "as": "37.5"
       },
       {
         "en": "22.5",
@@ -1639,14 +1639,14 @@
         "as": "30"
       },
       {
-        "en": "37.5",
-        "as": "37.5"
+        "en": "33.75",
+        "as": "33.75"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "A percentage is a fraction out of 100, so convert it before multiplying. 15 per cent of 1500 is 225, and 15 per cent of 225 is 33.75; the answer is 33.75.",
-      "as": "শতাংশ মানে 100 ৰ ভগ্নাংশ, সেয়ে পূৰণৰ আগতে ৰূপান্তৰ কৰিব লাগে। 1500 ৰ 15 শতাংশ 225, আৰু 225 ৰ 15 শতাংশ 33.75; উত্তৰটো 33.75।"
+      "en": "15 per cent of 1500 is 225, and 15 per cent of 225 is 33.75, so the answer is 33.75 and not 22.5 or 30.",
+      "as": "1500 ৰ 15 শতাংশ 225 হয়, আৰু 225 ৰ 15 শতাংশ 33.75; দুইবাৰ 15 শতাংশ ল'ব লাগে, 22.5 বা 30 নহয়, সেয়ে উত্তৰটো 33.75।"
     }
   },
   {
@@ -1657,12 +1657,12 @@
     },
     "options": [
       {
-        "en": "5",
-        "as": "5"
-      },
-      {
         "en": "1",
         "as": "1"
+      },
+      {
+        "en": "5",
+        "as": "5"
       },
       {
         "en": "3",
@@ -1673,10 +1673,10 @@
         "as": "2"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Factorise both numbers and take the highest common or lowest common power of each prime. Three times the number is 3 x (7q + 5) = 21q + 15, and 15 divided by 7 leaves 1; the answer is 1.",
-      "as": "দুয়োটা সংখ্যা উৎপাদকত ভাঙি প্ৰতি মৌলিকৰ সৰ্বোচ্চ বা সৰ্বনিম্ন ঘাত ল'ব লাগে। সংখ্যাটোৰ তিনি গুণ = 3 x (7q + 5) = 21q + 15, আৰু 15 ক 7 ৰে ভাগ কৰিলে 1 বাকী থাকে; উত্তৰটো 1।"
+      "en": "Three times the number is 3 × 5 = 15 more than a multiple of 7, and 15 leaves 1, so the answer is 1.",
+      "as": "সংখ্যাটোৰ তিনিগুণ 7 ৰ গুণিতকতকৈ 15 বেছি, আৰু 15 ৰ ভাগশেষ 1; সেয়ে উত্তৰটো 1। 15 ক 7 ৰে ভাগ কৰিলে 1 বাকী থাকে।"
     }
   },
   {
@@ -1687,26 +1687,26 @@
     },
     "options": [
       {
-        "en": "60",
-        "as": "60"
+        "en": "140",
+        "as": "140"
       },
       {
         "en": "100",
         "as": "100"
       },
       {
-        "en": "120",
-        "as": "120"
+        "en": "60",
+        "as": "60"
       },
       {
-        "en": "140",
-        "as": "140"
+        "en": "120",
+        "as": "120"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Factorise both numbers and take the highest common or lowest common power of each prime. For two numbers the product equals HCF x LCM, so the LCM is 1200 / 10 = 120; the answer is 120.",
-      "as": "দুয়োটা সংখ্যা উৎপাদকত ভাঙি প্ৰতি মৌলিকৰ সৰ্বোচ্চ বা সৰ্বনিম্ন ঘাত ল'ব লাগে। দুটা সংখ্যাৰ গুণফল = গ.সা.উ. x ল.সা.গু., সেয়ে ল.সা.গু. = 1200 / 10 = 120; উত্তৰটো 120।"
+      "en": "LCM = product/HCF = 1200/10 = 120, so the answer is 120. 120 times 10 gives back the product 1200 exactly.",
+      "as": "ল.সা.গু. = গুণফল/গ.সা.গু. = 1200/10 = 120; সেয়ে উত্তৰটো 120। 120 × 10 = 1200, গতিকে 120 শুদ্ধ; গ.সা.গু. 10 ৰে ভাগ কৰা হৈছে।"
     }
   },
   {
@@ -1717,8 +1717,8 @@
     },
     "options": [
       {
-        "en": "Five",
-        "as": "পাঁচটা"
+        "en": "Four",
+        "as": "চাৰিটা"
       },
       {
         "en": "Six",
@@ -1729,14 +1729,14 @@
         "as": "তিনিটা"
       },
       {
-        "en": "Four",
-        "as": "চাৰিটা"
+        "en": "Five",
+        "as": "পাঁচটা"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Factorise both numbers and take the highest common or lowest common power of each prime. The primes between 20 and 40 are 23, 29, 31 and 37, which is four; the answer is Four.",
-      "as": "দুয়োটা সংখ্যা উৎপাদকত ভাঙি প্ৰতি মৌলিকৰ সৰ্বোচ্চ বা সৰ্বনিম্ন ঘাত ল'ব লাগে। 20 ৰ পৰা 40 ৰ মাজৰ মৌলিক সংখ্যা 23, 29, 31 আৰু 37, অৰ্থাৎ চাৰিটা; উত্তৰটো চাৰি।"
+      "en": "The primes between 20 and 40 are 23, 29, 31 and 37, that is four. 21, 27, 33 and 39 are all divisible by three.",
+      "as": "20 আৰু 40 ৰ মাজৰ মৌলিক সংখ্যা 23, 29, 31, 37, অৰ্থাৎ চাৰিটা। 21, 27, 33, 39 তিনিৰে বিভাজ্য, সেয়ে মৌলিক নহয়।"
     }
   },
   {
@@ -1747,12 +1747,12 @@
     },
     "options": [
       {
-        "en": "11",
-        "as": "11"
-      },
-      {
         "en": "9",
         "as": "9"
+      },
+      {
+        "en": "11",
+        "as": "11"
       },
       {
         "en": "15",
@@ -1763,10 +1763,10 @@
         "as": "13"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Move the constants to one side and divide by the coefficient of x. x = 12 - 5 = 7, so 2x - 3 = 14 - 3 = 11; the answer is 11.",
-      "as": "ধ্ৰুৱকবোৰ এফালে নিয়াৰ পিছত x ৰ সহগেৰে ভাগ কৰিব লাগে। x = 12 - 5 = 7, সেয়ে 2x - 3 = 14 - 3 = 11; উত্তৰটো 11।"
+      "en": "x = 12 − 5 = 7, and 2 × 7 − 3 = 11. Subtracting five from twelve leaves seven, then double seven and take away three.",
+      "as": "x = 12 − 5 = 7, আৰু 2 × 7 − 3 = 11। 12 ৰ পৰা 5 বিয়োগ কৰিলে 7, তাৰ দুগুণৰ পৰা 3 বাদ। প্ৰথমে x উলিয়াই তাৰ পিছত 2x − 3 গণনা কৰা হয়।"
     }
   },
   {
@@ -1781,22 +1781,22 @@
         "as": "72 বৰ্গ ছেমি"
       },
       {
+        "en": "96 square cm",
+        "as": "96 বৰ্গ ছেমি"
+      },
+      {
         "en": "84 square cm",
         "as": "84 বৰ্গ ছেমি"
       },
       {
         "en": "78 square cm",
         "as": "78 বৰ্গ ছেমি"
-      },
-      {
-        "en": "96 square cm",
-        "as": "96 বৰ্গ ছেমি"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Substitute the given lengths into the standard formula for the shape. The area of a rectangle is length x breadth, so 12 x 7 = 84 square cm; the answer is 84 square cm.",
-      "as": "দিয়া জোখবোৰ আকৃতিৰ মান সূত্ৰত বহুৱাব লাগে। আয়তৰ কালি = দীঘ x প্ৰস্থ, সেয়ে 12 x 7 = 84 বৰ্গ ছেমি; উত্তৰটো 84 বৰ্গ ছেমি।"
+      "en": "Area = length × width = 12 × 7 = 84 square cm, so the answer is 84 square cm. 12 x 7 multiplies the two given sides.",
+      "as": "কালি = দীঘ × প্ৰস্থ = 12 × 7 = 84 বৰ্গ ছেমি; সেয়ে উত্তৰটো 84 বৰ্গ ছেমি। 12 আৰু 7 ৰ গুণফলেই কালি; বৰ্গ ছেমিত জোখা হয়।"
     }
   },
   {
@@ -1807,26 +1807,26 @@
     },
     "options": [
       {
-        "en": "128 square cm",
-        "as": "128 বৰ্গ ছেমি"
+        "en": "144 square cm",
+        "as": "144 বৰ্গ ছেমি"
       },
       {
         "en": "156 square cm",
         "as": "156 বৰ্গ ছেমি"
       },
       {
-        "en": "144 square cm",
-        "as": "144 বৰ্গ ছেমি"
+        "en": "128 square cm",
+        "as": "128 বৰ্গ ছেমি"
       },
       {
         "en": "196 square cm",
         "as": "196 বৰ্গ ছেমি"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Substitute the given lengths into the standard formula for the shape. A perimeter of 48 cm gives a side of 12 cm, and 12 x 12 = 144 square cm; the answer is 144 square cm.",
-      "as": "দিয়া জোখবোৰ আকৃতিৰ মান সূত্ৰত বহুৱাব লাগে। পৰিসীমা 48 ছেমি মানে বাহু 12 ছেমি, আৰু 12 x 12 = 144 বৰ্গ ছেমি; উত্তৰটো 144 বৰ্গ ছেমি।"
+      "en": "The side is 48/4 = 12 cm, so the area is 12 × 12 = 144 square cm; 128 and 156 are not the square of 12.",
+      "as": "বাহু 48/4 = 12 ছেমি হয়, গতিকে কালি 12 × 12 = 144 বৰ্গ ছেমি; 128 আৰু 156, 12 ৰ বৰ্গ নহয়, সেয়ে 144 শুদ্ধ।"
     }
   },
   {
@@ -1837,26 +1837,26 @@
     },
     "options": [
       {
-        "en": "120 degrees",
-        "as": "120 ডিগ্ৰী"
-      },
-      {
         "en": "60 degrees",
         "as": "60 ডিগ্ৰী"
+      },
+      {
+        "en": "90 degrees",
+        "as": "90 ডিগ্ৰী"
       },
       {
         "en": "80 degrees",
         "as": "80 ডিগ্ৰী"
       },
       {
-        "en": "90 degrees",
-        "as": "90 ডিগ্ৰী"
+        "en": "120 degrees",
+        "as": "120 ডিগ্ৰী"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Substitute the given lengths into the standard formula for the shape. The angles are x, 2x and 3x with 6x = 180, so x = 30 and the largest is 90 degrees; the answer is 90 degrees.",
-      "as": "দিয়া জোখবোৰ আকৃতিৰ মান সূত্ৰত বহুৱাব লাগে। কোণবোৰ x, 2x আৰু 3x, 6x = 180, সেয়ে x = 30 আৰু আটাইতকৈ ডাঙৰটো 90 ডিগ্ৰী; উত্তৰটো 90 ডিগ্ৰী।"
+      "en": "1 + 2 + 3 = 6 parts, so each part is 30 degrees and the largest angle is 3 × 30 = 90 degrees. The angles are 30, 60 and 90 degrees, adding to 180.",
+      "as": "1 + 2 + 3 = 6 ভাগ, গতিকে প্ৰতিভাগ 30 ডিগ্ৰী আৰু আটাইতকৈ ডাঙৰ কোণ 3 × 30 = 90 ডিগ্ৰী। তিনিও কোণৰ যোগফল 180 ডিগ্ৰী।"
     }
   },
   {
@@ -1867,8 +1867,8 @@
     },
     "options": [
       {
-        "en": "44 cm",
-        "as": "44 ছেমি"
+        "en": "22 cm",
+        "as": "22 ছেমি"
       },
       {
         "en": "154 cm",
@@ -1879,14 +1879,14 @@
         "as": "49 ছেমি"
       },
       {
-        "en": "22 cm",
-        "as": "22 ছেমি"
+        "en": "44 cm",
+        "as": "44 ছেমি"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Substitute the given lengths into the standard formula for the shape. The circumference is 2 x 22/7 x 7 = 44 cm; the answer is 44 cm.",
-      "as": "দিয়া জোখবোৰ আকৃতিৰ মান সূত্ৰত বহুৱাব লাগে। বৃত্তৰ পৰিধি = 2 x 22/7 x 7 = 44 ছেমি, সেয়ে শুদ্ধ উত্তৰটো 44 ছেমি।"
+      "en": "Circumference = 2 × 22/7 × 7 = 44 cm. The formula is 2 pi r, and area would be 154 square cm instead.",
+      "as": "বৃত্তৰ পৰিধিৰ সূত্ৰ 2πr; ইয়াত 2 × 22/7 × 7 = 44 ছেমি হয়, আনহাতে কালি হ'লে 154 বৰ্গ ছেমি পোৱা যায়।"
     }
   },
   {
@@ -1915,8 +1915,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Move the constants to one side and divide by the coefficient of x. Adding 7 gives 3x = 21, so x = 7; the answer is 7.",
-      "as": "ধ্ৰুৱকবোৰ এফালে নিয়াৰ পিছত x ৰ সহগেৰে ভাগ কৰিব লাগে। দুয়োফালে 7 যোগ কৰিলে 3x = 21, সেয়ে x = 7 আৰু শুদ্ধ উত্তৰটো 7।"
+      "en": "3x = 14 + 7 = 21, so x = 7, the answer. Add seven to both sides, then divide the result by three. Both sides stay equal when the same number is added.",
+      "as": "3x = 14 + 7 = 21, গতিকে x = 7। দুয়োফালে 7 যোগ কৰি 3 ৰে ভাগ কৰিলে x = 7 পোৱা যায়; 3 × 7 - 7 = 14। দুয়োফালে একেই ক্ৰিয়া কৰিলে সমীকৰণ সমান থাকে।"
     }
   },
   {
@@ -1945,8 +1945,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Substitute the given lengths into the standard formula for the shape. A quadrilateral splits into two triangles, and 2 x 180 = 360 degrees; the answer is 360 degrees.",
-      "as": "দিয়া জোখবোৰ আকৃতিৰ মান সূত্ৰত বহুৱাব লাগে। চতুৰ্ভুজ দুটা ত্ৰিভুজত ভাগ হয়, আৰু 2 x 180 = 360 ডিগ্ৰী; উত্তৰটো 360 ডিগ্ৰী।"
+      "en": "A quadrilateral splits into two triangles, so its angles add to 2 × 180 = 360 degrees. A pentagon would give 540 degrees instead.",
+      "as": "চতুৰ্ভুজক দুটা ত্ৰিভুজত ভগাব পাৰি, গতিকে কোণৰ যোগফল 2 × 180 = 360 ডিগ্ৰী। পঞ্চভুজৰ কোণৰ যোগফল 540 ডিগ্ৰী হয়।"
     }
   },
   {
@@ -1961,22 +1961,22 @@
         "as": "100 ঘন ছেমি"
       },
       {
-        "en": "150 cubic cm",
-        "as": "150 ঘন ছেমি"
+        "en": "125 cubic cm",
+        "as": "125 ঘন ছেমি"
       },
       {
         "en": "25 cubic cm",
         "as": "25 ঘন ছেমি"
       },
       {
-        "en": "125 cubic cm",
-        "as": "125 ঘন ছেমি"
+        "en": "150 cubic cm",
+        "as": "150 ঘন ছেমি"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Substitute the given lengths into the standard formula for the shape. The volume of a cube is side cubed, so 5 x 5 x 5 = 125 cubic cm; the answer is 125 cubic cm.",
-      "as": "দিয়া জোখবোৰ আকৃতিৰ মান সূত্ৰত বহুৱাব লাগে। ঘনকৰ আয়তন = বাহু^3, সেয়ে 5 x 5 x 5 = 125 ঘন ছেমি; উত্তৰটো 125 ঘন ছেমি।"
+      "en": "The volume of a cube is the side cubed, 5 × 5 × 5 = 125 cubic cm, so 100 and 150 are not cubes of 5.",
+      "as": "ঘনকৰ আয়তন = বাহু³ = 5 × 5 × 5 = 125 ঘন ছেমি হয়; 100 আৰু 150, 5 ৰ ঘন নহয়, সেয়ে উত্তৰটো 125 ঘন ছেমি।"
     }
   },
   {
@@ -1987,26 +1987,26 @@
     },
     "options": [
       {
-        "en": "8 : 15",
-        "as": "8 : 15"
+        "en": "6 : 15",
+        "as": "6 : 15"
       },
       {
         "en": "2 : 5",
         "as": "2 : 5"
       },
       {
-        "en": "3 : 5",
-        "as": "3 : 5"
+        "en": "8 : 15",
+        "as": "8 : 15"
       },
       {
-        "en": "6 : 15",
-        "as": "6 : 15"
+        "en": "3 : 5",
+        "as": "3 : 5"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "The parts of a ratio share one total, so find the value of a single part first. Making b the same in both ratios gives a : b : c = 8 : 12 : 15, so a : c = 8 : 15; the answer is 8 : 15.",
-      "as": "অনুপাতৰ ভাগবোৰে এটা মুঠ ভাগ কৰে, সেয়ে প্ৰথমে এভাগৰ মূল্য উলিয়াব লাগে। দুয়োটা অনুপাতত b একে কৰিলে a : b : c = 8 : 12 : 15, সেয়ে a : c = 8 : 15; উত্তৰটো 8 : 15।"
+      "en": "a : b = 2 : 3 and b : c = 4 : 5, so a : c = 8 : 15. Multiply the two ratios after making b equal: 2/3 × 4/5 = 8/15.",
+      "as": "a : b = 2 : 3 আৰু b : c = 4 : 5, গতিকে a : c = 8 : 15। b সমান কৰি দুয়ো অনুপাত পূৰণ কৰা হয়: 2/3 × 4/5 = 8/15।"
     }
   },
   {
@@ -2017,6 +2017,10 @@
     },
     "options": [
       {
+        "en": "3",
+        "as": "3"
+      },
+      {
         "en": "0",
         "as": "0"
       },
@@ -2025,18 +2029,14 @@
         "as": "1"
       },
       {
-        "en": "3",
-        "as": "3"
-      },
-      {
         "en": "2",
         "as": "2"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Move the constants to one side and divide by the coefficient of x. For x = 1 the reciprocal is also 1, and (1 + 1) / 2 = 1; the answer is 1.",
-      "as": "ধ্ৰুৱকবোৰ এফালে নিয়াৰ পিছত x ৰ সহগেৰে ভাগ কৰিব লাগে। x = 1 ৰ বাবে প্ৰতিলোমও 1, আৰু (1 + 1) / 2 = 1; উত্তৰটো 1।"
+      "en": "(x + 1/x)/2 = 1 gives x² − 2x + 1 = 0, that is x = 1, the answer. Any other number would leave the average above or below one.",
+      "as": "(x + 1/x)/2 = 1 ৰ পৰা x² − 2x + 1 = 0, অৰ্থাৎ x = 1। আন যিকোনো মান ল'লে গড় এতকৈ ওপৰ বা তললৈ যায়; সমীকৰণৰ মূল এটাই।"
     }
   },
   {
@@ -2047,6 +2047,10 @@
     },
     "options": [
       {
+        "en": "96 square cm",
+        "as": "96 বৰ্গ ছেমি"
+      },
+      {
         "en": "48 square cm",
         "as": "48 বৰ্গ ছেমি"
       },
@@ -2055,18 +2059,14 @@
         "as": "80 বৰ্গ ছেমি"
       },
       {
-        "en": "96 square cm",
-        "as": "96 বৰ্গ ছেমি"
-      },
-      {
         "en": "64 square cm",
         "as": "64 বৰ্গ ছেমি"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "A cube has six faces of 4 x 4 = 16 square cm each, so the total is 6 x 16 = 96 square cm; the answer is 96 square cm.",
-      "as": "ঘনকৰ ছয়খন পৃষ্ঠ, প্ৰতিখন 4 x 4 = 16 বৰ্গ ছেমি, সেয়ে মুঠ 6 x 16 = 96 বৰ্গ ছেমি; উত্তৰটো 96 বৰ্গ ছেমি।"
+      "en": "A cube has six square faces, and 6 × 4² = 96 square cm, the answer. Volume would be 64 cubic cm instead.",
+      "as": "ঘনকৰ ছয়টা বৰ্গ মুখ, 6 × 4² = 96 বৰ্গ ছেমি। আয়তন হ'লে 64 ঘন ছেমি, ইয়াত পৃষ্ঠকালিহে সোধা; ছয়টা বৰ্গ মুখ।"
     }
   },
   {
@@ -2095,8 +2095,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Arrange the data in order before taking the median, and count repeats for the mode. Six values in order have two middle ones, 9 and 11, so the median is their mean 10; the answer is 10.",
-      "as": "মধ্যমা উলিওৱাৰ আগতে তথ্য সজাই ল'ব লাগে, আৰু বহুলকৰ বাবে পুনৰাবৃত্তি গণিব লাগে। ছয়টা মান সজাই ৰাখিলে মাজৰ দুটা 9 আৰু 11, সেয়ে মধ্যমা তেওঁলোকৰ গড় 10; উত্তৰটো 10।"
+      "en": "With six values the median is (9 + 11)/2 = 10. The two middle values are 9 and 11, and their average is the median.",
+      "as": "ছয়টা মানৰ মধ্যমা = (9 + 11)/2 = 10। মাজৰ দুটা মান 9 আৰু 11, তাৰ গড়েই মধ্যমা। ছয়টা মানৰ বাবে মাজৰ দুটাৰ গড় লোৱা হয়।"
     }
   },
   {
@@ -2107,26 +2107,26 @@
     },
     "options": [
       {
-        "en": "6",
-        "as": "6"
+        "en": "8",
+        "as": "8"
       },
       {
         "en": "4",
         "as": "4"
       },
       {
-        "en": "8",
-        "as": "8"
+        "en": "6",
+        "as": "6"
       },
       {
         "en": "7",
         "as": "7"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Arrange the data in order before taking the median, and count repeats for the mode. The value 6 appears three times, more often than any other, so the mode is 6; the answer is 6.",
-      "as": "মধ্যমা উলিওৱাৰ আগতে তথ্য সজাই ল'ব লাগে, আৰু বহুলকৰ বাবে পুনৰাবৃত্তি গণিব লাগে। 6 মান তিনিবাৰ আছে, আন যিকোনোতকৈ বেছি, সেয়ে বহুলক 6; উত্তৰটো 6।"
+      "en": "6 appears three times while every other value appears once, so the mode is 6. No other value repeats in the list.",
+      "as": "6 তিনিবাৰ আহিছে, বাকীবোৰ এবাৰহে; সেয়ে প্ৰচলক 6। তালিকাত আন কোনো মানৰ পুনৰাবৃত্তি নাই; মুঠ সাতটা মান আছে।"
     }
   },
   {
@@ -2141,22 +2141,22 @@
         "as": "26"
       },
       {
-        "en": "28",
-        "as": "28"
+        "en": "30",
+        "as": "30"
       },
       {
         "en": "24",
         "as": "24"
       },
       {
-        "en": "30",
-        "as": "30"
+        "en": "28",
+        "as": "28"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "The average is the total divided by how many values there are, so find the total first. The five numbers total 100 and the remaining four total 4 x 18 = 72, so the removed number is 28; the answer is 28.",
-      "as": "গড় মানে মুঠ যোগফলক মানৰ সংখ্যাৰে ভাগ কৰা, সেয়ে প্ৰথমে মুঠ উলিয়াব লাগে। পাঁচ সংখ্যাৰ মুঠ 100 আৰু বাকী চাৰিটাৰ মুঠ 4 x 18 = 72, সেয়ে আঁতৰোৱা সংখ্যাটো 28; উত্তৰটো 28।"
+      "en": "The five numbers total 100 and the four left total 72, so the removed number is 28. The total falls from 100 to 72 when the number is removed.",
+      "as": "পাঁচটা সংখ্যাৰ যোগফল 100, বাকী চাৰিটাৰ 72; গতিকে আঁতৰোৱা সংখ্যা 28। 100 ৰ পৰা 72 বিয়োগ কৰিলে 28 পোৱা যায়।"
     }
   },
   {
@@ -2185,8 +2185,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The parts of a ratio share one total, so find the value of a single part first. The share of Rs 900 in Rs 3600 is one quarter, so the angle is 360 / 4 = 90 degrees; the answer is 90 degrees.",
-      "as": "অনুপাতৰ ভাগবোৰে এটা মুঠ ভাগ কৰে, সেয়ে প্ৰথমে এভাগৰ মূল্য উলিয়াব লাগে। 3600 টকাত 900 টকাৰ অংশ চাৰিভাগৰ এভাগ, সেয়ে কোণ 360 / 4 = 90 ডিগ্ৰী; উত্তৰটো 90 ডিগ্ৰী।"
+      "en": "900/3600 = 1/4, and 1/4 × 360 = 90 degrees, so the answer is 90 degrees. The angle is the share of the whole circle.",
+      "as": "900/3600 = 1/4, আৰু 1/4 × 360 = 90 ডিগ্ৰী। 900 টকা 3600 টকাৰ এচতুৰ্থাংশ, গতিকে এচতুৰ্থাংশ বৃত্ত; 360/4 = 90।"
     }
   },
   {
@@ -2197,26 +2197,26 @@
     },
     "options": [
       {
-        "en": "25",
-        "as": "25"
-      },
-      {
         "en": "18",
         "as": "18"
+      },
+      {
+        "en": "22",
+        "as": "22"
       },
       {
         "en": "20",
         "as": "20"
       },
       {
-        "en": "22",
-        "as": "22"
+        "en": "25",
+        "as": "25"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Arrange the data in order before taking the median, and count repeats for the mode. The range is the largest value minus the smallest, 25 - 3 = 22; the answer is 22.",
-      "as": "মধ্যমা উলিওৱাৰ আগতে তথ্য সজাই ল'ব লাগে, আৰু বহুলকৰ বাবে পুনৰাবৃত্তি গণিব লাগে। পৰিসৰ = আটাইতকৈ ডাঙৰ বিয়োগ আটাইতকৈ সৰু = 25 - 3 = 22; উত্তৰটো 22।"
+      "en": "The range is the largest value minus the smallest, 25 − 3 = 22, so the answer is 22 and not 25 or 20.",
+      "as": "পৰিসৰ মানে আটাইতকৈ ডাঙৰ মানৰ পৰা আটাইতকৈ সৰু মান বিয়োগ কৰা: 25 − 3 = 22; 25 বা 20 নহয়, সেয়ে উত্তৰটো 22।"
     }
   },
   {
@@ -2227,26 +2227,26 @@
     },
     "options": [
       {
-        "en": "10.5",
-        "as": "10.5"
+        "en": "12",
+        "as": "12"
       },
       {
-        "en": "11",
-        "as": "11"
+        "en": "10.5",
+        "as": "10.5"
       },
       {
         "en": "10",
         "as": "10"
       },
       {
-        "en": "12",
-        "as": "12"
+        "en": "11",
+        "as": "11"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "The average is the total divided by how many values there are, so find the total first. The first 20 natural numbers add to 210, so the mean is 210 / 20 = 10.5; the answer is 10.5.",
-      "as": "গড় মানে মুঠ যোগফলক মানৰ সংখ্যাৰে ভাগ কৰা, সেয়ে প্ৰথমে মুঠ উলিয়াব লাগে। প্ৰথম 20 স্বাভাৱিক সংখ্যাৰ যোগফল 210, সেয়ে গড় 210 / 20 = 10.5; উত্তৰটো 10.5।"
+      "en": "The mean of 1 to 20 is (1 + 20)/2 = 10.5, so the answer is 10.5. The pairs average eleven each and there are ten such pairs.",
+      "as": "1 ৰ পৰা 20 লৈ গড় = (1 + 20)/2 = 10.5। প্ৰথম আৰু শেষৰ যোগফল 21, গতিকে গড় 10.5; এনে দহটা যোৰ আছে। সূত্ৰ (প্ৰথম + শেষ)/2।"
     }
   },
   {
@@ -2261,22 +2261,22 @@
         "as": "10"
       },
       {
-        "en": "8",
-        "as": "8"
+        "en": "6",
+        "as": "6"
       },
       {
         "en": "7",
         "as": "7"
       },
       {
-        "en": "6",
-        "as": "6"
+        "en": "8",
+        "as": "8"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Arrange the data in order before taking the median, and count repeats for the mode. Seven values in order put 8 in the middle, so the median is 8; the answer is 8.",
-      "as": "মধ্যমা উলিওৱাৰ আগতে তথ্য সজাই ল'ব লাগে, আৰু বহুলকৰ বাবে পুনৰাবৃত্তি গণিব লাগে। সজোৱা সাতটা মানৰ মাজত 8 পৰে, সেয়ে মধ্যমা 8; উত্তৰটো 8।"
+      "en": "The seven values are already in order, so the fourth one, 8, is the median. Seven values have the fourth one in the middle.",
+      "as": "সাতটা মান ক্ৰমে সজা আছে, গতিকে চতুৰ্থটো 8 মধ্যমা। সাতটা মানৰ ভিতৰত চতুৰ্থটোৱেই মাজত পৰে; ক্ৰমে সজা আছে।"
     }
   },
   {
@@ -2305,8 +2305,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The average is the total divided by how many values there are, so find the total first. Eight observations total 200 and with 34 the total is 234 over nine, so the new mean is 26; the answer is 26.",
-      "as": "গড় মানে মুঠ যোগফলক মানৰ সংখ্যাৰে ভাগ কৰা, সেয়ে প্ৰথমে মুঠ উলিয়াব লাগে। আঠ নিৰীক্ষণৰ মুঠ 200, 34 যোগ দিলে নটাত 234, সেয়ে নতুন গড় 26; উত্তৰটো 26।"
+      "en": "The first eight observations total 8 × 25 = 200, so the new mean is (200 + 34)/9 = 26, not 25.5 or 27.",
+      "as": "আগৰ আঠটাৰ মুঠ 8 × 25 = 200 হয়; নতুন মুঠ 234, গতিকে নতুন গড় 234/9 = 26, 25.5 বা 27 নহয়, সেয়ে 26 শুদ্ধ।"
     }
   },
   {
@@ -2335,8 +2335,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The average is the total divided by how many values there are, so find the total first. The three numbers total 120 and the first two total 70, so the third is 50; the answer is 50.",
-      "as": "গড় মানে মুঠ যোগফলক মানৰ সংখ্যাৰে ভাগ কৰা, সেয়ে প্ৰথমে মুঠ উলিয়াব লাগে। তিনিটা সংখ্যাৰ মুঠ 120 আৰু প্ৰথম দুটাৰ 70, সেয়ে তৃতীয়টো 50; উত্তৰটো 50।"
+      "en": "The three numbers total 120 and the first two total 70, so the third is 50, the answer. The total of three numbers is three times forty.",
+      "as": "তিনিটা সংখ্যাৰ যোগফল 120, প্ৰথম দুটাৰ 70; গতিকে তৃতীয়টো 50। তিনি সংখ্যাৰ যোগফল তিনি গুণ চল্লিশ; 40 × 3 = 120।"
     }
   },
   {
@@ -2347,26 +2347,26 @@
     },
     "options": [
       {
-        "en": "37.5 per cent",
-        "as": "37.5 শতাংশ"
-      },
-      {
         "en": "42.5 per cent",
         "as": "42.5 শতাংশ"
+      },
+      {
+        "en": "35 per cent",
+        "as": "35 শতাংশ"
       },
       {
         "en": "40 per cent",
         "as": "40 শতাংশ"
       },
       {
-        "en": "35 per cent",
-        "as": "35 শতাংশ"
+        "en": "37.5 per cent",
+        "as": "37.5 শতাংশ"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "A percentage is a fraction out of 100, so convert it before multiplying. Out of 40 students 15 failed, and 15 / 40 x 100 = 37.5; the answer is 37.5 per cent.",
-      "as": "শতাংশ মানে 100 ৰ ভগ্নাংশ, সেয়ে পূৰণৰ আগতে ৰূপান্তৰ কৰিব লাগে। 40 ছাত্ৰৰ 15 অনুত্তীৰ্ণ, আৰু 15 / 40 x 100 = 37.5; উত্তৰটো 37.5 শতাংশ।"
+      "en": "15 of 40 failed, and 15/40 × 100 = 37.5 per cent. Twenty five passed and fifteen failed, and fifteen of forty is three eighths.",
+      "as": "40 জনৰ 15 জন অনুত্তীৰ্ণ, আৰু 15/40 × 100 = 37.5 শতাংশ। 25 উত্তীৰ্ণ আৰু 15 অনুত্তীৰ্ণ; চল্লিশৰ পোন্ধৰ ভাগ।"
     }
   },
   {
@@ -2395,8 +2395,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Work with the numbers as given and check the result against the options. The first ten odd numbers are 1 to 19 and their sum is 10^2 = 100; the answer is 100.",
-      "as": "দিয়া সংখ্যাৰে গণনা কৰি ফলাফল বিকল্পৰ সৈতে মিলাই চাব লাগে। প্ৰথম দহ অযুগ্ম সংখ্যা 1 ৰ পৰা 19, যাৰ যোগফল 10^2 = 100; উত্তৰটো 100।"
+      "en": "The first n odd numbers add to n², and 10² = 100. The odd numbers are 1, 3, 5 up to 19, and they add to one hundred.",
+      "as": "প্ৰথম n টা অযুগ্ম সংখ্যাৰ যোগফল n², আৰু 10² = 100। অযুগ্ম সংখ্যা 1, 3, 5 ৰ পৰা 19 লৈ, যোগফল এশ। 1+3+5+7+9+11+13+15+17+19 যোগ কৰা হৈছে।"
     }
   },
   {
@@ -2407,26 +2407,26 @@
     },
     "options": [
       {
-        "en": "84",
-        "as": "84"
+        "en": "78",
+        "as": "78"
       },
       {
         "en": "98",
         "as": "98"
       },
       {
-        "en": "91",
-        "as": "91"
+        "en": "84",
+        "as": "84"
       },
       {
-        "en": "78",
-        "as": "78"
+        "en": "91",
+        "as": "91"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "The average is the total divided by how many values there are, so find the total first. The total of seven numbers with mean 13 is 7 x 13 = 91; the answer is 91.",
-      "as": "গড় মানে মুঠ যোগফলক মানৰ সংখ্যাৰে ভাগ কৰা, সেয়ে প্ৰথমে মুঠ উলিয়াব লাগে। গড় 13 ৰ সাত সংখ্যাৰ মুঠ 7 x 13 = 91; উত্তৰটো 91।"
+      "en": "The total is the mean times the number of items: 7 × 13 = 91, so 84, 78 and 98 do not fit the given data.",
+      "as": "মুঠ = গড় × সংখ্যা = 7 × 13 = 91 হয়; 84, 78 আৰু 98 ৰে এই চৰ্ত পূৰণ নহয়, গতিকে উত্তৰটো 91, সেয়ে 91 শুদ্ধ।"
     }
   },
   {
@@ -2455,17 +2455,25 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "A percentage is a fraction out of 100, so convert it before multiplying. If 60 per cent is spent then 40 per cent is saved, so the income is 4000 / 0.4 = 10000; the answer is Rs 10000.",
-      "as": "শতাংশ মানে 100 ৰ ভগ্নাংশ, সেয়ে পূৰণৰ আগতে ৰূপান্তৰ কৰিব লাগে। 60 শতাংশ খৰচ হ'লে 40 শতাংশ সাঁচ, সেয়ে আয় 4000 / 0.4 = 10000; উত্তৰটো 10000 টকা।"
+      "en": "Savings are 40 per cent of income, so income = 4000/0.40 = Rs 10000, the answer. He spends sixty per cent and keeps forty per cent.",
+      "as": "সঞ্চয় আয়ৰ 40 শতাংশ, গতিকে আয় = 4000/0.40 = 10000 টকা। তেওঁ 60 শতাংশ খৰচ কৰি 40 শতাংশ ৰাখে; 40% = 4000।"
     }
   },
   {
     "id": "elementary-mathematics-x083",
     "q": {
-      "en": "What is the difference between the compound interest and the simple interest on Rs 2000 for 2 years at 20 per cent per annum?",
-      "as": "2000 টকাৰ ওপৰত বছৰি 20 শতাংশ হাৰে 2 বছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য কিমান?"
+      "en": "What is the difference between the compound interest and simple interest on Rs 8000 for 2 years at 20 per cent per annum?",
+      "as": "বছৰি 20 শতাংশ হাৰত 8000 টকাৰ দুবছৰৰ চক্ৰবৃদ্ধি সুত আৰু সৰল সুতৰ পাৰ্থক্য কিমান?"
     },
     "options": [
+      {
+        "en": "Rs 100",
+        "as": "100 টকা"
+      },
+      {
+        "en": "Rs 320",
+        "as": "320 টকা"
+      },
       {
         "en": "Rs 80",
         "as": "80 টকা"
@@ -2473,20 +2481,12 @@
       {
         "en": "Rs 120",
         "as": "120 টকা"
-      },
-      {
-        "en": "Rs 100",
-        "as": "100 টকা"
-      },
-      {
-        "en": "Rs 60",
-        "as": "60 টকা"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Compound interest multiplies the sum by (1 + r/100) once for every year. Simple interest is 2000 x 20 x 2 / 100 = 800 and compound interest is 880, so the difference is 80; the answer is Rs 80.",
-      "as": "চক্ৰবৃদ্ধি সুতত প্ৰতি বছৰে ধন (1 + r/100) ৰে পূৰণ হয়। সৰল সুত 2000 x 20 x 2 / 100 = 800 আৰু চক্ৰবৃদ্ধি সুত 880, সেয়ে পাৰ্থক্য 80; উত্তৰটো 80 টকা।"
+      "en": "Simple interest is 8000 × 20 × 2/100 = 3200 and compound interest is 8000 × 1.2² − 8000 = 3520, so the difference is Rs 320.",
+      "as": "সৰল সুত 8000 × 20 × 2/100 = 3200 আৰু চক্ৰবৃদ্ধি সুত 8000 × 1.2² − 8000 = 3520; গতিকে পাৰ্থক্য 320 টকা।"
     }
   },
   {
@@ -2497,26 +2497,26 @@
     },
     "options": [
       {
-        "en": "360 m",
-        "as": "360 মি"
-      },
-      {
         "en": "400 m",
         "as": "400 মি"
+      },
+      {
+        "en": "480 m",
+        "as": "480 মি"
       },
       {
         "en": "420 m",
         "as": "420 মি"
       },
       {
-        "en": "480 m",
-        "as": "480 মি"
+        "en": "360 m",
+        "as": "360 মি"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Speed is distance divided by time, and 1 km/h is the same as 5/18 m/s. 72 km/h is 72 x 5 / 18 = 20 m/s, and 20 x 20 = 400 m in 20 seconds; the answer is 400 m.",
-      "as": "গতি = দূৰত্ব / সময়, আৰু 1 কিমি/ঘণ্টা = 5/18 মি/ছে। 72 কিমি/ঘণ্টা = 72 x 5 / 18 = 20 মি/ছে, আৰু 20 ছেকেণ্ডত 20 x 20 = 400 মি; উত্তৰটো 400 মি।"
+      "en": "72 km/h is 20 m/s, and 20 × 20 = 400 m, so the train covers 400 m. Twenty metres a second over twenty seconds.",
+      "as": "72 কিমি/ঘণ্টা = 20 মিটাৰ/ছেকেণ্ড, আৰু 20 × 20 = 400 মিটাৰ; সেয়ে ৰেলগাড়ীয়ে 400 মিটাৰ যায়। ছেকেণ্ডত 20 মিটাৰ হাৰে 20 ছেকেণ্ডত 400 মিটাৰ।"
     }
   },
   {
@@ -2527,26 +2527,26 @@
     },
     "options": [
       {
-        "en": "Rs 750",
-        "as": "750 টকা"
+        "en": "Rs 720",
+        "as": "720 টকা"
       },
       {
         "en": "Rs 700",
         "as": "700 টকা"
       },
       {
-        "en": "Rs 720",
-        "as": "720 টকা"
-      },
-      {
         "en": "Rs 780",
         "as": "780 টকা"
+      },
+      {
+        "en": "Rs 750",
+        "as": "750 টকা"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Profit and loss per cent are measured on the cost price, so divide the gain or loss by cost. A 20 per cent discount takes off 180, so the selling price is 900 - 180 = 720; the answer is Rs 720.",
-      "as": "লাভ-লোকচানৰ শতাংশ ক্ৰয় মূল্যৰ ওপৰত মাপা হয়, সেয়ে লাভ বা লোকচান ক্ৰয় মূল্যৰে ভাগ কৰিব লাগে। 20 শতাংশ ৰেহাইত 180 কমে, সেয়ে বিক্ৰী মূল্য 900 - 180 = 720; উত্তৰটো 720 টকা।"
+      "en": "Selling price = 900 × 0.80 = Rs 720, so the answer is Rs 720. A discount of twenty per cent leaves eighty per cent.",
+      "as": "বিক্ৰয় মূল্য = 900 × 0.80 = 720 টকা। 20 শতাংশ ৰেহাইৰ পিছত 80 শতাংশ থাকে; 900 ৰ 80 শতাংশ = 720 টকা। ৰেহাই দিওঁতে দাম কমি যায়, সেইটোৱেই ৰীতি।"
     }
   },
   {
@@ -2565,18 +2565,18 @@
         "as": "30"
       },
       {
-        "en": "36",
-        "as": "36"
-      },
-      {
         "en": "27",
         "as": "27"
+      },
+      {
+        "en": "36",
+        "as": "36"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Move the constants to one side and divide by the coefficient of x. Adding the two equations gives 2x = 54, so the larger number is 27; the answer is 27.",
-      "as": "ধ্ৰুৱকবোৰ এফালে নিয়াৰ পিছত x ৰ সহগেৰে ভাগ কৰিব লাগে। দুয়োটা সমীকৰণ যোগ কৰিলে 2x = 54, সেয়ে ডাঙৰ সংখ্যাটো 27; উত্তৰটো 27।"
+      "en": "Larger = (45 + 9)/2 = 27 and the smaller is 18, so the answer is 27. The two numbers are 27 and 18, and 27 - 18 = 9.",
+      "as": "ডাঙৰ সংখ্যা = (45 + 9)/2 = 27, সৰুটো 18; সেয়ে উত্তৰটো 27। 27 - 18 = 9, গতিকে দুয়ো চৰ্ত পূৰ হয়; সৰু সংখ্যা 18।"
     }
   },
   {
@@ -2587,12 +2587,12 @@
     },
     "options": [
       {
-        "en": "60 minutes",
-        "as": "60 মিনিট"
-      },
-      {
         "en": "45 minutes",
         "as": "45 মিনিট"
+      },
+      {
+        "en": "60 minutes",
+        "as": "60 মিনিট"
       },
       {
         "en": "40 minutes",
@@ -2603,10 +2603,10 @@
         "as": "50 মিনিট"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "The pipe fills 1/20 and the leak empties 1/30 in a minute, so the net rate is 1/60 and the tank fills in 60 minutes; the answer is 60 minutes.",
-      "as": "পাইপে মিনিটত 1/20 ভৰায় আৰু বান্ধে 1/30 উলিয়ায়, সেয়ে নিট 1/60 আৰু tank 60 মিনিটত ভৰে; উত্তৰটো 60 মিনিট।"
+      "en": "Net rate = 1/20 - 1/30 = 1/60, so the tank fills in 60 minutes, the answer. The leak takes thirty minutes to empty the tank.",
+      "as": "মুঠ হাৰ = 1/20 - 1/30 = 1/60, গতিকে টেংকী 60 মিনিটত ভৰে। লিকটোৱে 30 মিনিটত টেংকী খালী কৰে; 1/20 - 1/30 = 1/60।"
     }
   },
   {
@@ -2635,8 +2635,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Work with the numbers as given and check the result against the options. Three quarters of 200 is 150, and two fifths of 150 is 60; the answer is 60.",
-      "as": "দিয়া সংখ্যাৰে গণনা কৰি ফলাফল বিকল্পৰ সৈতে মিলাই চাব লাগে। 200 ৰ তিনি চতুৰ্থাংশ 150, আৰু 150 ৰ দুটা পঞ্চমাংশ 60; উত্তৰটো 60।"
+      "en": "3/4 of 200 = 150 and 2/5 of 150 = 60, so the answer is 60. Multiply the two fractions first: 3/10 of 200.",
+      "as": "200 ৰ 3/4 = 150 আৰু 150 ৰ 2/5 = 60; সেয়ে উত্তৰটো 60। প্ৰথমে 3/4 কৰি পিছত 2/5 কৰা হয়; 150 ৰ পৰা 60 পোৱা যায়।"
     }
   },
   {
@@ -2665,8 +2665,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Simple interest is principal x rate x time / 100, with the rate per cent per annum. Using 900 = P x 6 x 5 / 100 gives P = 900 x 100 / 30 = 3000; the answer is Rs 3000.",
-      "as": "সৰল সুত = মূলধন x হাৰ x সময় / 100, য'ত হাৰ বছৰি শতাংশত। 900 = P x 6 x 5 / 100 ৰ পৰা P = 900 x 100 / 30 = 3000; উত্তৰটো 3000 টকা।"
+      "en": "The principal is 900 × 100/(6 × 5) = Rs 3000, so Rs 2000 and Rs 2500 would earn a much smaller interest.",
+      "as": "মূলধন = 900 × 100/(6 × 5) = 3000 টকা; 2000 বা 2500 টকাত সুত কম হ'ব, গতিকে উত্তৰটো 3000 টকা, সেয়ে 3000 শুদ্ধ।"
     }
   },
   {
@@ -2685,18 +2685,18 @@
         "as": "120 ডিগ্ৰী"
       },
       {
-        "en": "45 degrees",
-        "as": "45 ডিগ্ৰী"
-      },
-      {
         "en": "90 degrees",
         "as": "90 ডিগ্ৰী"
+      },
+      {
+        "en": "45 degrees",
+        "as": "45 ডিগ্ৰী"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Each hour mark is 30 degrees and at three o'clock the hands are three marks apart, so 3 x 30 = 90 degrees; the answer is 90 degrees.",
-      "as": "প্ৰতি ঘণ্টাৰ চিহ্ন 30 ডিগ্ৰী আৰু তিনি বজাত কাঁটাই তিনি চিহ্নৰ ব্যৱধান, সেয়ে 3 x 30 = 90 ডিগ্ৰী; উত্তৰটো 90 ডিগ্ৰী।"
+      "en": "At 3 o'clock the hands are three hour marks apart, and 3 × 30 = 90 degrees, the answer. The hour hand covers thirty degrees each hour.",
+      "as": "3 বজাত কাঁইডাল দুটা তিনি ঘৰ ব্যস্তানত; 3 × 30 = 90 ডিগ্ৰী। ঘণ্টাৰ কাঁইডালে প্ৰতি ঘণ্টাত 30 ডিগ্ৰী ঘূৰে; 3 × 30 = 90।"
     }
   },
   {
@@ -2725,8 +2725,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The average is the total divided by how many values there are, so find the total first. The four numbers add to 120, so the average is 120 / 4 = 30; the answer is 30.",
-      "as": "গড় মানে মুঠ যোগফলক মানৰ সংখ্যাৰে ভাগ কৰা, সেয়ে প্ৰথমে মুঠ উলিয়াব লাগে। চাৰিটা সংখ্যাৰ যোগফল 120, সেয়ে গড় 120 / 4 = 30; উত্তৰটো 30।"
+      "en": "Sum = 15 + 25 + 35 + 45 = 120, and 120/4 = 30, so the answer is 30. The middle value is the average of these four.",
+      "as": "যোগফল = 15 + 25 + 35 + 45 = 120, আৰু 120/4 = 30; সেয়ে উত্তৰটো 30। চাৰিটা মানৰ মাজৰ মানেই গড়; যোগফল 120।"
     }
   },
   {
@@ -2737,10 +2737,6 @@
     },
     "options": [
       {
-        "en": "Rs 180",
-        "as": "180 টকা"
-      },
-      {
         "en": "Rs 160",
         "as": "160 টকা"
       },
@@ -2749,14 +2745,18 @@
         "as": "170 টকা"
       },
       {
+        "en": "Rs 180",
+        "as": "180 টকা"
+      },
+      {
         "en": "Rs 150",
         "as": "150 টকা"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "The parts of a ratio share one total, so find the value of a single part first. One pencil costs 96 / 12 = 8 rupees, so twenty cost 20 x 8 = 160; the answer is Rs 160.",
-      "as": "অনুপাতৰ ভাগবোৰে এটা মুঠ ভাগ কৰে, সেয়ে প্ৰথমে এভাগৰ মূল্য উলিয়াব লাগে। এটা পেঞ্চিলৰ দাম 96 / 12 = 8 টকা, সেয়ে কুৰিটাৰ 20 x 8 = 160 টকা; উত্তৰটো 160 টকা।"
+      "en": "Each pencil costs 96/12 = Rs 8, so 20 pencils cost 20 × 8 = Rs 160; the other options need a higher unit price.",
+      "as": "প্ৰতিটো পেঞ্চিলৰ দাম 96/12 = 8 টকা, গতিকে 20 টাৰ দাম 20 × 8 = 160 টকা; বাকী উত্তৰবোৰত একক দাম বেছি হয়।"
     }
   },
   {
@@ -2775,18 +2775,18 @@
         "as": "144 বৰ্গ ছেমি"
       },
       {
-        "en": "72 square cm",
-        "as": "72 বৰ্গ ছেমি"
-      },
-      {
         "en": "64 square cm",
         "as": "64 বৰ্গ ছেমি"
+      },
+      {
+        "en": "72 square cm",
+        "as": "72 বৰ্গ ছেমি"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Substitute the given lengths into the standard formula for the shape. The area of a triangle is half base x height, so 0.5 x 16 x 9 = 72 square cm; the answer is 72 square cm.",
-      "as": "দিয়া জোখবোৰ আকৃতিৰ মান সূত্ৰত বহুৱাব লাগে। ত্ৰিভুজৰ কালি = ½ x ভূমি x উচ্চতা, সেয়ে 0.5 x 16 x 9 = 72 বৰ্গ ছেমি; উত্তৰটো 72 বৰ্গ ছেমি।"
+      "en": "Area = 1/2 × base × height = 1/2 × 16 × 9 = 72 square cm, so the answer is 72 square cm. The height is measured at right angles to the base.",
+      "as": "কালি = 1/2 × ভূমি × উচ্চতা = 1/2 × 16 × 9 = 72 বৰ্গ ছেমি; সেয়ে উত্তৰটো 72 বৰ্গ ছেমি। উচ্চতা ভূমিৰ লগত সমকোণত জোখা হয়।"
     }
   },
   {
@@ -2815,8 +2815,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Move the constants to one side and divide by the coefficient of x. Subtracting 15 from 55 gives 40; the answer is 40.",
-      "as": "ধ্ৰুৱকবোৰ এফালে নিয়াৰ পিছত বিয়োগ কৰিব লাগে। 55 ৰ পৰা 15 বিয়োগ কৰিলে 40 পোৱা যায়, সেয়ে উত্তৰটো 40।"
+      "en": "The number plus 15 equals 55, so the number is 55 − 15 = 40, and 30, 35 or 45 do not satisfy the condition.",
+      "as": "সংখ্যাটোৰ লগত 15 যোগ কৰিলে 55 হয়, গতিকে সংখ্যাটো 55 − 15 = 40; 30, 35 বা 45 ৰে এই চৰ্ত পূৰণ নহয়, সেয়ে 40 শুদ্ধ।"
     }
   },
   {
@@ -2827,26 +2827,26 @@
     },
     "options": [
       {
-        "en": "3",
-        "as": "3"
-      },
-      {
         "en": "4",
         "as": "4"
+      },
+      {
+        "en": "5",
+        "as": "5"
       },
       {
         "en": "2",
         "as": "2"
       },
       {
-        "en": "5",
-        "as": "5"
+        "en": "3",
+        "as": "3"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Move the constants to one side and divide by the coefficient of x. With y = 2 the equation is 2x + 6 = 12, so 2x = 6 and x = 3; the answer is 3.",
-      "as": "ধ্ৰুৱকবোৰ এফালে নিয়াৰ পিছত x ৰ সহগেৰে ভাগ কৰিব লাগে। y = 2 দিলে 2x + 6 = 12, সেয়ে 2x = 6 আৰু x = 3; উত্তৰটো 3।"
+      "en": "2x = 12 − 3 × 2 = 6, so x = 3, the answer. Substituting y = 2 gives 2x + 6 = 12, so 2x = 6 and x is three.",
+      "as": "2x = 12 − 3 × 2 = 6, গতিকে x = 3। y = 2 বহুৱালে 2x + 6 = 12 হয়; তাৰ পৰা 2x = 6, অৰ্থাৎ x = 3। ইয়াৰ পৰাই x ৰ মান পোৱা যায়।"
     }
   },
   {
@@ -2857,26 +2857,26 @@
     },
     "options": [
       {
-        "en": "Rs 650",
-        "as": "650 টকা"
-      },
-      {
         "en": "Rs 600",
         "as": "600 টকা"
+      },
+      {
+        "en": "Rs 700",
+        "as": "700 টকা"
       },
       {
         "en": "Rs 500",
         "as": "500 টকা"
       },
       {
-        "en": "Rs 700",
-        "as": "700 টকা"
+        "en": "Rs 650",
+        "as": "650 টকা"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Simple interest is principal x rate x time / 100, with the rate per cent per annum. Simple interest is 2500 x 12 x 2 / 100 = 600; the answer is Rs 600.",
-      "as": "সৰল সুত = মূলধন x হাৰ x সময় / 100, য'ত হাৰ বছৰি শতাংশত। সৰল সুত = 2500 x 12 x 2 / 100 = 600; উত্তৰটো 600 টকা।"
+      "en": "SI = 2500 × 12 × 2/100 = Rs 600. Two years at twelve per cent gives 24 per cent of 2500, so 600 fits.",
+      "as": "সৰল সুদ = 2500 × 12 × 2/100 = 600 টকা। 12 শতাংশত দুবছৰত 2500 ৰ 24 শতাংশ, গতিকে 600। 2500 × 12 × 2 / 100।"
     }
   },
   {
@@ -2905,8 +2905,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The parts of a ratio share one total, so find the value of a single part first. Twenty-five kilograms at Rs 40 a kilogram cost 25 x 40 = 1000; the answer is Rs 1000.",
-      "as": "অনুপাতৰ ভাগবোৰে এটা মুঠ ভাগ কৰে, সেয়ে প্ৰথমে এভাগৰ মূল্য উলিয়াব লাগে। পঁচিশ কিলোগ্ৰামৰ দাম 25 x 40 = 1000 টকা; উত্তৰটো 1000 টকা।"
+      "en": "25 × 40 = 1000, so the total cost is Rs 1000. Rice costs forty rupees for each kilogram, so twenty five times forty.",
+      "as": "25 × 40 = 1000, গতিকে মুঠ খৰচ 1000 টকা। প্ৰতি কিলো 40 টকা, গতিকে 25 কিলোগ্ৰামৰ বাবে 40 ক 25 ৰে গুণ কৰা হয়।"
     }
   },
   {
@@ -2917,26 +2917,26 @@
     },
     "options": [
       {
-        "en": "12 cm",
-        "as": "12 ছেমি"
+        "en": "10 cm",
+        "as": "10 ছেমি"
       },
       {
         "en": "15 cm",
         "as": "15 ছেমি"
       },
       {
-        "en": "8 cm",
-        "as": "8 ছেমি"
+        "en": "12 cm",
+        "as": "12 ছেমি"
       },
       {
-        "en": "10 cm",
-        "as": "10 ছেমি"
+        "en": "8 cm",
+        "as": "8 ছেমি"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Substitute the given lengths into the standard formula for the shape. The perimeter is 2 x (20 + breadth) = 60, so breadth = 10 cm; the answer is 10 cm.",
-      "as": "দিয়া জোখবোৰ আকৃতিৰ মান সূত্ৰত বহুৱাব লাগে। পৰিসীমা 2 x (20 + প্ৰস্থ) = 60, সেয়ে প্ৰস্থ = 10 ছেমি; উত্তৰটো 10 ছেমি।"
+      "en": "Half the perimeter is 30, so the breadth is 30 − 20 = 10 cm, and 12 or 15 cm would give another perimeter.",
+      "as": "পৰিসীমাৰ আধা 30 হয়, গতিকে প্ৰস্থ 30 − 20 = 10 ছেমি; 12 বা 15 ছেমি হ'লে পৰিসীমা বেলেগ হ'ব, সেয়ে 10 ছেমি শুদ্ধ।"
     }
   },
   {
@@ -2947,26 +2947,26 @@
     },
     "options": [
       {
-        "en": "0.1",
-        "as": "0.1"
+        "en": "0.5",
+        "as": "0.5"
       },
       {
         "en": "0.01",
         "as": "0.01"
       },
       {
-        "en": "0.5",
-        "as": "0.5"
+        "en": "0.1",
+        "as": "0.1"
       },
       {
         "en": "1",
         "as": "1"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Convert to the same form first, then place the decimal point in the product. A quarter of 0.4 is 0.1, so 0.25 x 0.4 = 0.1; the answer is 0.1.",
-      "as": "প্ৰথমে একে ৰূপলৈ ৰূপান্তৰ কৰি পিছত গুণফলত দশমিক বিন্দু দিব লাগে। 0.4 ৰ চাৰিভাগৰ এভাগ 0.1, সেয়ে 0.25 x 0.4 = 0.1; উত্তৰটো 0.1।"
+      "en": "0.25 × 0.4 = 0.1, since a quarter of four tenths is one tenth, so the answer is 0.1. Two tenths times four tenths is eight hundredths.",
+      "as": "0.25 × 0.4 = 0.1, কাৰণ চাৰি দশমাংশৰ এচতুৰ্থাংশ এক দশমাংশ। দুই দশমাংশৰ চাৰি দশমাংশ গুণিলে 0.1 হয়; দশমিক ঠাই দুটা।"
     }
   },
   {
@@ -2995,8 +2995,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Simple interest is principal x rate x time / 100, with the rate per cent per annum. Doubling in 8 years means the interest equals the sum, so 100 = 8r and r = 12.5; the answer is 12.5 per cent.",
-      "as": "সৰল সুত = মূলধন x হাৰ x সময় / 100, য'ত হাৰ বছৰি শতাংশত। 8 বছৰত দুগুণ হ'লে সুত = মূলধন, সেয়ে 100 = 8r আৰু r = 12.5; উত্তৰটো 12.5 শতাংশ।"
+      "en": "Doubling means interest equal to the principal, so R = 100/8 = 12.5 per cent, the answer. Interest of 100 on 100 in eight years.",
+      "as": "দুগুণ হোৱা মানে সুদ = মূলধন, গতিকে R = 100/8 = 12.5 শতাংশ। 8 বছৰত 100 টকাৰ সুদ 100 টকা হয়; 100/8 = 12.5।"
     }
   },
   {
@@ -3011,22 +3011,22 @@
         "as": "12.5"
       },
       {
-        "en": "20",
-        "as": "20"
-      },
-      {
         "en": "15",
         "as": "15"
+      },
+      {
+        "en": "20",
+        "as": "20"
       },
       {
         "en": "17.5",
         "as": "17.5"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "The average is the total divided by how many values there are, so find the total first. The five numbers add to 75, so the average is 75 / 5 = 15; the answer is 15.",
-      "as": "গড় মানে মুঠ যোগফলক মানৰ সংখ্যাৰে ভাগ কৰা, সেয়ে প্ৰথমে মুঠ উলিয়াব লাগে। পাঁচ সংখ্যাৰ যোগফল 75, সেয়ে গড় 75 / 5 = 15; উত্তৰটো 15।"
+      "en": "The sum of 5, 10, 15, 20 and 25 is 75, and 75 divided by 5 is 15, so the answer is 15 and not 12.5 or 17.5.",
+      "as": "5, 10, 15, 20 আৰু 25 ৰ যোগফল 75 হয়, আৰু 75/5 = 15; 12.5 বা 17.5 নহয়, গতিকে উত্তৰটো 15, সেয়ে 15 শুদ্ধ।"
     }
   },
   {
@@ -3055,8 +3055,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Work with the numbers as given and check the result against the options. Each hour is 60 minutes, so 2.5 x 60 = 150 minutes; the answer is 150.",
-      "as": "দিয়া সংখ্যাৰে গণনা কৰি ফলাফল বিকল্পৰ সৈতে মিলাই চাব লাগে। প্ৰতি ঘণ্টা 60 মিনিট, সেয়ে 2.5 x 60 = 150 মিনিট; উত্তৰটো 150।"
+      "en": "2.5 × 60 = 150 minutes, so the answer is 150. Two hours give 120 minutes and half an hour 30, adding to 150.",
+      "as": "2.5 × 60 = 150 মিনিট। দুঘণ্টাত 120, আধা ঘণ্টাত 30 মিনিট, যোগ কৰিলে 150 মিনিট। মিনিটলৈ ৰূপান্তৰ কৰি যোগ কৰা হয়।"
     }
   },
   {
@@ -3085,8 +3085,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Speed is distance divided by time, and 1 km/h is the same as 5/18 m/s. Thirty minutes is half an hour, so the speed is 3 / 0.5 = 6 km/h; the answer is 6 km/h.",
-      "as": "গতি = দূৰত্ব / সময়, আৰু 1 কিমি/ঘণ্টা = 5/18 মি/ছে। ত্ৰিশ মিনিট আধা ঘণ্টা, সেয়ে গতি 3 / 0.5 = 6 কিমি/ঘণ্টা; উত্তৰটো 6 কিমি/ঘণ্টা।"
+      "en": "Half an hour gives 3 km, so one hour gives 6 km, the answer. Thirty minutes is half of an hour, so double the distance.",
+      "as": "আধা ঘণ্টাত 3 কিমি, গতিকে এঘণ্টাত 6 কিমি। আধা ঘণ্টাত 3 কিমি, গতিকে এঘণ্টাত দুগুণ 6 কিমি।"
     }
   },
   {
@@ -3115,8 +3115,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Factorise both numbers and take the highest common or lowest common power of each prime. 12 = 2^2 x 3 and 18 = 2 x 3^2, so the least common multiple is 2^2 x 3^2 = 36; the answer is 36.",
-      "as": "দুয়োটা সংখ্যা উৎপাদকত ভাঙি প্ৰতি মৌলিকৰ সৰ্বোচ্চ বা সৰ্বনিম্ন ঘাত ল'ব লাগে। 12 = 2^2 x 3 আৰু 18 = 2 x 3^2, সেয়ে ল.সা.গু. = 2^2 x 3^2 = 36; উত্তৰটো 36।"
+      "en": "12 = 2² × 3 and 18 = 2 × 3², so the LCM is 2² × 3² = 36, the answer. 36 is the smallest number that both 12 and 18 divide.",
+      "as": "12 = 2² × 3 আৰু 18 = 2 × 3², গতিকে ল.সা.গু. = 2² × 3² = 36। 12 আৰু 18 ৰ প্ৰতিটোৱে 36 ক ভাগ কৰে; 36 আটাইতকৈ সৰু।"
     }
   },
   {
@@ -3135,18 +3135,18 @@
         "as": "1500 টকা"
       },
       {
-        "en": "Rs 1200",
-        "as": "1200 টকা"
-      },
-      {
         "en": "Rs 1400",
         "as": "1400 টকা"
+      },
+      {
+        "en": "Rs 1200",
+        "as": "1200 টকা"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Simple interest is principal x rate x time / 100, with the rate per cent per annum. Simple interest is 6000 x 5 x 4 / 100 = 1200; the answer is Rs 1200.",
-      "as": "সৰল সুত = মূলধন x হাৰ x সময় / 100, য'ত হাৰ বছৰি শতাংশত। সৰল সুত = 6000 x 5 x 4 / 100 = 1200; উত্তৰটো 1200 টকা।"
+      "en": "SI = 6000 × 5 × 4/100 = Rs 1200, so the answer is Rs 1200. The rate is five per cent for each of four years.",
+      "as": "সৰল সুদ = 6000 × 5 × 4/100 = 1200 টকা। হাৰ প্ৰতি বছৰে একেই, চাৰি বছৰৰ বাবে। মূলধন আৰু সময় দুয়োটা গুণ কৰি শতিকাৰে ভাগ দিয়া হয়।"
     }
   },
   {
@@ -3175,15 +3175,15 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "A percentage is a fraction out of 100, so convert it before multiplying. If 20 per cent is 75, the whole number is 75 x 5 = 375; the answer is 375.",
-      "as": "শতাংশ মানে 100 ৰ ভগ্নাংশ, সেয়ে পূৰণৰ আগতে ৰূপান্তৰ কৰিব লাগে। 20 শতাংশ 75 হ'লে সম্পূৰ্ণ সংখ্যা 75 x 5 = 375; উত্তৰটো 375।"
+      "en": "The number = 75/0.20 = 375, so the answer is 375. Twenty per cent of three hundred seventy five is seventy five.",
+      "as": "সংখ্যাটো = 75/0.20 = 375। 20 শতাংশ এক পঞ্চমাংশ, গতিকে 75 × 5 = 375 হয়; 375 ৰ 20 শতাংশ 75। ইয়াৰ পৰাই সংখ্যাটো নিশ্চিত হয়।"
     }
   },
   {
     "id": "elementary-mathematics-x107",
     "q": {
-      "en": "A trader marks his goods 25 per cent above cost and gives a discount of 20 per cent. What is his profit per cent?",
-      "as": "এজন ব্যৱসায়ীয়ে ক্ৰয় মূল্যৰ পৰা 25 শতাংশ বেছি দাম লিখি 20 শতাংশ ৰেহাই দিয়ে। তেওঁৰ লাভ শতাংশ কিমান?"
+      "en": "A trader marks his goods 40 per cent above cost and gives a discount of 20 per cent. What is his profit per cent?",
+      "as": "এজন ব্যৱসায়ীয়ে সামগ্ৰীৰ দাম ক্ৰয়মূল্যতকৈ 40 শতাংশ বঢ়াই 20 শতাংশ ৰেহাই দিয়ে। তেওঁৰ লাভ কিমান শতাংশ?"
     },
     "options": [
       {
@@ -3191,22 +3191,22 @@
         "as": "লাভ নাই"
       },
       {
-        "en": "5 per cent",
-        "as": "5 শতাংশ"
-      },
-      {
         "en": "10 per cent",
         "as": "10 শতাংশ"
+      },
+      {
+        "en": "12 per cent",
+        "as": "12 শতাংশ"
       },
       {
         "en": "15 per cent",
         "as": "15 শতাংশ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Marking 25 per cent above cost gives 1.25 times cost, and a 20 per cent discount leaves 0.8 of that, so 1.25 x 0.8 = 1 and there is no gain; the answer is No profit.",
-      "as": "ক্ৰয় মূল্যৰ পৰা 25 শতাংশ বেছি দিলে 1.25 গুণ হয়, আৰু 20 শতাংশ ৰেহাইত তাৰ 0.8 থাকে, সেয়ে 1.25 x 0.8 = 1 আৰু লাভ নহয়; উত্তৰটো লাভ নাই।"
+      "en": "Selling price = 1.40 × 0.80 = 1.12 of cost, so the profit is 12 per cent, the answer. A markup of 40 and a discount of 20 leave 12.",
+      "as": "বিক্ৰয় মূল্য = 1.40 × 0.80 = ক্ৰয়মূল্যৰ 1.12, গতিকে লাভ 12 শতাংশ। 40 শতাংশ বৃদ্ধি আৰু 20 শতাংশ ৰেহাই মিলি 12 থাকে।"
     }
   },
   {
@@ -3221,22 +3221,22 @@
         "as": "360 ডিগ্ৰী"
       },
       {
-        "en": "540 degrees",
-        "as": "540 ডিগ্ৰী"
-      },
-      {
         "en": "450 degrees",
         "as": "450 ডিগ্ৰী"
       },
       {
         "en": "720 degrees",
         "as": "720 ডিগ্ৰী"
+      },
+      {
+        "en": "540 degrees",
+        "as": "540 ডিগ্ৰী"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Substitute the given lengths into the standard formula for the shape. A pentagon splits into three triangles, and 3 x 180 = 540 degrees; the answer is 540 degrees.",
-      "as": "দিয়া জোখবোৰ আকৃতিৰ মান সূত্ৰত বহুৱাব লাগে। পঞ্চভুজ তিনটা ত্ৰিভুজত ভাগ হয়, আৰু 3 x 180 = 540 ডিগ্ৰী; উত্তৰটো 540 ডিগ্ৰী।"
+      "en": "A pentagon can be cut into three triangles, and 3 × 180 = 540 degrees. Each triangle holds 180 degrees.",
+      "as": "পঞ্চভুজক তিনি ত্ৰিভুজত ভাগ কৰিব পাৰি, 3 × 180 = 540 ডিগ্ৰী। প্ৰতিটো ত্ৰিভুজত 180 ডিগ্ৰী। (5 − 2) × 180 = 540।"
     }
   },
   {
@@ -3255,18 +3255,18 @@
         "as": "65 কিমি/ঘণ্টা"
       },
       {
-        "en": "60 km/h",
-        "as": "60 কিমি/ঘণ্টা"
-      },
-      {
         "en": "55 km/h",
         "as": "55 কিমি/ঘণ্টা"
+      },
+      {
+        "en": "60 km/h",
+        "as": "60 কিমি/ঘণ্টা"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Speed is distance divided by time, and 1 km/h is the same as 5/18 m/s. The average speed is 210 / 3.5 = 60 km/h; the answer is 60 km/h.",
-      "as": "গতি = দূৰত্ব / সময়, আৰু 1 কিমি/ঘণ্টা = 5/18 মি/ছে। গড় গতি = 210 / 3.5 = 60 কিমি/ঘণ্টা; উত্তৰটো 60 কিমি/ঘণ্টা।"
+      "en": "Speed = distance/time = 210/3.5 = 60 km/h, so the answer is 60 km/h. 210 divided by 3.5 gives the speed in km per hour.",
+      "as": "গতি = দুৰত্ব/সময় = 210/3.5 = 60 কিমি/ঘণ্টা; সেয়ে উত্তৰটো 60 কিমি/ঘণ্টা। 210 ক 3.5 ৰে ভাগ কৰিলে ঘণ্টাত কিমি পোৱা যায়।"
     }
   },
   {
@@ -3295,8 +3295,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The parts of a ratio share one total, so find the value of a single part first. One kilogram costs 225 / 5 = 45 rupees, so eight kilograms cost 8 x 45 = 360; the answer is Rs 360.",
-      "as": "অনুপাতৰ ভাগবোৰে এটা মুঠ ভাগ কৰে, সেয়ে প্ৰথমে এভাগৰ মূল্য উলিয়াব লাগে। এক কিলোগ্ৰামৰ দাম 225 / 5 = 45 টকা, সেয়ে আঠ কিলোগ্ৰামৰ 8 x 45 = 360 টকা; উত্তৰটো 360 টকা।"
+      "en": "Each kg costs 225/5 = Rs 45, so 8 kg cost Rs 360. Five kg cost 225, so one kg is forty five and eight times that is 360.",
+      "as": "প্ৰতি কিলো 225/5 = 45 টকা, গতিকে 8 কিলোৰ দাম 360 টকা। পাঁচ কিলো 225, গতিকে এক কিলো পঁয়তাল্লিশ আৰু আঠৰ গুণ 360।"
     }
   }
 ]
