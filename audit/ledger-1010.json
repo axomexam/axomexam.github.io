@@ -52,5 +52,61 @@
  "notes": [
   "No key was changed: all 185 answers match their fetched sentence or the stated rule."
  ],
- "final_state": "200 rows, every answer traced, every sentence rebuilt."
+ "final_state": "200 rows, every answer traced, every sentence rebuilt.",
+ "explanation_review": {
+  "base": "87555ca31404c1976bf04ec1d62b8adac974234e",
+  "target_count": 200,
+  "key_check": {
+   "compared_with_options": 200,
+   "position_changes": 3,
+   "method": "Compared keyed choices with the bilingual solution set and earlier material. Targeted source review for corrections. Positions and item numbers below start at one."
+  },
+  "wrong_keys": [
+   13,
+   35,
+   165
+  ],
+  "revised_options_or_key": [
+   13,
+   32,
+   35,
+   47,
+   74,
+   145,
+   165,
+   183
+  ],
+  "revised_stems": [
+   13,
+   35,
+   44,
+   74,
+   138,
+   145,
+   160
+  ],
+  "revised_english_stems": [
+   13,
+   35,
+   44,
+   74,
+   138,
+   145,
+   160
+  ],
+  "references": {
+   "13": "https://prsindia.org/mlatrack/bir-bhadra-hagjer",
+   "32": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=2",
+   "35": "https://prsindia.org/policy/monthly-policy-review/april-2026",
+   "43": "https://gad.assam.gov.in/home.php/information-and-services/honble-governors-honble-chief-ministers-and-chief-secretaries-assam",
+   "44": "https://gad.assam.gov.in/home.php/information-and-services/honble-governors-honble-chief-ministers-and-chief-secretaries-assam",
+   "47": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=2",
+   "74": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=2",
+   "138": "https://nyps.mpa.gov.in/2024/images/pdf/Parliamentry-Contents-English.pdf#page=3",
+   "145": "https://prsindia.org/policy/monthly-policy-review/april-2026",
+   "160": "https://lokbhavan.assam.gov.in/document-details/notification-renaming-raj-bhavan-lok-bhavan",
+   "165": "https://sansad.in/getFile/LSSCOMMITTEE/Public%20Accounts/Introduction/Introduction_2025-26.pdf?source=loksabhadocs#page=1",
+   "183": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=2"
+  }
+ }
 }
