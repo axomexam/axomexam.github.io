@@ -1,0 +1,41 @@
+{
+ "batch": 1444,
+ "date": "2026-12-31",
+ "files": [
+  "data/exams/rrb-ntpc/general-awareness/history/modern-history/question-001.json"
+ ],
+ "rows": 430,
+ "rows_below_35_before": 430,
+ "rows_below_35_after": 0,
+ "method": "The modern history file in ten stages: the coming of the Europeans and the company's rise, Plassey and Buxar with the land revenue systems, the governors general and the Charter Acts, the Revolt of 1857 in full, the Congress and the Swadeshi years, Gandhi's campaigns and Bose's INA, the transfer of power with the integration of the princely states, the socio-religious reform movements, the revolutionaries with the peasant and tribal movements, and finally the viceroys, the Acts and the books.",
+ "key_check": "No row was confirmed against an outside page in this pass; every row is recorded unconfirmed in the verified sheet with a note and no quote.",
+ "fixes": {
+  "detail": "see report-batch-1444.md",
+  "stems": [
+   82,
+   277,
+   289
+  ],
+  "keys": [],
+  "options_rebuilt": []
+ },
+ "verified": {
+  "rows": 430,
+  "page_confirmed": 0,
+  "row_only": 0,
+  "unverified_owner": 430,
+  "unverified_rows": "all rows, listed as unconfirmed in the verified sheet"
+ },
+ "gates": {
+  "audit_file": "PASS 430 clean 0 failing",
+  "advice": "PASS 430 clean 0 failing",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "answer_positions": "PASS",
+  "no_removal": "PASS",
+  "verified_coverage": "PASS",
+  "digits945": "PASS",
+  "scan_quality": "PASS",
+  "coverage": "PASS 1379 files audited, 0 pending"
+ },
+ "notes": "Three stems printed their own answers. Row 82 asked which state was ruled by the Begum of Awadh while 'Awadh' opened the stem; row 277 asked which party was founded in 1925 as the Communist Party of India, printing the key; row 289 read 'Which three Round Table Conferences' with 'Three' as the key. All three were reworded to describe the item instead, with no key and no option changed. Rows 245 to 247 keep the file's own broad options (Assamese reformers), so their explanations state plainly what the other options say and why they do not fit."
+}
