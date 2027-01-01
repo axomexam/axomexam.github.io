@@ -1,0 +1,384 @@
+{
+ "file": "data/exams/assam-police-combo/elementary-mathematics/work-wages/question-001.json",
+ "base": "ae750ac83b0abd85b06e031df15434d00747a9e5",
+ "batch": "bilingual-review-11",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 120,
+  "edited": 8,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "94": "replaced repeat with a different exercise",
+  "79": "clarify paid days and daily rates, removing an inconsistent completion time",
+  "80": "clarify paid days and daily rates, removing an inconsistent completion time",
+  "81": "clarify paid days and daily rates, removing an inconsistent completion time",
+  "82": "clarify paid days and daily rates, removing an inconsistent completion time",
+  "83": "clarify paid days and daily rates, removing an inconsistent completion time",
+  "84": "clarify paid days and daily rates, removing an inconsistent completion time",
+  "45": "exact duration rather than the ordinal day of completion"
+ },
+ "rows": [
+  {
+   "q": 45,
+   "change": "exact duration rather than the ordinal day of completion",
+   "old": {
+    "stem": "A alone can do a work in 30 days and B alone in 90 days. They work on alternate days, starting with A. In how many days will the work be finished?",
+    "options": [
+     "49 days",
+     "45 days",
+     "41 days",
+     "53 days"
+    ],
+    "key": "B",
+    "answer": "45 days",
+    "solution": "A and B together finish one pair of days worth 1/x + 1/y, and the job is divided by that pair. 1/30 + 1/90 = 2/45; 2 / 2/45 = 45 days. Halving the sum of the two times (30) ignores that only one of them works each day. Check: \"45 x 2/45 = 2\"."
+   },
+   "new": {
+    "stem": "A finishes a job in 30 days and B in 90 days. They work alternate days starting with A. How many days elapse, counting the final part of a day exactly?",
+    "options": [
+     "49 days",
+     "44⅔ days",
+     "41 days",
+     "53 days"
+    ],
+    "key": "B",
+    "answer": "44⅔ days",
+    "solution": "Take 90 units of work. A completes 3 units a day and B completes 1. After 22 pairs of days, 88 units are done. A finishes the remaining 2 units in two thirds of a day. The job ends after 44⅔ days. At 41 days it is unfinished, and 49 or 53 days overshoot completion."
+   },
+   "assamese": {
+    "stem": "Aই এটা কাম 30 দিনত আৰু Bই 90 দিনত শেষ কৰে। Aৰ পৰা আৰম্ভ কৰি দুয়ো এদিন এৰি এদিন কাম কৰে। শেষ দিনৰ ভগ্নাংশ সঠিকভাৱে ধৰিলে মুঠ কিমান দিন লাগিব?",
+    "options": [
+     "49 দিন",
+     "44⅔ দিন",
+     "41 দিন",
+     "53 দিন"
+    ],
+    "key": "B",
+    "answer": "44⅔ দিন",
+    "solution": "কামটো 90 একক ধৰোঁ। Aই দিনে 3 একক আৰু Bই 1 একক কৰে। দুদিনৰ 22 টা চক্ৰৰ পিছত 44 দিনত 88 একক কাম শেষ হয়। বাকী 2 একক কাম Aই এদিনৰ দুই তৃতীয়াংশত শেষ কৰে। মুঠ সময় 44⅔ দিন। 41 দিনত কাম অসম্পূৰ্ণ থাকে আৰু 49 বা 53 দিনলৈ কাম নাথাকে।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "Take 90 units of work. A completes 3 units a day and B completes 1. After 22 pairs of days, 88 units are done. A finishes the remaining 2 units in two thirds of a day. The job ends after 44⅔ days. At 41 days it is unfinished, and 49 or 53 days overshoot completion."
+  },
+  {
+   "q": 79,
+   "change": "clarify paid days and daily rates, removing an inconsistent completion time",
+   "old": {
+    "stem": "A and B together finish a work in 10 days and receive Rs 21000. A alone can do it in 15 days and B in 20 days. Find A's daily wage.",
+    "options": [
+     "Rs 1320",
+     "Rs 1080",
+     "Rs 1440",
+     "Rs 1200"
+    ],
+    "key": "D",
+    "answer": "Rs 1200",
+    "solution": "The share is first worked out from the one-day rates, and then spread over the days worked. 21000 x 20 / 35 = 12000; 12000 / 10 = 1200. Dividing the whole payment by the days (2100) ignores that B earned a share too. Check: \"1200 x 10 = 12000\"."
+   },
+   "new": {
+    "stem": "A and B work for 10 days and share Rs 21000 in proportion to their output. A takes 15 days and B takes 20 days to produce one standard lot alone. What is A’s daily wage?",
+    "options": [
+     "Rs 1320",
+     "Rs 1080",
+     "Rs 1440",
+     "Rs 1200"
+    ],
+    "key": "D",
+    "answer": "Rs 1200",
+    "solution": "The daily output ratio is the inverse time ratio, 20 to 15, or 4 to 3. Equal working days preserve that ratio. A receives 4/7 of Rs 21000, which is Rs 12000. Dividing by 10 gives Rs 1200 daily. The alternatives 1320, 1080 and 1440 would give totals of 13200, 10800 and 14400 rupees."
+   },
+   "assamese": {
+    "stem": "A আৰু Bই 10 দিন কাম কৰি উৎপাদনৰ অনুপাতত 21000 টকা ভাগ কৰি লয়। একে পৰিমাণৰ সামগ্ৰী প্ৰস্তুত কৰিবলৈ Aক অকলে 15 দিন আৰু Bক অকলে 20 দিন লাগে। Aৰ দৈনিক মজুৰি কিমান?",
+    "options": [
+     "1320 টকা",
+     "1080 টকা",
+     "1440 টকা",
+     "1200 টকা"
+    ],
+    "key": "D",
+    "answer": "1200 টকা",
+    "solution": "দৈনিক উৎপাদনৰ অনুপাত সময়ৰ অনুপাতৰ ওলোটা। সেয়ে অনুপাত 20 আৰু 15 অৰ্থাৎ 4 আৰু 3। দুয়োজনে সমান দিন কাম কৰাত এই অনুপাত একে থাকে। Aৰ ভাগ 21000 টকাৰ 4/7 অংশ অৰ্থাৎ 12000 টকা। ইয়াক 10 ৰে ভাগ কৰিলে দৈনিক 1200 টকা পোৱা যায়। আন তিনিটা হাৰ 1320, 1080 আৰু 1440 ল’লে মুঠ ক্ৰমে 13200, 10800 আৰু 14400 টকা হ’লহেঁতেন।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "The daily output ratio is the inverse time ratio, 20 to 15, or 4 to 3. Equal working days preserve that ratio. A receives 4/7 of Rs 21000, which is Rs 12000. Dividing by 10 gives Rs 1200 daily. The alternatives 1320, 1080 and 1440 would give totals of 13200, 10800 and 14400 rupees."
+  },
+  {
+   "q": 80,
+   "change": "clarify paid days and daily rates, removing an inconsistent completion time",
+   "old": {
+    "stem": "A and B together finish a work in 12 days and receive Rs 27000. A alone can do it in 18 days and B in 27 days. Find A's daily wage.",
+    "options": [
+     "Rs 1350",
+     "Rs 1485",
+     "Rs 1215",
+     "Rs 1620"
+    ],
+    "key": "A",
+    "answer": "Rs 1350",
+    "solution": "The share is first worked out from the one-day rates, and then spread over the days worked. 27000 x 27 / 45 = 16200; 16200 / 12 = 1350. Dividing the whole payment by the days (2250) ignores that B earned a share too. Check: \"1350 x 12 = 16200\"."
+   },
+   "new": {
+    "stem": "A and B work for 12 days and share Rs 27000 in proportion to their output. A takes 18 days and B takes 27 days to produce one standard lot alone. What is A’s daily wage?",
+    "options": [
+     "Rs 1350",
+     "Rs 1485",
+     "Rs 1215",
+     "Rs 1620"
+    ],
+    "key": "A",
+    "answer": "Rs 1350",
+    "solution": "The daily output ratio is the inverse time ratio, 27 to 18, or 3 to 2. Equal working days preserve that ratio. A receives 3/5 of Rs 27000, which is Rs 16200. Dividing by 12 gives Rs 1350 daily. The alternatives 1485, 1215 and 1620 would give totals of 17820, 14580 and 19440 rupees."
+   },
+   "assamese": {
+    "stem": "A আৰু Bই 12 দিন কাম কৰি উৎপাদনৰ অনুপাতত 27000 টকা ভাগ কৰি লয়। একে পৰিমাণৰ সামগ্ৰী প্ৰস্তুত কৰিবলৈ Aক অকলে 18 দিন আৰু Bক অকলে 27 দিন লাগে। Aৰ দৈনিক মজুৰি কিমান?",
+    "options": [
+     "1350 টকা",
+     "1485 টকা",
+     "1215 টকা",
+     "1620 টকা"
+    ],
+    "key": "A",
+    "answer": "1350 টকা",
+    "solution": "দৈনিক উৎপাদনৰ অনুপাত সময়ৰ অনুপাতৰ ওলোটা। সেয়ে অনুপাত 27 আৰু 18 অৰ্থাৎ 3 আৰু 2। দুয়োজনে সমান দিন কাম কৰাত এই অনুপাত একে থাকে। Aৰ ভাগ 27000 টকাৰ 3/5 অংশ অৰ্থাৎ 16200 টকা। ইয়াক 12 ৰে ভাগ কৰিলে দৈনিক 1350 টকা পোৱা যায়। আন তিনিটা হাৰ 1485, 1215 আৰু 1620 ল’লে মুঠ ক্ৰমে 17820, 14580 আৰু 19440 টকা হ’লহেঁতেন।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "The daily output ratio is the inverse time ratio, 27 to 18, or 3 to 2. Equal working days preserve that ratio. A receives 3/5 of Rs 27000, which is Rs 16200. Dividing by 12 gives Rs 1350 daily. The alternatives 1485, 1215 and 1620 would give totals of 17820, 14580 and 19440 rupees."
+  },
+  {
+   "q": 81,
+   "change": "clarify paid days and daily rates, removing an inconsistent completion time",
+   "old": {
+    "stem": "A and B together finish a work in 8 days and receive Rs 30000. A alone can do it in 20 days and B in 30 days. Find A's daily wage.",
+    "options": [
+     "Rs 2250",
+     "Rs 2475",
+     "Rs 2025",
+     "Rs 2700"
+    ],
+    "key": "A",
+    "answer": "Rs 2250",
+    "solution": "The share is first worked out from the one-day rates, and then spread over the days worked. 30000 x 30 / 50 = 18000; 18000 / 8 = 2250. Dividing the whole payment by the days (3750) ignores that B earned a share too. Check: \"2250 x 8 = 18000\"."
+   },
+   "new": {
+    "stem": "A and B work for 8 days and share Rs 30000 in proportion to their output. A takes 20 days and B takes 30 days to produce one standard lot alone. What is A’s daily wage?",
+    "options": [
+     "Rs 2250",
+     "Rs 2475",
+     "Rs 2025",
+     "Rs 2700"
+    ],
+    "key": "A",
+    "answer": "Rs 2250",
+    "solution": "The daily output ratio is the inverse time ratio, 30 to 20, or 3 to 2. Equal working days preserve that ratio. A receives 3/5 of Rs 30000, which is Rs 18000. Dividing by 8 gives Rs 2250 daily. The alternatives 2475, 2025 and 2700 would give totals of 19800, 16200 and 21600 rupees."
+   },
+   "assamese": {
+    "stem": "A আৰু Bই 8 দিন কাম কৰি উৎপাদনৰ অনুপাতত 30000 টকা ভাগ কৰি লয়। একে পৰিমাণৰ সামগ্ৰী প্ৰস্তুত কৰিবলৈ Aক অকলে 20 দিন আৰু Bক অকলে 30 দিন লাগে। Aৰ দৈনিক মজুৰি কিমান?",
+    "options": [
+     "2250 টকা",
+     "2475 টকা",
+     "2025 টকা",
+     "2700 টকা"
+    ],
+    "key": "A",
+    "answer": "2250 টকা",
+    "solution": "দৈনিক উৎপাদনৰ অনুপাত সময়ৰ অনুপাতৰ ওলোটা। সেয়ে অনুপাত 30 আৰু 20 অৰ্থাৎ 3 আৰু 2। দুয়োজনে সমান দিন কাম কৰাত এই অনুপাত একে থাকে। Aৰ ভাগ 30000 টকাৰ 3/5 অংশ অৰ্থাৎ 18000 টকা। ইয়াক 8 ৰে ভাগ কৰিলে দৈনিক 2250 টকা পোৱা যায়। আন তিনিটা হাৰ 2475, 2025 আৰু 2700 ল’লে মুঠ ক্ৰমে 19800, 16200 আৰু 21600 টকা হ’লহেঁতেন।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "The daily output ratio is the inverse time ratio, 30 to 20, or 3 to 2. Equal working days preserve that ratio. A receives 3/5 of Rs 30000, which is Rs 18000. Dividing by 8 gives Rs 2250 daily. The alternatives 2475, 2025 and 2700 would give totals of 19800, 16200 and 21600 rupees."
+  },
+  {
+   "q": 82,
+   "change": "clarify paid days and daily rates, removing an inconsistent completion time",
+   "old": {
+    "stem": "A and B together finish a work in 12 days and receive Rs 36000. A alone can do it in 24 days and B in 36 days. Find A's daily wage.",
+    "options": [
+     "Rs 1980",
+     "Rs 1800",
+     "Rs 1620",
+     "Rs 2160"
+    ],
+    "key": "B",
+    "answer": "Rs 1800",
+    "solution": "The share is first worked out from the one-day rates, and then spread over the days worked. 36000 x 36 / 60 = 21600; 21600 / 12 = 1800. Dividing the whole payment by the days (3000) ignores that B earned a share too. Check: \"1800 x 12 = 21600\"."
+   },
+   "new": {
+    "stem": "A and B work for 12 days and share Rs 36000 in proportion to their output. A takes 24 days and B takes 36 days to produce one standard lot alone. What is A’s daily wage?",
+    "options": [
+     "Rs 1980",
+     "Rs 1800",
+     "Rs 1620",
+     "Rs 2160"
+    ],
+    "key": "B",
+    "answer": "Rs 1800",
+    "solution": "The daily output ratio is the inverse time ratio, 36 to 24, or 3 to 2. Equal working days preserve that ratio. A receives 3/5 of Rs 36000, which is Rs 21600. Dividing by 12 gives Rs 1800 daily. The alternatives 1980, 1620 and 2160 would give totals of 23760, 19440 and 25920 rupees."
+   },
+   "assamese": {
+    "stem": "A আৰু Bই 12 দিন কাম কৰি উৎপাদনৰ অনুপাতত 36000 টকা ভাগ কৰি লয়। একে পৰিমাণৰ সামগ্ৰী প্ৰস্তুত কৰিবলৈ Aক অকলে 24 দিন আৰু Bক অকলে 36 দিন লাগে। Aৰ দৈনিক মজুৰি কিমান?",
+    "options": [
+     "1980 টকা",
+     "1800 টকা",
+     "1620 টকা",
+     "2160 টকা"
+    ],
+    "key": "B",
+    "answer": "1800 টকা",
+    "solution": "দৈনিক উৎপাদনৰ অনুপাত সময়ৰ অনুপাতৰ ওলোটা। সেয়ে অনুপাত 36 আৰু 24 অৰ্থাৎ 3 আৰু 2। দুয়োজনে সমান দিন কাম কৰাত এই অনুপাত একে থাকে। Aৰ ভাগ 36000 টকাৰ 3/5 অংশ অৰ্থাৎ 21600 টকা। ইয়াক 12 ৰে ভাগ কৰিলে দৈনিক 1800 টকা পোৱা যায়। আন তিনিটা হাৰ 1980, 1620 আৰু 2160 ল’লে মুঠ ক্ৰমে 23760, 19440 আৰু 25920 টকা হ’লহেঁতেন।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "The daily output ratio is the inverse time ratio, 36 to 24, or 3 to 2. Equal working days preserve that ratio. A receives 3/5 of Rs 36000, which is Rs 21600. Dividing by 12 gives Rs 1800 daily. The alternatives 1980, 1620 and 2160 would give totals of 23760, 19440 and 25920 rupees."
+  },
+  {
+   "q": 83,
+   "change": "clarify paid days and daily rates, removing an inconsistent completion time",
+   "old": {
+    "stem": "A and B together finish a work in 15 days and receive Rs 45000. A alone can do it in 30 days and B in 45 days. Find A's daily wage.",
+    "options": [
+     "Rs 1980",
+     "Rs 1620",
+     "Rs 1800",
+     "Rs 2160"
+    ],
+    "key": "C",
+    "answer": "Rs 1800",
+    "solution": "The share is first worked out from the one-day rates, and then spread over the days worked. 45000 x 45 / 75 = 27000; 27000 / 15 = 1800. Dividing the whole payment by the days (3000) ignores that B earned a share too. Check: \"1800 x 15 = 27000\"."
+   },
+   "new": {
+    "stem": "A and B work for 15 days and share Rs 45000 in proportion to their output. A takes 30 days and B takes 45 days to produce one standard lot alone. What is A’s daily wage?",
+    "options": [
+     "Rs 1980",
+     "Rs 1620",
+     "Rs 1800",
+     "Rs 2160"
+    ],
+    "key": "C",
+    "answer": "Rs 1800",
+    "solution": "The daily output ratio is the inverse time ratio, 45 to 30, or 3 to 2. Equal working days preserve that ratio. A receives 3/5 of Rs 45000, which is Rs 27000. Dividing by 15 gives Rs 1800 daily. The alternatives 1980, 1620 and 2160 would give totals of 29700, 24300 and 32400 rupees."
+   },
+   "assamese": {
+    "stem": "A আৰু Bই 15 দিন কাম কৰি উৎপাদনৰ অনুপাতত 45000 টকা ভাগ কৰি লয়। একে পৰিমাণৰ সামগ্ৰী প্ৰস্তুত কৰিবলৈ Aক অকলে 30 দিন আৰু Bক অকলে 45 দিন লাগে। Aৰ দৈনিক মজুৰি কিমান?",
+    "options": [
+     "1980 টকা",
+     "1620 টকা",
+     "1800 টকা",
+     "2160 টকা"
+    ],
+    "key": "C",
+    "answer": "1800 টকা",
+    "solution": "দৈনিক উৎপাদনৰ অনুপাত সময়ৰ অনুপাতৰ ওলোটা। সেয়ে অনুপাত 45 আৰু 30 অৰ্থাৎ 3 আৰু 2। দুয়োজনে সমান দিন কাম কৰাত এই অনুপাত একে থাকে। Aৰ ভাগ 45000 টকাৰ 3/5 অংশ অৰ্থাৎ 27000 টকা। ইয়াক 15 ৰে ভাগ কৰিলে দৈনিক 1800 টকা পোৱা যায়। আন তিনিটা হাৰ 1980, 1620 আৰু 2160 ল’লে মুঠ ক্ৰমে 29700, 24300 আৰু 32400 টকা হ’লহেঁতেন।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "The daily output ratio is the inverse time ratio, 45 to 30, or 3 to 2. Equal working days preserve that ratio. A receives 3/5 of Rs 45000, which is Rs 27000. Dividing by 15 gives Rs 1800 daily. The alternatives 1980, 1620 and 2160 would give totals of 29700, 24300 and 32400 rupees."
+  },
+  {
+   "q": 84,
+   "change": "clarify paid days and daily rates, removing an inconsistent completion time",
+   "old": {
+    "stem": "A and B together finish a work in 5 days and receive Rs 15000. A alone can do it in 12 days and B in 18 days. Find A's daily wage.",
+    "options": [
+     "Rs 1980",
+     "Rs 1620",
+     "Rs 2160",
+     "Rs 1800"
+    ],
+    "key": "D",
+    "answer": "Rs 1800",
+    "solution": "The share is first worked out from the one-day rates, and then spread over the days worked. 15000 x 18 / 30 = 9000; 9000 / 5 = 1800. Dividing the whole payment by the days (3000) ignores that B earned a share too. Check: \"1800 x 5 = 9000\"."
+   },
+   "new": {
+    "stem": "A and B work for 5 days and share Rs 15000 in proportion to their output. A takes 12 days and B takes 18 days to produce one standard lot alone. What is A’s daily wage?",
+    "options": [
+     "Rs 1980",
+     "Rs 1620",
+     "Rs 2160",
+     "Rs 1800"
+    ],
+    "key": "D",
+    "answer": "Rs 1800",
+    "solution": "The daily output ratio is the inverse time ratio, 18 to 12, or 3 to 2. Equal working days preserve that ratio. A receives 3/5 of Rs 15000, which is Rs 9000. Dividing by 5 gives Rs 1800 daily. The alternatives 1980, 1620 and 2160 would give totals of 9900, 8100 and 10800 rupees."
+   },
+   "assamese": {
+    "stem": "A আৰু Bই 5 দিন কাম কৰি উৎপাদনৰ অনুপাতত 15000 টকা ভাগ কৰি লয়। একে পৰিমাণৰ সামগ্ৰী প্ৰস্তুত কৰিবলৈ Aক অকলে 12 দিন আৰু Bক অকলে 18 দিন লাগে। Aৰ দৈনিক মজুৰি কিমান?",
+    "options": [
+     "1980 টকা",
+     "1620 টকা",
+     "2160 টকা",
+     "1800 টকা"
+    ],
+    "key": "D",
+    "answer": "1800 টকা",
+    "solution": "দৈনিক উৎপাদনৰ অনুপাত সময়ৰ অনুপাতৰ ওলোটা। সেয়ে অনুপাত 18 আৰু 12 অৰ্থাৎ 3 আৰু 2। দুয়োজনে সমান দিন কাম কৰাত এই অনুপাত একে থাকে। Aৰ ভাগ 15000 টকাৰ 3/5 অংশ অৰ্থাৎ 9000 টকা। ইয়াক 5 ৰে ভাগ কৰিলে দৈনিক 1800 টকা পোৱা যায়। আন তিনিটা হাৰ 1980, 1620 আৰু 2160 ল’লে মুঠ ক্ৰমে 9900, 8100 আৰু 10800 টকা হ’লহেঁতেন।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "The daily output ratio is the inverse time ratio, 18 to 12, or 3 to 2. Equal working days preserve that ratio. A receives 3/5 of Rs 15000, which is Rs 9000. Dividing by 5 gives Rs 1800 daily. The alternatives 1980, 1620 and 2160 would give totals of 9900, 8100 and 10800 rupees."
+  },
+  {
+   "q": 94,
+   "change": "replaced repeat with a different exercise",
+   "old": {
+    "stem": "A and B together can do a work in 15 days, B and C in 20 days, and A and C in 30 days. How long will A alone take?",
+    "options": [
+     "44 days",
+     "36 days",
+     "40 days",
+     "48 days"
+    ],
+    "key": "C",
+    "answer": "40 days",
+    "solution": "Adding the pairs that contain A and taking away the pair without A leaves A's rate doubled. 1/15 + 1/30 - 1/20 = 1/20; 1/20 / 2 = 1/40 days. Forgetting to halve (20) would credit A with twice the work. Check: \"40 x 1/40 = 1\"."
+   },
+   "new": {
+    "stem": "A and B can finish a job in 12 days, B and C in 15 days, and A and C in 20 days. How long would A alone take at the same rates?",
+    "options": [
+     "15 days",
+     "20 days",
+     "30 days",
+     "60 days"
+    ],
+    "key": "C",
+    "answer": "30 days",
+    "solution": "Take the job as 60 units. The three pairs complete 5, 4 and 3 units daily. Adding 5 and 3 and subtracting 4 gives twice A’s rate, so A completes 2 units daily. At 15, 20 or 60 days the rates would be 4, 3 or 1. Dividing 60 by 2 gives 30 days."
+   },
+   "assamese": {
+    "stem": "A আৰু B একেলগে এটা কাম 12 দিনত, B আৰু C 15 দিনত আৰু A আৰু C 20 দিনত শেষ কৰে। একে হাৰত A অকলে কামটো কিমান দিনত কৰিব?",
+    "options": [
+     "15 দিন",
+     "20 দিন",
+     "30 দিন",
+     "60 দিন"
+    ],
+    "key": "C",
+    "answer": "30 দিন",
+    "solution": "মুঠ কাম 60 একক ধৰিলে যুটিকেইটাই দিনে ক্ৰমে 5, 4 আৰু 3 একক কাম কৰে। 5 আৰু 3 যোগ কৰি 4 বিয়োগ কৰিলে Aৰ হাৰৰ দুগুণ পাওঁ। সেয়ে Aই দিনে 2 একক কৰে। 15, 20 বা 60 দিনৰ বাবে হাৰ 4, 3 বা 1 হ’ব লাগিলহেঁতেন। 60ক 2ৰে ভাগ কৰিলে 30 দিন পাওঁ।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "Take the job as 60 units. The three pairs complete 5, 4 and 3 units daily. Adding 5 and 3 and subtracting 4 gives twice A’s rate, so A completes 2 units daily. At 15, 20 or 60 days the rates would be 4, 3 or 1. Dividing 60 by 2 gives 30 days."
+  }
+ ]
+}
