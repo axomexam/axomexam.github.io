@@ -1,0 +1,62 @@
+{
+ "file": "data/exam-mock-sets/assam-police-si/set-5.json",
+ "base": "82a6e54635439e42628aadfe47966d9424c9bf84",
+ "batch": "answer-evidence-25",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 100,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "11": "Clarify scope and verify the keyed answer in both languages."
+ },
+ "rows": [
+  {
+   "q": 11,
+   "change": "Clarify scope and verify the keyed answer in both languages.",
+   "old": {
+    "stem": "After the British took over Assam, which language was used in higher administration?",
+    "options": [
+     "Bengali",
+     "English",
+     "Persian",
+     "Assamese"
+    ],
+    "key": "A",
+    "answer": "Bengali",
+    "solution": "After 1836 the East India Company introduced Bengali in Assam's offices, schools and courts, so the keyed option is correct."
+   },
+   "new": {
+    "stem": "Which language was introduced in courts and schools in Assam in 1836 under Company rule?",
+    "options": [
+     "Bengali",
+     "English",
+     "Persian",
+     "Assamese"
+    ],
+    "key": "A",
+    "answer": "Bengali",
+    "solution": "Bengali was introduced in the courts and schools of Assam in 1836. Assamese was restored later in the nineteenth century. English had a separate role in the higher colonial administration. Persian belonged to an earlier administrative tradition. The date and institutions together identify this particular policy."
+   },
+   "assamese": {
+    "stem": "কোম্পানীৰ শাসনত 1836 চনত অসমৰ আদালত আৰু বিদ্যালয়ত কোনটো ভাষা প্ৰৱৰ্তন কৰা হৈছিল?",
+    "options": [
+     "বাংলা",
+     "ইংৰাজী",
+     "ফাৰ্ছী",
+     "অসমীয়া"
+    ],
+    "key": "A",
+    "answer": "বাংলা",
+    "solution": "1836 চনত অসমৰ আদালত আৰু বিদ্যালয়ত বাংলা ভাষা প্ৰৱৰ্তন কৰা হৈছিল। ঊনবিংশ শতিকাৰ পিছৰ ফালে অসমীয়া ভাষা পুনৰ প্ৰৱৰ্তন কৰা হয়। ঔপনিৱেশিক উচ্চ প্ৰশাসনত ইংৰাজীৰ সুকীয়া ভূমিকা আছিল। ফাৰ্চী পূৰ্বৰ প্ৰশাসনিক পৰম্পৰাৰ সৈতে জড়িত। তাৰিখ আৰু প্ৰতিষ্ঠান দুয়োটা মিলাই চালে নিৰ্দিষ্ট ভাষানীতি চিনাক্ত কৰিব পাৰি।"
+   },
+   "source": {
+    "url": "https://www.hansrajcollege.ac.in/website-upload/Publications/ResearchArticles/Pub2020-21.pdf#page=45",
+    "quote": "In 1836, Bengali was made the language of courts and schools in Assam."
+   },
+   "derivation": "Bengali was introduced in the courts and schools of Assam in 1836. Assamese was restored later in the nineteenth century. English had a separate role in the higher colonial administration. Persian belonged to an earlier administrative tradition. The date and institutions together identify this particular policy."
+  }
+ ]
+}
