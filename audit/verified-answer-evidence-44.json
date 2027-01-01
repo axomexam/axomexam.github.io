@@ -1,0 +1,47 @@
+{
+ "file": "data/current-affairs/environment-ecology/question-001.json",
+ "base": "82a6e54635439e42628aadfe47966d9424c9bf84",
+ "batch": "answer-evidence-44",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 150,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "67": "Correct answer and align both explanations with evidence."
+ },
+ "rows": [
+  {
+   "q": 67,
+   "change": "Correct answer and align both explanations with evidence.",
+   "old": {
+    "stem": "What is India's rank in the Climate Change Performance Index (CCPI) published by Germanwatch?",
+    "options": [],
+    "key": "",
+    "answer": "28th (CCPI 2027 report)",
+    "solution": "India ranked 28th in the Climate Change Performance Index 2027 released by Germanwatch in November 2026, slipping five places from the previous report despite strong renewable-energy growth."
+   },
+   "new": {
+    "stem": "What was India's rank in the Climate Change Performance Index (CCPI) 2027?",
+    "options": [],
+    "key": "",
+    "answer": "28th",
+    "solution": "The 2027 edition of the Climate Change Performance Index placed India at rank 28. The index assesses greenhouse gas emissions, renewable energy, energy use and climate policy. These assessments change between editions, so a rank quoted from the 2024 table answers a different question."
+   },
+   "assamese": {
+    "stem": "জলবায়ু পৰিৱৰ্তন প্ৰদৰ্শন সূচকাংকৰ 2027 চনৰ সংস্কৰণত ভাৰতৰ স্থান কিমান আছিল?",
+    "options": [],
+    "key": "",
+    "answer": "28তম",
+    "solution": "জলবায়ু পৰিৱৰ্তন প্ৰদৰ্শন সূচকাংকৰ 2027 চনৰ সংস্কৰণত ভাৰতৰ স্থান আছিল 28তম। এই সূচকাংকত সেউজগৃহ গেছৰ নিৰ্গমন, নবীকৰণযোগ্য শক্তি, শক্তিৰ ব্যৱহাৰ আৰু জলবায়ু নীতিৰ মূল্যায়ন কৰা হয়। সংস্কৰণভেদে মূল্যায়ন সলনি হয়। সেয়ে 2024 চনৰ তালিকাত থকা স্থানটো 2027 চনৰ উত্তৰ হিচাপে ব্যৱহাৰ কৰিব নোৱাৰি।"
+   },
+   "source": {
+    "url": "https://ccpi.org/country/ind/",
+    "quote": "India ranks 28th in the CCPI"
+   },
+   "derivation": "The 2027 edition of the Climate Change Performance Index placed India at rank 28. The index assesses greenhouse gas emissions, renewable energy, energy use and climate policy. These assessments change between editions, so a rank quoted from the 2024 table answers a different question."
+  }
+ ]
+}
