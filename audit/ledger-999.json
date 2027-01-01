@@ -52,5 +52,43 @@
  "notes": [
   "No key was changed: all 185 answers match their fetched sentence or the stated rule."
  ],
- "final_state": "200 rows, every answer traced, every sentence rebuilt."
+ "final_state": "200 rows, every answer traced, every sentence rebuilt.",
+ "explanation_review": {
+  "base": "87555ca31404c1976bf04ec1d62b8adac974234e",
+  "target_count": 200,
+  "key_check": {
+   "compared_with_options": 200,
+   "position_changes": 0,
+   "method": "Compared keyed choices with the bilingual solution set and earlier material. Targeted source review for corrections. Positions and item numbers below start at one."
+  },
+  "wrong_keys": [],
+  "revised_options_or_key": [
+   23
+  ],
+  "revised_stems": [
+   23,
+   44,
+   70,
+   71,
+   109,
+   110,
+   149,
+   178,
+   187
+  ],
+  "revised_english_stems": [
+   23,
+   178,
+   187
+  ],
+  "references": {
+   "23": "https://sivasagar.assam.gov.in/tourist-place-detail/332",
+   "44": "https://des.assam.gov.in/sites/default/files/swf_utility_folder/departments/ecostat_medhassu_in_oid_3/this_comm/economic_survey_assam_2025-26.pdf#page=170",
+   "70": "https://des.assam.gov.in/sites/default/files/swf_utility_folder/departments/ecostat_medhassu_in_oid_3/this_comm/economic_survey_assam_2025-26.pdf#page=170",
+   "71": "https://des.assam.gov.in/sites/default/files/swf_utility_folder/departments/ecostat_medhassu_in_oid_3/this_comm/economic_survey_assam_2025-26.pdf#page=170",
+   "109": "https://des.assam.gov.in/sites/default/files/swf_utility_folder/departments/ecostat_medhassu_in_oid_3/this_comm/economic_survey_assam_2025-26.pdf#page=170",
+   "178": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=3&relid=194625",
+   "187": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=3&relid=194625"
+  }
+ }
 }
