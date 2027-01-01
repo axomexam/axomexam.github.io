@@ -1,0 +1,108 @@
+{
+ "file": "data/exams/adre-grade-3/general-knowledge-assam-gk/india-general-knowledge/indian-geography/question-001.json",
+ "base": "82a6e54635439e42628aadfe47966d9424c9bf84",
+ "batch": "answer-evidence-7",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 326,
+  "edited": 2,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "287": "Clarify scope and verify the keyed answer in both languages.",
+  "306": "Correct answer and align both explanations with evidence."
+ },
+ "rows": [
+  {
+   "q": 287,
+   "change": "Clarify scope and verify the keyed answer in both languages.",
+   "old": {
+    "stem": "Which is the largest producer of limestone in India?",
+    "options": [
+     "Andhra Pradesh",
+     "Madhya Pradesh",
+     "Rajasthan",
+     "Chhattisgarh"
+    ],
+    "key": "C",
+    "answer": "Rajasthan",
+    "solution": "Rajasthan is one of the largest producers of limestone in India. The other three options — Andhra Pradesh, Madhya Pradesh and Chhattisgarh — are different answers offered for the same question, and none of them carries this record, so Rajasthan is the answer. The fact is recorded in Wikipedia's article on Economy of Rajasthan."
+   },
+   "new": {
+    "stem": "Which state led India’s limestone production in 2022–23 according to the Indian Bureau of Mines?",
+    "options": [
+     "Andhra Pradesh",
+     "Madhya Pradesh",
+     "Rajasthan",
+     "Chhattisgarh"
+    ],
+    "key": "C",
+    "answer": "Rajasthan",
+    "solution": "Rajasthan accounted for about 23 per cent of national limestone production. Andhra Pradesh contributed about 13 per cent, Madhya Pradesh 12 per cent and Chhattisgarh 11 per cent. These figures compare the mineral actually extracted in that financial year. An estimate of underground reserves answers a different question."
+   },
+   "assamese": {
+    "stem": "ভাৰতীয় খনি ব্যুৰোৰ তথ্য অনুসৰি 2022–23 বৰ্ষত চূণশিল উৎপাদনত ভাৰতৰ কোনখন ৰাজ্য আগবাঢ়ি আছিল?",
+    "options": [
+     "অন্ধ্ৰ প্ৰদেশ",
+     "মধ্যপ্ৰদেশ",
+     "ৰাজস্থান",
+     "ছত্তীশগড়"
+    ],
+    "key": "C",
+    "answer": "ৰাজস্থান",
+    "solution": "ৰাজস্থানে দেশৰ মুঠ চূণশিল উৎপাদনৰ প্ৰায় 23 শতাংশ যোগান ধৰিছিল। অন্ধ্ৰপ্ৰদেশৰ অংশ প্ৰায় 13 শতাংশ, মধ্যপ্ৰদেশৰ 12 শতাংশ আৰু ছত্তীশগড়ৰ 11 শতাংশ আছিল। এই সংখ্যাবোৰে বিত্তীয় বছৰটোত খনিৰ পৰা উলিওৱা চূণশিলৰ পৰিমাণৰ তুলনা কৰে। মাটিৰ তলত মজুত থকা খনিজৰ পৰিমাণৰ হিচাপ পৃথক।"
+   },
+   "source": {
+    "url": "https://ibm.gov.in/writereaddata/files/1768904841696f5889c118d13.01.2026__FINAL_COPY_IMYB_BOOK_2023__Ebook.pdf#page=581",
+    "quote": "Rajasthan was the leading producing state accounting for 23%"
+   },
+   "derivation": "Rajasthan accounted for about 23 per cent of national limestone production. Andhra Pradesh contributed about 13 per cent, Madhya Pradesh 12 per cent and Chhattisgarh 11 per cent. These figures compare the mineral actually extracted in that financial year. An estimate of underground reserves answers a different question."
+  },
+  {
+   "q": 306,
+   "change": "Correct answer and align both explanations with evidence.",
+   "old": {
+    "stem": "Which is the largest island of India in the Arabian Sea?",
+    "options": [
+     "Kavaratti",
+     "Lakshadweep",
+     "Minicoy",
+     "Bangaram"
+    ],
+    "key": "B",
+    "answer": "Lakshadweep",
+    "solution": "Lakshadweep is the largest island group of India in the Arabian Sea. The other three options — Kavaratti, Minicoy and Bangaram — are different answers offered for the same question, and none of them carries this record, so Lakshadweep is the answer. The fact is recorded in Wikipedia's article on Lakshadweep."
+   },
+   "new": {
+    "stem": "Which individual island has the largest land area in the Lakshadweep archipelago?",
+    "options": [
+     "Kavaratti",
+     "Andrott",
+     "Minicoy",
+     "Bangaram"
+    ],
+    "key": "B",
+    "answer": "Andrott",
+    "solution": "The Lakshadweep administration lists Andrott at 4.90 square kilometres, the largest land area among its islands. Kavaratti is the administrative capital. Minicoy is the southernmost island and Bangaram is a smaller island. Land area excludes the surrounding lagoon, which can make an atoll appear larger on a map."
+   },
+   "assamese": {
+    "stem": "লাক্ষাদ্বীপ দ্বীপপুঞ্জৰ একক দ্বীপসমূহৰ ভিতৰত কোনটোৰ মাটিকালি সৰ্বাধিক?",
+    "options": [
+     "কাভাৰত্তী",
+     "আন্দ্ৰোত্ত",
+     "মিনিকয়",
+     "বাংগাৰম"
+    ],
+    "key": "B",
+    "answer": "আন্দ্ৰোত্ত",
+    "solution": "লাক্ষাদ্বীপ প্ৰশাসনৰ তথ্য অনুসৰি আন্দ্ৰোত্তৰ মাটিকালি 4.90 বৰ্গ কিলোমিটাৰ। দ্বীপপুঞ্জৰ একক দ্বীপসমূহৰ ভিতৰত এই কালি সৰ্বাধিক। কাভাৰত্তী প্ৰশাসনিক ৰাজধানী, মিনিকয় দক্ষিণতম দ্বীপ আৰু বাংগাৰম তুলনামূলকভাৱে সৰু। মানচিত্ৰত প্ৰবাল দ্বীপৰ চাৰিওফালৰ অগভীৰ জলভাগ ডাঙৰ দেখিলেও মাটিকালিৰ হিচাপত সেই পানী ধৰা নহয়।"
+   },
+   "source": {
+    "url": "https://lakshadweep.gov.in/islands/andrott/",
+    "quote": "The Andrott Island is the largest island"
+   },
+   "derivation": "The Lakshadweep administration lists Andrott at 4.90 square kilometres, the largest land area among its islands. Kavaratti is the administrative capital. Minicoy is the southernmost island and Bangaram is a smaller island. Land area excludes the surrounding lagoon, which can make an atoll appear larger on a map."
+  }
+ ]
+}
