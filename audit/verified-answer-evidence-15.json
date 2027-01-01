@@ -1,0 +1,157 @@
+{
+ "file": "data/exams/adre-grade-4/general-knowledge-assam-gk/india-general-knowledge/india-rivers-mountains-states/question-001.json",
+ "base": "82a6e54635439e42628aadfe47966d9424c9bf84",
+ "batch": "answer-evidence-15",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 279,
+  "edited": 3,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [
+  196,
+  259
+ ],
+ "edits": {
+  "196": "Correct answer and align both explanations with evidence.",
+  "210": "Clarify scope and verify the keyed answer in both languages.",
+  "259": "Correct answer and align both explanations with evidence."
+ },
+ "rows": [
+  {
+   "q": 196,
+   "change": "Correct answer and align both explanations with evidence.",
+   "old": {
+    "stem": "Which is the largest district of India by area?",
+    "options": [
+     "Leh",
+     "Kutch",
+     "Barmer",
+     "Jaisalmer"
+    ],
+    "key": "A",
+    "answer": "Leh",
+    "solution": "Leh is the largest district of India by area, in Ladakh. The other three are not this: Kutch is the western district of Gujarat; Barmer is a desert district of Rajasthan; Jaisalmer is the desert city of Rajasthan, so none of them answers the question. Check: 'Leh'."
+   },
+   "new": {
+    "stem": "Which district in Gujarat covers about 45,674 square kilometres and includes the Rann along India’s western frontier?",
+    "options": [
+     "Leh",
+     "Kutch",
+     "Barmer",
+     "Jaisalmer"
+    ],
+    "key": "B",
+    "answer": "Kutch",
+    "solution": "Kutch, also written Kachchh, covers a large tract of western Gujarat that includes the Rann. Leh lies in Ladakh. Barmer and Jaisalmer are desert districts of Rajasthan. Comparing their state or territory first resolves the location without mixing up districts whose boundaries have changed over time."
+   },
+   "assamese": {
+    "stem": "ভাৰতৰ পশ্চিম সীমাত ৰণ অঞ্চল থকা গুজৰাটৰ কোনখন জিলাৰ মাটিকালি প্ৰায় 45,674 বৰ্গ কিলোমিটাৰ?",
+    "options": [
+     "লেহ",
+     "কচ্ছ",
+     "বাৰমেৰ",
+     "জয়ছালমেৰ"
+    ],
+    "key": "B",
+    "answer": "কচ্ছ",
+    "solution": "কচ্ছ জিলাক ইংৰাজীত Kutch বা Kachchh বুলিও লিখা হয়। পশ্চিম গুজৰাটৰ এই বৃহৎ জিলাৰ ভিতৰত ৰণ অঞ্চল পৰে। লেহ লাডাখত অৱস্থিত। বাৰমেৰ আৰু জয়ছালমেৰ ৰাজস্থানৰ মৰুভূমি অঞ্চলৰ জিলা। জিলা সীমা সময়ে সময়ে সলনি হ’ব পাৰে বাবে প্ৰথমে ৰাজ্য বা অঞ্চলৰ নাম মিলাই ল’লে স্থানটো চিনাক্ত কৰিব পাৰি।"
+   },
+   "source": {
+    "url": "https://censusindia.gov.in/nada/index.php/catalog/374/download/1144/DH_2011_2401_PART_A_DCHB_KACHCHH.pdf#page=29",
+    "quote": "total area of the district is 45,674 sq.km"
+   },
+   "derivation": "Kutch, also written Kachchh, covers a large tract of western Gujarat that includes the Rann. Leh lies in Ladakh. Barmer and Jaisalmer are desert districts of Rajasthan. Comparing their state or territory first resolves the location without mixing up districts whose boundaries have changed over time."
+  },
+  {
+   "q": 210,
+   "change": "Clarify scope and verify the keyed answer in both languages.",
+   "old": {
+    "stem": "Which Indian city is known as the 'City of Lakes'?",
+    "options": [
+     "Udaipur",
+     "Bhopal",
+     "Jaipur",
+     "Srinagar"
+    ],
+    "key": "B",
+    "answer": "Bhopal",
+    "solution": "Bhopal is known as the City of Lakes, for its upper and lower lakes. The other three are not this: Udaipur is the lake city of Rajasthan; Jaipur is the pink city of Rajasthan; Srinagar is a northern city, so none of them answers the question. Check: 'Bhopal'."
+   },
+   "new": {
+    "stem": "Which city is the capital of Madhya Pradesh and is known as the City of Lakes?",
+    "options": [
+     "Udaipur",
+     "Bhopal",
+     "Jaipur",
+     "Srinagar"
+    ],
+    "key": "B",
+    "answer": "Bhopal",
+    "solution": "Bhopal is the capital of Madhya Pradesh. Its Upper Lake, also called Bhojtal, and its Lower Lake form a distinctive pair of water bodies in the city. Udaipur shares the nickname but lies in Rajasthan and is associated with Lake Pichola."
+   },
+   "assamese": {
+    "stem": "উজনি হ্ৰদ আৰু নামনি হ্ৰদ থকা মধ্য প্ৰদেশৰ কোনখন ৰাজধানী চহৰ হ্ৰদৰ চহৰ নামেৰে জনাজাত?",
+    "options": [
+     "উদয়পুৰ",
+     "ভোপাল",
+     "জয়পুৰ",
+     "শ্ৰীনগৰ"
+    ],
+    "key": "B",
+    "answer": "ভোপাল",
+    "solution": "মধ্য প্ৰদেশৰ ৰাজধানী ভূপালত উজনি হ্ৰদ আৰু নামনি হ্ৰদ নামেৰে দুটা বিখ্যাত হ্ৰদ আছে। উজনি হ্ৰদটোক ভোজতাল বুলিও কোৱা হয়। উদয়পুৰকো হ্ৰদৰ চহৰ বুলি কোৱা হয় যদিও সেয়া ৰাজস্থানত অৱস্থিত। পিচোলা হ্ৰদ উদয়পুৰত আছে। ৰাজ্যখনৰ নামেই ইয়াত চহৰ দুখন পৃথক কৰে।"
+   },
+   "source": {
+    "url": "https://www.incredibleindia.gov.in/content/incredible-india/en/destinations/madhya-pradesh/bhopal.html",
+    "quote": "the ‘City of Lakes,’ Bhopal"
+   },
+   "derivation": "Bhopal is the capital of Madhya Pradesh. Its Upper Lake, also called Bhojtal, and its Lower Lake form a distinctive pair of water bodies in the city. Udaipur shares the nickname but lies in Rajasthan and is associated with Lake Pichola."
+  },
+  {
+   "q": 259,
+   "change": "Correct answer and align both explanations with evidence.",
+   "old": {
+    "stem": "Which state is known as the 'Land of the Golden Pagoda'?",
+    "options": [
+     "Sikkim",
+     "Arunachal Pradesh",
+     "Manipur",
+     "Assam"
+    ],
+    "key": "D",
+    "answer": "Assam",
+    "solution": "Assam is known as the Land of the Golden Pagoda, for its temples and monasteries. The other three are not this: Sikkim is the small Himalayan state; Arunachal Pradesh is the largest but emptiest NE state; Manipur is a NE state of the Imphal valley, so none of them answers the question. Check: 'Assam'."
+   },
+   "new": {
+    "stem": "The Golden Pagoda at Tengapani in Namsai district is located in which Indian state?",
+    "options": [
+     "Sikkim",
+     "Arunachal Pradesh",
+     "Manipur",
+     "Assam"
+    ],
+    "key": "B",
+    "answer": "Arunachal Pradesh",
+    "solution": "The Golden Pagoda, also known as Kongmu Kham, stands at Tengapani in Namsai district of Arunachal Pradesh. Assam lies nearby, but the administrative district settles the location. Sikkim and Manipur have their own Buddhist sites. Neither state contains Namsai district."
+   },
+   "assamese": {
+    "stem": "নামচাই জিলাৰ তেঙাপানীত থকা সোণালী পেগোডাটো ভাৰতৰ কোনখন ৰাজ্যত অৱস্থিত?",
+    "options": [
+     "চিকিম",
+     "অৰুণাচল প্ৰদেশ",
+     "মণিপুৰ",
+     "অসম"
+    ],
+    "key": "B",
+    "answer": "অৰুণাচল প্ৰদেশ",
+    "solution": "কংমু খাম নামেৰেও পৰিচিত সোণালী পেগোডাটো অৰুণাচল প্ৰদেশৰ নামচাই জিলাৰ তেঙাপানীত অৱস্থিত। অসম ওচৰত থাকিলেও জিলাৰ প্ৰশাসনিক পৰিচয়ৰ পৰা ৰাজ্যখন নিৰ্ণয় কৰিব পাৰি। ছিকিম আৰু মণিপুৰতো বৌদ্ধ উপাসনাস্থল আছে। কিন্তু নামচাই জিলা এই দুখন ৰাজ্যৰ কোনখনৰো অন্তৰ্গত নহয়।"
+   },
+   "source": {
+    "url": "https://namsai.nic.in/tourist-place/golden-pagoda/",
+    "quote": "Kongmu Kham at Tengapani"
+   },
+   "derivation": "The Golden Pagoda, also known as Kongmu Kham, stands at Tengapani in Namsai district of Arunachal Pradesh. Assam lies nearby, but the administrative district settles the location. Sikkim and Manipur have their own Buddhist sites. Neither state contains Namsai district."
+  }
+ ]
+}
