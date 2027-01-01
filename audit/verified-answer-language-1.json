@@ -1,0 +1,62 @@
+{
+ "file": "data/content/science/optics.json",
+ "base": "8186f7360cab2aad8674bfef316552f4a023200e",
+ "batch": "answer-language-1",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 250,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "93": "Disambiguate Assamese answer options and explain the correct choice."
+ },
+ "rows": [
+  {
+   "q": 93,
+   "change": "Disambiguate Assamese answer options and explain the correct choice.",
+   "old": {
+    "stem": "Why does the Sun appear reddish at sunrise and sunset?",
+    "options": [
+     "Due to total internal reflection",
+     "Due to diffraction of light",
+     "Due to the scattering of light",
+     "Due to dispersion of light"
+    ],
+    "key": "C",
+    "answer": "Due to the scattering of light",
+    "solution": "The Sun appears reddish at sunrise and sunset due to the scattering of light. Due to the scattering of light is the correct choice here. Refraction occurs because light changes speed between media, so Snell law, critical angle and total internal reflection follow from the refractive index. Due to the scattering of light is the correct choice here. Refraction occurs because light changes speed between media, so Snell law, critical angle and total internal reflection follow from the refractive index."
+   },
+   "new": {
+    "stem": "Why does the Sun appear reddish at sunrise and sunset?",
+    "options": [
+     "Due to total internal reflection",
+     "Due to diffraction of light",
+     "Due to the scattering of light",
+     "Due to dispersion of light"
+    ],
+    "key": "C",
+    "answer": "Due to the scattering of light",
+    "solution": "When the Sun is near the horizon, its light follows a longer path through the atmosphere. Air molecules scatter shorter blue wavelengths more strongly than longer red wavelengths. Less blue reaches an observer directly, so the solar disc looks orange or red. Dispersion in a prism separates colours by a different mechanism."
+   },
+   "assamese": {
+    "stem": "সূৰ্যোদয় আৰু সূৰ্যাস্তৰ সময়ত সূৰ্যটো কিয় ৰঙচুৱা দেখায়?",
+    "options": [
+     "পোহৰৰ পূৰ্ণ আভ্যন্তৰীণ প্ৰতিফলনৰ বাবে",
+     "পোহৰৰ অপৱৰ্তনৰ বাবে",
+     "বায়ুমণ্ডলত পোহৰৰ বিক্ষেপণৰ বাবে",
+     "পোহৰৰ বৰ্ণ বিচ্ছুৰণৰ বাবে"
+    ],
+    "key": "C",
+    "answer": "বায়ুমণ্ডলত পোহৰৰ বিক্ষেপণৰ বাবে",
+    "solution": "সূৰ্য দিগন্তৰ ওচৰত থাকিলে সূৰ্যৰ পোহৰে আমাৰ চকু পোৱাৰ আগতে বায়ুমণ্ডলৰ মাজেৰে অধিক দূৰ বাট পাৰ হয়। বায়ুৰ অণুবোৰে দীঘল তৰংগদৈৰ্ঘ্যৰ ৰঙা পোহৰতকৈ চুটি তৰংগদৈৰ্ঘ্যৰ নীলা পোহৰ বেছি বিক্ষেপণ কৰে। ফলত পোনে পোনে অহা পোহৰত ৰঙা ৰঙৰ প্ৰাধান্য বাঢ়ে আৰু সূৰ্যটো ৰঙচুৱা দেখায়।"
+   },
+   "source": {
+    "url": "https://spaceplace.nasa.gov/blue-sky/en/",
+    "quote": "Blue light is scattered more than the other colors"
+   },
+   "derivation": "When the Sun is near the horizon, its light follows a longer path through the atmosphere. Air molecules scatter shorter blue wavelengths more strongly than longer red wavelengths. Less blue reaches an observer directly, so the solar disc looks orange or red. Dispersion in a prism separates colours by a different mechanism."
+  }
+ ]
+}
