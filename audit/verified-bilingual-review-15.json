@@ -1,0 +1,62 @@
+{
+ "file": "data/exams/dhs-dme-technical/numerical-aptitude/arithmetic/problems-on-ages/question-001.json",
+ "base": "ae750ac83b0abd85b06e031df15434d00747a9e5",
+ "batch": "bilingual-review-15",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 102,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "102": "replaced repeat with a different exercise"
+ },
+ "rows": [
+  {
+   "q": 102,
+   "change": "replaced repeat with a different exercise",
+   "old": {
+    "stem": "A father is 6 times as old as his son. After 6 years, he will be 3 times as old as his son. Find the son's present age.",
+    "options": [
+     "6",
+     "12",
+     "4",
+     "24"
+    ],
+    "key": "C",
+    "answer": "4",
+    "solution": "Let the son be s and the father 6s. After 6 years 6s + 6 equals 3 times s + 6, which leaves s = 4 and the father 6 × 4 = 24, option C. The other options are other quantities of this row: option A holds 6, the number of years, option B holds 12, 8 more than the answer, option D holds 24, the father's age."
+   },
+   "new": {
+    "stem": "A father is 4 times as old as his son. After 7 years, he will be 3 times as old as his son. What is the son’s present age?",
+    "options": [
+     "12 years",
+     "16 years",
+     "14 years",
+     "21 years"
+    ],
+    "key": "C",
+    "answer": "14 years",
+    "solution": "If the son is x years old, both ages increase by seven, so 4x + 7 = 3(x + 7). Subtraction gives x = 14. For 12, 16 or 21 the two sides differ by 2, 2 or 7. In seven years the ages will be 63 and 21, exactly three to one."
+   },
+   "assamese": {
+    "stem": "এজন পিতৃৰ বয়স পুত্ৰৰ বয়সৰ চাৰিগুণ। 7 বছৰৰ পিছত পিতৃৰ বয়স পুত্ৰৰ বয়সৰ তিনিগুণ হ’ব। পুত্ৰৰ বৰ্তমান বয়স কিমান?",
+    "options": [
+     "12 বছৰ",
+     "16 বছৰ",
+     "14 বছৰ",
+     "21 বছৰ"
+    ],
+    "key": "C",
+    "answer": "14 বছৰ",
+    "solution": "পুত্ৰৰ বয়স x বছৰ ধৰিলে দুয়োৰে বয়স সাত বছৰকৈ বাঢ়িব। সেয়ে 4x + 7 = 3(x + 7)। বিয়োগ কৰিলে x = 14 পাওঁ। 12, 16 বা 21 বহুৱালে দুয়োপক্ষৰ পাৰ্থক্য ক্ৰমে 2, 2 বা 7 থাকে। সাত বছৰৰ পিছত বয়স 63 আৰু 21 হ’ব। অনুপাত সঠিকভাৱে তিনি হয়।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "If the son is x years old, both ages increase by seven, so 4x + 7 = 3(x + 7). Subtraction gives x = 14. For 12, 16 or 21 the two sides differ by 2, 2 or 7. In seven years the ages will be 63 and 21, exactly three to one."
+  }
+ ]
+}
