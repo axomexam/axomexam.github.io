@@ -1,0 +1,62 @@
+{
+ "file": "data/exam-mock-sets/adre-grade-3/set-5.json",
+ "base": "82a6e54635439e42628aadfe47966d9424c9bf84",
+ "batch": "answer-evidence-11",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 150,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "135": "State the criterion explicitly and derive the answer from the premises."
+ },
+ "rows": [
+  {
+   "q": 135,
+   "change": "State the criterion explicitly and derive the answer from the premises.",
+   "old": {
+    "stem": "Statement I: The hospital got new equipment.\nStatement II: More patients were treated successfully.",
+    "options": [
+     "Both statements are independent causes",
+     "Statement II is the cause and I is its effect",
+     "Statement I is the cause and II is its effect",
+     "Both statements are effects of a common cause"
+    ],
+    "key": "C",
+    "answer": "Statement I is the cause and II is its effect",
+    "solution": "Better equipment improves treatment, so II is the effect. The explanation above settles the point, so Statement I is the cause and II is its effect is the correct answer."
+   },
+   "new": {
+    "stem": "I. A hospital installs a scanner that it previously lacked. II. As a direct result, it begins offering those scans on site. How are the statements related?",
+    "options": [
+     "Both statements are independent causes",
+     "Statement II is the cause and I is its effect",
+     "Statement I is the cause and II is its effect",
+     "Both statements are effects of a common cause"
+    ],
+    "key": "C",
+    "answer": "Statement I is the cause and II is its effect",
+    "solution": "Installing the scanner supplies the missing equipment needed for the new service. The first event therefore enables the second. Reversing the order would make the service responsible for an earlier installation. The stated dependency also rules out two independent causes or two parallel effects of an unspecified event."
+   },
+   "assamese": {
+    "stem": "I. চিকিৎসালয়ত আগতে নথকা এটা স্কেনাৰ স্থাপন কৰা হ’ল। II. তাৰ প্ৰত্যক্ষ ফলত চিকিৎসালয়তে সেই স্কেন কৰাৰ সেৱা আৰম্ভ হ’ল। বিবৃতি দুটাৰ সম্পৰ্ক কি?",
+    "options": [
+     "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ",
+     "II কাৰণ আৰু I ইয়াৰ ফলাফল",
+     "I কাৰণ আৰু II ইয়াৰ ফলাফল",
+     "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
+    ],
+    "key": "C",
+    "answer": "I কাৰণ আৰু II ইয়াৰ ফলাফল",
+    "solution": "স্কেনাৰ স্থাপন কৰাৰ ফলত নতুন সেৱাৰ বাবে প্ৰয়োজনীয় সঁজুলি পোৱা গ’ল। সেয়ে প্ৰথম ঘটনাই দ্বিতীয়টো সম্ভৱ কৰিলে। ক্ৰম ওলোটালে পিছত আৰম্ভ হোৱা সেৱাই আগৰ স্থাপন কাৰ্যৰ কাৰণ হ’ব লাগিব। প্ৰত্যক্ষ নিৰ্ভৰশীলতাৰ বাবে দুটা স্বতন্ত্ৰ কাৰণ বা আন ঘটনাৰ দুটা সমান্তৰাল ফল বুলিও ধৰিব নোৱাৰি।"
+   },
+   "source": {
+    "url": "",
+    "quote": "Derived directly from the conditions in the question."
+   },
+   "derivation": "Installing the scanner supplies the missing equipment needed for the new service. The first event therefore enables the second. Reversing the order would make the service responsible for an earlier installation. The stated dependency also rules out two independent causes or two parallel effects of an unspecified event."
+  }
+ ]
+}
