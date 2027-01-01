@@ -1,0 +1,62 @@
+{
+ "file": "data/exams/adre-grade-3/history/indian-history/indian-history-ancient/question-001.json",
+ "base": "ae750ac83b0abd85b06e031df15434d00747a9e5",
+ "batch": "bilingual-review-4",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 350,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "144": "replaced repeat with a different exercise"
+ },
+ "rows": [
+  {
+   "q": 144,
+   "change": "replaced repeat with a different exercise",
+   "old": {
+    "stem": "Which Mahajanapada was located in the region of present-day Bihar?",
+    "options": [
+     "Gandhara",
+     "Kamboja",
+     "Magadha",
+     "Avanti"
+    ],
+    "key": "C",
+    "answer": "Magadha",
+    "solution": "Magadha lay in the region of present-day Bihar, with Rajagriha and later Pataliputra as its capitals, and it became the base of the Mauryan empire. Gandhara and Kamboja lay in the north-west and Avanti in central India, so the Bihar Mahajanapada is Magadha. The other three options — Gandhara, Kamboja and Avanti — are different answers offered for the same question, and none of them carries this record, so Magadha is the answer. The fact is recorded in Wikipedia's article on History of Uttar Pradesh."
+   },
+   "new": {
+    "stem": "Which Buddhist site stands on a hill near Vidisha in Madhya Pradesh and is famous for the Great Stupa and its carved gateways?",
+    "options": [
+     "Sarnath",
+     "Bodh Gaya",
+     "Sanchi",
+     "Kushinagar"
+    ],
+    "key": "C",
+    "answer": "Sanchi",
+    "solution": "Sanchi preserves a complex of stupas, monasteries and pillars near Vidisha. The carved gateways of the Great Stupa illustrate Buddhist narratives. Sarnath is associated with the first sermon, Bodh Gaya with enlightenment and Kushinagar with the Buddha’s final passing. Only Sanchi fits the stated location."
+   },
+   "assamese": {
+    "stem": "মধ্যপ্ৰদেশৰ বিদিশাৰ ওচৰৰ পাহাৰত অৱস্থিত কোনখন বৌদ্ধ স্থান বৃহৎ স্তূপ আৰু খোদিত তোৰণৰ বাবে বিখ্যাত?",
+    "options": [
+     "সাৰনাথ",
+     "বোধগয়া",
+     "সাঁচী",
+     "কুশীনগৰ"
+    ],
+    "key": "C",
+    "answer": "সাঁচী",
+    "solution": "বিদিশাৰ ওচৰৰ সাঁচীত স্তূপ, বিহাৰ আৰু স্তম্ভৰ সমষ্টি সংৰক্ষিত আছে। বৃহৎ স্তূপৰ খোদিত তোৰণত বৌদ্ধ কাহিনীৰ চিত্ৰ দেখা যায়। সাৰনাথ বুদ্ধৰ প্ৰথম ধৰ্মদেশনা, বোধগয়া বোধিলাভ আৰু কুশীনগৰ মহাপৰিনিৰ্বাণৰ সৈতে জড়িত। প্ৰশ্নত দিয়া ভৌগোলিক অৱস্থান সাঁচীৰ সৈতেহে মিলে।"
+   },
+   "source": {
+    "url": "https://whc.unesco.org/en/list/524",
+    "quote": "the site of Sanchi comprises a group of Buddhist monuments"
+   },
+   "derivation": "Sanchi preserves a complex of stupas, monasteries and pillars near Vidisha. The carved gateways of the Great Stupa illustrate Buddhist narratives. Sarnath is associated with the first sermon, Bodh Gaya with enlightenment and Kushinagar with the Buddha’s final passing. Only Sanchi fits the stated location."
+  }
+ ]
+}
