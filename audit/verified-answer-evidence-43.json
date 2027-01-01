@@ -1,0 +1,47 @@
+{
+ "file": "data/current-affairs/rankings-reports-indices/question-001.json",
+ "base": "82a6e54635439e42628aadfe47966d9424c9bf84",
+ "batch": "answer-evidence-43",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 170,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "41": "Correct answer and align both explanations with evidence."
+ },
+ "rows": [
+  {
+   "q": 41,
+   "change": "Correct answer and align both explanations with evidence.",
+   "old": {
+    "stem": "What is India's rank in the Climate Change Performance Index (CCPI) published by Germanwatch?",
+    "options": [],
+    "key": "",
+    "answer": "Seventh position (among the top 10 countries)",
+    "solution": "Since the first three places are not suitable for any country, Denmark is fourth; India performs best among G-20 countries."
+   },
+   "new": {
+    "stem": "What was India's rank in the Climate Change Performance Index (CCPI) 2024?",
+    "options": [],
+    "key": "",
+    "answer": "Seventh",
+    "solution": "India ranked seventh in the 2024 edition of the Climate Change Performance Index. The index left the first three positions vacant because no country performed well enough to receive a very high overall rating. The official rank still counts those vacant positions."
+   },
+   "assamese": {
+    "stem": "জলবায়ু পৰিৱৰ্তন প্ৰদৰ্শন সূচকাংকৰ 2024 চনৰ সংস্কৰণত ভাৰতৰ স্থান কিমান আছিল?",
+    "options": [],
+    "key": "",
+    "answer": "সপ্তম",
+    "solution": "জলবায়ু পৰিৱৰ্তন প্ৰদৰ্শন সূচকাংকৰ 2024 চনৰ সংস্কৰণত ভাৰতে সপ্তম স্থান লাভ কৰিছিল। কোনো দেশেই সামগ্ৰিকভাৱে অতি উচ্চ মূল্যায়ন লাভৰ বাবে প্ৰয়োজনীয় মান পূৰণ কৰিব নোৱাৰাত প্ৰথম তিনিটা স্থান খালী ৰখা হৈছিল। প্ৰকাশিত স্থান গণনা কৰোঁতে এই খালী স্থানকেইটাও ধৰা হয়।"
+   },
+   "source": {
+    "url": "https://ccpi.org/wp-content/uploads/CCPI_2024_Media-Resonance.pdf#page=19",
+    "quote": "India 7th this year"
+   },
+   "derivation": "India ranked seventh in the 2024 edition of the Climate Change Performance Index. The index left the first three positions vacant because no country performed well enough to receive a very high overall rating. The official rank still counts those vacant positions."
+  }
+ ]
+}
