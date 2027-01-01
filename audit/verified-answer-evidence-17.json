@@ -1,0 +1,62 @@
+{
+ "file": "data/exam-mock-sets/adre-grade-4/set-5.json",
+ "base": "82a6e54635439e42628aadfe47966d9424c9bf84",
+ "batch": "answer-evidence-17",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 135,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "131": "Clarify scope and verify the keyed answer in both languages."
+ },
+ "rows": [
+  {
+   "q": 131,
+   "change": "Clarify scope and verify the keyed answer in both languages.",
+   "old": {
+    "stem": "Which state is known as the 'Land of the Golden Pagoda'?",
+    "options": [
+     "Sikkim",
+     "Arunachal Pradesh",
+     "Manipur",
+     "Assam"
+    ],
+    "key": "B",
+    "answer": "Arunachal Pradesh",
+    "solution": "The Golden Pagoda at Namsai is in Arunachal Pradesh, which is known by that description, so the keyed option Arunachal Pradesh is correct."
+   },
+   "new": {
+    "stem": "The Golden Pagoda at Tengapani in Namsai district is located in which Indian state?",
+    "options": [
+     "Sikkim",
+     "Arunachal Pradesh",
+     "Manipur",
+     "Assam"
+    ],
+    "key": "B",
+    "answer": "Arunachal Pradesh",
+    "solution": "The Golden Pagoda, also known as Kongmu Kham, stands at Tengapani in Namsai district of Arunachal Pradesh. Assam lies nearby, but the administrative district settles the location. Sikkim and Manipur have their own Buddhist sites. Neither state contains Namsai district."
+   },
+   "assamese": {
+    "stem": "নামচাই জিলাৰ তেঙাপানীত থকা সোণালী পেগোডাটো ভাৰতৰ কোনখন ৰাজ্যত অৱস্থিত?",
+    "options": [
+     "চিকিম",
+     "অৰুণাচল প্ৰদেশ",
+     "মণিপুৰ",
+     "অসম"
+    ],
+    "key": "B",
+    "answer": "অৰুণাচল প্ৰদেশ",
+    "solution": "কংমু খাম নামেৰেও পৰিচিত সোণালী পেগোডাটো অৰুণাচল প্ৰদেশৰ নামচাই জিলাৰ তেঙাপানীত অৱস্থিত। অসম ওচৰত থাকিলেও জিলাৰ প্ৰশাসনিক পৰিচয়ৰ পৰা ৰাজ্যখন নিৰ্ণয় কৰিব পাৰি। ছিকিম আৰু মণিপুৰতো বৌদ্ধ উপাসনাস্থল আছে। কিন্তু নামচাই জিলা এই দুখন ৰাজ্যৰ কোনখনৰো অন্তৰ্গত নহয়।"
+   },
+   "source": {
+    "url": "https://namsai.nic.in/tourist-place/golden-pagoda/",
+    "quote": "Kongmu Kham at Tengapani"
+   },
+   "derivation": "The Golden Pagoda, also known as Kongmu Kham, stands at Tengapani in Namsai district of Arunachal Pradesh. Assam lies nearby, but the administrative district settles the location. Sikkim and Manipur have their own Buddhist sites. Neither state contains Namsai district."
+  }
+ ]
+}
