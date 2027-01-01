@@ -52,5 +52,52 @@
  "notes": [
   "No key was changed: all 185 answers match their fetched sentence or the stated rule."
  ],
- "final_state": "200 rows, every answer traced, every sentence rebuilt."
+ "final_state": "200 rows, every answer traced, every sentence rebuilt.",
+ "explanation_review": {
+  "base": "87555ca31404c1976bf04ec1d62b8adac974234e",
+  "target_count": 200,
+  "key_check": {
+   "compared_with_options": 200,
+   "position_changes": 0,
+   "method": "Compared keyed choices with the bilingual solution set and earlier material. Targeted source review for corrections. Positions and item numbers below start at one."
+  },
+  "wrong_keys": [],
+  "revised_options_or_key": [
+   34,
+   178
+  ],
+  "revised_stems": [
+   16,
+   34,
+   48,
+   76,
+   77,
+   84,
+   138,
+   178,
+   180
+  ],
+  "revised_english_stems": [
+   16,
+   34,
+   48,
+   76,
+   77,
+   138,
+   178
+  ],
+  "references": {
+   "16": "https://waterresources.assam.gov.in/information-and-services/brahmaputra-river-system",
+   "34": "https://www.jalshakti-dowr.gov.in/static/uploads/2024/07/81a0317235e754ea08af4d62c3568b45.pdf#page=14",
+   "35": "https://www.jalshakti-dowr.gov.in/static/uploads/2024/07/81a0317235e754ea08af4d62c3568b45.pdf#page=14",
+   "48": "https://www.jalshakti-dowr.gov.in/static/uploads/2024/07/81a0317235e754ea08af4d62c3568b45.pdf#page=14",
+   "76": "https://waterresources.assam.gov.in/information-and-services/brahmaputra-river-system",
+   "77": "https://waterresources.assam.gov.in/information-and-services/brahmaputra-river-system",
+   "84": "https://transdev.assam.gov.in/sites/default/files/swf1/dms11_economic_survey_assam_2025-26_0_2_0.pdf#page=161",
+   "102": "https://igr.assam.gov.in/sites/default/files/swf_utility_folder/departments/asdma_revenue_uneecopscloud_com_oid_70/menu/document/assam_flood_memorandum_2021.pdf#page=9",
+   "138": "https://waterresources.assam.gov.in/information-and-services/brahmaputra-river-system",
+   "178": "https://asdma.assam.gov.in/sites/default/files/swf_utility_folder/departments/asdma_revenue_uneecopscloud_com_oid_70/this_comm/flood_hazard_atlas2016.pdf#page=35",
+   "180": "https://waterresources.assam.gov.in/information-and-services/brahmaputra-river-system"
+  }
+ }
 }
