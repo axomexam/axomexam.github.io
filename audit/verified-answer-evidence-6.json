@@ -1,0 +1,64 @@
+{
+ "file": "data/exam-mock-sets/dhs-dme-grade-4/set-5.json",
+ "base": "82a6e54635439e42628aadfe47966d9424c9bf84",
+ "batch": "answer-evidence-6",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 50,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [
+  30
+ ],
+ "edits": {
+  "30": "Correct answer and align both explanations with evidence."
+ },
+ "rows": [
+  {
+   "q": 30,
+   "change": "Correct answer and align both explanations with evidence.",
+   "old": {
+    "stem": "Which Ahom king built the Rang Ghar at Sivasagar?",
+    "options": [
+     "Rajeswar Singha",
+     "Pramatta Singha",
+     "Gadadhar Singha",
+     "Rudra Singha"
+    ],
+    "key": "D",
+    "answer": "Rudra Singha",
+    "solution": "Rudra Singha first built the Rang Ghar with bamboo and wood; Pramatta later rebuilt it in brick, so the keyed option is correct."
+   },
+   "new": {
+    "stem": "Which Ahom ruler commissioned the surviving masonry Rang Ghar at Sivasagar?",
+    "options": [
+     "Rajeswar Singha",
+     "Pramatta Singha",
+     "Gadadhar Singha",
+     "Rudra Singha"
+    ],
+    "key": "B",
+    "answer": "Pramatta Singha",
+    "solution": "The Sivasagar district record attributes the surviving Rang Ghar to Pramatta Singha. The building provided an elevated place from which the court watched games. Rudra Singha is associated with an earlier pavilion at Rangpur. Identifying the surviving masonry structure distinguishes these two stages of construction."
+   },
+   "assamese": {
+    "stem": "শিৱসাগৰত এতিয়াও থকা ইটাৰে নিৰ্মিত ৰংঘৰটো কোনজন আহোম ৰজাৰ ৰাজত্বকালত সজা হৈছিল?",
+    "options": [
+     "ৰাজেশ্বৰ সিংহ",
+     "প্ৰমত্ত সিংহ",
+     "গদাধৰ সিংহ",
+     "ৰুদ্ৰ সিংহ"
+    ],
+    "key": "B",
+    "answer": "প্ৰমত্ত সিংহ",
+    "solution": "শিৱসাগৰ জিলাৰ বিৱৰণ অনুসৰি বৰ্তমানৰ ৰংঘৰটো প্ৰমত্ত সিংহৰ ৰাজত্বকালত সজা হৈছিল। ওখ স্থানত বহি ৰাজপৰিয়ালে খেল-ধেমালি চাব পৰাকৈ ইয়াক নিৰ্মাণ কৰা হৈছিল। ৰুদ্ৰ সিংহৰ নাম ৰংপুৰত থকা আগৰ আয়োজনৰ সৈতে জড়িত। বৰ্তমানৰ ইটাৰ গাঁথনিটোৰ কথা উল্লেখ কৰিলে নিৰ্মাণৰ পৰ্যায় দুটাৰ পাৰ্থক্য স্পষ্ট হয়।"
+   },
+   "source": {
+    "url": "https://sivasagar.assam.gov.in/tourist-place-detail/276",
+    "quote": "It was built by Swargadeo Promotta Singha"
+   },
+   "derivation": "The Sivasagar district record attributes the surviving Rang Ghar to Pramatta Singha. The building provided an elevated place from which the court watched games. Rudra Singha is associated with an earlier pavilion at Rangpur. Identifying the surviving masonry structure distinguishes these two stages of construction."
+  }
+ ]
+}
