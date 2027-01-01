@@ -1,0 +1,62 @@
+{
+ "file": "data/exam-mock-sets/assam-police-si/set-2.json",
+ "base": "82a6e54635439e42628aadfe47966d9424c9bf84",
+ "batch": "answer-evidence-32",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 100,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "37": "Clarify scope and verify the keyed answer in both languages."
+ },
+ "rows": [
+  {
+   "q": 37,
+   "change": "Clarify scope and verify the keyed answer in both languages.",
+   "old": {
+    "stem": "Which is the largest town of the Brahmaputra valley besides Guwahati?",
+    "options": [
+     "Jorhat",
+     "Dibrugarh",
+     "Nagaon",
+     "Tezpur"
+    ],
+    "key": "A",
+    "answer": "Jorhat",
+    "solution": "The population list ranks Jorhat's urban agglomeration at 229,136, ahead of Dibrugarh at 154,296, so Jorhat is the keyed answer."
+   },
+   "new": {
+    "stem": "Which town became the last capital of the Ahom kingdom in the late eighteenth century?",
+    "options": [
+     "Jorhat",
+     "Dibrugarh",
+     "Nagaon",
+     "Tezpur"
+    ],
+    "key": "A",
+    "answer": "Jorhat",
+    "solution": "Jorhat became the last Ahom capital in the late eighteenth century. Its historical role as a seat of government is different from a town’s modern population rank. Dibrugarh developed as a commercial centre, Tezpur lies on the north bank and Nagaon is in central Assam."
+   },
+   "assamese": {
+    "stem": "অষ্টাদশ শতিকাৰ শেষভাগত কোনখন চহৰ আহোম ৰাজ্যৰ শেষ ৰাজধানী হৈছিল?",
+    "options": [
+     "যোৰহাট",
+     "ডিব্ৰুগড়",
+     "নগাঁও",
+     "তেজপুৰ"
+    ],
+    "key": "A",
+    "answer": "যোৰহাট",
+    "solution": "অষ্টাদশ শতিকাৰ শেষভাগত যোৰহাট আহোম ৰাজ্যৰ অন্তিম ৰাজধানী হৈছিল। শাসনৰ কেন্দ্ৰ হিচাপে থকা এই ঐতিহাসিক ভূমিকা আৰু বৰ্তমানৰ জনসংখ্যাৰ ভিত্তিত চহৰৰ স্থান পৃথক বিষয়। ডিব্ৰুগড় বাণিজ্যিক কেন্দ্ৰ হিচাপে গঢ় লৈ উঠিছিল, তেজপুৰ উত্তৰ পাৰত আৰু নগাঁও মধ্য অসমত অৱস্থিত।"
+   },
+   "source": {
+    "url": "https://jorhat.assam.gov.in/index.php/about-us/about-place-jorhat",
+    "quote": "Jorhat was the last capital of the Ahom Kingdom"
+   },
+   "derivation": "Jorhat became the last Ahom capital in the late eighteenth century. Its historical role as a seat of government is different from a town’s modern population rank. Dibrugarh developed as a commercial centre, Tezpur lies on the north bank and Nagaon is in central Assam."
+  }
+ ]
+}
