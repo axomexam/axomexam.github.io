@@ -52,5 +52,32 @@
  "notes": [
   "No key was changed: all 185 answers match their fetched sentence or the stated rule."
  ],
- "final_state": "185 rows, every answer traced, every sentence rebuilt."
+ "final_state": "185 rows, every answer traced, every sentence rebuilt.",
+ "explanation_review": {
+  "base": "87555ca31404c1976bf04ec1d62b8adac974234e",
+  "target_count": 185,
+  "key_check": {
+   "compared_with_options": 185,
+   "position_changes": 0,
+   "method": "Compared keyed choices with the bilingual solution set and earlier material. Targeted source review for corrections. Positions and item numbers below start at one."
+  },
+  "wrong_keys": [],
+  "revised_options_or_key": [
+   14
+  ],
+  "revised_stems": [
+   1,
+   28
+  ],
+  "revised_english_stems": [
+   1,
+   28
+  ],
+  "references": {
+   "1": "https://science.nasa.gov/climate-change/faq/what-is-the-greenhouse-effect/",
+   "9": "https://www.who.int/teams/environment-climate-change-and-health/air-quality-and-health/health-impacts/types-of-pollutants",
+   "14": "https://www.epa.gov/pm-pollution/particulate-matter-pm-basics",
+   "28": "https://www.who.int/teams/environment-climate-change-and-health/air-quality-and-health/health-impacts/types-of-pollutants"
+  }
+ }
 }
