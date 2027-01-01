@@ -1,0 +1,64 @@
+{
+ "file": "data/exams/adre-grade-4/general-knowledge-assam-gk/assam-history-culture/yandabo-british-rule/question-001.json",
+ "base": "82a6e54635439e42628aadfe47966d9424c9bf84",
+ "batch": "answer-evidence-13",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 184,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [
+  90
+ ],
+ "edits": {
+  "90": "Correct answer and align both explanations with evidence."
+ },
+ "rows": [
+  {
+   "q": 90,
+   "change": "Correct answer and align both explanations with evidence.",
+   "old": {
+    "stem": "The Assam Railway and Trading Company was established in which year?",
+    "options": [
+     "1901",
+     "1881",
+     "1882",
+     "1839"
+    ],
+    "key": "C",
+    "answer": "1882",
+    "solution": "The Assam Railway and Trading Company was established in 1882, and it worked the tea and transport trade. The other three are not this: 1901 is the year of Cotton College and the Digboi refinery; 1881 is the year the Dibru-Sadiya Railway was founded; 1839 is the year the Assam Company was founded, so none of them answers the question. Check: '1882'."
+   },
+   "new": {
+    "stem": "In which year was the Assam Railways and Trading Company formed, according to the North East Economic Corridor report?",
+    "options": [
+     "1901",
+     "1881",
+     "1882",
+     "1839"
+    ],
+    "key": "B",
+    "answer": "1881",
+    "solution": "The report dates the formation of the company to 1881. Its commercial activities linked railway development with coal and tea in Upper Assam. The following year, 1882, belongs to the early railway construction period. The years 1839 and 1901 are associated with the Assam Company and Digboi refinery respectively."
+   },
+   "assamese": {
+    "stem": "নৰ্থ ইষ্ট ইকনমিক কৰিডৰ প্ৰতিবেদন অনুসৰি আছাম ৰে’লৱেজ এণ্ড ট্ৰেডিং কোম্পানী কোন চনত গঠন কৰা হৈছিল?",
+    "options": [
+     "1901",
+     "1881",
+     "1882",
+     "1839"
+    ],
+    "key": "B",
+    "answer": "1881",
+    "solution": "প্ৰতিবেদনত কোম্পানী গঠনৰ বছৰ 1881 বুলি উল্লেখ আছে। উজনি অসমৰ কয়লা আৰু চাহৰ বাণিজ্যৰ লগত ৰে’লপথৰ বিকাশ জড়িত আছিল। পৰৱৰ্তী 1882 চন ৰে’লপথ নিৰ্মাণৰ আৰম্ভণিৰ সময়ৰ অন্তৰ্গত। 1839 চন আছাম কোম্পানী আৰু 1901 চন ডিগবৈ শোধনাগাৰৰ সৈতে জড়িত। কোম্পানী গঠন আৰু সেৱা আৰম্ভ পৃথক ঘটনা।"
+   },
+   "source": {
+    "url": "https://acteast.assam.gov.in/sites/default/files/swf_utility_folder/departments/acteast_amtron_in_oid_5/menu/document/north_east_economic_corridor_report_of_adb.pdf#page=107",
+    "quote": "formation of the Assam Railways and Trading Company in 1881"
+   },
+   "derivation": "The report dates the formation of the company to 1881. Its commercial activities linked railway development with coal and tea in Upper Assam. The following year, 1882, belongs to the early railway construction period. The years 1839 and 1901 are associated with the Assam Company and Digboi refinery respectively."
+  }
+ ]
+}
