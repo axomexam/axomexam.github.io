@@ -1,0 +1,62 @@
+{
+ "file": "data/content/gk/grasslands-agricultural-belts-world.json",
+ "base": "82a6e54635439e42628aadfe47966d9424c9bf84",
+ "batch": "answer-evidence-1",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 30,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "13": "Clarify scope and verify the keyed answer in both languages."
+ },
+ "rows": [
+  {
+   "q": 13,
+   "change": "Clarify scope and verify the keyed answer in both languages.",
+   "old": {
+    "stem": "Which is the largest producer of rice in the world?",
+    "options": [
+     "India",
+     "Indonesia",
+     "Vietnam",
+     "China"
+    ],
+    "key": "A",
+    "answer": "India",
+    "solution": "The 2022 FAOSTAT table puts India first in paddy rice at 265 million tonnes and China second at 255 million, with Bangladesh and Indonesia far behind."
+   },
+   "new": {
+    "stem": "Which country did the Press Information Bureau report had overtaken China in world rice production in its review looking ahead to 2027?",
+    "options": [
+     "India",
+     "Indonesia",
+     "Vietnam",
+     "China"
+    ],
+    "key": "A",
+    "answer": "India",
+    "solution": "The ministry reported that India had overtaken China in total rice production. Earlier statistical reports placed China first. Indonesia and Vietnam are also major growers. A production ranking measures harvested output, whereas an export ranking counts grain sold abroad. The reporting period matters when comparing the two leaders."
+   },
+   "assamese": {
+    "stem": "2027 চনৰ পৰিকল্পনাৰ প্ৰসংগত প্ৰেছ ইনফৰ্মেচন ব্যুৰোৱে প্ৰকাশ কৰা পৰ্যালোচনা অনুসৰি কোনখন দেশে চীনক অতিক্ৰম কৰি ধান উৎপাদনত বিশ্বৰ শীৰ্ষস্থান লাভ কৰিছিল?",
+    "options": [
+     "ভাৰত",
+     "ইণ্ডোনেচিয়া",
+     "ভিয়েটনাম",
+     "চীন"
+    ],
+    "key": "A",
+    "answer": "ভাৰত",
+    "solution": "মন্ত্ৰালয়ৰ পৰ্যালোচনা অনুসৰি মুঠ উৎপাদনত ভাৰতে চীনক অতিক্ৰম কৰিছিল। পুৰণি পৰিসংখ্যাত চীন আগত আছিল। ইণ্ডোনেছিয়া আৰু ভিয়েটনামতো প্ৰচুৰ ধান উৎপাদন হয়। উৎপাদনৰ হিচাপত মুঠ শস্য ধৰা হয় আৰু ৰপ্তানিৰ হিচাপত বিদেশলৈ বিক্ৰী কৰা অংশ ধৰা হয়। সেয়ে দেশ দুখনৰ স্থান তুলনা কৰোঁতে প্ৰতিবেদনৰ সময় মন কৰা প্ৰয়োজন।"
+   },
+   "source": {
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357080&lang=1&reg=3",
+    "quote": "surpassed China to become the world’s largest rice producer"
+   },
+   "derivation": "The ministry reported that India had overtaken China in total rice production. Earlier statistical reports placed China first. Indonesia and Vietnam are also major growers. A production ranking measures harvested output, whereas an export ranking counts grain sold abroad. The reporting period matters when comparing the two leaders."
+  }
+ ]
+}
