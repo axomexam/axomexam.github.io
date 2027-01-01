@@ -52,5 +52,46 @@
  "notes": [
   "No key was changed: all 185 answers match their fetched sentence or the stated rule."
  ],
- "final_state": "200 rows, every answer traced, every sentence rebuilt."
+ "final_state": "200 rows, every answer traced, every sentence rebuilt.",
+ "explanation_review": {
+  "base": "87555ca31404c1976bf04ec1d62b8adac974234e",
+  "target_count": 200,
+  "key_check": {
+   "compared_with_options": 200,
+   "position_changes": 0,
+   "method": "Compared keyed choices with the bilingual solution set and earlier material. Targeted source review for corrections. Positions and item numbers below start at one."
+  },
+  "wrong_keys": [],
+  "revised_options_or_key": [
+   110,
+   148
+  ],
+  "revised_stems": [
+   25,
+   26,
+   60,
+   117,
+   130,
+   131,
+   144,
+   148
+  ],
+  "revised_english_stems": [
+   25,
+   26,
+   60,
+   117,
+   144,
+   148
+  ],
+  "references": {
+   "25": "https://www.oil-india.com/glorious-journey",
+   "26": "https://ignca.gov.in/Asi_data/42192.pdf#page=244",
+   "60": "https://industries.assam.gov.in/information-and-services/about-tea-industries",
+   "110": "https://industries.assam.gov.in/information-and-services/about-tea-industries",
+   "117": "https://industries.assam.gov.in/information-and-services/about-tea-industries",
+   "144": "https://industries.assam.gov.in/information-and-services/about-tea-industries",
+   "148": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/384"
+  }
+ }
 }
