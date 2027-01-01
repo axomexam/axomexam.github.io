@@ -1,0 +1,64 @@
+{
+ "file": "data/content/gk/minerals-iron-coal-petroleum-bauxite-india.json",
+ "base": "82a6e54635439e42628aadfe47966d9424c9bf84",
+ "batch": "answer-evidence-8",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 35,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [
+  30
+ ],
+ "edits": {
+  "30": "Correct answer and align both explanations with evidence."
+ },
+ "rows": [
+  {
+   "q": 30,
+   "change": "Correct answer and align both explanations with evidence.",
+   "old": {
+    "stem": "Which is the largest producer of limestone in India?",
+    "options": [
+     "Rajasthan",
+     "Madhya Pradesh",
+     "Chhattisgarh",
+     "Karnataka"
+    ],
+    "key": "B",
+    "answer": "Madhya Pradesh",
+    "solution": "Madhya Pradesh mines the most limestone in India, and the cement plants of the state and of Rajasthan draw on its quarries."
+   },
+   "new": {
+    "stem": "Which state led India’s limestone production in 2022–23 according to the Indian Bureau of Mines?",
+    "options": [
+     "Rajasthan",
+     "Madhya Pradesh",
+     "Chhattisgarh",
+     "Karnataka"
+    ],
+    "key": "A",
+    "answer": "Rajasthan",
+    "solution": "Rajasthan accounted for about 23 per cent of national limestone production. Andhra Pradesh contributed about 13 per cent, Madhya Pradesh 12 per cent and Chhattisgarh 11 per cent. These figures compare the mineral actually extracted in that financial year. An estimate of underground reserves answers a different question."
+   },
+   "assamese": {
+    "stem": "ভাৰতীয় খনি ব্যুৰোৰ তথ্য অনুসৰি 2022–23 বৰ্ষত চূণশিল উৎপাদনত ভাৰতৰ কোনখন ৰাজ্য আগবাঢ়ি আছিল?",
+    "options": [
+     "ৰাজস্থান",
+     "মধ্য প্ৰদেশ",
+     "ছত্তীশগড়",
+     "কৰ্ণাটক"
+    ],
+    "key": "A",
+    "answer": "ৰাজস্থান",
+    "solution": "ৰাজস্থানে দেশৰ মুঠ চূণশিল উৎপাদনৰ প্ৰায় 23 শতাংশ যোগান ধৰিছিল। অন্ধ্ৰপ্ৰদেশৰ অংশ প্ৰায় 13 শতাংশ, মধ্যপ্ৰদেশৰ 12 শতাংশ আৰু ছত্তীশগড়ৰ 11 শতাংশ আছিল। এই সংখ্যাবোৰে বিত্তীয় বছৰটোত খনিৰ পৰা উলিওৱা চূণশিলৰ পৰিমাণৰ তুলনা কৰে। মাটিৰ তলত মজুত থকা খনিজৰ পৰিমাণৰ হিচাপ পৃথক।"
+   },
+   "source": {
+    "url": "https://ibm.gov.in/writereaddata/files/1768904841696f5889c118d13.01.2026__FINAL_COPY_IMYB_BOOK_2023__Ebook.pdf#page=581",
+    "quote": "Rajasthan was the leading producing state accounting for 23%"
+   },
+   "derivation": "Rajasthan accounted for about 23 per cent of national limestone production. Andhra Pradesh contributed about 13 per cent, Madhya Pradesh 12 per cent and Chhattisgarh 11 per cent. These figures compare the mineral actually extracted in that financial year. An estimate of underground reserves answers a different question."
+  }
+ ]
+}
