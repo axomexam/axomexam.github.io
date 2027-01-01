@@ -1,0 +1,798 @@
+{
+ "file": "data/exams/assam-police-combo/logical-reasoning/verbal-reasoning/classification/question-001.json",
+ "base": "ae750ac83b0abd85b06e031df15434d00747a9e5",
+ "batch": "bilingual-review-12",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 100,
+  "edited": 17,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "95": "replaced repeat with a different exercise",
+  "97": "replaced repeat with a different exercise",
+  "13": "restore missing or inconsistent numbers in the Assamese stem",
+  "15": "restore missing or inconsistent numbers in the Assamese stem",
+  "17": "restore missing or inconsistent numbers in the Assamese stem",
+  "19": "restore missing or inconsistent numbers in the Assamese stem",
+  "21": "restore missing or inconsistent numbers in the Assamese stem",
+  "23": "restore missing or inconsistent numbers in the Assamese stem",
+  "25": "restore missing or inconsistent numbers in the Assamese stem",
+  "27": "restore missing or inconsistent numbers in the Assamese stem",
+  "29": "restore missing or inconsistent numbers in the Assamese stem",
+  "31": "restore missing or inconsistent numbers in the Assamese stem",
+  "33": "restore missing or inconsistent numbers in the Assamese stem",
+  "34": "restore missing or inconsistent numbers in the Assamese stem",
+  "35": "restore missing or inconsistent numbers in the Assamese stem",
+  "37": "restore missing or inconsistent numbers in the Assamese stem",
+  "100": "restore missing or inconsistent numbers in the Assamese stem"
+ },
+ "rows": [
+  {
+   "q": 13,
+   "change": "restore missing or inconsistent numbers in the Assamese stem",
+   "old": {
+    "stem": "Find the odd one out: 16, 25, 36, 37",
+    "options": [
+     "16",
+     "25",
+     "36",
+     "37"
+    ],
+    "key": "D",
+    "answer": "37",
+    "solution": "The other three are perfect squares, each the product of a whole number with itself: 16, 25, 36. The remaining number is not a square, because 6 x 6 = 36 and 7 x 7 = 49, so it lies between two squares. Check: \"37\" is the odd one out."
+   },
+   "new": {
+    "stem": "Find the odd one out: 16, 25, 36, 37",
+    "options": [
+     "16",
+     "25",
+     "36",
+     "37"
+    ],
+    "key": "D",
+    "answer": "37",
+    "solution": "The first three numbers are the squares of consecutive integers. Raising 4, 5 and 6 to power 2 gives 16, 25 and 36 respectively. The next such number is 49. Because 37 lies strictly between 36 and 49, no integer raised to power 2 can give 37."
+   },
+   "assamese": {
+    "stem": "অমিলটো বিচাৰি উলিওৱা। 16, 25, 36, 37",
+    "options": [
+     "16",
+     "25",
+     "36",
+     "37"
+    ],
+    "key": "D",
+    "answer": "37",
+    "solution": "প্ৰথম তিনিটা সংখ্যা ক্ৰমাগত অখণ্ড সংখ্যাৰ বৰ্গ। 4, 5 আৰু 6 ৰ প্ৰত্যেকৰে বৰ্গ ল’লে ক্ৰমে 16, 25 আৰু 36 পোৱা যায়। ইয়াৰ পিছৰ অখণ্ড সংখ্যা 7 ৰ বৰ্গ হৈছে 49। 37 সংখ্যাটো 36 আৰু 49 ৰ মাজত থকাৰ বাবে ই কোনো অখণ্ড সংখ্যাৰ বৰ্গ হ’ব নোৱাৰে।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "The first three numbers are the squares of consecutive integers. Raising 4, 5 and 6 to power 2 gives 16, 25 and 36 respectively. The next such number is 49. Because 37 lies strictly between 36 and 49, no integer raised to power 2 can give 37."
+  },
+  {
+   "q": 15,
+   "change": "restore missing or inconsistent numbers in the Assamese stem",
+   "old": {
+    "stem": "Find the odd one out: 36, 49, 64, 65",
+    "options": [
+     "36",
+     "49",
+     "64",
+     "65"
+    ],
+    "key": "D",
+    "answer": "65",
+    "solution": "The other three are perfect squares, each the product of a whole number with itself: 36, 49, 64. The remaining number is not a square, because 8 x 8 = 64 and 9 x 9 = 81, so it lies between two squares. Check: \"65\" is the odd one out."
+   },
+   "new": {
+    "stem": "Find the odd one out: 36, 49, 64, 65",
+    "options": [
+     "36",
+     "49",
+     "64",
+     "65"
+    ],
+    "key": "D",
+    "answer": "65",
+    "solution": "The first three numbers are the squares of consecutive integers. Raising 6, 7 and 8 to power 2 gives 36, 49 and 64 respectively. The next such number is 81. Because 65 lies strictly between 64 and 81, no integer raised to power 2 can give 65."
+   },
+   "assamese": {
+    "stem": "অমিলটো বিচাৰি উলিওৱা। 36, 49, 64, 65",
+    "options": [
+     "36",
+     "49",
+     "64",
+     "65"
+    ],
+    "key": "D",
+    "answer": "65",
+    "solution": "প্ৰথম তিনিটা সংখ্যা ক্ৰমাগত অখণ্ড সংখ্যাৰ বৰ্গ। 6, 7 আৰু 8 ৰ প্ৰত্যেকৰে বৰ্গ ল’লে ক্ৰমে 36, 49 আৰু 64 পোৱা যায়। ইয়াৰ পিছৰ অখণ্ড সংখ্যা 9 ৰ বৰ্গ হৈছে 81। 65 সংখ্যাটো 64 আৰু 81 ৰ মাজত থকাৰ বাবে ই কোনো অখণ্ড সংখ্যাৰ বৰ্গ হ’ব নোৱাৰে।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "The first three numbers are the squares of consecutive integers. Raising 6, 7 and 8 to power 2 gives 36, 49 and 64 respectively. The next such number is 81. Because 65 lies strictly between 64 and 81, no integer raised to power 2 can give 65."
+  },
+  {
+   "q": 17,
+   "change": "restore missing or inconsistent numbers in the Assamese stem",
+   "old": {
+    "stem": "Find the odd one out: 64, 81, 100, 101",
+    "options": [
+     "64",
+     "81",
+     "100",
+     "101"
+    ],
+    "key": "D",
+    "answer": "101",
+    "solution": "The other three are perfect squares, each the product of a whole number with itself: 64, 81, 100. The remaining number is not a square, because 10 x 10 = 100 and 11 x 11 = 121, so it lies between two squares. Check: \"101\" is the odd one out."
+   },
+   "new": {
+    "stem": "Find the odd one out: 64, 81, 100, 101",
+    "options": [
+     "64",
+     "81",
+     "100",
+     "101"
+    ],
+    "key": "D",
+    "answer": "101",
+    "solution": "The first three numbers are the squares of consecutive integers. Raising 8, 9 and 10 to power 2 gives 64, 81 and 100 respectively. The next such number is 121. Because 101 lies strictly between 100 and 121, no integer raised to power 2 can give 101."
+   },
+   "assamese": {
+    "stem": "অমিলটো বিচাৰি উলিওৱা। 64, 81, 100, 101",
+    "options": [
+     "64",
+     "81",
+     "100",
+     "101"
+    ],
+    "key": "D",
+    "answer": "101",
+    "solution": "প্ৰথম তিনিটা সংখ্যা ক্ৰমাগত অখণ্ড সংখ্যাৰ বৰ্গ। 8, 9 আৰু 10 ৰ প্ৰত্যেকৰে বৰ্গ ল’লে ক্ৰমে 64, 81 আৰু 100 পোৱা যায়। ইয়াৰ পিছৰ অখণ্ড সংখ্যা 11 ৰ বৰ্গ হৈছে 121। 101 সংখ্যাটো 100 আৰু 121 ৰ মাজত থকাৰ বাবে ই কোনো অখণ্ড সংখ্যাৰ বৰ্গ হ’ব নোৱাৰে।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "The first three numbers are the squares of consecutive integers. Raising 8, 9 and 10 to power 2 gives 64, 81 and 100 respectively. The next such number is 121. Because 101 lies strictly between 100 and 121, no integer raised to power 2 can give 101."
+  },
+  {
+   "q": 19,
+   "change": "restore missing or inconsistent numbers in the Assamese stem",
+   "old": {
+    "stem": "Find the odd one out: 100, 121, 144, 145",
+    "options": [
+     "100",
+     "145",
+     "121",
+     "144"
+    ],
+    "key": "B",
+    "answer": "145",
+    "solution": "The other three are perfect squares, each the product of a whole number with itself: 100, 121, 144. The remaining number is not a square, because 12 x 12 = 144 and 13 x 13 = 169, so it lies between two squares. Check: \"145\" is the odd one out."
+   },
+   "new": {
+    "stem": "Find the odd one out: 100, 121, 144, 145",
+    "options": [
+     "100",
+     "145",
+     "121",
+     "144"
+    ],
+    "key": "B",
+    "answer": "145",
+    "solution": "The first three numbers are the squares of consecutive integers. Raising 10, 11 and 12 to power 2 gives 100, 121 and 144 respectively. The next such number is 169. Because 145 lies strictly between 144 and 169, no integer raised to power 2 can give 145."
+   },
+   "assamese": {
+    "stem": "অমিলটো বিচাৰি উলিওৱা। 100, 121, 144, 145",
+    "options": [
+     "100",
+     "145",
+     "121",
+     "144"
+    ],
+    "key": "B",
+    "answer": "145",
+    "solution": "প্ৰথম তিনিটা সংখ্যা ক্ৰমাগত অখণ্ড সংখ্যাৰ বৰ্গ। 10, 11 আৰু 12 ৰ প্ৰত্যেকৰে বৰ্গ ল’লে ক্ৰমে 100, 121 আৰু 144 পোৱা যায়। ইয়াৰ পিছৰ অখণ্ড সংখ্যা 13 ৰ বৰ্গ হৈছে 169। 145 সংখ্যাটো 144 আৰু 169 ৰ মাজত থকাৰ বাবে ই কোনো অখণ্ড সংখ্যাৰ বৰ্গ হ’ব নোৱাৰে।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "The first three numbers are the squares of consecutive integers. Raising 10, 11 and 12 to power 2 gives 100, 121 and 144 respectively. The next such number is 169. Because 145 lies strictly between 144 and 169, no integer raised to power 2 can give 145."
+  },
+  {
+   "q": 21,
+   "change": "restore missing or inconsistent numbers in the Assamese stem",
+   "old": {
+    "stem": "Find the odd one out: 8, 27, 64, 65",
+    "options": [
+     "65",
+     "8",
+     "27",
+     "64"
+    ],
+    "key": "A",
+    "answer": "65",
+    "solution": "The other three are perfect cubes, each a whole number multiplied by itself twice: 8, 27, 64. The remaining number is not a cube, since the cubes on either side of it are 64 and 125. Nothing else about it puts it outside the group. Check: \"65\" is the odd one out."
+   },
+   "new": {
+    "stem": "Find the odd one out: 8, 27, 64, 65",
+    "options": [
+     "65",
+     "8",
+     "27",
+     "64"
+    ],
+    "key": "A",
+    "answer": "65",
+    "solution": "The first three numbers are the cubes of consecutive integers. Raising 2, 3 and 4 to power 3 gives 8, 27 and 64 respectively. The next such number is 125. Because 65 lies strictly between 64 and 125, no integer raised to power 3 can give 65."
+   },
+   "assamese": {
+    "stem": "অমিলটো বিচাৰি উলিওৱা। 8, 27, 64, 65",
+    "options": [
+     "65",
+     "8",
+     "27",
+     "64"
+    ],
+    "key": "A",
+    "answer": "65",
+    "solution": "প্ৰথম তিনিটা সংখ্যা ক্ৰমাগত অখণ্ড সংখ্যাৰ ঘনফল। 2, 3 আৰু 4 ৰ প্ৰত্যেকৰে ঘনফল ল’লে ক্ৰমে 8, 27 আৰু 64 পোৱা যায়। ইয়াৰ পিছৰ অখণ্ড সংখ্যা 5 ৰ ঘনফল হৈছে 125। 65 সংখ্যাটো 64 আৰু 125 ৰ মাজত থকাৰ বাবে ই কোনো অখণ্ড সংখ্যাৰ ঘনফল হ’ব নোৱাৰে।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "The first three numbers are the cubes of consecutive integers. Raising 2, 3 and 4 to power 3 gives 8, 27 and 64 respectively. The next such number is 125. Because 65 lies strictly between 64 and 125, no integer raised to power 3 can give 65."
+  },
+  {
+   "q": 23,
+   "change": "restore missing or inconsistent numbers in the Assamese stem",
+   "old": {
+    "stem": "Find the odd one out: 64, 125, 216, 217",
+    "options": [
+     "64",
+     "217",
+     "125",
+     "216"
+    ],
+    "key": "B",
+    "answer": "217",
+    "solution": "The other three are perfect cubes, each a whole number multiplied by itself twice: 64, 125, 216. The remaining number is not a cube, since the cubes on either side of it are 216 and 343. Nothing else about it puts it outside the group. Check: \"217\" is the odd one out."
+   },
+   "new": {
+    "stem": "Find the odd one out: 64, 125, 216, 217",
+    "options": [
+     "64",
+     "217",
+     "125",
+     "216"
+    ],
+    "key": "B",
+    "answer": "217",
+    "solution": "The first three numbers are the cubes of consecutive integers. Raising 4, 5 and 6 to power 3 gives 64, 125 and 216 respectively. The next such number is 343. Because 217 lies strictly between 216 and 343, no integer raised to power 3 can give 217."
+   },
+   "assamese": {
+    "stem": "অমিলটো বিচাৰি উলিওৱা। 64, 125, 216, 217",
+    "options": [
+     "64",
+     "217",
+     "125",
+     "216"
+    ],
+    "key": "B",
+    "answer": "217",
+    "solution": "প্ৰথম তিনিটা সংখ্যা ক্ৰমাগত অখণ্ড সংখ্যাৰ ঘনফল। 4, 5 আৰু 6 ৰ প্ৰত্যেকৰে ঘনফল ল’লে ক্ৰমে 64, 125 আৰু 216 পোৱা যায়। ইয়াৰ পিছৰ অখণ্ড সংখ্যা 7 ৰ ঘনফল হৈছে 343। 217 সংখ্যাটো 216 আৰু 343 ৰ মাজত থকাৰ বাবে ই কোনো অখণ্ড সংখ্যাৰ ঘনফল হ’ব নোৱাৰে।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "The first three numbers are the cubes of consecutive integers. Raising 4, 5 and 6 to power 3 gives 64, 125 and 216 respectively. The next such number is 343. Because 217 lies strictly between 216 and 343, no integer raised to power 3 can give 217."
+  },
+  {
+   "q": 25,
+   "change": "restore missing or inconsistent numbers in the Assamese stem",
+   "old": {
+    "stem": "Find the odd one out: 216, 343, 512, 513",
+    "options": [
+     "513",
+     "216",
+     "343",
+     "512"
+    ],
+    "key": "A",
+    "answer": "513",
+    "solution": "The other three are perfect cubes, each a whole number multiplied by itself twice: 216, 343, 512. The remaining number is not a cube, since the cubes on either side of it are 512 and 729. Nothing else about it puts it outside the group. Check: \"513\" is the odd one out."
+   },
+   "new": {
+    "stem": "Find the odd one out: 216, 343, 512, 513",
+    "options": [
+     "513",
+     "216",
+     "343",
+     "512"
+    ],
+    "key": "A",
+    "answer": "513",
+    "solution": "The first three numbers are the cubes of consecutive integers. Raising 6, 7 and 8 to power 3 gives 216, 343 and 512 respectively. The next such number is 729. Because 513 lies strictly between 512 and 729, no integer raised to power 3 can give 513."
+   },
+   "assamese": {
+    "stem": "অমিলটো বিচাৰি উলিওৱা। 216, 343, 512, 513",
+    "options": [
+     "513",
+     "216",
+     "343",
+     "512"
+    ],
+    "key": "A",
+    "answer": "513",
+    "solution": "প্ৰথম তিনিটা সংখ্যা ক্ৰমাগত অখণ্ড সংখ্যাৰ ঘনফল। 6, 7 আৰু 8 ৰ প্ৰত্যেকৰে ঘনফল ল’লে ক্ৰমে 216, 343 আৰু 512 পোৱা যায়। ইয়াৰ পিছৰ অখণ্ড সংখ্যা 9 ৰ ঘনফল হৈছে 729। 513 সংখ্যাটো 512 আৰু 729 ৰ মাজত থকাৰ বাবে ই কোনো অখণ্ড সংখ্যাৰ ঘনফল হ’ব নোৱাৰে।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "The first three numbers are the cubes of consecutive integers. Raising 6, 7 and 8 to power 3 gives 216, 343 and 512 respectively. The next such number is 729. Because 513 lies strictly between 512 and 729, no integer raised to power 3 can give 513."
+  },
+  {
+   "q": 27,
+   "change": "restore missing or inconsistent numbers in the Assamese stem",
+   "old": {
+    "stem": "Find the odd one out: 512, 729, 1000, 1001",
+    "options": [
+     "512",
+     "729",
+     "1000",
+     "1001"
+    ],
+    "key": "D",
+    "answer": "1001",
+    "solution": "The other three are perfect cubes, each a whole number multiplied by itself twice: 512, 729, 1000. The remaining number is not a cube, since the cubes on either side of it are 1000 and 1331. Nothing else about it puts it outside the group. Check: \"1001\" is the odd one out."
+   },
+   "new": {
+    "stem": "Find the odd one out: 512, 729, 1000, 1001",
+    "options": [
+     "512",
+     "729",
+     "1000",
+     "1001"
+    ],
+    "key": "D",
+    "answer": "1001",
+    "solution": "The first three numbers are the cubes of consecutive integers. Raising 8, 9 and 10 to power 3 gives 512, 729 and 1000 respectively. The next such number is 1331. Because 1001 lies strictly between 1000 and 1331, no integer raised to power 3 can give 1001."
+   },
+   "assamese": {
+    "stem": "অমিলটো বিচাৰি উলিওৱা। 512, 729, 1000, 1001",
+    "options": [
+     "512",
+     "729",
+     "1000",
+     "1001"
+    ],
+    "key": "D",
+    "answer": "1001",
+    "solution": "প্ৰথম তিনিটা সংখ্যা ক্ৰমাগত অখণ্ড সংখ্যাৰ ঘনফল। 8, 9 আৰু 10 ৰ প্ৰত্যেকৰে ঘনফল ল’লে ক্ৰমে 512, 729 আৰু 1000 পোৱা যায়। ইয়াৰ পিছৰ অখণ্ড সংখ্যা 11 ৰ ঘনফল হৈছে 1331। 1001 সংখ্যাটো 1000 আৰু 1331 ৰ মাজত থকাৰ বাবে ই কোনো অখণ্ড সংখ্যাৰ ঘনফল হ’ব নোৱাৰে।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "The first three numbers are the cubes of consecutive integers. Raising 8, 9 and 10 to power 3 gives 512, 729 and 1000 respectively. The next such number is 1331. Because 1001 lies strictly between 1000 and 1331, no integer raised to power 3 can give 1001."
+  },
+  {
+   "q": 29,
+   "change": "restore missing or inconsistent numbers in the Assamese stem",
+   "old": {
+    "stem": "Find the odd one out: 1000, 1331, 1728, 1729",
+    "options": [
+     "1000",
+     "1729",
+     "1331",
+     "1728"
+    ],
+    "key": "B",
+    "answer": "1729",
+    "solution": "The other three are perfect cubes, each a whole number multiplied by itself twice: 1000, 1331, 1728. The remaining number is not a cube, since the cubes on either side of it are 1728 and 2197. Nothing else about it puts it outside the group. Check: \"1729\" is the odd one out."
+   },
+   "new": {
+    "stem": "Find the odd one out: 1000, 1331, 1728, 1729",
+    "options": [
+     "1000",
+     "1729",
+     "1331",
+     "1728"
+    ],
+    "key": "B",
+    "answer": "1729",
+    "solution": "The first three numbers are the cubes of consecutive integers. Raising 10, 11 and 12 to power 3 gives 1000, 1331 and 1728 respectively. The next such number is 2197. Because 1729 lies strictly between 1728 and 2197, no integer raised to power 3 can give 1729."
+   },
+   "assamese": {
+    "stem": "অমিলটো বিচাৰি উলিওৱা। 1000, 1331, 1728, 1729",
+    "options": [
+     "1000",
+     "1729",
+     "1331",
+     "1728"
+    ],
+    "key": "B",
+    "answer": "1729",
+    "solution": "প্ৰথম তিনিটা সংখ্যা ক্ৰমাগত অখণ্ড সংখ্যাৰ ঘনফল। 10, 11 আৰু 12 ৰ প্ৰত্যেকৰে ঘনফল ল’লে ক্ৰমে 1000, 1331 আৰু 1728 পোৱা যায়। ইয়াৰ পিছৰ অখণ্ড সংখ্যা 13 ৰ ঘনফল হৈছে 2197। 1729 সংখ্যাটো 1728 আৰু 2197 ৰ মাজত থকাৰ বাবে ই কোনো অখণ্ড সংখ্যাৰ ঘনফল হ’ব নোৱাৰে।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "The first three numbers are the cubes of consecutive integers. Raising 10, 11 and 12 to power 3 gives 1000, 1331 and 1728 respectively. The next such number is 2197. Because 1729 lies strictly between 1728 and 2197, no integer raised to power 3 can give 1729."
+  },
+  {
+   "q": 31,
+   "change": "restore missing or inconsistent numbers in the Assamese stem",
+   "old": {
+    "stem": "Find the odd one out: 6, 9, 12, 13",
+    "options": [
+     "6",
+     "9",
+     "13",
+     "12"
+    ],
+    "key": "C",
+    "answer": "13",
+    "solution": "The other three are all multiples of 3: 6, 9, 12. The remaining number is not, because 13 = 3 x 4 + 1 and so leaves a remainder of 1. That is what separates it from the rest. Check: \"13\" is the odd one out."
+   },
+   "new": {
+    "stem": "Find the odd one out: 6, 9, 12, 13",
+    "options": [
+     "6",
+     "9",
+     "13",
+     "12"
+    ],
+    "key": "C",
+    "answer": "13",
+    "solution": "Look for a common factor of the three related numbers. Dividing 6, 9 and 12 by 3 gives the whole numbers 2, 3 and 4. Dividing 13 by the same factor leaves a remainder of 1. Multiplying 4 by 3 gives 12, confirming that difference."
+   },
+   "assamese": {
+    "stem": "অমিলটো বিচাৰি উলিওৱা। 6, 9, 12, 13",
+    "options": [
+     "6",
+     "9",
+     "13",
+     "12"
+    ],
+    "key": "C",
+    "answer": "13",
+    "solution": "একেটা গোটৰ তিনিটা সংখ্যাৰ সাধাৰণ গুণনীয়ক বিচাৰোঁ। 6, 9 আৰু 12 ক 3 ৰে ভাগ কৰিলে ক্ৰমে 2, 3 আৰু 4 অখণ্ড সংখ্যা পাওঁ। একে গুণনীয়কেৰে 13 ক ভাগ কৰিলে ভাগশেষ 1 থাকে। 4 ক 3 ৰে পূৰণ কৰিলে 12 পোৱা যায়। ইয়াৰ পৰা পাৰ্থক্যটো মিলাই চাব পাৰি।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "Look for a common factor of the three related numbers. Dividing 6, 9 and 12 by 3 gives the whole numbers 2, 3 and 4. Dividing 13 by the same factor leaves a remainder of 1. Multiplying 4 by 3 gives 12, confirming that difference."
+  },
+  {
+   "q": 33,
+   "change": "restore missing or inconsistent numbers in the Assamese stem",
+   "old": {
+    "stem": "Find the odd one out: 10, 15, 20, 21",
+    "options": [
+     "10",
+     "15",
+     "20",
+     "21"
+    ],
+    "key": "D",
+    "answer": "21",
+    "solution": "The other three are all multiples of 5: 10, 15, 20. The remaining number is not, because 21 = 5 x 4 + 1 and so leaves a remainder of 1. That is what separates it from the rest. Check: \"21\" is the odd one out."
+   },
+   "new": {
+    "stem": "Find the odd one out: 10, 15, 20, 21",
+    "options": [
+     "10",
+     "15",
+     "20",
+     "21"
+    ],
+    "key": "D",
+    "answer": "21",
+    "solution": "Look for a common factor of the three related numbers. Dividing 10, 15 and 20 by 5 gives the whole numbers 2, 3 and 4. Dividing 21 by the same factor leaves a remainder of 1. Multiplying 4 by 5 gives 20, confirming that difference."
+   },
+   "assamese": {
+    "stem": "অমিলটো বিচাৰি উলিওৱা। 10, 15, 20, 21",
+    "options": [
+     "10",
+     "15",
+     "20",
+     "21"
+    ],
+    "key": "D",
+    "answer": "21",
+    "solution": "একেটা গোটৰ তিনিটা সংখ্যাৰ সাধাৰণ গুণনীয়ক বিচাৰোঁ। 10, 15 আৰু 20 ক 5 ৰে ভাগ কৰিলে ক্ৰমে 2, 3 আৰু 4 অখণ্ড সংখ্যা পাওঁ। একে গুণনীয়কেৰে 21 ক ভাগ কৰিলে ভাগশেষ 1 থাকে। 4 ক 5 ৰে পূৰণ কৰিলে 20 পোৱা যায়। ইয়াৰ পৰা পাৰ্থক্যটো মিলাই চাব পাৰি।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "Look for a common factor of the three related numbers. Dividing 10, 15 and 20 by 5 gives the whole numbers 2, 3 and 4. Dividing 21 by the same factor leaves a remainder of 1. Multiplying 4 by 5 gives 20, confirming that difference."
+  },
+  {
+   "q": 34,
+   "change": "restore missing or inconsistent numbers in the Assamese stem",
+   "old": {
+    "stem": "Find the odd one out: 12, 18, 24, 25",
+    "options": [
+     "12",
+     "18",
+     "24",
+     "25"
+    ],
+    "key": "D",
+    "answer": "25",
+    "solution": "The other three are all even numbers, each ending in 0, 2, 4, 6 or 8 and divisible by 2. The remaining number ends in an odd digit and leaves a remainder when divided by 2, so it cannot join them. Check: \"25\" is the odd one out."
+   },
+   "new": {
+    "stem": "Find the odd one out: 12, 18, 24, 25",
+    "options": [
+     "12",
+     "18",
+     "24",
+     "25"
+    ],
+    "key": "D",
+    "answer": "25",
+    "solution": "Look for a common factor of the three related numbers. Dividing 12, 18 and 24 by 6 gives the whole numbers 2, 3 and 4. Dividing 25 by the same factor leaves a remainder of 1. Multiplying 4 by 6 gives 24, confirming that difference."
+   },
+   "assamese": {
+    "stem": "অমিলটো বিচাৰি উলিওৱা। 12, 18, 24, 25",
+    "options": [
+     "12",
+     "18",
+     "24",
+     "25"
+    ],
+    "key": "D",
+    "answer": "25",
+    "solution": "একেটা গোটৰ তিনিটা সংখ্যাৰ সাধাৰণ গুণনীয়ক বিচাৰোঁ। 12, 18 আৰু 24 ক 6 ৰে ভাগ কৰিলে ক্ৰমে 2, 3 আৰু 4 অখণ্ড সংখ্যা পাওঁ। একে গুণনীয়কেৰে 25 ক ভাগ কৰিলে ভাগশেষ 1 থাকে। 4 ক 6 ৰে পূৰণ কৰিলে 24 পোৱা যায়। ইয়াৰ পৰা পাৰ্থক্যটো মিলাই চাব পাৰি।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "Look for a common factor of the three related numbers. Dividing 12, 18 and 24 by 6 gives the whole numbers 2, 3 and 4. Dividing 25 by the same factor leaves a remainder of 1. Multiplying 4 by 6 gives 24, confirming that difference."
+  },
+  {
+   "q": 35,
+   "change": "restore missing or inconsistent numbers in the Assamese stem",
+   "old": {
+    "stem": "Find the odd one out: 14, 21, 28, 29",
+    "options": [
+     "14",
+     "29",
+     "21",
+     "28"
+    ],
+    "key": "B",
+    "answer": "29",
+    "solution": "The other three are all multiples of 7: 14, 21, 28. The remaining number is not, because 29 = 7 x 4 + 1 and so leaves a remainder of 1. That is what separates it from the rest. Check: \"29\" is the odd one out."
+   },
+   "new": {
+    "stem": "Find the odd one out: 14, 21, 28, 29",
+    "options": [
+     "14",
+     "29",
+     "21",
+     "28"
+    ],
+    "key": "B",
+    "answer": "29",
+    "solution": "Look for a common factor of the three related numbers. Dividing 14, 21 and 28 by 7 gives the whole numbers 2, 3 and 4. Dividing 29 by the same factor leaves a remainder of 1. Multiplying 4 by 7 gives 28, confirming that difference."
+   },
+   "assamese": {
+    "stem": "অমিলটো বিচাৰি উলিওৱা। 14, 21, 28, 29",
+    "options": [
+     "14",
+     "29",
+     "21",
+     "28"
+    ],
+    "key": "B",
+    "answer": "29",
+    "solution": "একেটা গোটৰ তিনিটা সংখ্যাৰ সাধাৰণ গুণনীয়ক বিচাৰোঁ। 14, 21 আৰু 28 ক 7 ৰে ভাগ কৰিলে ক্ৰমে 2, 3 আৰু 4 অখণ্ড সংখ্যা পাওঁ। একে গুণনীয়কেৰে 29 ক ভাগ কৰিলে ভাগশেষ 1 থাকে। 4 ক 7 ৰে পূৰণ কৰিলে 28 পোৱা যায়। ইয়াৰ পৰা পাৰ্থক্যটো মিলাই চাব পাৰি।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "Look for a common factor of the three related numbers. Dividing 14, 21 and 28 by 7 gives the whole numbers 2, 3 and 4. Dividing 29 by the same factor leaves a remainder of 1. Multiplying 4 by 7 gives 28, confirming that difference."
+  },
+  {
+   "q": 37,
+   "change": "restore missing or inconsistent numbers in the Assamese stem",
+   "old": {
+    "stem": "Find the odd one out: 18, 27, 36, 37",
+    "options": [
+     "37",
+     "18",
+     "27",
+     "36"
+    ],
+    "key": "A",
+    "answer": "37",
+    "solution": "The other three are all multiples of 3: 18, 27, 36. The remaining number is not, because 37 = 3 x 12 + 1 and so leaves a remainder of 1. That is what separates it from the rest. Check: \"37\" is the odd one out."
+   },
+   "new": {
+    "stem": "Find the odd one out: 18, 27, 36, 37",
+    "options": [
+     "37",
+     "18",
+     "27",
+     "36"
+    ],
+    "key": "A",
+    "answer": "37",
+    "solution": "Look for a common factor of the three related numbers. Dividing 18, 27 and 36 by 9 gives the whole numbers 2, 3 and 4. Dividing 37 by the same factor leaves a remainder of 1. Multiplying 4 by 9 gives 36, confirming that difference."
+   },
+   "assamese": {
+    "stem": "অমিলটো বিচাৰি উলিওৱা। 18, 27, 36, 37",
+    "options": [
+     "37",
+     "18",
+     "27",
+     "36"
+    ],
+    "key": "A",
+    "answer": "37",
+    "solution": "একেটা গোটৰ তিনিটা সংখ্যাৰ সাধাৰণ গুণনীয়ক বিচাৰোঁ। 18, 27 আৰু 36 ক 9 ৰে ভাগ কৰিলে ক্ৰমে 2, 3 আৰু 4 অখণ্ড সংখ্যা পাওঁ। একে গুণনীয়কেৰে 37 ক ভাগ কৰিলে ভাগশেষ 1 থাকে। 4 ক 9 ৰে পূৰণ কৰিলে 36 পোৱা যায়। ইয়াৰ পৰা পাৰ্থক্যটো মিলাই চাব পাৰি।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "Look for a common factor of the three related numbers. Dividing 18, 27 and 36 by 9 gives the whole numbers 2, 3 and 4. Dividing 37 by the same factor leaves a remainder of 1. Multiplying 4 by 9 gives 36, confirming that difference."
+  },
+  {
+   "q": 95,
+   "change": "replaced repeat with a different exercise",
+   "old": {
+    "stem": "Find the odd one out: 14, 21, 28, 29",
+    "options": [
+     "14",
+     "21",
+     "28",
+     "29"
+    ],
+    "key": "D",
+    "answer": "29",
+    "solution": "The other three are all multiples of 7: 14, 21, 28. The remaining number is not, because 29 = 7 x 4 + 1 and so leaves a remainder of 1. That is what separates it from the rest. Check: \"29\" is the odd one out."
+   },
+   "new": {
+    "stem": "Which number in this group leaves a remainder when divided by 11?",
+    "options": [
+     "44",
+     "77",
+     "99",
+     "103"
+    ],
+    "key": "D",
+    "answer": "103",
+    "solution": "The first three numbers can be written as 11 × 4, 11 × 7 and 11 × 9, giving 44, 77 and 99. The next multiple after 99 is 110. Since 103 lies between them, division gives quotient 9 and remainder 4. Multiplying 9 by 11 and adding 4 recovers 103."
+   },
+   "assamese": {
+    "stem": "এই গোটৰ কোনটো সংখ্যাক 11 ৰে ভাগ কৰিলে ভাগশেষ থাকে?",
+    "options": [
+     "44",
+     "77",
+     "99",
+     "103"
+    ],
+    "key": "D",
+    "answer": "103",
+    "solution": "44, 77 আৰু 99 সংখ্যাক ক্ৰমে 11 × 4, 11 × 7 আৰু 11 × 9 হিচাপে লিখিব পাৰি। 99 ৰ পিছৰ গুণিতক 110। দুয়োটাৰ মাজত থকা 103 ক 11 ৰে ভাগ কৰিলে ভাগফল 9 আৰু ভাগশেষ 4 হয়। 9 ক 11 ৰে পূৰণ কৰি 4 যোগ কৰিলে পুনৰ 103 পোৱা যায়।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "The first three numbers can be written as 11 × 4, 11 × 7 and 11 × 9, giving 44, 77 and 99. The next multiple after 99 is 110. Since 103 lies between them, division gives quotient 9 and remainder 4. Multiplying 9 by 11 and adding 4 recovers 103."
+  },
+  {
+   "q": 97,
+   "change": "replaced repeat with a different exercise",
+   "old": {
+    "stem": "Find the odd one out: 18, 27, 36, 37",
+    "options": [
+     "18",
+     "27",
+     "37",
+     "36"
+    ],
+    "key": "C",
+    "answer": "37",
+    "solution": "The other three are all multiples of 3: 18, 27, 36. The remaining number is not, because 37 = 3 x 12 + 1 and so leaves a remainder of 1. That is what separates it from the rest. Check: \"37\" is the odd one out."
+   },
+   "new": {
+    "stem": "Three of these numbers are cubes of positive integers. Which is the exception?",
+    "options": [
+     "125",
+     "343",
+     "625",
+     "729"
+    ],
+    "key": "C",
+    "answer": "625",
+    "solution": "The cubes of 5, 7 and 9 are 125, 343 and 729. For 625, the nearest surrounding cubes are 8³ = 512 and 9³ = 729. There is no integer between 8 and 9. Although 625 equals 25 squared, being a square does not guarantee being a cube."
+   },
+   "assamese": {
+    "stem": "তলৰ তিনিটা সংখ্যা ধনাত্মক অখণ্ড সংখ্যাৰ ঘনফল। ব্যতিক্ৰম কোনটো?",
+    "options": [
+     "125",
+     "343",
+     "625",
+     "729"
+    ],
+    "key": "C",
+    "answer": "625",
+    "solution": "5, 7 আৰু 9 ৰ ঘনফল ক্ৰমে 125, 343 আৰু 729। 625 ৰ দুয়োফালে থকা নিকটতম ঘনফল দুটা 8³ = 512 আৰু 9³ = 729। 8 আৰু 9 ৰ মাজত কোনো অখণ্ড সংখ্যা নাই। 625 হৈছে 25 ৰ বৰ্গ। বৰ্গসংখ্যা হ’লেই ঘনসংখ্যা হ’ব লাগিব বুলি কোনো নিয়ম নাই।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "The cubes of 5, 7 and 9 are 125, 343 and 729. For 625, the nearest surrounding cubes are 8³ = 512 and 9³ = 729. There is no integer between 8 and 9. Although 625 equals 25 squared, being a square does not guarantee being a cube."
+  },
+  {
+   "q": 100,
+   "change": "restore missing or inconsistent numbers in the Assamese stem",
+   "old": {
+    "stem": "Find the odd one out: 22, 33, 44, 45",
+    "options": [
+     "45",
+     "22",
+     "33",
+     "44"
+    ],
+    "key": "A",
+    "answer": "45",
+    "solution": "The other three are all multiples of 11: 22, 33, 44. The remaining number is not, because 45 = 11 x 4 + 1 and so leaves a remainder of 1. That is what separates it from the rest. Check: \"45\" is the odd one out."
+   },
+   "new": {
+    "stem": "Find the odd one out: 22, 33, 44, 45",
+    "options": [
+     "45",
+     "22",
+     "33",
+     "44"
+    ],
+    "key": "A",
+    "answer": "45",
+    "solution": "Look for a common factor of the three related numbers. Dividing 22, 33 and 44 by 11 gives the whole numbers 2, 3 and 4. Dividing 45 by the same factor leaves a remainder of 1. Multiplying 4 by 11 gives 44, confirming that difference."
+   },
+   "assamese": {
+    "stem": "অমিলটো বিচাৰি উলিওৱা। 22, 33, 44, 45",
+    "options": [
+     "45",
+     "22",
+     "33",
+     "44"
+    ],
+    "key": "A",
+    "answer": "45",
+    "solution": "একেটা গোটৰ তিনিটা সংখ্যাৰ সাধাৰণ গুণনীয়ক বিচাৰোঁ। 22, 33 আৰু 44 ক 11 ৰে ভাগ কৰিলে ক্ৰমে 2, 3 আৰু 4 অখণ্ড সংখ্যা পাওঁ। একে গুণনীয়কেৰে 45 ক ভাগ কৰিলে ভাগশেষ 1 থাকে। 4 ক 11 ৰে পূৰণ কৰিলে 44 পোৱা যায়। ইয়াৰ পৰা পাৰ্থক্যটো মিলাই চাব পাৰি।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "Look for a common factor of the three related numbers. Dividing 22, 33 and 44 by 11 gives the whole numbers 2, 3 and 4. Dividing 45 by the same factor leaves a remainder of 1. Multiplying 4 by 11 gives 44, confirming that difference."
+  }
+ ]
+}
