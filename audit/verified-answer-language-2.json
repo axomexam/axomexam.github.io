@@ -1,0 +1,62 @@
+{
+ "file": "data/exams/adre-grade-4/logical-reasoning/verbal-reasoning/analogy/question-001.json",
+ "base": "8186f7360cab2aad8674bfef316552f4a023200e",
+ "batch": "answer-language-2",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 84,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "37": "Disambiguate Assamese answer options and explain the correct choice."
+ },
+ "rows": [
+  {
+   "q": 37,
+   "change": "Disambiguate Assamese answer options and explain the correct choice.",
+   "old": {
+    "stem": "Finger : Hand :: Toe : ?",
+    "options": [
+     "Foot",
+     "Shoe",
+     "Leg",
+     "Nail"
+    ],
+    "key": "A",
+    "answer": "Foot",
+    "solution": "In the pair 'Finger : Hand' the first word names a part and the second the whole that part belongs to, so 'Toe' has to take the word that stands in the same place: 'Foot'. Shoe, Leg and Nail each names something that sits near the pair but does not carry that relation. Check: 'Finger : Hand :: Toe : Foot'."
+   },
+   "new": {
+    "stem": "Finger : Hand :: Toe : ?",
+    "options": [
+     "Foot",
+     "Shoe",
+     "Leg",
+     "Nail"
+    ],
+    "key": "A",
+    "answer": "Foot",
+    "solution": "A finger is one of the digits of a hand. The matching relationship puts a toe with the foot, the part of the body to which the toe is directly attached. A shoe covers the foot, while a nail covers only the tip of a digit."
+   },
+   "assamese": {
+    "stem": "আঙুলি : হাত :: ভৰিৰ আঙুলি : ?",
+    "options": [
+     "ভৰিৰ পতা",
+     "জোতা",
+     "ভৰি",
+     "নখ"
+    ],
+    "key": "A",
+    "answer": "ভৰিৰ পতা",
+    "solution": "হাতৰ আঙুলি হাতৰ এটা অংশ। একেদৰে ভৰিৰ আঙুলি ভৰিৰ পতাত লাগি থাকে। ইয়াত আঙুলিটো পোনে পোনে যি অংশৰ লগত যুক্ত হৈ আছে সেই অংশটো বিচাৰিছে। জোতাই ভৰিৰ পতা ঢাকে আৰু নখে আঙুলিৰ আগটো ঢাকে। সেয়ে হাতৰ লগত মিল থকা শব্দটো হ’ল ভৰিৰ পতা।"
+   },
+   "source": {
+    "url": "https://dictionary.cambridge.org/us/dictionary/learner-english/toe",
+    "quote": "one of the five separate parts at the end of your foot"
+   },
+   "derivation": "A finger is one of the digits of a hand. The matching relationship puts a toe with the foot, the part of the body to which the toe is directly attached. A shoe covers the foot, while a nail covers only the tip of a digit."
+  }
+ ]
+}
