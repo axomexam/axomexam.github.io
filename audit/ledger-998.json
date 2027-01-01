@@ -52,5 +52,42 @@
  "notes": [
   "No key was changed: all 185 answers match their fetched sentence or the stated rule."
  ],
- "final_state": "200 rows, every answer traced, every sentence rebuilt."
+ "final_state": "200 rows, every answer traced, every sentence rebuilt.",
+ "explanation_review": {
+  "base": "87555ca31404c1976bf04ec1d62b8adac974234e",
+  "target_count": 200,
+  "key_check": {
+   "compared_with_options": 200,
+   "position_changes": 2,
+   "method": "Compared keyed choices with the bilingual solution set and earlier material. Targeted source review for corrections. Positions and item numbers below start at one."
+  },
+  "wrong_keys": [
+   64,
+   192
+  ],
+  "revised_options_or_key": [
+   23,
+   64,
+   151,
+   192
+  ],
+  "revised_stems": [
+   23,
+   64,
+   151,
+   192
+  ],
+  "revised_english_stems": [
+   23,
+   64,
+   151,
+   192
+  ],
+  "references": {
+   "23": "https://waterresources.assam.gov.in/sites/default/files/swf_utility_folder/departments/wr_webcomindia_org_oid_3/menu/document/eoi_sdrf.pdf#page=5",
+   "64": "https://newsonair.gov.in/cwc-issues-flood-advisory-for-west-bengal-assam-following-glacial-lake-outburst-in-bhutan/",
+   "151": "https://waterresources.assam.gov.in/sites/default/files/swf_utility_folder/departments/wr_webcomindia_org_oid_3/menu/document/eoi_sdrf.pdf#page=5",
+   "192": "https://newsonair.gov.in/cwc-issues-flood-advisory-for-west-bengal-assam-following-glacial-lake-outburst-in-bhutan/"
+  }
+ }
 }
