@@ -1,0 +1,64 @@
+{
+ "file": "data/exams/dhs-dme-technical/general-knowledge/polity/question-001.json",
+ "base": "82a6e54635439e42628aadfe47966d9424c9bf84",
+ "batch": "answer-evidence-28",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 459,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [
+  39
+ ],
+ "edits": {
+  "39": "Correct answer and align both explanations with evidence."
+ },
+ "rows": [
+  {
+   "q": 39,
+   "change": "Correct answer and align both explanations with evidence.",
+   "old": {
+    "stem": "How many districts does the Bodoland Territorial Region have?",
+    "options": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "key": "D",
+    "answer": "4",
+    "solution": "The Bodoland Territorial Region has four districts, and the 2020 accord enlarged Kokrajhar and Udalguri besides confirming Chirang and Baksa. Two and six are not the present count and five is wrong, because the region holds exactly Kokrajhar, Chirang, Baksa and Udalguri. Check: The Bodoland Territorial Region has four districts."
+   },
+   "new": {
+    "stem": "How many districts form the Bodoland Territorial Region in Assam’s Lok Bhavan list including Tamulpur?",
+    "options": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "key": "A",
+    "answer": "5",
+    "solution": "Kokrajhar, Baksa, Chirang and Udalguri made up the earlier four-district arrangement. Tamulpur is now listed separately, taking the count to five. Three would omit an original district. Six would require a further district beyond those named in the official territorial list."
+   },
+   "assamese": {
+    "stem": "তামুলপুৰ অন্তৰ্ভুক্ত অসমৰ লোক ভৱনৰ তালিকা অনুসৰি বড়োলেণ্ড টেৰিটৰিয়েল ৰিজিয়নত কিমানখন জিলা আছে?",
+    "options": [
+     "5",
+     "6",
+     "3",
+     "4"
+    ],
+    "key": "A",
+    "answer": "5",
+    "solution": "কোকৰাঝাৰ, বাক্সা, চিৰাং আৰু ওদালগুৰি আগৰ চাৰিখন জিলা আছিল। এতিয়া তামুলপুৰক পৃথক জিলা হিচাপে তালিকাত অন্তৰ্ভুক্ত কৰাত সংখ্যা পাঁচ হৈছে। তিনিখন বুলি ধৰিলে আগৰ এখন জিলা বাদ পৰে। ছখন হ’বলৈ চৰকাৰী তালিকাত থকা জিলাকেইখনৰ উপৰি আন এখন জিলাৰ প্ৰয়োজন হ’ব।"
+   },
+   "source": {
+    "url": "https://lokbhavan.assam.gov.in/information-and-services/roles-honourable-governor-sixth-schedule-areas",
+    "quote": "Baksa, Udalguri and Chirang, Tamulpur"
+   },
+   "derivation": "Kokrajhar, Baksa, Chirang and Udalguri made up the earlier four-district arrangement. Tamulpur is now listed separately, taking the count to five. Three would omit an original district. Six would require a further district beyond those named in the official territorial list."
+  }
+ ]
+}
