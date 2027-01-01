@@ -52,5 +52,42 @@
  "notes": [
   "No key was changed: all 185 answers match their fetched sentence or the stated rule."
  ],
- "final_state": "200 rows, every answer traced, every sentence rebuilt."
+ "final_state": "200 rows, every answer traced, every sentence rebuilt.",
+ "explanation_review": {
+  "base": "87555ca31404c1976bf04ec1d62b8adac974234e",
+  "target_count": 200,
+  "key_check": {
+   "compared_with_options": 200,
+   "position_changes": 0,
+   "method": "Compared keyed choices with the bilingual solution set and earlier material. Targeted source review for corrections. Positions and item numbers below start at one."
+  },
+  "wrong_keys": [],
+  "revised_options_or_key": [
+   14,
+   153,
+   199
+  ],
+  "revised_stems": [
+   14,
+   15,
+   30,
+   153,
+   199
+  ],
+  "revised_english_stems": [
+   14,
+   15,
+   30,
+   153,
+   199
+  ],
+  "references": {
+   "14": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1698392&lang=2&reg=48",
+   "15": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-pm-surya-ghar-muft-bijli-yojana-for-installing-rooftop-solar-in-one-crore-households/?comment=disable",
+   "30": "https://www.financialservices.gov.in/pradhan-mantri-mudra-yojana-pmmy",
+   "153": "https://cdnbbsr.s3waas.gov.in/s3a501bebf79d570651ff601788ea9d16d/uploads/2024/11/2024110845.pdf#page=1",
+   "188": "https://dht.assam.gov.in/portlets/swanirbhar-naari",
+   "199": "https://ssa.assam.gov.in/sites/default/files/swf_utility_folder/departments/ssam_medhassu_in_oid_5/how_do_i/level_1/_leaping_ahead-_transforming_education_transforming_assam-_november_2024__0.pdf#page=17"
+  }
+ }
 }
