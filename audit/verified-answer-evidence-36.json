@@ -1,0 +1,62 @@
+{
+ "file": "data/exam-mock-sets/rrb-ntpc/set-6.json",
+ "base": "82a6e54635439e42628aadfe47966d9424c9bf84",
+ "batch": "answer-evidence-36",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 100,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "76": "Clarify scope and verify the keyed answer in both languages."
+ },
+ "rows": [
+  {
+   "q": 76,
+   "change": "Clarify scope and verify the keyed answer in both languages.",
+   "old": {
+    "stem": "Which dance form of Assam was inscribed by UNESCO as intangible cultural heritage in 2008?",
+    "options": [
+     "Bagurumba dance",
+     "Bihu dance",
+     "Bhortal dance",
+     "Sattriya dance"
+    ],
+    "key": "D",
+    "answer": "Sattriya dance",
+    "solution": "Sattriya was inscribed by UNESCO in 2008, while the Bihu dance was added later in 2023, so the answer is Sattriya dance."
+   },
+   "new": {
+    "stem": "Which classical dance tradition of Assam developed in the Vaishnavite sattras and is still practised in Majuli?",
+    "options": [
+     "Bagurumba dance",
+     "Bihu dance",
+     "Bhortal dance",
+     "Sattriya dance"
+    ],
+    "key": "D",
+    "answer": "Sattriya dance",
+    "solution": "Sattriya grew within the Vaishnavite sattra tradition, where movement, music and drama communicate devotional stories. Bihu is linked to seasonal celebrations, while Bagurumba belongs to Bodo cultural life. The defining clues are classical dance training and the institutional setting of the sattras in Majuli."
+   },
+   "assamese": {
+    "stem": "অসমৰ বৈষ্ণৱ সত্ৰত বিকশিত হোৱা আৰু মাজুলীত এতিয়াও চৰ্চা কৰা শাস্ত্ৰীয় নৃত্য পৰম্পৰা কোনটো?",
+    "options": [
+     "বাগৰুম্বা নৃত্য",
+     "বিহু নৃত্য",
+     "ভোৰতাল নৃত্য",
+     "সত্ৰীয়া নৃত্য"
+    ],
+    "key": "D",
+    "answer": "সত্ৰীয়া নৃত্য",
+    "solution": "বৈষ্ণৱ সত্ৰৰ পৰম্পৰাত সত্ৰীয়া নৃত্যৰ বিকাশ ঘটিছিল। ইয়াত নৃত্য, সংগীত আৰু অভিনয়েৰে ভক্তিমূলক কাহিনী প্ৰকাশ কৰা হয়। বিহু ঋতুভিত্তিক উৎসৱৰ সৈতে জড়িত আৰু বাগৰুম্বা বড়ো সমাজৰ সাংস্কৃতিক পৰম্পৰা। মাজুলীৰ সত্ৰৰ পৰিৱেশ আৰু শাস্ত্ৰীয় নৃত্যৰ প্ৰশিক্ষণৰ উল্লেখে সত্ৰীয়া নৃত্য চিনাক্ত কৰাত সহায় কৰে।"
+   },
+   "source": {
+    "url": "https://assamtourism.gov.in/pdf/Majuli_Tourism_2025.pdf#page=5",
+    "quote": "Sattriya dance** (a classical Indian dance form)"
+   },
+   "derivation": "Sattriya grew within the Vaishnavite sattra tradition, where movement, music and drama communicate devotional stories. Bihu is linked to seasonal celebrations, while Bagurumba belongs to Bodo cultural life. The defining clues are classical dance training and the institutional setting of the sattras in Majuli."
+  }
+ ]
+}
