@@ -7,6 +7,10 @@
     },
     "options": [
       {
+        "en": "35",
+        "as": "35"
+      },
+      {
         "en": "38",
         "as": "38"
       },
@@ -15,18 +19,14 @@
         "as": "36"
       },
       {
-        "en": "35",
-        "as": "35"
-      },
-      {
         "en": "40",
         "as": "40"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Work out the differences term by term. The differences are 3, 5, 7 and 9, so the next difference is 11 and 27 + 11 = 38; the answer is 38.",
-      "as": "পদে পদে পাৰ্থক্য উলিয়াওক। পাৰ্থক্যবোৰ 3, 5, 7 আৰু 9, সেয়ে পৰৱৰ্তী পাৰ্থক্য 11 আৰু 27 + 11 = 38; উত্তৰটো 38।"
+      "en": "The differences are 3, 5, 7, 9, so the next is 11 and 27 + 11 = 38, the answer. Each difference grows by two every step.",
+      "as": "পাৰ্থক্য 3, 5, 7, 9; গতিকে পৰৱৰ্তী পাৰ্থক্য 11, আৰু 27 + 11 = 38। পাৰ্থক্য প্ৰতিটো পদত দুয়ে বাঢ়ে; 3, 5, 7, 9।"
     }
   },
   {
@@ -41,52 +41,52 @@
         "as": "38"
       },
       {
-        "en": "42",
-        "as": "42"
+        "en": "40",
+        "as": "40"
       },
       {
         "en": "44",
         "as": "44"
       },
       {
-        "en": "40",
-        "as": "40"
+        "en": "42",
+        "as": "42"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Work out the differences term by term. The differences are 4, 6, 8 and 10, so the next difference is 12 and 30 + 12 = 42; the answer is 42.",
-      "as": "পদে পদে পাৰ্থক্য উলিয়াওক। পাৰ্থক্যবোৰ 4, 6, 8 আৰু 10, সেয়ে পৰৱৰ্তী পাৰ্থক্য 12 আৰু 30 + 12 = 42; উত্তৰটো 42।"
+      "en": "The differences are 4, 6, 8, 10, so the next is 12 and 30 + 12 = 42. The numbers are products of consecutive integers.",
+      "as": "পাৰ্থক্য 4, 6, 8, 10; পৰৱৰ্তী 12, আৰু 30 + 12 = 42। সংখ্যাবোৰ ক্ৰমিক পূৰ্ণসংখ্যাৰ গুণফল; 2×3, 3×4, 4×5।"
     }
   },
   {
     "id": "logical-reasoning-x003",
     "q": {
-      "en": "Complete the series 1, 4, 9, 16, 25, ...",
-      "as": "1, 4, 9, 16, 25, ... শৃংখলাটো সম্পূৰ্ণ কৰক।"
+      "en": "Complete the series 1, 8, 27, 64, ...",
+      "as": "শৃংখলা সম্পূৰ্ণ কৰা: 1, 8, 27, 64, ..."
     },
     "options": [
       {
-        "en": "36",
-        "as": "36"
+        "en": "125",
+        "as": "125"
       },
       {
-        "en": "35",
-        "as": "35"
+        "en": "100",
+        "as": "100"
       },
       {
-        "en": "30",
-        "as": "30"
+        "en": "81",
+        "as": "81"
       },
       {
-        "en": "49",
-        "as": "49"
+        "en": "144",
+        "as": "144"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Work out the differences term by term. These are the squares 1, 4, 9, 16 and 25, so the next is 6 squared, which is 36; the answer is 36.",
-      "as": "পদে পদে পাৰ্থক্য উলিয়াওক। এইবোৰ 1, 4, 9, 16 আৰু 25 বৰ্গ, সেয়ে পৰৱৰ্তীটো 6 ৰ বৰ্গ অৰ্থাৎ 36; উত্তৰটো 36।"
+      "en": "These are 1³, 2³, 3³ and 4³, so the next is 5³ = 125. The bases run 1, 2, 3 and 4, each term a cube.",
+      "as": "এইবোৰ 1³, 2³, 3³ আৰু 4³; পৰৱৰ্তীটো 5³ = 125। আধাৰ 1, 2, 3, 4; প্ৰতিটো পদ এটা ঘন। 1, 8, 27, 64 — ক্ৰমে 1, 2, 3, 4 ৰ ঘন।"
     }
   },
   {
@@ -97,10 +97,6 @@
     },
     "options": [
       {
-        "en": "60",
-        "as": "60"
-      },
-      {
         "en": "70",
         "as": "70"
       },
@@ -109,14 +105,18 @@
         "as": "80"
       },
       {
+        "en": "60",
+        "as": "60"
+      },
+      {
         "en": "100",
         "as": "100"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Work out the differences term by term. Each term is double the term before it, so 40 x 2 = 80; the answer is 80.",
-      "as": "পদে পদে পাৰ্থক্য উলিয়াওক। প্ৰতিটো পদ আগৰটোৰ দুগুণ, সেয়ে 40 x 2 = 80; উত্তৰটো 80। প্ৰতিটো পদ আগৰটোৰপৰা দুগুণ হোৱাটো পৰীক্ষা কৰি ল'ব পাৰি।"
+      "en": "Each term is double the term before it (5, 10, 20, 40), so the next term is 80; 60, 70 and 100 do not follow this doubling rule.",
+      "as": "প্ৰতিটো পদ আগৰ পদটোৰ দুগুণ (5, 10, 20, 40), গতিকে পৰৱৰ্তী পদ 80 হয়; 60, 70 আৰু 100 এই দুগুণ নিয়ম মানি নচলে।"
     }
   },
   {
@@ -145,8 +145,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Work out the differences term by term. Each term is one third of the term before it, so 3 / 3 = 1; the answer is 1.",
-      "as": "পদে পদে পাৰ্থক্য উলিয়াওক। প্ৰতিটো পদ আগৰটোৰ তিনি ভাগৰ এভাগ, সেয়ে 3 / 3 = 1; উত্তৰটো 1। ইয়াত প্ৰতিটো পদ আগৰটোৰ তিনি ভাগৰ এভাগ।"
+      "en": "Each term is one third of the previous one, and 3/3 = 1, so the next term is 1. The series is a geometric one with ratio one third.",
+      "as": "প্ৰতিটো পদ আগৰটোৰ তিনি ভাগৰ এভাগ; 3/3 = 1, গতিকে পৰৱৰ্তী পদ 1। ই এক গুণোত্তৰ শ্ৰেণী, অনুপাত এটা তৃতীয়াংশ।"
     }
   },
   {
@@ -157,26 +157,26 @@
     },
     "options": [
       {
-        "en": "U",
-        "as": "U"
+        "en": "T",
+        "as": "T (টি)"
       },
       {
         "en": "V",
-        "as": "V"
+        "as": "V (ভি)"
+      },
+      {
+        "en": "U",
+        "as": "U (ইউ)"
       },
       {
         "en": "S",
-        "as": "S"
-      },
-      {
-        "en": "T",
-        "as": "T"
+        "as": "S (এছ)"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Work out the differences term by term. The gaps grow by one, A+2=C, C+3=F, F+4=J, J+5=O, so O+6=U; the answer is U.",
-      "as": "পদে পদে পাৰ্থক্য উলিয়াওক। ব্যৱধান প্ৰতিবাৰ এটা বাঢ়ে, A+2=C, C+3=F, F+4=J, J+5=O, সেয়ে O+6=U; উত্তৰটো U।"
+      "en": "The gaps grow by one letter each time: +2, +3, +4, +5, so O + 6 = U. A to C is two, C to F is three, and so on.",
+      "as": "পাৰ্থক্য প্ৰতিবাৰ এটা আখৰে বাঢ়ে: +2, +3, +4, +5, গতিকে O + 6 = U। A ৰ পৰা C দুটা, C ৰ পৰা F তিনিটা, আদি।"
     }
   },
   {
@@ -217,26 +217,26 @@
     },
     "options": [
       {
-        "en": "10",
-        "as": "10"
+        "en": "13",
+        "as": "13"
       },
       {
         "en": "11",
         "as": "11"
       },
       {
-        "en": "13",
-        "as": "13"
-      },
-      {
         "en": "12",
         "as": "12"
+      },
+      {
+        "en": "10",
+        "as": "10"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Work out the differences term by term. Each term is the sum of the two before it, so 5 + 8 = 13; the answer is 13.",
-      "as": "পদে পদে পাৰ্থক্য উলিয়াওক। প্ৰতিটো পদ তাৰ আগৰ দুটাৰ যোগফল, সেয়ে 5 + 8 = 13; উত্তৰটো 13। ইয়াত প্ৰতিটো পদ তাৰ আগৰ দুটা পদৰ যোগফল।"
+      "en": "Each term is the sum of the two before it, so 5 + 8 = 13 and the answer is 13. 1 + 1 = 2, 1 + 2 = 3, 2 + 3 = 5 and 3 + 5 = 8.",
+      "as": "প্ৰতিটো পদ তাৰ আগৰ দুটাৰ যোগফল, গতিকে 5 + 8 = 13; উত্তৰটো 13। 1 + 1 = 2, 1 + 2 = 3, 2 + 3 = 5, 3 + 5 = 8।"
     }
   },
   {
@@ -247,26 +247,26 @@
     },
     "options": [
       {
-        "en": "58",
-        "as": "58"
-      },
-      {
         "en": "62",
         "as": "62"
+      },
+      {
+        "en": "60",
+        "as": "60"
       },
       {
         "en": "55",
         "as": "55"
       },
       {
-        "en": "60",
-        "as": "60"
+        "en": "58",
+        "as": "58"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Work out the differences term by term. The falls are 10, 9, 8 and 7, so the next fall is 6 and 66 - 6 = 60; the answer is 60.",
-      "as": "পদে পদে পাৰ্থক্য উলিয়াওক। হ্ৰাসবোৰ 10, 9, 8 আৰু 7, সেয়ে পৰৱৰ্তী হ্ৰাস 6 আৰু 66 - 6 = 60; উত্তৰটো 60।"
+      "en": "The differences fall 10, 9, 8, 7, so the next is 6 and 66 − 6 = 60. The series subtracts a smaller number each time.",
+      "as": "পাৰ্থক্য 10, 9, 8, 7 কমি আছে; পৰৱৰ্তী 6, আৰু 66 − 6 = 60। প্ৰতিবাৰ এটা কম সংখ্যা বিয়োগ কৰা হয়; 10, 9, 8, 7, 6।"
     }
   },
   {
@@ -277,8 +277,8 @@
     },
     "options": [
       {
-        "en": "36",
-        "as": "36"
+        "en": "32",
+        "as": "32"
       },
       {
         "en": "49",
@@ -289,14 +289,14 @@
         "as": "30"
       },
       {
-        "en": "32",
-        "as": "32"
+        "en": "36",
+        "as": "36"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Work out the differences term by term. These are the squares 2x2, 3x3, 4x4 and 5x5, so the next is 6x6 = 36; the answer is 36.",
-      "as": "পদে পদে পাৰ্থক্য উলিয়াওক। এইবোৰ 2x2, 3x3, 4x4 আৰু 5x5 বৰ্গ, সেয়ে পৰৱৰ্তীটো 6x6 = 36; উত্তৰটো 36। ইয়াত 2, 3, 4, 5 ৰ বৰ্গ ক্ৰমে দিয়া আছে।"
+      "en": "These are 2², 3², 4² and 5², so the next is 6² = 36. The bases run 2, 3, 4 and 5, each term a square.",
+      "as": "এইবোৰ 2², 3², 4² আৰু 5²; পৰৱৰ্তীটো 6² = 36। আধাৰ 2, 3, 4, 5; প্ৰতিটো পদ এটা বৰ্গ। 2, 3, 4, 5 ৰ বৰ্গ ক্ৰমে 4, 9, 16, 25।"
     }
   },
   {
@@ -311,22 +311,22 @@
         "as": "12"
       },
       {
+        "en": "14",
+        "as": "14"
+      },
+      {
         "en": "13",
         "as": "13"
       },
       {
         "en": "15",
         "as": "15"
-      },
-      {
-        "en": "14",
-        "as": "14"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Work out the differences term by term. These are the primes 2, 3, 5, 7 and 11, so the next prime is 13; the answer is 13.",
-      "as": "পদে পদে পাৰ্থক্য উলিয়াওক। এইবোৰ 2, 3, 5, 7 আৰু 11 মৌলিক সংখ্যা, সেয়ে পৰৱৰ্তী মৌলিক সংখ্যা 13; উত্তৰটো 13। মৌলিক সংখ্যাৰ তালিকা মনত ৰাখি পৰৱৰ্তীটো বাছক।"
+      "en": "The series lists the primes, and the next prime after 11 is 13. 9 and 15 are not prime, and only 13 has two factors.",
+      "as": "শৃংখলাটোত মৌলিক সংখ্যা ক্ৰমে আছে; 11 ৰ পিছত অহা মৌলিক সংখ্যাৰ মাত্ৰ দুটা উৎপাদক থাকে, আনহাতে 9 আৰু 15 যৌগিক।"
     }
   },
   {
@@ -355,8 +355,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Work out the differences term by term. Each term is double the one before minus one, so 41 x 2 - 1 = 81; the answer is 81.",
-      "as": "পদে পদে পাৰ্থক্য উলিয়াওক। প্ৰতিটো পদ আগৰটোৰ দুগুণৰ পৰা এক বিয়োগ, সেয়ে 41 x 2 - 1 = 81; উত্তৰটো 81।"
+      "en": "Each term is double the one before minus one, and 41 × 2 − 1 = 81. 6 × 2 − 1 = 11, 11 × 2 − 1 = 21 and so on.",
+      "as": "প্ৰতিটো পদ আগৰটোৰ দুগুণৰ পৰা এক কম; 41 × 2 − 1 = 81। 6 × 2 − 1 = 11, 11 × 2 − 1 = 21 আদি। আগৰটোৰ দুগুণৰ পৰা এক কম কৰা হয়।"
     }
   },
   {
@@ -392,31 +392,31 @@
   {
     "id": "logical-reasoning-x014",
     "q": {
-      "en": "Which one does not belong: rose, lotus, mango, sunflower?",
-      "as": "কোনটো নিমিলে: গোলাপ, পদুম, আম, সূৰ্যমুখী?"
+      "en": "Which one does not belong?",
+      "as": "কোনটো এই দলত নপৰে?"
     },
     "options": [
       {
-        "en": "Mango",
-        "as": "আম"
+        "en": "Rose",
+        "as": "গোলাপ"
       },
       {
         "en": "Sunflower",
         "as": "সূৰ্যমুখী"
       },
       {
-        "en": "Rose",
-        "as": "গোলাপ"
+        "en": "Mango",
+        "as": "আম"
       },
       {
         "en": "Lotus",
         "as": "পদুম"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Compare what kind of thing each option names. Rose, lotus and sunflower are flowers, while a mango is a fruit; the answer is Mango.",
-      "as": "প্ৰতিটো বিকল্পে কি ধৰণৰ বস্তু সূচায় তুলনা কৰক। গোলাপ, পদুম আৰু সূৰ্যমুখী ফুল, আনহাতে আম এটা ফল; উত্তৰটো আম। ফল আৰু ফুলৰ পাৰ্থক্য চাবলগীয়া।"
+      "en": "Rose, lotus and sunflower are flowers, while mango is a fruit, so the different one is Mango. The other three are flowers, not fruits.",
+      "as": "গোলাপ, পদুম আৰু সূৰ্যমুখী ফুল; আম ফল; সেয়ে বেলেগটো আম। বাকী তিনিটা ফুল, মাত্ৰ আমহে ফল; সেয়ে আম এই দলত নপৰে।"
     }
   },
   {
@@ -431,31 +431,35 @@
         "as": "3"
       },
       {
-        "en": "9",
-        "as": "9"
+        "en": "11",
+        "as": "11"
       },
       {
         "en": "5",
         "as": "5"
       },
       {
-        "en": "11",
-        "as": "11"
+        "en": "9",
+        "as": "9"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Compare what kind of thing each option names. 3, 5, 7 and 11 are primes, while 9 = 3 x 3 is not a prime; the answer is 9.",
-      "as": "প্ৰতিটো বিকল্পে কি ধৰণৰ বস্তু সূচায় তুলনা কৰক। 3, 5, 7 আৰু 11 মৌলিক, আনহাতে 9 = 3 x 3 মৌলিক নহয়; উত্তৰটো 9। মৌলিক আৰু যৌগিক সংখ্যাৰ পাৰ্থক্য চাবলগীয়া।"
+      "en": "9 = 3 × 3 is composite while 3, 5, 7 and 11 are prime, so the odd one is 9. A prime number has exactly two factors.",
+      "as": "9 = 3 × 3 যৌগিক, আনহাতে 3, 5, 7, 11 মৌলিক; সেয়ে অদ্ভুতটো 9। মৌলিক সংখ্যাৰ মাত্ৰ দুটা উৎপাদক থাকে, 9 ৰ চাৰিটা।"
     }
   },
   {
     "id": "logical-reasoning-x016",
     "q": {
-      "en": "Which one is different: eye, ear, nose, glove?",
-      "as": "কোনটো বেলেগ: চকু, কাণ, নাক, গ্লাভছ?"
+      "en": "Which one is different?",
+      "as": "কোনটো বেলেগ?"
     },
     "options": [
+      {
+        "en": "Glove",
+        "as": "গ্লাভছ"
+      },
       {
         "en": "Nose",
         "as": "নাক"
@@ -465,18 +469,14 @@
         "as": "চকু"
       },
       {
-        "en": "Glove",
-        "as": "গ্লাভছ"
-      },
-      {
         "en": "Ear",
         "as": "কাণ"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Compare what kind of thing each option names. Eye, ear and nose are sense organs, while a glove is an item of clothing; the answer is Glove.",
-      "as": "প্ৰতিটো বিকল্পে কি ধৰণৰ বস্তু সূচায় তুলনা কৰক। চকু, কাণ আৰু নাক জ্ঞানেন্দ্ৰিয়, আনহাতে দস্তানা পিন্ধা বস্তু; উত্তৰটো দস্তানা।"
+      "en": "Eye, ear and nose are sense organs, while a glove is worn on the hand, so the different one is Glove.",
+      "as": "চকু, কাণ আৰু নাক ইন্দ্ৰিয়; গ্লাভছ হাতত পিন্ধা বস্তু; সেয়ে বেলেগটো Glove। চকু, কাণ, নাক — তিনিও ইন্দ্ৰিয়।"
     }
   },
   {
@@ -512,31 +512,31 @@
   {
     "id": "logical-reasoning-x018",
     "q": {
-      "en": "Which is the odd one: Assam, Kerala, Guwahati, Bihar?",
-      "as": "অদ্ভুতটো কোনটো: অসম, কেৰালা, গুৱাহাটী, বিহাৰ?"
+      "en": "Find the odd one out.",
+      "as": "অসমটো বিচাৰি উলিয়াওক।"
     },
     "options": [
       {
-        "en": "Guwahati",
-        "as": "গুৱাহাটী"
+        "en": "Bihar",
+        "as": "বিহাৰ"
       },
       {
         "en": "Assam",
         "as": "অসম"
       },
       {
-        "en": "Kerala",
-        "as": "কেৰালা"
+        "en": "Guwahati",
+        "as": "গুৱাহাটী"
       },
       {
-        "en": "Bihar",
-        "as": "বিহাৰ"
+        "en": "Kerala",
+        "as": "কেৰালা"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Compare what kind of thing each option names. Assam, Kerala and Bihar are states, while Guwahati is a city; the answer is Guwahati.",
-      "as": "প্ৰতিটো বিকল্পে কি ধৰণৰ বস্তু সূচায় তুলনা কৰক। অসম, কেৰালা আৰু বিহাৰ ৰাজ্য, আনহাতে গুৱাহাটী এখন চহৰ; উত্তৰটো গুৱাহাটী।"
+      "en": "Assam, Kerala and Bihar are states, while Guwahati is a city, so the odd one out is Guwahati and not a state.",
+      "as": "অসম, কেৰালা আৰু বিহাৰ ৰাজ্য হয়, কিন্তু গুৱাহাটী এখন নগৰ; গতিকে অসমটো গুৱাহাটী, বাকী তিনিটা ৰাজ্য হয়।"
     }
   },
   {
@@ -547,6 +547,10 @@
     },
     "options": [
       {
+        "en": "25",
+        "as": "25"
+      },
+      {
         "en": "36",
         "as": "36"
       },
@@ -555,78 +559,74 @@
         "as": "42"
       },
       {
-        "en": "25",
-        "as": "25"
-      },
-      {
         "en": "16",
         "as": "16"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Compare what kind of thing each option names. 16, 25, 36 and 49 are perfect squares, while 42 is not a square number; the answer is 42.",
-      "as": "প্ৰতিটো বিকল্পে কি ধৰণৰ বস্তু সূচায় তুলনা কৰক। 16, 25, 36 আৰু 49 পূৰ্ণ বৰ্গ, আনহাতে 42 বৰ্গ সংখ্যা নহয়; উত্তৰটো 42। বৰ্গ সংখ্যা আৰু বৰ্গ নোহোৱা সংখ্যাৰ পাৰ্থক্য চাবলগীয়া।"
+      "en": "16, 25, 36 and 49 are perfect squares, while 42 is not, so the odd one is 42. 42 lies between 36 and 49.",
+      "as": "16, 25, 36, 49 পূৰ্ণবৰ্গ, 42 নহয়; সেয়ে অদ্ভুতটো 42। 42, 36 আৰু 49 ৰ মাজত পৰে, সেয়ে বৰ্গ নহয়; 6² = 36, 7² = 49।"
     }
   },
   {
     "id": "logical-reasoning-x020",
     "q": {
-      "en": "Which one does not fit: cricket, hockey, football, chess?",
-      "as": "কোনটো নিমিলে: ক্ৰিকেট, হকী, ফুটবল, দবা?"
+      "en": "Which one does not fit?",
+      "as": "কোনটো এই দলত নিমিলে?"
     },
     "options": [
       {
-        "en": "Cricket",
-        "as": "ক্ৰিকেট"
+        "en": "Chess",
+        "as": "দবা"
       },
       {
         "en": "Hockey",
         "as": "হকী"
       },
       {
-        "en": "Chess",
-        "as": "দবা"
+        "en": "Cricket",
+        "as": "ক্ৰিকেট"
       },
       {
         "en": "Football",
         "as": "ফুটবল"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Cricket, hockey and football are played on a field, while chess is a board game; the answer is Chess.",
-      "as": "প্ৰতিটো বিকল্পে কি ধৰণৰ বস্তু সূচায় তুলনা কৰক। ক্ৰিকেট, হকী আৰু ফুটবল পথাৰত খেলা হয়, আনহাতে দবা এখন বৰ্ড গে'ম; উত্তৰটো দবা।"
+      "en": "Chess is played indoors at a board, while the other three are outdoor field games. Chess needs no field and no ball.",
+      "as": "দবা ঘৰৰ ভিতৰত বৰ্ডত খেলা হয়; বাকী তিনিটা পথাৰৰ খেল। দবা খেলত পথাৰ বা বলৰ প্ৰয়োজন নাই। বাকী তিনিটা পথাৰত খেলা হয়।"
     }
   },
   {
     "id": "logical-reasoning-x021",
     "q": {
-      "en": "Pick the odd one: gold, silver, bronze, oxygen.",
-      "as": "অদ্ভুতটো বাছনি কৰক: সোণ, ৰূপ, ব্ৰঞ্জ, অক্সিজেন।"
+      "en": "Pick the odd one out.",
+      "as": "অদ্ভুতটো বাছি উলিয়াওক।"
     },
     "options": [
       {
-        "en": "Gold",
-        "as": "সোণ"
+        "en": "Oxygen",
+        "as": "অক্সিজেন"
       },
       {
         "en": "Bronze",
         "as": "ব্ৰঞ্জ"
       },
       {
-        "en": "Silver",
-        "as": "ৰূপ"
+        "en": "Gold",
+        "as": "সোণ"
       },
       {
-        "en": "Oxygen",
-        "as": "অক্সিজেন"
+        "en": "Silver",
+        "as": "ৰূপ"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Compare what kind of thing each option names. Gold, silver and bronze are metals, while oxygen is a gas; the answer is Oxygen.",
-      "as": "প্ৰতিটো বিকল্পে কি ধৰণৰ বস্তু সূচায় তুলনা কৰক। সোণ, ৰূপ আৰু ব্ৰঞ্জ ধাতু, আনহাতে অক্সিজেন এটা গেছ; উত্তৰটো অক্সিজেন।"
+      "en": "Gold, silver and bronze are metals or alloys, while oxygen is a gas, so the odd one is Oxygen. Bronze is itself a mixture of copper and tin.",
+      "as": "সোণ, ৰূপ, ব্ৰঞ্জ ধাতু বা মিশ্ৰ, অক্সিজেন গেছ; সেয়ে অদ্ভুতটো অক্সিজেন। ব্ৰঞ্জ নিজেই তাম আৰু টিনৰ মিশ্ৰ।"
     }
   },
   {
@@ -685,8 +685,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Each letter is replaced by its alphabet position, C=3, A=1, T=20, so D=4, O=15 and G=7; the answer is 4-15-7.",
-      "as": "প্ৰতিটো আখৰত একেই নিয়ম প্ৰয়োগ কৰক। প্ৰতিটো আখৰৰ বৰ্ণমালাৰ স্থান দিয়া হয়, C=3, A=1, T=20, সেয়ে D=4, O=15 আৰু G=7; উত্তৰটো 4-15-7।"
+      "en": "Each letter is replaced by its alphabet position, so D, O, G become 4, 15, 7, the answer. The code replaces letters by their positions.",
+      "as": "প্ৰতিটো আখৰৰ বৰ্ণমালাৰ স্থান লোৱা হয়, গতিকে D, O, G = 4, 15, 7। সংকেতত আখৰৰ স্থান সংখ্যা লোৱা হয়; A = 1, Z = 26।"
     }
   },
   {
@@ -697,26 +697,26 @@
     },
     "options": [
       {
-        "en": "GBTIFS",
-        "as": "GBTIFS (সংকেতিত ৰূপ)"
+        "en": "GBUIFS",
+        "as": "GBUIFS (জি বি ইউ আই এফ এছ)"
       },
       {
         "en": "GBUIFR",
-        "as": "GBUIFR (সংকেতিত ৰূপ)"
+        "as": "GBUIFR (জি বি ইউ আই এফ আৰ)"
       },
       {
-        "en": "GBUIFS",
-        "as": "GBUIFS (সংকেতিত ৰূপ)"
+        "en": "GBTIFS",
+        "as": "GBTIFS (জি বি টি আই এফ এছ)"
       },
       {
         "en": "GBUJFS",
-        "as": "GBUJFS (সংকেতিত ৰূপ)"
+        "as": "GBUJFS (জি বি ইউ জে এফ এছ)"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Apply the same letter rule to every letter. Each letter moves one step forward, F=G, A=B, T=U, H=I, E=F, R=S; the answer is GBUIFS.",
-      "as": "প্ৰতিটো আখৰত একেই নিয়ম প্ৰয়োগ কৰক। প্ৰতিটো আখৰ এখোজ আগুৱায়, F=G, A=B, T=U, H=I, E=F, R=S; উত্তৰটো GBUIFS।"
+      "en": "Every letter moves one step forward, so FATHER becomes GBUIFS, the answer. The shift is the same for every letter of the word.",
+      "as": "প্ৰতিটো আখৰ এখোজ আগবাঢ়ে, গতিকে FATHER ৰ পৰা GBUIFS। প্ৰতিটো আখৰতে একেই নিয়ম প্ৰযোজ্য; F ৰ পৰা G, A ৰ পৰা B।"
     }
   },
   {
@@ -728,85 +728,85 @@
     "options": [
       {
         "en": "NPSUI",
-        "as": "NPSUI (সংকেতিত ৰূপ)"
-      },
-      {
-        "en": "OPSUJ",
-        "as": "OPSUJ (সংকেতিত ৰূপ)"
+        "as": "NPSUI (এন পি এছ ইউ আই)"
       },
       {
         "en": "OQSUI",
-        "as": "OQSUI (সংকেতিত ৰূপ)"
+        "as": "OQSUI (অ কিউ এছ ইউ আই)"
       },
       {
         "en": "OPSUI",
-        "as": "OPSUI (সংকেতিত ৰূপ)"
+        "as": "OPSUI (অ পি এছ ইউ আই)"
+      },
+      {
+        "en": "OPSUJ",
+        "as": "OPSUJ (অ পি এছ ইউ জে)"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Apply the same letter rule to every letter. Each letter moves one step forward, N=O, O=P, R=S, T=U, H=I; the answer is OPSUI.",
-      "as": "প্ৰতিটো আখৰত একেই নিয়ম প্ৰয়োগ কৰক। প্ৰতিটো আখৰ এখোজ আগুৱায়, N=O, O=P, R=S, T=U, H=I; উত্তৰটো OPSUI। N ৰপৰা আৰম্ভ কৰি প্ৰতিটো আখৰ এখোজকৈ আগবঢ়োৱা হৈছে।"
+      "en": "Each letter moves one step forward, so N, O, R, T, H become O, P, S, U, I. The code adds one to every letter of the word.",
+      "as": "প্ৰতিটো আখৰ এখোজ আগবাঢ়ে, গতিকে NORTH ৰ পৰা OPSUI। SOUTH ৰ পৰা TPVUI; একেই নিয়ম NORTH ত প্ৰযোজ্য।"
     }
   },
   {
     "id": "logical-reasoning-x026",
     "q": {
-      "en": "In a certain code A is written as 26, B as 25 and so on. How is DOG written in that code?",
-      "as": "এটা সংকেতত A ক 26, B ক 25 আদি লিখা হয়। সেই সংকেতত DOG কেনেকৈ লিখা হ'ব?"
+      "en": "If in a certain code LAMP is written as NBOR, how is DESK written?",
+      "as": "এটা সংকেতত LAMP ক NBOR লিখা হয়, তেন্তে DESK কেনেকৈ লিখা হ'ব?"
     },
     "options": [
       {
-        "en": "23-12-20",
-        "as": "23-12-20"
+        "en": "DFTL",
+        "as": "DFTL (ডি এফ টি এল)"
       },
       {
-        "en": "23-12-19",
-        "as": "23-12-19"
+        "en": "EFUL",
+        "as": "EFUL (ই এফ ইউ এল)"
       },
       {
-        "en": "22-12-20",
-        "as": "22-12-20"
+        "en": "EFTL",
+        "as": "EFTL (ই এফ টি এল)"
       },
       {
-        "en": "23-13-20",
-        "as": "23-13-20"
+        "en": "EFTM",
+        "as": "EFTM (ই এফ টি এম)"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Apply the same letter rule to every letter. In this code A is 26 and B is 25, so D=23, O=12 and G=20; the answer is 23-12-20.",
-      "as": "প্ৰতিটো আখৰত একেই নিয়ম প্ৰয়োগ কৰক। এই সংকেতত A ৰ মান 26 আৰু B ৰ 25, সেয়ে D=23, O=12 আৰু G=20; উত্তৰটো 23-12-20। আখৰৰ ওলোটা ক্ৰমত স্থান লোৱা হৈছে।"
+      "en": "Every letter moves one step forward, so DESK becomes EFTL. L becomes M, A becomes B, so the shift is plus one.",
+      "as": "প্ৰতিটো আখৰ এখোজ আগবাঢ়ে, গতিকে DESK ৰ পৰা EFTL। L ৰ পৰা M, A ৰ পৰা B — শিফ্ট এক।"
     }
   },
   {
     "id": "logical-reasoning-x027",
     "q": {
-      "en": "If 'pen' means 'book', 'book' means 'bag' and 'bag' means 'table', what do we read with?",
-      "as": "'pen' ৰ অৰ্থ 'book', 'book' ৰ অৰ্থ 'bag' আৰু 'bag' ৰ অৰ্থ 'table' হ'লে আমি কিৰে পঢ়োঁ?"
+      "en": "If in a certain code 'BOOK' is written as 'CPPL', how is 'PEN' written?",
+      "as": "এটা সংকেতত 'BOOK' ক 'CPPL' লিখা হয়, তেন্তে 'PEN' কেনেকৈ লিখা হ'ব?"
     },
     "options": [
       {
-        "en": "Table",
-        "as": "table (মেজ)"
+        "en": "QFP",
+        "as": "QFP (কিউ এফ পি)"
       },
       {
-        "en": "Bag",
-        "as": "bag (মোনা)"
+        "en": "PFO",
+        "as": "PFO (পি এফ অ)"
       },
       {
-        "en": "Book",
-        "as": "book (কিতাপ)"
+        "en": "QEO",
+        "as": "QEO (কিউ ই অ)"
       },
       {
-        "en": "Pen",
-        "as": "pen (কলম)"
+        "en": "QFO",
+        "as": "QFO (কিউ এফ অ)"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "We read with a book, and in this code a book is called a bag, so the word we use is bag; the answer is Bag.",
-      "as": "প্ৰতিটো আখৰত একেই নিয়ম প্ৰয়োগ কৰক। আমি কিতাপ পঢ়োঁ, আৰু এই সংকেতত কিতাপক মোনা বোলা হয়, সেয়ে ব্যৱহাৰ হোৱা শব্দটো মোনা; উত্তৰটো মোনা।"
+      "en": "Each letter moves one step forward: B to C, O to P, K to L, so P, E, N become Q, F, O. The same one-step shift applies to every letter.",
+      "as": "প্ৰতিটো আখৰ এখোজ আগবাঢ়ে: B ৰ পৰা C, O ৰ পৰা P, K ৰ পৰা L; গতিকে PEN ৰ পৰা QFO। প্ৰতিটো আখৰতে একেই এখোজ শিফ্ট প্ৰযোজ্য।"
     }
   },
   {
@@ -821,52 +821,52 @@
         "as": "12-15-15-14"
       },
       {
-        "en": "13-14-15-14",
-        "as": "13-14-15-14"
-      },
-      {
         "en": "13-15-15-14",
         "as": "13-15-15-14"
       },
       {
         "en": "13-15-14-14",
         "as": "13-15-14-14"
+      },
+      {
+        "en": "13-14-15-14",
+        "as": "13-14-15-14"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "M=13, O=15, O=15 and N=14, which are the alphabet positions of the letters; the answer is 13-15-15-14.",
-      "as": "প্ৰতিটো আখৰত একেই নিয়ম প্ৰয়োগ কৰক। M=13, O=15, O=15 আৰু N=14, এইবোৰ আখৰৰ বৰ্ণমালাৰ স্থান; উত্তৰটো 13-15-15-14। ইয়াত প্ৰতিটো আখৰৰ বৰ্ণমালাৰ স্থান দিয়া হৈছে।"
+      "en": "Each letter is replaced by its alphabet position, so MOON is 13-15-15-14. M is 13, O is 15 and N is 14.",
+      "as": "প্ৰতিটো আখৰৰ বৰ্ণমালাৰ স্থান লোৱা হয়, গতিকে MOON = 13-15-15-14। M = 13, O = 15, N = 14। বৰ্ণমালাৰ স্থান অনুসৰি।"
     }
   },
   {
     "id": "logical-reasoning-x029",
     "q": {
-      "en": "If 'sky' is called 'sea', 'sea' is called 'land', and 'land' is called 'water', where do fish live?",
-      "as": "'sky' ক 'sea', 'sea' ক 'land' আৰু 'land' ক 'water' বোলা হ'লে মাছে ক'ত বাস কৰে?"
+      "en": "Find the missing term: 2, 6, 12, 20, 30, ...",
+      "as": "অনুপস্থিত পদটো বিচাৰি উলিয়াওক: 2, 6, 12, 20, 30, ..."
     },
     "options": [
       {
-        "en": "Water",
-        "as": "water (পানী)"
+        "en": "36",
+        "as": "36"
       },
       {
-        "en": "Sea",
-        "as": "sea (সাগৰ)"
+        "en": "40",
+        "as": "40"
       },
       {
-        "en": "Sky",
-        "as": "sky (আকাশ)"
+        "en": "42",
+        "as": "42"
       },
       {
-        "en": "Land",
-        "as": "land (ভূমি)"
+        "en": "44",
+        "as": "44"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Fish live in the sea, and in this code the sea is called land, so the word we use is land; the answer is Land.",
-      "as": "প্ৰতিটো আখৰত একেই নিয়ম প্ৰয়োগ কৰক। মাছে সাগৰত বাস কৰে, আৰু এই সংকেতত সাগৰক ভূমি বোলা হয়, সেয়ে ব্যৱহৃত শব্দটো ভূমি; উত্তৰটো ভূমি।"
+      "en": "The differences are 4, 6, 8 and 10, so the next difference is 12 and 30 + 12 = 42, not 36, 40 or 44.",
+      "as": "পাৰ্থক্যবোৰ ক্ৰমে 4, 6, 8 আৰু 10, গতিকে পৰৱৰ্তী পাৰ্থক্য 12; 30 + 12 = 42, 36, 40 বা 44 নহয়, সেয়ে 42 শুদ্ধ।"
     }
   },
   {
@@ -895,8 +895,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The digit 1 is common to both groups and stands for boy, so in 123 the second digit stands for bright; the answer is 2.",
-      "as": "1 সংখ্যাটো দুয়োটা দলত আছে আৰু ই ল'ৰা সূচায়, সেয়ে 123 ত দ্বিতীয় সংখ্যাটোৱে উজ্জ্বল সূচায়; উত্তৰটো 2।"
+      "en": "The digit 1 is common to both codes, so it stands for boy and 2 stands for bright. The digit 3 stands for little, and 4 and 5 for tall and big.",
+      "as": "দুয়ো সংকেততে 1 আছে, সেয়ে 1 মানে boy আৰু 2 মানে bright। 3 মানে little, 4 আৰু 5 মানে tall আৰু big বোলে।"
     }
   },
   {
@@ -908,25 +908,25 @@
     "options": [
       {
         "en": "QBQES",
-        "as": "QBQES (সংকেতিত ৰূপ)"
-      },
-      {
-        "en": "QBQFS",
-        "as": "QBQFS (সংকেতিত ৰূপ)"
-      },
-      {
-        "en": "QBQFR",
-        "as": "QBQFR (সংকেতিত ৰূপ)"
+        "as": "QBQES (কিউ বি কিউ ই এছ)"
       },
       {
         "en": "QAQFS",
-        "as": "QAQFS (সংকেতিত ৰূপ)"
+        "as": "QAQFS (কিউ এ কিউ এফ এছ)"
+      },
+      {
+        "en": "QBQFS",
+        "as": "QBQFS (কিউ বি কিউ এফ এছ)"
+      },
+      {
+        "en": "QBQFR",
+        "as": "QBQFR (কিউ বি কিউ এফ আৰ)"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Apply the same letter rule to every letter. Each letter moves one step forward, P=Q, A=B, P=Q, E=F and R=S; the answer is QBQFS.",
-      "as": "প্ৰতিটো আখৰত একেই নিয়ম প্ৰয়োগ কৰক। প্ৰতিটো আখৰ এখোজ আগুৱায়, P=Q, A=B, P=Q, E=F আৰু R=S; উত্তৰটো QBQFS।"
+      "en": "Every letter moves one step forward, so PAPER becomes QBQFS. P becomes Q, E becomes F, so the shift is plus one.",
+      "as": "প্ৰতিটো আখৰ এখোজ আগবাঢ়ে, গতিকে PAPER ৰ পৰা QBQFS। P ৰ পৰা Q, E ৰ পৰা F — শিফ্ট এক।"
     }
   },
   {
@@ -937,26 +937,26 @@
     },
     "options": [
       {
-        "en": "LTMAZH",
-        "as": "LTMAZH (সংকেতিত ৰূপ)"
+        "en": "LTLAZH",
+        "as": "LTLAZH (ক'ড শব্দ)"
       },
       {
         "en": "LTLAZG",
-        "as": "LTLAZG (সংকেতিত ৰূপ)"
-      },
-      {
-        "en": "LTLAZH",
-        "as": "LTLAZH (সংকেতিত ৰূপ)"
+        "as": "LTLAZG (ক'ড শব্দ)"
       },
       {
         "en": "LSLAZH",
-        "as": "LSLAZH (সংকেতিত ৰূপ)"
+        "as": "LSLAZH (ক'ড শব্দ)"
+      },
+      {
+        "en": "LTMAZH",
+        "as": "LTMAZH (ক'ড শব্দ)"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Apply the same letter rule to every letter. Each letter moves one step back, M=L, U=T, M=L, B=A, A=Z and I=H; the answer is LTLAZH.",
-      "as": "প্ৰতিটো আখৰত একেই নিয়ম প্ৰয়োগ কৰক। প্ৰতিটো আখৰ এখোজ পিছুৱায়, M=L, U=T, M=L, B=A, A=Z আৰু I=H; উত্তৰটো LTLAZH। M ৰপৰা আৰম্ভ কৰি প্ৰতিটো আখৰ এখোজকৈ পিছুৱোৱা হৈছে।"
+      "en": "Each letter moves one place backward, so MUMBAI becomes LTLAZH; LTMAZH and LSLAZH shift the wrong letters.",
+      "as": "প্ৰতিটো আখৰ এক স্থান পিছলৈ যায়; MUMBAI → LTLAZH, আনহাতে LTMAZH আৰু LSLAZH ত আখৰ ভুল, সেয়ে উত্তৰটো LTLAZH।"
     }
   },
   {
@@ -971,22 +971,22 @@
         "as": "পেহী"
       },
       {
-        "en": "Niece",
-        "as": "ভতিজী"
+        "en": "Sister",
+        "as": "ভনী"
       },
       {
         "en": "Cousin",
         "as": "খুড়ী-জীয়েক"
       },
       {
-        "en": "Sister",
-        "as": "ভনী"
+        "en": "Niece",
+        "as": "ভতিজী"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Draw the family tree from the statement. My grandfather's only son is my father, and his daughter is my sister; the answer is Sister.",
-      "as": "বাক্যৰপৰা বংশলতিকা আঁকক। মোৰ ককাৰ একমাত্ৰ পুত্ৰ মোৰ দেউতাক, আৰু তেওঁৰ জীয়েক মোৰ ভনী; উত্তৰটো ভনী। তেওঁ মোৰ ভনী হয়।"
+      "en": "The grandfather's only son is his father, so the girl is his sister and not his cousin, aunt or niece.",
+      "as": "ককাকৰ একমাত্ৰ পুত্ৰ তেওঁৰ দেউতাক, গতিকে ছোৱালীজনী তেওঁৰ ভনী; খুড়ী-জীয়েক, পেহী বা ভতিজী নহয়, সেয়ে উত্তৰটো Sister।"
     }
   },
   {
@@ -1075,8 +1075,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "My father's only daughter is my sister, and she is the sister of me if I am male; the answer is Me (if I am male).",
-      "as": "বাক্যৰপৰা বংশলতিকা আঁকক। মোৰ দেউতাকৰ একমাত্ৰ জীয়েক মোৰ ভনী, আৰু মই পুৰুষ হ'লে তেওঁ মোৰ ভনী; উত্তৰটো মই (মই পুৰুষ হ'লে)।"
+      "en": "My father's only daughter is my sister, and she is the sister of me when the speaker is male.",
+      "as": "মোৰ দেউতাৰ একমাত্ৰ জীয়েক মোৰ ভনী; কওঁতা পুৰুষ হ'লে তেওঁ মোৰে ভনী। কওঁতা মহিলা হ'লে তেওঁ নিজেই সেই জীয়েক।"
     }
   },
   {
@@ -1095,18 +1095,18 @@
         "as": "ভাই"
       },
       {
-        "en": "Nephew",
-        "as": "ভতিজা"
-      },
-      {
         "en": "Grandson",
         "as": "নাতি"
+      },
+      {
+        "en": "Nephew",
+        "as": "ভতিজা"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Q is the daughter of R and P is the son of Q, so P is the son of R's daughter; the answer is Grandson.",
-      "as": "বাক্যৰপৰা বংশলতিকা আঁকক। Q, R ৰ জীয়েক আৰু P, Q ৰ পুত্ৰ, সেয়ে P, R ৰ জীয়েকৰ পুত্ৰ; উত্তৰটো নাতি। তেওঁ মোৰ নাতি হয়।"
+      "en": "Q is R's daughter and P is Q's son, so P is R's grandson. The chain runs R, then Q, then P. Q is the middle generation between R and P.",
+      "as": "Q, R ৰ জীয়েক আৰু P, Q ৰ পুত্ৰ; গতিকে P, R ৰ নাতি। পৰিয়ালৰ শৃংখল R, তাৰ পিছত Q, শেষত P; P নাতি, দুটা প্ৰজন্ম তলত।"
     }
   },
   {
@@ -1117,10 +1117,6 @@
     },
     "options": [
       {
-        "en": "Maternal uncle",
-        "as": "মামা"
-      },
-      {
         "en": "Brother",
         "as": "ভাই"
       },
@@ -1129,14 +1125,18 @@
         "as": "পিতৃ"
       },
       {
+        "en": "Maternal uncle",
+        "as": "মামা"
+      },
+      {
         "en": "Cousin",
         "as": "খুড়ী-ভাই"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "My mother's father is my grandfather, and his son is my mother's brother; the answer is Maternal uncle.",
-      "as": "বাক্যৰপৰা বংশলতিকা আঁকক। মোৰ মাকৰ দেউতাক মোৰ ককা, আৰু তেওঁৰ পুত্ৰ মোৰ মাকৰ ভাই; উত্তৰটো মোমায়েক।"
+      "en": "Her mother's father is her grandfather, and his son is her mother's brother, the maternal uncle. A brother of her mother is called a maternal uncle.",
+      "as": "মাকৰ দেউতা তেওঁৰ ককাক, তেওঁৰ পুত্ৰ মাকৰ ভাই অৰ্থাৎ মামা; সেয়ে উত্তৰটো মামা। মাকৰ ভাইক মামা বোলা হয়; তেওঁ ককাকৰ পুত্ৰ।"
     }
   },
   {
@@ -1147,6 +1147,10 @@
     },
     "options": [
       {
+        "en": "P is the aunt of R",
+        "as": "P, R ৰ পেহী"
+      },
+      {
         "en": "P is the sister of R",
         "as": "P, R ৰ ভনী"
       },
@@ -1155,18 +1159,14 @@
         "as": "P, R ৰ মাতৃ"
       },
       {
-        "en": "P is the aunt of R",
-        "as": "P, R ৰ পেহী"
-      },
-      {
         "en": "P is the grandmother of R",
         "as": "P, R ৰ আইতা"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "P + Q makes P the mother of Q, and Q - R makes Q the sister of R, so P is the mother of R too; the answer is P is the mother of R.",
-      "as": "বাক্যৰপৰা বংশলতিকা আঁকক। P + Q ৰে P, Q ৰ মাক হয়, আৰু Q - R ৰে Q, R ৰ ভনী হয়, সেয়ে P, R ৰো মাক; উত্তৰটো P, R ৰ মাক।"
+      "en": "P is Q's mother and Q is R's sister, so P is R's mother as well, and the answer is P is the mother of R.",
+      "as": "P, Q ৰ মাতৃ আৰু Q, R ৰ ভনী হয়, গতিকে Pও R ৰ মাতৃ; পেহী বা আইতা নহয়, সেয়ে উত্তৰটো P, R ৰ মাতৃ হয়।"
     }
   },
   {
@@ -1195,20 +1195,20 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The only daughter of Mohan's father is Mohan's sister, who is Ravi's mother, so Mohan is her brother; the answer is Maternal uncle.",
-      "as": "বাক্যৰপৰা বংশলতিকা আঁকক। মোহনৰ দেউতাকৰ একমাত্ৰ জীয়েক মোহনৰ ভনী, যি ৰবিৰ মাক, সেয়ে মোহন তাইৰ ভাই; উত্তৰটো মোমায়েক।"
+      "en": "Mohan's sister is Ravi's mother, so Mohan is Ravi's maternal uncle. The only daughter of Mohan's father is Mohan's sister.",
+      "as": "মোহনৰ ভনী ৰবিৰ মাক; গতিকে ৰবি মোহনৰ ভগ্নীপুত্ৰ আৰু মোহন মাকৰ ফালৰ সম্পৰ্কীয়।"
     }
   },
   {
     "id": "logical-reasoning-x041",
     "q": {
-      "en": "Introducing a man, a woman said, 'His wife is my mother's only daughter.' How is the woman related to the man?",
-      "as": "এজন মানুহৰ বিষয়ে কৈ এগৰাকী মহিলাই ক'লে, 'তেওঁৰ পত্নী মোৰ মাকৰ একমাত্ৰ জীয়েক।' মহিলাগৰাকী মানুহজনৰ কি সম্পৰ্কীয়?"
+      "en": "Introducing a man, a woman said, 'His wife is the only daughter of my mother.' How is the woman related to the man?",
+      "as": "এজন মানুহৰ পৰিচয় দি এগৰাকী মহিলাই ক'লে, 'তেওঁৰ পত্নী মোৰ মাকৰ একমাত্ৰ জীয়েক।' মহিলাগৰাকী মানুহজনৰ লগত কেনে সম্পৰ্কীয়?"
     },
     "options": [
       {
-        "en": "Mother",
-        "as": "মাতৃ"
+        "en": "Mother-in-law",
+        "as": "শাহু"
       },
       {
         "en": "Aunt",
@@ -1219,14 +1219,14 @@
         "as": "ভনী"
       },
       {
-        "en": "Wife",
-        "as": "পত্নী"
+        "en": "Mother",
+        "as": "মাতৃ"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "The only daughter of the woman's mother is the woman herself, so the man's wife is the woman; the answer is Wife.",
-      "as": "বাক্যৰপৰা বংশলতিকা আঁকক। মহিলাগৰাকীৰ মাকৰ একমাত্ৰ জীয়েক মহিলাগৰাকী নিজেই, সেয়ে মানুহজনৰ পত্নী তেওঁৱেই; উত্তৰটো পত্নী।"
+      "en": "The man's wife is the woman's daughter, so the woman is his mother-in-law, and the answer is Mother-in-law.",
+      "as": "তেওঁৰ পত্নী মহিলাগৰাকীৰ জীয়েক, গতিকে মহিলাগৰাকী তেওঁৰ শাহু (mother-in-law); সেয়ে উত্তৰটো Mother-in-law।"
     }
   },
   {
@@ -1255,21 +1255,17 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Draw the family tree from the statement. My mother's brother is my maternal uncle, and his son is my cousin; the answer is Cousin.",
-      "as": "বাক্যৰপৰা বংশলতিকা আঁকক। মোৰ মাকৰ ভাই মোৰ মোমায়েক, আৰু তেওঁৰ পুত্ৰ মোৰ কাজিন; উত্তৰটো কাজিন।"
+      "en": "My mother's brother is my maternal uncle, and his son is my cousin. A nephew would be the son of my brother or sister.",
+      "as": "মাকৰ ভাই মোৰ মামা; তেওঁৰ পুত্ৰক মাকৰ ফালৰ সমনীয়া সম্পৰ্ক বুলি ধৰা হয়।"
     }
   },
   {
     "id": "logical-reasoning-x043",
     "q": {
-      "en": "A man walks 5 km north, then 3 km east, then 5 km south. How far is he from the starting point?",
-      "as": "এজনে 5 কিমি উত্তৰে, তাৰপিছত 3 কিমি পূবে, তাৰপিছত 5 কিমি দক্ষিণে খোজ কাঢ়ে। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত?"
+      "en": "A man walks 5 km north, then 3 km east, then 5 km south. What is the total distance he walks?",
+      "as": "এজন মানুহে 5 কিমি উত্তৰে, তাৰ পিছত 3 কিমি পূবে, শেষত 5 কিমি দক্ষিণে খোজ কাঢ়ে। তেওঁ মুঠ কিমান দুৰত্ব খোজ কাঢ়ে?"
     },
     "options": [
-      {
-        "en": "5 km",
-        "as": "5 কিমি"
-      },
       {
         "en": "3 km",
         "as": "3 কিমি"
@@ -1281,12 +1277,16 @@
       {
         "en": "13 km",
         "as": "13 কিমি"
+      },
+      {
+        "en": "10 km",
+        "as": "10 কিমি"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Sketch the path on paper and track the facing. He goes 5 km north and 5 km south, which cancel, leaving only the 3 km east; the answer is 3 km.",
-      "as": "কাগজত পথটো আঁকি দিশ লক্ষ্য কৰক। তেওঁ 5 কিমি উত্তৰ আৰু 5 কিমি দক্ষিণ যায়, দুয়ো কটাকটি হয়, কেৱল 3 কিমি পূব থাকে; উত্তৰটো 3 কিমি।"
+      "en": "He walks 5 + 3 + 5 = 13 km in all, so the total distance is 13 km, the answer. The displacement is 3 km east, but the walk is longer.",
+      "as": "তেওঁ 5 + 3 + 5 = 13 কিমি খোজ কাঢ়ে; সেয়ে মুঠ দুৰত্ব 13 কিমি। স্থানচ্যুতি 3 কিমি পূৱ, কিন্তু খোজ কঢ়া দুৰত্ব 13 কিমি।"
     }
   },
   {
@@ -1322,31 +1322,31 @@
   {
     "id": "logical-reasoning-x045",
     "q": {
-      "en": "A is to the west of B. C is to the east of B. In which direction is C from A?",
-      "as": "A, B ৰ পশ্চিমে। C, B ৰ পূবে। A ৰ পৰা C কোন দিশত?"
+      "en": "A is to the west of B and C is to the east of B. Who stands in the middle?",
+      "as": "A, B ৰ পশ্চিমে আৰু C, B ৰ পূৱে আছে। মাজত কোন আছে?"
     },
     "options": [
       {
-        "en": "North",
-        "as": "উত্তৰ"
+        "en": "A",
+        "as": "A (এ)"
       },
       {
-        "en": "South",
-        "as": "দক্ষিণ"
+        "en": "Cannot be determined",
+        "as": "নিৰ্ণয় কৰিব নোৱাৰি"
       },
       {
-        "en": "West",
-        "as": "পশ্চিম"
+        "en": "C",
+        "as": "C (চি)"
       },
       {
-        "en": "East",
-        "as": "পূব"
+        "en": "B",
+        "as": "B (বি)"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Sketch the path on paper and track the facing. A is west of B and C is east of B, so C lies to the east of A; the answer is East.",
-      "as": "কাগজত পথটো আঁকি দিশ লক্ষ্য কৰক। A, B ৰ পশ্চিমত আৰু C, B ৰ পূবত, সেয়ে C, A ৰ পূবত; উত্তৰটো পূব। সেয়ে C, A ৰ পূবত পৰে।"
+      "en": "A is west of B and C is east of B, so B stands between them. West and east of the same point place B in between.",
+      "as": "A, B ৰ পশ্চিমে আৰু C, B ৰ পূৱে, গতিকে মাজত B। একে বিন্দুৰ পশ্চিম আৰু পূৱে থকা B মাজত পৰে।"
     }
   },
   {
@@ -1357,56 +1357,56 @@
     },
     "options": [
       {
-        "en": "East",
-        "as": "পূব"
+        "en": "West",
+        "as": "পশ্চিম"
       },
       {
         "en": "North",
         "as": "উত্তৰ"
       },
       {
-        "en": "West",
-        "as": "পশ্চিম"
+        "en": "East",
+        "as": "পূব"
       },
       {
         "en": "South",
         "as": "দক্ষিণ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Sketch the path on paper and track the facing. Facing south, a left turn points him east, and that is the direction he faces; the answer is East.",
-      "as": "কাগজত পথটো আঁকি দিশ লক্ষ্য কৰক। দক্ষিণলৈ মুখ কৰি বাওঁফালে ঘূৰিলে পূব দিশ হয়, আৰু তেওঁ সেই দিশলৈ মুখ কৰি থাকে; উত্তৰটো পূব।"
+      "en": "He walks south and then turns left, and a left turn from south is east, so he is facing east and not north.",
+      "as": "তেওঁ দক্ষিণলৈ গৈ বাওঁফালে ঘূৰে, আৰু দক্ষিণৰ পৰা বাওঁফাল মানে পূব; সেয়ে তেওঁ পূবমুৱা, উত্তৰমুৱা নহয়।"
     }
   },
   {
     "id": "logical-reasoning-x047",
     "q": {
-      "en": "Sunita walks 10 m north, turns right and walks 10 m, then turns right and walks 10 m. How far is she from the start?",
-      "as": "সুনীতাই 10 মি উত্তৰে খোজ কাঢ়ি সোঁফালে ঘূৰি 10 মি যায়, তাৰপিছত সোঁফালে ঘূৰি 10 মি যায়। তাই আৰম্ভণিৰ পৰা কিমান দূৰত?"
+      "en": "Sunita walks 10 m north, turns right and walks 10 m, then turns right and walks 10 m. In which direction is she from the starting point?",
+      "as": "সুনীতাই 10 মি উত্তৰে খোজ কাঢ়ি সোঁফালে ঘূৰি 10 মি যায়, পুনৰ সোঁফালে ঘূৰি 10 মি যায়। আৰম্ভণিৰ পৰা তেওঁ কোন দিশত আছে?"
     },
     "options": [
       {
-        "en": "30 m",
-        "as": "30 মি"
+        "en": "South",
+        "as": "দক্ষিণ"
       },
       {
-        "en": "10 m",
-        "as": "10 মি"
+        "en": "West",
+        "as": "পশ্চিম"
       },
       {
-        "en": "0 m",
-        "as": "0 মি"
+        "en": "North",
+        "as": "উত্তৰ"
       },
       {
-        "en": "20 m",
-        "as": "20 মি"
+        "en": "East",
+        "as": "পূৱ"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "She goes 10 m north, 10 m east and 10 m south, so she ends 10 m east of the start; the answer is 10 m.",
-      "as": "তেওঁ 10 মি উত্তৰ, 10 মি পূব আৰু 10 মি দক্ষিণ যায়, সেয়ে আৰম্ভণিৰ পৰা 10 মি পূবত থাকে; উত্তৰটো 10 মি।"
+      "en": "Two right turns leave her facing south, ten metres east of the start, so the direction is East. North then east then south leaves her level with the start.",
+      "as": "দুইবাৰ সোঁফালে ঘূৰিলে তেওঁ দক্ষিণমুখী, আৰম্ভণিৰ পৰা দহ মিটাৰ পূৱে; দিশটো পূৱ। উত্তৰ, পূৱ, দক্ষিণ — শেষত তেওঁ আৰম্ভণিৰ সমান উচ্চতাত থাকে।"
     }
   },
   {
@@ -1425,18 +1425,18 @@
         "as": "দক্ষিণ-পূব"
       },
       {
-        "en": "North-West",
-        "as": "উত্তৰ-পশ্চিম"
-      },
-      {
         "en": "North-East",
         "as": "উত্তৰ-পূব"
+      },
+      {
+        "en": "North-West",
+        "as": "উত্তৰ-পশ্চিম"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Sketch the path on paper and track the facing. Each direction moves one step clockwise, so south-west becomes north-west; the answer is North-West.",
-      "as": "কাগজত পথটো আঁকি দিশ লক্ষ্য কৰক। প্ৰতিটো দিশ ঘড়ীৰ দিশে এখোজ ঘূৰে, সেয়ে দক্ষিণ-পশ্চিম হয় উত্তৰ-পশ্চিম; উত্তৰটো উত্তৰ-পশ্চিম।"
+      "en": "Each direction turns 90 degrees clockwise, so South-West becomes North-West, and the answer is North-West.",
+      "as": "প্ৰতিটো দিশ ঘড়ীৰ ক্ৰমে 90 ডিগ্ৰী ঘূৰে, গতিকে দক্ষিণ-পশ্চিম উত্তৰ-পশ্চিম হয়; সেয়ে উত্তৰটো উত্তৰ-পশ্চিম।"
     }
   },
   {
@@ -1451,35 +1451,31 @@
         "as": "দক্ষিণ-পূব"
       },
       {
-        "en": "North-East",
-        "as": "উত্তৰ-পূব"
+        "en": "North-West",
+        "as": "উত্তৰ-পশ্চিম"
       },
       {
         "en": "South-West",
         "as": "দক্ষিণ-পশ্চিম"
       },
       {
-        "en": "North-West",
-        "as": "উত্তৰ-পশ্চিম"
+        "en": "North-East",
+        "as": "উত্তৰ-পূব"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Sketch the path on paper and track the facing. P is north of Q and R is east of Q, so P lies to the north-west of R; the answer is North-West.",
-      "as": "কাগজত পথটো আঁকি দিশ লক্ষ্য কৰক। P, Q ৰ উত্তৰত আৰু R, Q ৰ পূবত, সেয়ে P, R ৰ উত্তৰ-পশ্চিমত; উত্তৰটো উত্তৰ-পশ্চিম।"
+      "en": "P is north of Q and R is east of Q, so P lies north-west of R. East is right of north, so P is up and left of R.",
+      "as": "P, Q ৰ উত্তৰে আৰু R, Q ৰ পূৱে; গতিকে P, R ৰ উত্তৰ-পশ্চিমে। পূৱ উত্তৰৰ সোঁফালে, গতিকে P ওপৰত আৰু বাওঁফালে।"
     }
   },
   {
     "id": "logical-reasoning-x050",
     "q": {
       "en": "A clock shows 6 o'clock. If the hour hand points north, which direction does the minute hand point?",
-      "as": "এটা ঘড়ীত 6 বাজিছে। ঘণ্টা কাঁটাই উত্তৰলৈ দেখুৱালে মিনিট কাঁটাই কোন দিশলৈ দেখুৱাব?"
+      "as": "এটা ঘড়ীত 6 বজা দেখুৱাইছে। যদি ঘণ্টাৰ কাঁইডাল উত্তৰলৈ দেখুৱায়, মিনিটৰ কাঁইডালে কোন দিশলৈ দেখুৱায়?"
     },
     "options": [
-      {
-        "en": "South",
-        "as": "দক্ষিণ"
-      },
       {
         "en": "West",
         "as": "পশ্চিম"
@@ -1489,14 +1485,18 @@
         "as": "উত্তৰ"
       },
       {
+        "en": "South",
+        "as": "দক্ষিণ"
+      },
+      {
         "en": "East",
         "as": "পূব"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "At 6 o'clock the hour hand is at 6 and the minute hand at 12, opposite ends, so if 6 is north, 12 is south; the answer is South.",
-      "as": "6 বজাত ঘণ্টাৰ কাঁ‌ট 6 ত আৰু মিনিটৰ কাঁ‌ট 12 ত, ওলোটা মূৰত, সেয়ে 6 উত্তৰ হ'লে 12 দক্ষিণ; উত্তৰটো দক্ষিণ।"
+      "en": "At 6 o'clock the hour hand is at 6 and the minute hand at 12, so they point opposite ways, and the minute hand points south.",
+      "as": "6 বজাত ঘণ্টাৰ কাঁইডাল 6 ত আৰু মিনিটৰ কাঁইডাল 12 ত থাকে, অৰ্থাৎ বিপৰীত দিশত; ঘণ্টাৰ কাঁইডাল উত্তৰে হ'লে মিনিটৰ কাঁইডাল দক্ষিণে।"
     }
   },
   {
@@ -1511,22 +1511,22 @@
         "as": "2 কিমি পূবে"
       },
       {
-        "en": "At the starting point",
-        "as": "আৰম্ভণি বিন্দুত"
+        "en": "2 km north",
+        "as": "2 কিমি উত্তৰে"
       },
       {
         "en": "4 km from start",
         "as": "আৰম্ভণিৰ পৰা 4 কিমি"
       },
       {
-        "en": "2 km north",
-        "as": "2 কিমি উত্তৰে"
+        "en": "At the starting point",
+        "as": "আৰম্ভণি বিন্দুত"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "The 2 km east and 2 km west cancel, and so do the 2 km north and 2 km south; the answer is At the starting point.",
-      "as": "কাগজত পথটো আঁকি দিশ লক্ষ্য কৰক। 2 কিমি পূব আৰু 2 কিমি পশ্চিম কটাকটি হয়, 2 কিমি উত্তৰ আৰু 2 কিমি দক্ষিণো; উত্তৰটো আৰম্ভণিৰ ঠাইত।"
+      "en": "2 km east and 2 km west cancel, and 2 km north and 2 km south cancel, so he is at the starting point.",
+      "as": "2 কিমি পূৱ আৰু 2 কিমি পশ্চিম কটাকটি যায়, 2 কিমি উত্তৰ আৰু 2 কিমি দক্ষিণো; সেয়ে তেওঁ আৰম্ভণি বিন্দুত।"
     }
   },
   {
@@ -1541,22 +1541,22 @@
         "as": "দক্ষিণ"
       },
       {
+        "en": "South-East",
+        "as": "দক্ষিণ-পূব"
+      },
+      {
         "en": "North-West",
         "as": "উত্তৰ-পশ্চিম"
       },
       {
         "en": "South-West",
         "as": "দক্ষিণ-পশ্চিম"
-      },
-      {
-        "en": "South-East",
-        "as": "দক্ষিণ-পূব"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "East is 90 degrees, and 135 degrees clockwise adds to 225 degrees, which is south-west; the answer is South-West.",
-      "as": "পূব 90 ডিগ্ৰী, আৰু ঘড়ীৰ দিশে 135 ডিগ্ৰী যোগ দিলে 225 ডিগ্ৰী, যি দক্ষিণ-পশ্চিম; উত্তৰটো দক্ষিণ-পশ্চিম।"
+      "en": "East is 90 degrees; adding 135 degrees gives 225 degrees, which is South-West, the answer. Turning clockwise moves from north towards east.",
+      "as": "পূৱ 90 ডিগ্ৰী; 135 ডিগ্ৰী যোগ কৰিলে 225 ডিগ্ৰী হয়, অৰ্থাৎ দক্ষিণ-পশ্চিম। ঘড়ীৰ কাঁইডাল ঘূৰিলে উত্তৰৰ পৰা পূৱলৈ যায়।"
     }
   },
   {
@@ -1567,26 +1567,26 @@
     },
     "options": [
       {
-        "en": "All flowers are roses",
-        "as": "আটাইবোৰ ফুল গোলাপ"
-      },
-      {
         "en": "All roses fade quickly",
         "as": "আটাইবোৰ গোলাপ সোনকালে শুকায়"
+      },
+      {
+        "en": "None of these follows definitely",
+        "as": "এইবোৰৰ কোনোটোৱেই নিশ্চিতভাৱে নোলে"
       },
       {
         "en": "No rose fades quickly",
         "as": "কোনো গোলাপ সোনকালে নুশুকায়"
       },
       {
-        "en": "None of these follows definitely",
-        "as": "এইবোৰৰ কোনোটোৱেই নিশ্চিতভাৱে নোলে"
+        "en": "All flowers are roses",
+        "as": "আটাইবোৰ ফুল গোলাপ"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "The second statement is about flowers in general, so nothing certain follows about roses fading; the answer is None of these follows definitely.",
-      "as": "দ্বিতীয় বাক্যটো সাধাৰণ ফুলৰ বিষয়ে, সেয়ে গোলাপৰ শুকুউৱা বিষয়ে নিশ্চিত একো নিশিকে; উত্তৰটো এইবোৰৰ এটাও নিশ্চিতভাৱে নিশিকে।"
+      "en": "Some flowers fading says nothing about roses, so no definite conclusion follows. The middle term is undistributed, so nothing follows.",
+      "as": "কিছু ফুল সোনকালে শুকায় বুলি গোলাপৰ বিষয়ে একো নিশ্চিত নহয়; সেয়ে কোনো সিদ্ধান্ত নোলায়।"
     }
   },
   {
@@ -1622,31 +1622,31 @@
   {
     "id": "logical-reasoning-x055",
     "q": {
-      "en": "If all pens are books and all books are papers, then all pens are definitely what?",
-      "as": "আটাইবোৰ কলম কিতাপ আৰু আটাইবোৰ কিতাপ কাগজ হ'লে আটাইবোৰ কলম নিশ্চিতভাৱে কি?"
+      "en": "If all roses are flowers and some flowers fade quickly, which conclusion follows?",
+      "as": "আটাইবোৰ গোলাপ ফুল আৰু কিছুমান ফুল সোনকালে শুকায়; কোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "Wood",
-        "as": "কাঠ"
+        "en": "No rose fades quickly",
+        "as": "কোনো গোলাপ সোনকালে নুশুকায়"
       },
       {
-        "en": "Papers",
-        "as": "কাগজ"
+        "en": "All roses fade quickly",
+        "as": "আটাইবোৰ গোলাপ সোনকালে শুকায়"
       },
       {
-        "en": "Pencils",
-        "as": "পেঞ্চিল"
+        "en": "Some roses may fade quickly",
+        "as": "কিছুমান গোলাপ সোনকালে শুকাবও পাৰে"
       },
       {
-        "en": "Ink",
-        "as": "চিয়াঁহী"
+        "en": "All flowers are roses",
+        "as": "আটাইবোৰ ফুল গোলাপ"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "All pens are books and all books are papers, so by transitivity all pens are papers; the answer is Papers.",
-      "as": "কেৱল দুয়োটা বাক্যৰ ভিত্তিত সিদ্ধান্ত পৰীক্ষা কৰক। সকলো কলম কিতাপ আৰু সকলো কিতাপ কাগজ, সেয়ে সংক্ৰামক নিয়মে সকলো কলম কাগজ; উত্তৰটো কাগজ।"
+      "en": "Some flowers fade quickly, and roses are among the flowers, so some roses may fade quickly. The other three go beyond what the premises say.",
+      "as": "কিছুমান ফুল সোনকালে শুকায় আৰু গোলাপো ফুল, গতিকে কিছুমান গোলাপো শুকাব পাৰে। বাকী তিনিটা চৰ্তৰ বাহিৰলৈ যায়।"
     }
   },
   {
@@ -1661,22 +1661,22 @@
         "as": "কোনো ডাক্তৰ মাতৃ নহয়"
       },
       {
-        "en": "All mothers are doctors",
-        "as": "আটাইবোৰ মাতৃ ডাক্তৰ"
-      },
-      {
         "en": "Some doctors are mothers",
         "as": "কিছুমান ডাক্তৰ মাতৃ"
+      },
+      {
+        "en": "All mothers are doctors",
+        "as": "আটাইবোৰ মাতৃ ডাক্তৰ"
       },
       {
         "en": "All doctors are mothers",
         "as": "আটাইবোৰ ডাক্তৰ মাতৃ"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Some doctors are women and all women are mothers, so those doctors are mothers; the answer is Some doctors are mothers.",
-      "as": "কেৱল দুয়োটা বাক্যৰ ভিত্তিত সিদ্ধান্ত পৰীক্ষা কৰক। কিছু ডাক্তৰ মহিলা আৰু সকলো মহিলা মাক, সেয়ে সেই ডাক্তৰসকল মাক; উত্তৰটো কিছু ডাক্তৰ মাক।"
+      "en": "The women who are doctors are also mothers, so some doctors are mothers, and the answer is some doctors are mothers.",
+      "as": "যিসকল মহিলা ডাক্তৰ তেওঁলোক মাতৃও হয়, গতিকে কিছুমান ডাক্তৰ মাতৃ; আটাইবোৰ নহয়, সেয়ে উত্তৰটো কিছুমান ডাক্তৰ মাতৃ।"
     }
   },
   {
@@ -1705,8 +1705,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Test the conclusion against the two statements only. All birds have wings and a sparrow is a bird, so a sparrow has wings; the answer is Has wings.",
-      "as": "কেৱল দুয়োটা বাক্যৰ ভিত্তিত সিদ্ধান্ত পৰীক্ষা কৰক। সকলো চৰাইৰ ডেউকা আছে আৰু চৰাই এটা চৰাই, সেয়ে চৰাইটোৰ ডেউকা আছে; উত্তৰটো ডেউকা আছে।"
+      "en": "All birds have wings and a sparrow is a bird, so a sparrow has wings, the answer. The other options are not given in the premise.",
+      "as": "সকলো চৰাইৰ ডেউকা আছে আৰু চৰাই এটা চৰাই, গতিকে তাৰ ডেউকা আছে। বাকী উত্তৰবোৰ চৰ্তত দিয়া নাই; গতিকে সেয়া নিশ্চিত নহয়।"
     }
   },
   {
@@ -1717,26 +1717,26 @@
     },
     "options": [
       {
-        "en": "Some pets are not cats",
-        "as": "কিছুমান পোহনীয়া মেকুৰী নহয়"
+        "en": "No pet is a cat",
+        "as": "কোনো পোহনীয়া মেকুৰী নহয়"
       },
       {
         "en": "All pets are dogs",
         "as": "আটাইবোৰ পোহনীয়া কুকুৰ"
       },
       {
-        "en": "No pet is a cat",
-        "as": "কোনো পোহনীয়া মেকুৰী নহয়"
+        "en": "Some pets are not cats",
+        "as": "কিছুমান পোহনীয়া মেকুৰী নহয়"
       },
       {
         "en": "All cats are pets",
         "as": "আটাইবোৰ মেকুৰী পোহনীয়া"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "The dogs that are pets are not cats, so at least some pets are not cats; the answer is Some pets are not cats.",
-      "as": "পোহনীয়া কুকুৰবোৰ মেকুৰী নহয়, সেয়ে অন্ততঃ কিছু পোহনীয়া জন্তু মেকুৰী নহয়; উত্তৰটো কিছু পোহনীয়া জন্তু মেকুৰী নহয়।"
+      "en": "The dogs that are pets are not cats, so some pets are not cats, the answer. No conclusion about all pets follows.",
+      "as": "পোহনীয়া কুকুৰবোৰ মেকুৰী নহয়, গতিকে কিছুমান পোহনীয়া প্ৰাণী মেকুৰী নহয়।"
     }
   },
   {
@@ -1765,8 +1765,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "All metals conduct electricity and copper is a metal, so copper conducts electricity; the answer is Copper conducts electricity.",
-      "as": "সকলো ধাতুৱে বিদ্যুৎ পৰিবাহ কৰে আৰু তাম ধাতু, সেয়ে তামে বিদ্যুৎ পৰিবাহ কৰে; উত্তৰটো তামে বিদ্যুৎ পৰিবাহ কৰে।"
+      "en": "Copper is a metal and all metals conduct, so copper conducts electricity, the answer. The second option denies the premise.",
+      "as": "তাম ধাতু আৰু সকলো ধাতুৱে পৰিবাহ কৰে, গতিকে তামেও কৰে। দ্বিতীয় বিকল্পই দিয়া চৰ্তকেই অস্বীকাৰ কৰে।"
     }
   },
   {
@@ -1781,52 +1781,52 @@
         "as": "আটাইবোৰ ছাত্ৰ সুস্থ"
       },
       {
-        "en": "No student is healthy",
-        "as": "কোনো ছাত্ৰ সুস্থ নহয়"
-      },
-      {
         "en": "Some students are healthy",
         "as": "কিছুমান ছাত্ৰ সুস্থ"
+      },
+      {
+        "en": "No student is healthy",
+        "as": "কোনো ছাত্ৰ সুস্থ নহয়"
       },
       {
         "en": "All healthy people are students",
         "as": "আটাইবোৰ সুস্থ মানুহ ছাত্ৰ"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Some students are athletes and all athletes are healthy, so those students are healthy; the answer is Some students are healthy.",
-      "as": "কেৱল দুয়োটা বাক্যৰ ভিত্তিত সিদ্ধান্ত পৰীক্ষা কৰক। কিছু ছাত্ৰ খেলুৱৈ আৰু সকলো খেলুৱৈ সুস্থ, সেয়ে সেই ছাত্ৰসকল সুস্থ; উত্তৰটো কিছু ছাত্ৰ সুস্থ।"
+      "en": "The students who are athletes are healthy, so some students are healthy, the answer. The other three conclusions go beyond the premises.",
+      "as": "যিবোৰ ছাত্ৰ ক্ৰীড়াবিদ তেওঁলোক সুস্থ, গতিকে কিছুমান ছাত্ৰ সুস্থ। বাকী তিনিটা সিদ্ধান্ত চৰ্তৰ বাহিৰত, সেয়ে সেয়া মানি ল'ব নোৱাৰি।"
     }
   },
   {
     "id": "logical-reasoning-x061",
     "q": {
-      "en": "If all squares are rectangles and all rectangles are polygons, then all squares are what?",
-      "as": "আটাইবোৰ বৰ্গ আয়ত আৰু আটাইবোৰ আয়ত বহুভুজ হ'লে আটাইবোৰ বৰ্গ কি?"
+      "en": "Complete the series 2, 6, 18, 54, ...",
+      "as": "শৃংখলা সম্পূৰ্ণ কৰা: 2, 6, 18, 54, ..."
     },
     "options": [
       {
-        "en": "Triangles",
-        "as": "ত্ৰিভুজ"
+        "en": "162",
+        "as": "162"
       },
       {
-        "en": "Circles",
-        "as": "বৃত্ত"
+        "en": "108",
+        "as": "108"
       },
       {
-        "en": "Cubes",
-        "as": "ঘনক"
+        "en": "216",
+        "as": "216"
       },
       {
-        "en": "Polygons",
-        "as": "বহুভুজ"
+        "en": "150",
+        "as": "150"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "All squares are rectangles and all rectangles are polygons, so all squares are polygons; the answer is Polygons.",
-      "as": "কেৱল দুয়োটা বাক্যৰ ভিত্তিত সিদ্ধান্ত পৰীক্ষা কৰক। সকলো বৰ্গ আয়ত আৰু সকলো আয়ত বহুভুজ, সেয়ে সকলো বৰ্গ বহুভুজ; উত্তৰটো বহুভুজ।"
+      "en": "Each term is three times the one before, and 54 × 3 = 162. 2, 6, 18 and 54 are powers of three times two.",
+      "as": "প্ৰতিটো পদ আগৰটোৰ তিনি গুণ; 54 × 3 = 162। 2, 6, 18, 54 — প্ৰতিটো তিনি গুণে বাঢ়ে। ই এক গুণোত্তৰ শৃংখলা।"
     }
   },
   {
@@ -1837,8 +1837,8 @@
     },
     "options": [
       {
-        "en": "Ravi is a dreamer",
-        "as": "ৰবি সপোনদৰ্শী"
+        "en": "Ravi writes novels",
+        "as": "ৰবিয়ে উপন্যাস লিখে"
       },
       {
         "en": "Nothing can be concluded",
@@ -1849,14 +1849,14 @@
         "as": "ৰবি সপোনদৰ্শী নহয়"
       },
       {
-        "en": "Ravi writes novels",
-        "as": "ৰবিয়ে উপন্যাস লিখে"
+        "en": "Ravi is a dreamer",
+        "as": "ৰবি সপোনদৰ্শী"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Test the conclusion against the two statements only. All poets are dreamers and Ravi is a poet, so Ravi is a dreamer; the answer is Ravi is a dreamer.",
-      "as": "কেৱল দুয়োটা বাক্যৰ ভিত্তিত সিদ্ধান্ত পৰীক্ষা কৰক। সকলো কবি সপোনদৰ্শী আৰু ৰবি কবি, সেয়ে ৰবি সপোনদৰ্শী; উত্তৰটো ৰবি সপোনদৰ্শী।"
+      "en": "All poets are dreamers and Ravi is a poet, so Ravi must be a dreamer. The other options contradict the two statements.",
+      "as": "সকলো কবি সপোনদৰ্শী আৰু ৰবি কবি, গতিকে ৰবি নিশ্চিতভাৱে সপোনদৰ্শী। বাকী উত্তৰবোৰে দিয়া তথ্যৰ লগত মিলে নাই।"
     }
   },
   {
@@ -1867,26 +1867,26 @@
     },
     "options": [
       {
-        "en": "Writing",
-        "as": "লিখা"
-      },
-      {
         "en": "Eating",
         "as": "খোৱা"
+      },
+      {
+        "en": "Drawing",
+        "as": "আঁকা"
       },
       {
         "en": "Singing",
         "as": "গোৱা"
       },
       {
-        "en": "Drawing",
-        "as": "আঁকা"
+        "en": "Writing",
+        "as": "লিখা"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Find the relation in the first pair and keep it. A book is used for reading as a fork is used for eating; the answer is Eating.",
-      "as": "প্ৰথম যোৰৰ সম্পৰ্ক বিচাৰি সেইটোকে ৰাখক। কিতাপ পঢ়াৰ বাবে যেনেকৈ ব্যৱহাৰ হয়, কাঁ‌্টাই খোৱাৰ বাবে তেনেকৈ; উত্তৰটো খোৱা।"
+      "en": "A fork is used for eating as a book is used for reading, so the answer is Eating. The tool and its use are paired in the same way.",
+      "as": "কিতাপ পঢ়াৰ বাবে যেনে, কাঁ‌ইটো খোৱাৰ বাবে; সেয়ে উত্তৰটো খোৱা। সঁজুলি আৰু তাৰ ব্যৱহাৰ একেই ধৰণে যোৰ খায়।"
     }
   },
   {
@@ -1897,6 +1897,10 @@
     },
     "options": [
       {
+        "en": "School",
+        "as": "বিদ্যালয়"
+      },
+      {
         "en": "Court",
         "as": "আদালত"
       },
@@ -1905,18 +1909,14 @@
         "as": "পথাৰ"
       },
       {
-        "en": "School",
-        "as": "বিদ্যালয়"
-      },
-      {
         "en": "Factory",
         "as": "কাৰখানা"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Find the relation in the first pair and keep it. A doctor works in a hospital as a teacher works in a school; the answer is School.",
-      "as": "প্ৰথম যোৰৰ সম্পৰ্ক বিচাৰি সেইটোকে ৰাখক। ডাক্তৰে চিকিৎসালয়ত কাম কৰে যেনেকৈ শিক্ষকে বিদ্যালয়ত কৰে; উত্তৰটো বিদ্যালয়।"
+      "en": "A teacher works in a school as a doctor works in a hospital, so the answer is School. A court is where a judge works.",
+      "as": "ডাক্তৰে চিকিৎসালয়ত কাম কৰে যেনে, শিক্ষকে বিদ্যালয়ত কৰে। ন্যায়াধীশে আদালতত, শ্ৰমিকে কাৰখানাত, কৃষকে পথাৰত কাম কৰে।"
     }
   },
   {
@@ -1957,26 +1957,26 @@
     },
     "options": [
       {
-        "en": "14th",
-        "as": "14তম"
+        "en": "15th",
+        "as": "15তম"
       },
       {
         "en": "12th",
         "as": "12তম"
       },
       {
-        "en": "15th",
-        "as": "15তম"
+        "en": "14th",
+        "as": "14তম"
       },
       {
         "en": "13th",
         "as": "13তম"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Count the positions from the end the question names. The position from the right is 20 - 7 + 1 = 14; the answer is 14th.",
-      "as": "প্ৰশ্নত দিয়া মূৰৰপৰা স্থান গণনা কৰক। সোঁফালৰ পৰা স্থান 20 - 7 + 1 = 14; উত্তৰটো 14 তম।"
+      "en": "The position from the right is 20 − 7 + 1 = 14, so the 13th and 15th options are wrong for a row of twenty.",
+      "as": "সোঁফালৰ পৰা স্থান = 20 − 7 + 1 = 14 হয়; বিশজনীয়া শাৰীত 13তম আৰু 15তম ভুল, সেয়ে শুদ্ধ উত্তৰটো 14তম।"
     }
   },
   {
@@ -1991,22 +1991,22 @@
         "as": "420 টকা"
       },
       {
-        "en": "Rs 400",
-        "as": "400 টকা"
-      },
-      {
         "en": "Rs 380",
         "as": "380 টকা"
       },
       {
         "en": "Rs 360",
         "as": "360 টকা"
+      },
+      {
+        "en": "Rs 400",
+        "as": "400 টকা"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Find the relation in the first pair and keep it. One book costs 250 / 5 = 50 rupees, so eight cost 8 x 50 = 400; the answer is Rs 400.",
-      "as": "প্ৰথম যোৰৰ সম্পৰ্ক বিচাৰি সেইটোকে ৰাখক। এখন কিতাপৰ দাম 250 / 5 = 50 টকা, সেয়ে আঠখনৰ 8 x 50 = 400 টকা; উত্তৰটো 400 টকা।"
+      "en": "Each book costs 250/5 = Rs 50, so 8 books cost 8 × 50 = Rs 400, while Rs 360 and Rs 380 are too low.",
+      "as": "প্ৰতিখন পুথিৰ দাম 250/5 = 50 টকা, গতিকে 8 খনৰ দাম 8 × 50 = 400 টকা; 360 বা 380 টকা কম, সেয়ে উত্তৰটো 400।"
     }
   },
   {
@@ -2017,26 +2017,26 @@
     },
     "options": [
       {
-        "en": "Lamb",
-        "as": "ভেৰা-পোৱালি"
+        "en": "Puppy",
+        "as": "কুকুৰ-পোৱালি"
       },
       {
         "en": "Cub",
         "as": "জন্তু-পোৱালি"
       },
       {
-        "en": "Puppy",
-        "as": "কুকুৰ-পোৱালি"
-      },
-      {
         "en": "Calf",
         "as": "গৰু-পোৱালি"
+      },
+      {
+        "en": "Lamb",
+        "as": "ভেৰা-পোৱালি"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Find the relation in the first pair and keep it. A young cat is a kitten as a young dog is a puppy; the answer is Puppy.",
-      "as": "প্ৰথম যোৰৰ সম্পৰ্ক বিচাৰি সেইটোকে ৰাখক। মেকুৰীৰ পোৱালিক কিটেন বোলে যেনেকৈ কুকুৰৰ পোৱালিক পাপি; উত্তৰটো পাপি।"
+      "en": "A young cat is a kitten and a young dog is a puppy, so the answer is Puppy. A lamb is a young sheep and a cub a young lion.",
+      "as": "মেকুৰীৰ পোৱালি kitten আৰু কুকুৰৰ পোৱালি puppy; সেয়ে উত্তৰটো Puppy। ভেৰা-পোৱালি lamb, সিংহ-পোৱালি cub, গৰু-পোৱালি calf।"
     }
   },
   {
@@ -2047,26 +2047,26 @@
     },
     "options": [
       {
-        "en": "Hat",
-        "as": "টুপী"
+        "en": "Sock",
+        "as": "মোজা"
       },
       {
         "en": "Belt",
         "as": "পেটী"
       },
       {
-        "en": "Ring",
-        "as": "আঙুঠি"
+        "en": "Hat",
+        "as": "টুপী"
       },
       {
-        "en": "Sock",
-        "as": "মোজা"
+        "en": "Ring",
+        "as": "আঙুঠি"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Find the relation in the first pair and keep it. A glove covers a hand as a sock covers a foot; the answer is Sock.",
-      "as": "প্ৰথম যোৰৰ সম্পৰ্ক বিচাৰি সেইটোকে ৰাখক। দস্তানাই হাত ঢাকে যেনেকৈ মোজাই ভৰি ঢাকে; উত্তৰটো মোজা। ভৰিৰ বাবে মোজা যেনেকৈ।"
+      "en": "A glove covers a hand as a sock covers a foot. A hat covers the head and a belt the waist, and only the sock fits the foot.",
+      "as": "মোজাই ভৰি ঢাকে যেনে, গ্ল'ভে হাত ঢাকে। টুপীয়ে মূৰ ঢাকে, পেটীয়ে কঁকাল; কেৱল মোজাই ভৰিত খাপ খায়। ভৰিৰ বাবে ব্যৱহৃত বস্তু।"
     }
   },
   {
@@ -2077,26 +2077,26 @@
     },
     "options": [
       {
-        "en": "5",
-        "as": "5"
-      },
-      {
         "en": "7",
         "as": "7"
+      },
+      {
+        "en": "6",
+        "as": "6"
       },
       {
         "en": "4",
         "as": "4"
       },
       {
-        "en": "6",
-        "as": "6"
+        "en": "5",
+        "as": "5"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Use the fixed relation between the hands or the days. Monday is 1, so Friday, the fifth day of the week, is 5; the answer is 5.",
-      "as": "কাঁ‌ট বা দিনৰ নিৰ্দিষ্ট সম্পৰ্ক ব্যৱহাৰ কৰক। সোমবাৰ 1, সেয়ে সপ্তাহৰ পঞ্চম দিন শুক্ৰবাৰ 5; উত্তৰটো 5।"
+      "en": "Friday is the fifth day when Monday is one, so the code is 5. Sunday is seven and Tuesday two, with Monday starting the count.",
+      "as": "সোমবাৰ 1 হ'লে শুক্ৰবাৰ পঞ্চম দিন, গতিকে সংকেত 5। দেওবাৰ সাত আৰু মঙ্গলবাৰ দুই; সোমবাৰৰ পৰা গণনা আৰম্ভ।"
     }
   },
   {
@@ -2108,25 +2108,25 @@
     "options": [
       {
         "en": "P",
-        "as": "P"
-      },
-      {
-        "en": "R",
-        "as": "R"
+        "as": "P (পি)"
       },
       {
         "en": "Cannot be determined",
         "as": "নিৰ্ণয় কৰিব নোৱাৰি"
       },
       {
+        "en": "R",
+        "as": "R (আৰ)"
+      },
+      {
         "en": "Q",
-        "as": "Q"
+        "as": "Q (কিউ)"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Count the positions from the end the question names. P comes before Q and Q before R, so R is last in the order; the answer is R.",
-      "as": "প্ৰশ্নত দিয়া মূৰৰপৰা স্থান গণনা কৰক। P, Q ৰ আগত আৰু Q, R ৰ আগত, সেয়ে ক্ৰমত R শেষত; উত্তৰটো R। ক্ৰমটো P, Q, R হয়।"
+      "en": "P comes before Q and Q before R, so the order is P, Q, R and R comes last. 'Cannot be determined' is wrong because the order is fixed.",
+      "as": "P ৰ পিছত Q আৰু Q ৰ পিছত R, গতিকে ক্ৰম P, Q, R; শেষত R। ক্ৰম নিৰ্দিষ্ট P, Q, R, গতিকে নিৰ্ণয় কৰিব পাৰি; শেষত R।"
     }
   },
   {
@@ -2137,26 +2137,26 @@
     },
     "options": [
       {
-        "en": "RAIN",
-        "as": "RAIN (বৰষুণ)"
+        "en": "ACT",
+        "as": "ACT (আখৰেৰে গঠিত শব্দ)"
       },
       {
         "en": "TABLE",
-        "as": "TABLE (মেজ)"
+        "as": "TABLE (আখৰেৰে গঠিত শব্দ)"
       },
       {
-        "en": "ACT",
-        "as": "ACT (কাৰ্য)"
+        "en": "RAIN",
+        "as": "RAIN (আখৰেৰে গঠিত শব্দ)"
       },
       {
         "en": "SUGAR",
-        "as": "SUGAR (চেনি)"
+        "as": "SUGAR (আখৰেৰে গঠিত শব্দ)"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Apply the same letter rule to every letter. The letters of EDUCATION contain A, C and T, so ACT can be formed; the answer is ACT.",
-      "as": "প্ৰতিটো আখৰত একেই নিয়ম প্ৰয়োগ কৰক। EDUCATION ৰ আখৰত A, C আৰু T আছে, সেয়ে ACT গঠন কৰিব পাৰি; উত্তৰটো ACT।"
+      "en": "A, C and T all occur in EDUCATION, while RAIN needs R, TABLE needs B and L, and SUGAR needs S, G and R.",
+      "as": "EDUCATION ত A, C আৰু T আছে; RAIN ৰ R, TABLE ৰ B আৰু L, SUGAR ৰ S, G আৰু R ইয়াত নাই।"
     }
   },
   {
@@ -2215,8 +2215,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "A seed grows into a plant, which flowers and then gives fruit; the answer is Seed, plant, flower, fruit.",
-      "as": "প্ৰশ্নত দিয়া মূৰৰপৰা স্থান গণনা কৰক। গুটিয়ে গছ হৈ ফুলি পিছত ফল দিয়ে; উত্তৰটো গুটি, গছ, ফুল, ফল। গুটিৰপৰা গছ, গছৰপৰা ফুল, ফুলৰপৰা ফল।"
+      "en": "A seed grows into a plant, the plant flowers and the flower becomes fruit, so the answer is that order.",
+      "as": "গুটিৰ পৰা গছ, গছত ফুল, ফুলৰ পৰা ফল; সেয়ে উত্তৰটো সেই ক্ৰম। গুটি পুতি গছ হয়, গছত ফুল ফুলে, ফুলৰ পৰা ফল।"
     }
   },
   {
@@ -2228,11 +2228,11 @@
     "options": [
       {
         "en": "Z",
-        "as": "Z"
+        "as": "Z (জেড)"
       },
       {
         "en": "Y",
-        "as": "Y"
+        "as": "Y (ৱাই)"
       },
       {
         "en": "Cannot be determined",
@@ -2240,13 +2240,13 @@
       },
       {
         "en": "X",
-        "as": "X"
+        "as": "X (এক্স)"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "X is right of Y and Y is right of Z, so the order is Z, Y, X and Y is in the middle; the answer is Y.",
-      "as": "প্ৰশ্নত দিয়া মূৰৰপৰা স্থান গণনা কৰক। X, Y ৰ সোঁফালে আৰু Y, Z ৰ সোঁফালে, সেয়ে ক্ৰম Z, Y, X আৰু মাজত Y; উত্তৰটো Y।"
+      "en": "X is right of Y and Y is right of Z, so the order is Z, Y, X and Y is in the middle. Two comparisons fix the order of the three.",
+      "as": "X, Y ৰ সোঁফালে আৰু Y, Z ৰ সোঁফালে; ক্ৰম Z, Y, X, গতিকে মাজত Y। দুটা তুলনাই তিনিৰ ক্ৰম নিৰ্ণয় কৰে; Z < Y < X।"
     }
   },
   {
@@ -2257,26 +2257,26 @@
     },
     "options": [
       {
-        "en": "Ten",
-        "as": "দহবাৰ"
+        "en": "Twenty-four",
+        "as": "চৌবিশবাৰ"
       },
       {
         "en": "Twelve",
         "as": "বাৰবাৰ"
       },
       {
-        "en": "Eleven",
-        "as": "এঘাৰবাৰ"
+        "en": "Ten",
+        "as": "দহবাৰ"
       },
       {
-        "en": "Twenty-four",
-        "as": "চৌবিশবাৰ"
+        "en": "Eleven",
+        "as": "এঘাৰবাৰ"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "The hands overlap 11 times in 12 hours, because the 12 o'clock overlap is counted once; the answer is Eleven.",
-      "as": "কাঁ‌ট বা দিনৰ নিৰ্দিষ্ট সম্পৰ্ক ব্যৱহাৰ কৰক। 12 ঘণ্টাত কাঁ‌ট দুটা 11 বাৰ মিলে, কাৰণ 12 বজাত মিলাটো এবাৰহে ধৰা হয়; উত্তৰটো এঘাৰ।"
+      "en": "The hands overlap 11 times in 12 hours, because the 12:00 coincidence is counted once, so the answer is eleven.",
+      "as": "12 ঘণ্টাত ঘড়ীৰ কাঁট দুখনে 11 বাৰ মিলে, কাৰণ 12 বজাত একেটা ঠাইতে এবাৰহে লগ পায়; সেয়ে উত্তৰটো এঘাৰবাৰ।"
     }
   },
   {
@@ -2287,26 +2287,26 @@
     },
     "options": [
       {
-        "en": "60 degrees",
-        "as": "60 ডিগ্ৰী"
+        "en": "90 degrees",
+        "as": "90 ডিগ্ৰী"
       },
       {
         "en": "180 degrees",
         "as": "180 ডিগ্ৰী"
       },
       {
-        "en": "45 degrees",
-        "as": "45 ডিগ্ৰী"
+        "en": "60 degrees",
+        "as": "60 ডিগ্ৰী"
       },
       {
-        "en": "90 degrees",
-        "as": "90 ডিগ্ৰী"
+        "en": "45 degrees",
+        "as": "45 ডিগ্ৰী"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "At 9:00 the hour hand is at 9 and the minute hand at 12, three hour marks apart, so 90 degrees; the answer is 90 degrees.",
-      "as": "9 বজাত ঘণ্টাৰ কাঁ‌ট 9 ত আৰু মিনিটৰ কাঁ‌ট 12 ত, তিনি ঘণ্টা চিহ্নৰ ব্যৱধান, সেয়ে 90 ডিগ্ৰী; উত্তৰটো 90 ডিগ্ৰী।"
+      "en": "At 9:00 the hour hand is on 9 and the minute hand on 12, so the angle is 3 × 30 = 90 degrees, not 60 or 180.",
+      "as": "9 বজাত ঘণ্টাৰ কাঁট 9 ত আৰু মিনিটৰ কাঁট 12 ত থাকে, গতিকে কোণ 3 × 30 = 90 ডিগ্ৰী হয়; 60 বা 180 নহয়, সেয়ে 90 ডিগ্ৰী শুদ্ধ।"
     }
   },
   {
@@ -2317,26 +2317,26 @@
     },
     "options": [
       {
-        "en": "366",
-        "as": "366"
-      },
-      {
         "en": "367",
         "as": "367"
+      },
+      {
+        "en": "364",
+        "as": "364"
       },
       {
         "en": "365",
         "as": "365"
       },
       {
-        "en": "364",
-        "as": "364"
+        "en": "366",
+        "as": "366"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Use the fixed relation between the hands or the days. A leap year has 366 days, one more than the usual 365 because of 29 February; the answer is 366.",
-      "as": "কাঁ‌ট বা দিনৰ নিৰ্দিষ্ট সম্পৰ্ক ব্যৱহাৰ কৰক। অধিবৰ্ষত 366 দিন থাকে, 29 ফেব্ৰুৱাৰীৰ বাবে সাধাৰণ 365 তকৈ এদিন বেছি; উত্তৰটো 366।"
+      "en": "A leap year adds 29 February, so it has 366 days, the answer. February gets an extra day every fourth year.",
+      "as": "অধিবৰ্ষত 29 ফেব্ৰুৱাৰী যোগ হয়, গতিকে 366 দিন থাকে। প্ৰতি চাৰি বছৰত ফেব্ৰুৱাৰীত এদিন বাঢ়ি 366 হয়; 29 ফেব্ৰুৱাৰী।"
     }
   },
   {
@@ -2347,12 +2347,12 @@
     },
     "options": [
       {
-        "en": "Friday",
-        "as": "শুক্ৰবাৰ"
-      },
-      {
         "en": "Thursday",
         "as": "বৃহস্পতিবাৰ"
+      },
+      {
+        "en": "Friday",
+        "as": "শুক্ৰবাৰ"
       },
       {
         "en": "Wednesday",
@@ -2363,10 +2363,10 @@
         "as": "মঙ্গলবাৰ"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "January has 31 days and 31 mod 7 = 3, so 1 February is three days after Monday; the answer is Thursday.",
-      "as": "কাঁ‌ট বা দিনৰ নিৰ্দিষ্ট সম্পৰ্ক ব্যৱহাৰ কৰক। জানুৱাৰীত 31 দিন আৰু 31 mod 7 = 3, সেয়ে 1 ফেব্ৰুৱাৰী সোমবাৰৰ তিনি দিন পিছত; উত্তৰটো বৃহস্পতিবাৰ।"
+      "en": "January has 31 days, and 31 leaves a remainder of 3, so Monday plus 3 is Thursday. February 1 comes one month after January 1.",
+      "as": "জানুৱাৰীত 31 দিন, 31 ৰ ভাগশেষ 3; সোমবাৰৰ পিছত 3 দিন গলে বৃহস্পতিবাৰ। 1 ফেব্ৰুৱাৰী 1 জানুৱাৰীৰ এমাহ পিছত পৰে।"
     }
   },
   {
@@ -2411,22 +2411,22 @@
         "as": "45"
       },
       {
+        "en": "50",
+        "as": "50"
+      },
+      {
         "en": "55",
         "as": "55"
       },
       {
         "en": "40",
         "as": "40"
-      },
-      {
-        "en": "50",
-        "as": "50"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Use the fixed relation between the hands or the days. From 2:15 to 3:00 is 45 minutes and to 3:05 is 5 more, so 50 minutes; the answer is 50.",
-      "as": "কাঁ‌ট বা দিনৰ নিৰ্দিষ্ট সম্পৰ্ক ব্যৱহাৰ কৰক। 2:15 ৰ পৰা 3:00 লৈ 45 মিনিট আৰু 3:05 লৈ 5 মিনিট বেছি, সেয়ে 50 মিনিট; উত্তৰটো 50।"
+      "en": "From 2:15 to 3:00 is 45 minutes and 3:00 to 3:05 is 5 more, so the total is 50 minutes. Count the minutes on the clock face from 2:15 onwards.",
+      "as": "2:15 ৰ পৰা 3:00 লৈ 45 মিনিট আৰু 3:00 ৰ পৰা 3:05 লৈ 5 মিনিট, মুঠ 50 মিনিট। ঘড়ীৰ কাঁইডালে 50 মিনিট আগবাঢ়ে।"
     }
   },
   {
@@ -2437,12 +2437,12 @@
     },
     "options": [
       {
-        "en": "Sunday",
-        "as": "দেওবাৰ"
-      },
-      {
         "en": "Tuesday",
         "as": "মঙ্গলবাৰ"
+      },
+      {
+        "en": "Sunday",
+        "as": "দেওবাৰ"
       },
       {
         "en": "Saturday",
@@ -2453,10 +2453,10 @@
         "as": "বৃহস্পতিবাৰ"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "The days jump by two each time, Monday, Wednesday, Friday, so the next is Sunday; the answer is Sunday.",
-      "as": "কাঁ‌ট বা দিনৰ নিৰ্দিষ্ট সম্পৰ্ক ব্যৱহাৰ কৰক। দিনবোৰে প্ৰতিবাৰ দুদিন জাঁপ দিয়ে, সোম, বুধ, শুক্ৰ, সেয়ে পৰৱৰ্তীটো দেওবাৰ; উত্তৰটো দেওবাৰ।"
+      "en": "Each day is two after the previous one, and Friday plus two is Sunday. Monday, Wednesday and Friday are all odd days of the week.",
+      "as": "প্ৰতিটো দিন আগৰটোৰ দুদিন পিছত; শুক্ৰবাৰৰ পিছত দুদিন গলে দেওবাৰ। সোম, বুধ, শুক্ৰ — তিনিওটা অযুগ্ম দিন।"
     }
   },
   {
@@ -2467,12 +2467,12 @@
     },
     "options": [
       {
-        "en": "Tuesday",
-        "as": "মঙ্গলবাৰ"
-      },
-      {
         "en": "Monday",
         "as": "সোমবাৰ"
+      },
+      {
+        "en": "Tuesday",
+        "as": "মঙ্গলবাৰ"
       },
       {
         "en": "Wednesday",
@@ -2483,10 +2483,10 @@
         "as": "দেওবাৰ"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Use the fixed relation between the hands or the days. Three days before Thursday is Monday; the answer is Monday.",
-      "as": "কাঁ‌ট বা দিনৰ নিৰ্দিষ্ট সম্পৰ্ক ব্যৱহাৰ কৰক। বৃহস্পতিবাৰৰ তিনি দিন আগৰ দিনটো সোমবাৰ; উত্তৰটো সোমবাৰ।"
+      "en": "Three days before Thursday is Monday, so the answer is Monday. Sunday and Monday come just before Thursday.",
+      "as": "বৃহস্পতিবাৰৰ তিনি দিন আগৰ দিন সোমবাৰ; সেয়ে উত্তৰটো সোমবাৰ। দেওবাৰ আৰু সোমবাৰ বৃহস্পতিবাৰৰ আগত; 3 দিন পিছলৈ যাওক।"
     }
   },
   {
@@ -2497,26 +2497,26 @@
     },
     "options": [
       {
-        "en": "Three",
-        "as": "তিনি"
+        "en": "Five",
+        "as": "পাঁচ"
       },
       {
         "en": "Six",
         "as": "ছয়"
       },
       {
-        "en": "Five",
-        "as": "পাঁচ"
+        "en": "Three",
+        "as": "তিনি"
       },
       {
         "en": "Four",
         "as": "চাৰি"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "A 31-day month can begin on a Sunday and hold five Sundays, which is the maximum; the answer is Five.",
-      "as": "কাঁ‌ট বা দিনৰ নিৰ্দিষ্ট সম্পৰ্ক ব্যৱহাৰ কৰক। 31 দিনৰ মাহ দেওবাৰে আৰম্ভ হ'লে পাঁচটা দেওবাৰ পৰে, যি সৰ্বোচ্চ; উত্তৰটো পাঁচ।"
+      "en": "A 31-day month can begin on a Sunday and still hold five Sundays. A 30-day month can hold five only if it starts on that day.",
+      "as": "31 দিনৰ মাহ দেওবাৰে আৰম্ভ হ'লে পাঁচটা দেওবাৰ পৰে। 30 দিনৰ মাহ সেই বাৰে আৰম্ভ হ'লেহে পাঁচটা পায়। মাহটো দেওবাৰে আৰম্ভ হ'লে পাঁচটা দেওবাৰ পৰে।"
     }
   },
   {
@@ -2527,33 +2527,33 @@
     },
     "options": [
       {
-        "en": "90 degrees",
-        "as": "90 ডিগ্ৰী"
+        "en": "180 degrees",
+        "as": "180 ডিগ্ৰী"
       },
       {
         "en": "30 degrees",
         "as": "30 ডিগ্ৰী"
       },
       {
-        "en": "180 degrees",
-        "as": "180 ডিগ্ৰী"
-      },
-      {
         "en": "0 degrees",
         "as": "0 ডিগ্ৰী"
+      },
+      {
+        "en": "90 degrees",
+        "as": "90 ডিগ্ৰী"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Use the fixed relation between the hands or the days. At 12:00 both hands point at 12, so the angle between them is zero; the answer is 0 degrees.",
-      "as": "কাঁ‌ট বা দিনৰ নিৰ্দিষ্ট সম্পৰ্ক ব্যৱহাৰ কৰক। 12 বজাত দুয়ো কাঁ‌টে 12 লৈকে দেখুৱায়, সেয়ে তেওঁলোকৰ মাজৰ কোণ শূন্য; উত্তৰটো 0 ডিগ্ৰী।"
+      "en": "At 12:00 the hour and minute hands both point at 12, so the angle between them is 0 degrees, not 30, 90 or 180.",
+      "as": "12 বজাত ঘণ্টা আৰু মিনিটৰ কাঁট দুয়োটা 12 ত থাকে, গতিকে তেওঁলোকৰ মাজৰ কোণ 0 ডিগ্ৰী; 30, 90 বা 180 নহয়।"
     }
   },
   {
     "id": "logical-reasoning-x086",
     "q": {
-      "en": "If 5th March is a Tuesday, what day is 12th March?",
-      "as": "5 মাৰ্চ মঙ্গলবাৰ হ'লে 12 মাৰ্চ কি বাৰ?"
+      "en": "If 5th March falls on a Tuesday, what day of the week is 13th March?",
+      "as": "5 মাৰ্চ মঙ্গলবাৰ হ'লে 13 মাৰ্চ কি বাৰ হয়?"
     },
     "options": [
       {
@@ -2565,18 +2565,18 @@
         "as": "বৃহস্পতিবাৰ"
       },
       {
-        "en": "Wednesday",
-        "as": "বুধবাৰ"
-      },
-      {
         "en": "Monday",
         "as": "সোমবাৰ"
+      },
+      {
+        "en": "Wednesday",
+        "as": "বুধবাৰ"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Use the fixed relation between the hands or the days. 5 March to 12 March is exactly seven days, so the day is the same; the answer is Tuesday.",
-      "as": "কাঁ‌ট বা দিনৰ নিৰ্দিষ্ট সম্পৰ্ক ব্যৱহাৰ কৰক। 5 মাৰ্চৰ পৰা 12 মাৰ্চলৈ সাত দিন, সেয়ে দিনটো একেই; উত্তৰটো মঙ্গলবাৰ।"
+      "en": "Thirteen days is one week plus six days, so Tuesday plus six is Wednesday. A week later would be the same day, and six more days pass.",
+      "as": "তেৰ দিন মানে এসপ্তাহ আৰু ছয় দিন, গতিকে মঙ্গলবাৰৰ পৰা ছয় দিন গলে বুধবাৰ। এসপ্তাহ পিছত একেই বাৰ, তাৰ ওপৰত আৰু ছয় দিন।"
     }
   },
   {
@@ -2591,22 +2591,22 @@
         "as": "পাঁচটা"
       },
       {
-        "en": "Four",
-        "as": "চাৰিটা"
-      },
-      {
         "en": "Seven",
         "as": "সাতটা"
+      },
+      {
+        "en": "Four",
+        "as": "চাৰিটা"
       },
       {
         "en": "Six",
         "as": "ছয়টা"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Use the fixed relation between the hands or the days. April, June, September and November have exactly 30 days, four months in all; the answer is Four.",
-      "as": "কাঁ‌ট বা দিনৰ নিৰ্দিষ্ট সম্পৰ্ক ব্যৱহাৰ কৰক। এপ্ৰিল, জুন, ছেপ্তেম্বৰ আৰু নৱেম্বৰত 30 দিন, মুঠ চাৰিটা মাহ; উত্তৰটো চাৰি।"
+      "en": "April, June, September and November have 30 days, so the answer is four. February, April, June and so on vary in length.",
+      "as": "এপ্ৰিল, জুন, ছেপ্তেম্বৰ আৰু নৱেম্বৰত 30 দিন; সেয়ে উত্তৰটো চাৰিটা। ফেব্ৰুৱাৰী, এপ্ৰিল আদি মাহৰ দিনসংখ্যা ভিন্ন।"
     }
   },
   {
@@ -2617,56 +2617,56 @@
     },
     "options": [
       {
-        "en": "8",
-        "as": "8"
+        "en": "6",
+        "as": "6"
       },
       {
         "en": "7",
         "as": "7"
       },
       {
-        "en": "6",
-        "as": "6"
-      },
-      {
         "en": "5",
         "as": "5"
+      },
+      {
+        "en": "8",
+        "as": "8"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "B is 9th from the back in a queue of 20, so 12th from the front, and 12 - 5 - 1 = 6 people stand between; the answer is 6.",
-      "as": "প্ৰশ্নত দিয়া মূৰৰপৰা স্থান গণনা কৰক। 20 জনৰ শাৰীত B পিছফালৰ পৰা 9 তম, সেয়ে আগফালৰ পৰা 12 তম, আৰু 12 - 5 - 1 = 6 জন মাজত; উত্তৰটো 6।"
+      "en": "B is 20 − 9 + 1 = 12th from the front, so 12 − 5 − 1 = 6 people stand between A and B. A is fifth and B twelfth, so seats six to eleven lie between.",
+      "as": "B আগৰ পৰা 20 − 9 + 1 = 12 নম্বৰ, গতিকে A আৰু B ৰ মাজত 12 − 5 − 1 = 6 জন। A পঞ্চম আৰু B দ্বাদশ, মাজত ছয়জন।"
     }
   },
   {
     "id": "logical-reasoning-x089",
     "q": {
-      "en": "Five friends sit in a row. P is to the left of Q and R is to the right of Q. Who is in the middle?",
-      "as": "পাঁচজন বন্ধু এটা শাৰীত বহে। P, Q ৰ বাওঁফালে আৰু R, Q ৰ সোঁফালে। মাজত কোন?"
+      "en": "Five friends sit in a row. P is second from the left and R is second from the right. Q sits between P and R. Who is in the middle?",
+      "as": "পাঁচজন বন্ধু শাৰীত বহে। P বাওঁফালৰ পৰা দ্বিতীয় আৰু R সোঁফালৰ পৰা দ্বিতীয়। Q এ P আৰু R ৰ মাজত বহে। মাজত কোন?"
     },
     "options": [
       {
-        "en": "R",
-        "as": "R"
+        "en": "Q",
+        "as": "Q (কিউ)"
       },
       {
         "en": "Cannot be determined",
         "as": "নিৰ্ণয় কৰিব নোৱাৰি"
       },
       {
-        "en": "P",
-        "as": "P"
+        "en": "R",
+        "as": "R (ৰবি)"
       },
       {
-        "en": "Q",
-        "as": "Q"
+        "en": "P",
+        "as": "P (পি)"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Count the positions from the end the question names. P is left of Q and R is right of Q, so Q is between them and in the middle; the answer is Q.",
-      "as": "প্ৰশ্নত দিয়া মূৰৰপৰা স্থান গণনা কৰক। P, Q ৰ বাওঁফালে আৰু R, Q ৰ সোঁফালে, সেয়ে Q মাজত; উত্তৰটো Q। মাজত Q থাকে।"
+      "en": "P is in seat 2 and R in seat 4, so Q, who sits between them, is in the middle seat 3. The other two friends sit at the ends.",
+      "as": "P দ্বিতীয় আসনত আৰু R চতুৰ্থত, গতিকে তেওঁলোকৰ মাজত বহা Q তৃতীয় অৰ্থাৎ মাজৰ আসনত। বাকী দুজন বন্ধু দুই মূৰত বহে।"
     }
   },
   {
@@ -2677,12 +2677,12 @@
     },
     "options": [
       {
-        "en": "24",
-        "as": "24"
-      },
-      {
         "en": "25",
         "as": "25"
+      },
+      {
+        "en": "24",
+        "as": "24"
       },
       {
         "en": "26",
@@ -2693,10 +2693,10 @@
         "as": "23"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Count the positions from the end the question names. The total is 10 + 15 - 1 = 24, because Sam is counted twice; the answer is 24.",
-      "as": "প্ৰশ্নত দিয়া মূৰৰপৰা স্থান গণনা কৰক। মুঠ 10 + 15 - 1 = 24, কাৰণ ছামক দুবাৰ গণনা কৰা হৈছে; উত্তৰটো 24।"
+      "en": "Total = 10 + 15 − 1 = 24, since Sam is counted in both ranks, so the answer is 24. The top and bottom ranks share one student, Sam.",
+      "as": "মুঠ = 10 + 15 − 1 = 24, কাৰণ ছাম দুয়ো স্থানত গণা হৈছে। ওপৰ আৰু তলৰ স্থানত ছামক দুবাৰ গণা হৈছে, সেয়ে এটা বিয়োগ।"
     }
   },
   {
@@ -2725,8 +2725,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Count the positions from the end the question names. With 9 members, 4th from the left is 9 - 4 + 1 = 6th from the right; the answer is 6th.",
-      "as": "প্ৰশ্নত দিয়া মূৰৰপৰা স্থান গণনা কৰক। 9 জনৰ ভিতৰত বাওঁফালৰ পৰা 4 ৰ্থ হ'লে সোঁফালৰ পৰা 9 - 4 + 1 = 6 ষ্ঠ; উত্তৰটো 6 ষ্ঠ।"
+      "en": "Position from the right = 9 - 4 + 1 = 6, so the captain is sixth from the right. The captain has five people to his right.",
+      "as": "সোঁফালৰ পৰা স্থান = 9 - 4 + 1 = 6, গতিকে অধিনায়কজন সোঁফালৰ পৰা ষষ্ঠ। অধিনায়কৰ সোঁফালে পাঁচজন বহে, গতিকে তেওঁ ষষ্ঠ।"
     }
   },
   {
@@ -2741,22 +2741,22 @@
         "as": "নিৰ্ণয় কৰিব নোৱাৰি"
       },
       {
+        "en": "B",
+        "as": "B (বি)"
+      },
+      {
         "en": "A",
-        "as": "A"
+        "as": "A (এ)"
       },
       {
         "en": "C",
-        "as": "C"
-      },
-      {
-        "en": "B",
-        "as": "B"
+        "as": "C (চি)"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Count the positions from the end the question names. A is taller than B but shorter than C, so C is taller than both; the answer is C.",
-      "as": "প্ৰশ্নত দিয়া মূৰৰপৰা স্থান গণনা কৰক। A, B তকৈ ওখ কিন্তু C তকৈ চাপৰ, সেয়ে C দুয়োতকৈ ওখ; উত্তৰটো C।"
+      "en": "C is taller than A and A is taller than B, so the order is C, A, B and C is the tallest. B is the shortest of the three friends.",
+      "as": "C, A তকৈ ওখ আৰু A, B তকৈ ওখ; গতিকে ক্ৰম C, A, B আৰু আটাইতকৈ ওখ C। তিনিওৰে ভিতৰত B আটাইতকৈ চাপৰ; C সৰ্বোচ্চ।"
     }
   },
   {
@@ -2797,8 +2797,8 @@
     },
     "options": [
       {
-        "en": "R",
-        "as": "R"
+        "en": "Cannot be determined",
+        "as": "নিৰ্ণয় কৰিব নোৱাৰি"
       },
       {
         "en": "S",
@@ -2809,44 +2809,44 @@
         "as": "Q"
       },
       {
-        "en": "Cannot be determined",
-        "as": "নিৰ্ণয় কৰিব নোৱাৰি"
+        "en": "R",
+        "as": "R"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Count the positions from the end the question names. Four people in the order P, Q, R, S around a table put P and R opposite each other; the answer is R.",
-      "as": "প্ৰশ্নত দিয়া মূৰৰপৰা স্থান গণনা কৰক। মেজৰ চাৰিওফালে P, Q, R, S ক্ৰমে বহিলে P আৰু R ইটোৱে সিটোৰ ওপৰত পৰে; উত্তৰটো R।"
+      "en": "In a four-person circle each person sits opposite the one two seats away, so R faces P and Q faces S.",
+      "as": "চাৰিজনৰ বৃত্তত প্ৰতিজনৰ বিপৰীতে দুখন আসন আঁতৰৰ ব্যক্তি থাকে; গতিকে P ৰ বিপৰীতে R আৰু Q ৰ বিপৰীতে S থাকে।"
     }
   },
   {
     "id": "logical-reasoning-x095",
     "q": {
-      "en": "If in a group of 6, A ranks 3rd in height from the top, what is his rank from the bottom?",
-      "as": "6 জনৰ এটা গোটত A ওখৰ হিচাপে ওপৰৰ পৰা 3য় হ'লে তলৰ পৰা তেওঁৰ স্থান কিমান?"
+      "en": "Pointing to a photograph, a man says, 'She is the daughter of my grandfather's only son.' How is she related to him?",
+      "as": "এখন ফটো দেখুৱাই এজন মানুহে ক'লে, 'তেওঁ মোৰ ককাকৰ একমাত্ৰ পুত্ৰৰ জীয়েক।' তেওঁ সেই মানুহজনৰ কি সম্পৰ্কীয়?"
     },
     "options": [
       {
-        "en": "5th",
-        "as": "5ম"
+        "en": "Sister",
+        "as": "ভনী"
       },
       {
-        "en": "4th",
-        "as": "4ৰ্থ"
+        "en": "Cousin",
+        "as": "খুড়ী-ভাই"
       },
       {
-        "en": "3rd",
-        "as": "3ৰ্থ"
+        "en": "Aunt",
+        "as": "পেহী"
       },
       {
-        "en": "2nd",
-        "as": "2য়"
+        "en": "Niece",
+        "as": "ভতিজী"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Count the positions from the end the question names. Third from the top among six is 6 - 3 + 1 = 4th from the bottom; the answer is 4th.",
-      "as": "প্ৰশ্নত দিয়া মূৰৰপৰা স্থান গণনা কৰক। ছজনৰ ভিতৰত ওপৰৰ পৰা 3 ৰ্থ হ'লে তলৰ পৰা 6 - 3 + 1 = 4 ৰ্থ; উত্তৰটো 4 ৰ্থ।"
+      "en": "My grandfather's only son is my father, and his daughter is my sister, so the answer is Sister. The only son of the grandfather is the speaker's father.",
+      "as": "ককাকৰ একমাত্ৰ পুত্ৰ মোৰ দেউতা, তেওঁৰ জীয়েক মোৰ ভনী; সেয়ে উত্তৰটো ভনী। ককাকৰ একমাত্ৰ পুত্ৰ কওঁতাৰ দেউতা।"
     }
   },
   {
@@ -2858,25 +2858,25 @@
     "options": [
       {
         "en": "S",
-        "as": "S"
-      },
-      {
-        "en": "T",
-        "as": "T"
+        "as": "S (এছ)"
       },
       {
         "en": "Cannot be determined from the given data",
         "as": "দিয়া তথ্যৰ পৰা নিৰ্ণয় কৰিব নোৱাৰি"
       },
       {
+        "en": "T",
+        "as": "T (টি)"
+      },
+      {
         "en": "R",
-        "as": "R"
+        "as": "R (আৰ)"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "T is taller than R and R taller than S, but T is not the tallest, and the data does not name who is; the answer is Cannot be determined from the given data.",
-      "as": "T, R তকৈ ওখ আৰু R, S তকৈ ওখ, কিন্তু T আটাইতকৈ ওখ নহয়, আৰু তথ্যই কোনটো নকয়; উত্তৰটো দিয়া তথ্যৰপৰা নিৰ্ণয় কৰিব নোৱাৰি।"
+      "en": "R is between S and T, and T is not the tallest, so the tallest is some unnamed friend and the answer cannot be determined.",
+      "as": "R, S আৰু T ৰ মাজত আৰু T আটাইতকৈ ওখ নহয়, গতিকে আটাইতকৈ ওখজন কোনোবা নোকোৱা বন্ধু; সেয়ে নিৰ্ণয় কৰিব নোৱাৰি।"
     }
   },
   {
@@ -2891,22 +2891,22 @@
         "as": "4ৰ্থ"
       },
       {
-        "en": "7th",
-        "as": "7ম"
+        "en": "6th",
+        "as": "6ষ্ঠ"
       },
       {
         "en": "5th",
         "as": "5ম"
       },
       {
-        "en": "6th",
-        "as": "6ষ্ঠ"
+        "en": "7th",
+        "as": "7ম"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Count the positions from the end the question names. The middle of 11 is the 6th position, with five people on each side; the answer is 6th.",
-      "as": "প্ৰশ্নত দিয়া মূৰৰপৰা স্থান গণনা কৰক। 11 ৰ মাজৰ স্থান 6 ষ্ঠ, দুয়োকাষে পাঁচজনকৈ; উত্তৰটো 6 ষ্ঠ।"
+      "en": "The middle position is (11 + 1)/2 = 6, so the sixth person from the left is in the middle.",
+      "as": "মাজৰ স্থান = (11 + 1)/2 = 6, গতিকে বাওঁফালৰ পৰা ষষ্ঠজন মাজত থাকে। এঘাৰজনৰ মাজত ষষ্ঠজন মাজত পৰে; দুয়োকাষে পাঁচজন।"
     }
   }
 ]
