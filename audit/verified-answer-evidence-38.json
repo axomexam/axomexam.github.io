@@ -1,0 +1,62 @@
+{
+ "file": "data/exam-mock-sets/assam-police/set-3.json",
+ "base": "82a6e54635439e42628aadfe47966d9424c9bf84",
+ "batch": "answer-evidence-38",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 100,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "14": "Clarify scope and verify the keyed answer in both languages."
+ },
+ "rows": [
+  {
+   "q": 14,
+   "change": "Clarify scope and verify the keyed answer in both languages.",
+   "old": {
+    "stem": "The Kopili Hydro Electric Project is located in which district?",
+    "options": [
+     "Karbi Anglong",
+     "Cachar",
+     "Nagaon",
+     "Dima Hasao"
+    ],
+    "key": "D",
+    "answer": "Dima Hasao",
+    "solution": "The Kopili Hydro Electric Project at Umrangso is in Dima Hasao district, so the keyed option is correct."
+   },
+   "new": {
+    "stem": "In which Assam district is NEEPCO’s Kopili Hydro Power Station at Umrangso located?",
+    "options": [
+     "Karbi Anglong",
+     "Cachar",
+     "Nagaon",
+     "Dima Hasao"
+    ],
+    "key": "D",
+    "answer": "Dima Hasao",
+    "solution": "NEEPCO identifies Umrangso in Dima Hasao as the location of the Kopili station. A river can cross district boundaries, so a river basin and the site of a generating station are different geographical features. Karbi Anglong, Cachar and Nagaon do not contain the specified station at Umrangso."
+   },
+   "assamese": {
+    "stem": "উমৰাংছুত থকা নিপকোৰ কপিলী জলবিদ্যুৎ কেন্দ্ৰ অসমৰ কোনখন জিলাত অৱস্থিত?",
+    "options": [
+     "কাৰ্বি আংলং",
+     "কাছাৰ",
+     "নগাঁও",
+     "ডিমা হাছাও"
+    ],
+    "key": "D",
+    "answer": "ডিমা হাছাও",
+    "solution": "নিপকোৰ বিৱৰণ অনুসৰি কপিলী জলবিদ্যুৎ কেন্দ্ৰ ডিমা হাছাও জিলাৰ উমৰাংছুত অৱস্থিত। এখন নদী কেইবাখনো জিলাৰ মাজেৰে বৈ যাব পাৰে। সেয়ে নদীৰ অৱবাহিকা আৰু বিদ্যুৎ উৎপাদন কেন্দ্ৰৰ নিৰ্দিষ্ট স্থান পৃথক বিষয়। কাৰ্বি আংলং, কাছাৰ বা নগাঁৱত উমৰাংছুৰ এই কেন্দ্ৰটো অৱস্থিত নহয়।"
+   },
+   "source": {
+    "url": "https://neepco.co.in/neepco/hi/node/64?language_content_entity=en",
+    "quote": "The Station is located at Umrangso, Dima Hasao District, Assam"
+   },
+   "derivation": "NEEPCO identifies Umrangso in Dima Hasao as the location of the Kopili station. A river can cross district boundaries, so a river basin and the site of a generating station are different geographical features. Karbi Anglong, Cachar and Nagaon do not contain the specified station at Umrangso."
+  }
+ ]
+}
