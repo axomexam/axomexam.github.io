@@ -559,19 +559,48 @@
   }
 
   /* ================= Math & Formula Formatter ================= */
+  // Pair brackets before inserting markup. Inner parentheses belong to
+  // the radicand or exponent, e.g. √(s(s−a)(s−b)(s−c)) and x^(n(n+1)).
+  function formatMathGroups(text) {
+    if (!/(?:sqrt|√|\^)\(|[\^_]\{/i.test(text)) return text;
+    const opens = [];
+    const endAt = new Map();
+    for (let i = 0; i < text.length; i++) {
+      const ch = text[i];
+      if (ch === "(" || ch === "{") opens.push(i);
+      else if ((ch === ")" || ch === "}") && opens.length) {
+        const start = opens.pop();
+        if (text[start] === (ch === ")" ? "(" : "{")) endAt.set(start, i);
+      }
+    }
+    const close = new Map();
+    return text.replace(/sqrt\(|√\(|\^[({]|_\{|[)}]/gi, (token, pos) => {
+      if (token === ")" || token === "}") return close.get(pos) || token;
+      const start = pos + token.length - 1;
+      const end = endAt.get(start);
+      if (end == null || end === start + 1) return token;
+      if (token[0] === "^" || token[0] === "_") {
+        const tag = token[0] === "^" ? "sup" : "sub";
+        close.set(end, "</" + tag + ">");
+        return "<" + tag + ">";
+      }
+      close.set(end, "</span>");
+      return '&radic;<span style="text-decoration:overline;padding-left:1px;">';
+    });
+  }
+
   function formatMath(str) {
     if (str == null) return "";
     let s = String(str);
     const hasLatex = /\$[^$]+\$|\\\([^\\]+\\\)/.test(s);
     if (!hasLatex) {
       s = escapeHtml(s);
-      s = s.replace(/sqrt\(([^)]+)\)/gi, '&radic;<span style="text-decoration:overline;padding-left:1px;">$1</span>');
-      s = s.replace(/√\(([^)]+)\)/g, '&radic;<span style="text-decoration:overline;padding-left:1px;">$1</span>');
-      s = s.replace(/\^{([^}]+)}/g, '<sup>$1</sup>');
-      s = s.replace(/\^\(([^)]+)\)/g, '<sup>$1</sup>');
-      s = s.replace(/\^([\-\+]?[0-90-9a-zA-Z\u0980-\u09FF]+)/g, '<sup>$1</sup>');
-      s = s.replace(/_{([^}]+)}/g, '<sub>$1</sub>');
-      s = s.replace(/_([0-90-9a-zA-Z\u0980-\u09FF]+)/g, '<sub>$1</sub>');
+      s = formatMathGroups(s);
+      s = s.replace(/\^([\-\+]?(?:[0-9০-৯]+|[a-zA-Z\u0980-\u09FF]+))/g, '<sup>$1</sup>');
+
+      // Multiple underscores are an answer blank, including before Assamese suffixes.
+      s = s.replace(/_([0-9০-৯]+|[a-zA-Z\u0980-\u09FF]+)/g, (token, sub, pos, value) =>
+        value[pos - 1] === "_" ? token : "<sub>" + sub + "</sub>");
       s = s.replace(/\+\/-/g, '&plusmn;');
       s = s.replace(/&lt;=/g, '&le;').replace(/&gt;=/g, '&ge;');
     }
