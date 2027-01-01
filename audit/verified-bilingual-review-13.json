@@ -1,0 +1,844 @@
+{
+ "file": "data/exams/assam-police-combo/logical-reasoning/verbal-reasoning/direction-sense/question-001.json",
+ "base": "ae750ac83b0abd85b06e031df15434d00747a9e5",
+ "batch": "bilingual-review-13",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 100,
+  "edited": 18,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "73": "replaced repeat with a different exercise",
+  "74": "replaced repeat with a different exercise",
+  "75": "replaced repeat with a different exercise",
+  "76": "replaced repeat with a different exercise",
+  "77": "replaced repeat with a different exercise",
+  "78": "replaced repeat with a different exercise",
+  "79": "replaced repeat with a different exercise",
+  "80": "replaced repeat with a different exercise",
+  "41": "restore missing or inconsistent numbers in the Assamese stem",
+  "42": "restore missing or inconsistent numbers in the Assamese stem",
+  "43": "restore missing or inconsistent numbers in the Assamese stem",
+  "44": "restore missing or inconsistent numbers in the Assamese stem",
+  "45": "restore missing or inconsistent numbers in the Assamese stem",
+  "46": "restore missing or inconsistent numbers in the Assamese stem",
+  "47": "restore missing or inconsistent numbers in the Assamese stem",
+  "48": "restore missing or inconsistent numbers in the Assamese stem",
+  "49": "restore missing or inconsistent numbers in the Assamese stem",
+  "50": "restore missing or inconsistent numbers in the Assamese stem"
+ },
+ "rows": [
+  {
+   "q": 41,
+   "change": "restore missing or inconsistent numbers in the Assamese stem",
+   "old": {
+    "stem": "A man walks 3 km north, then 4 km east, then 2 km east, and then 3 km south. How far is he from the starting point?",
+    "options": [
+     "7 km",
+     "6 km",
+     "8 km",
+     "9 km"
+    ],
+    "key": "B",
+    "answer": "6 km",
+    "solution": "Take each leg as a step on a grid: 3 km north, 4 km east, 2 km east, 3 km south. The north and south legs cancel against each other and so do the east and west legs, leaving 6 km east. The straight distance from the start is the square root of 6² + 0² = 36, that is 6 km, the answer. Check: \"he ends 6 km east from the start\"."
+   },
+   "new": {
+    "stem": "A man walks 3 km north, then 4 km east, then 2 km east, and then 3 km south. How far is he from the starting point?",
+    "options": [
+     "7 km",
+     "6 km",
+     "8 km",
+     "9 km"
+    ],
+    "key": "B",
+    "answer": "6 km",
+    "solution": "Take each leg as a step on a grid: 3 km north, 4 km east, 2 km east, 3 km south. The north and south legs cancel against each other and so do the east and west legs, leaving 6 km east. The straight distance from the start is the square root of 6² + 0² = 36, that is 6 km, the answer. Check: \"he ends 6 km east from the start\"."
+   },
+   "assamese": {
+    "stem": "এজন মানুহে ক্ৰমে 3 কিমি উত্তৰলৈ, তাৰ পিছত 4 কিমি পূবলৈ, তাৰ পিছত 2 কিমি পূবলৈ, তাৰ পিছত 3 কিমি দক্ষিণলৈ খোজ কাঢ়িলে। এতিয়া তেওঁ আৰম্ভণিৰ স্থানৰ পৰা কিমান দূৰত আছে?",
+    "options": [
+     "7 কিমি",
+     "6 কিমি",
+     "8 কিমি",
+     "9 কিমি"
+    ],
+    "key": "B",
+    "answer": "6 কিমি",
+    "solution": "প্ৰতিটো খোজক জালিকাৰে ভাবি লওক: 3 কিমি উত্তৰ, 4 কিমি পূব, 2 কিমি পূব, 3 কিমি দক্ষিণ। উত্তৰ-দক্ষিণৰ খোজবোৰে এটাই আনটোক কাটি দিয়ে, পূব-পশ্চিমৰো। বাকী থাকে 6 কিমি পূব। আৰম্ভণিৰ পৰা পোনপটীয়া দূৰত্ব 6² + 0² = 36 ৰ বৰ্গমূল, অৰ্থাৎ 6 কিমি, সেয়ােই উত্তৰ। পৰীক্ষা: \"তেওঁ আৰম্ভণিৰ পৰা 6 কিমি পূব আঁতৰত\"।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "Take each leg as a step on a grid: 3 km north, 4 km east, 2 km east, 3 km south. The north and south legs cancel against each other and so do the east and west legs, leaving 6 km east. The straight distance from the start is the square root of 6² + 0² = 36, that is 6 km, the answer. Check: \"he ends 6 km east from the start\"."
+  },
+  {
+   "q": 42,
+   "change": "restore missing or inconsistent numbers in the Assamese stem",
+   "old": {
+    "stem": "A man walks 5 km south, then 8 km west, then 2 km west, and then 5 km north. How far is he from the starting point?",
+    "options": [
+     "11 km",
+     "12 km",
+     "13 km",
+     "10 km"
+    ],
+    "key": "D",
+    "answer": "10 km",
+    "solution": "Take each leg as a step on a grid: 5 km south, 8 km west, 2 km west, 5 km north. The north and south legs cancel against each other and so do the east and west legs, leaving 10 km west. The straight distance from the start is the square root of 10² + 0² = 100, that is 10 km, the answer. Check: \"he ends 10 km west from the start\"."
+   },
+   "new": {
+    "stem": "A man walks 5 km south, then 8 km west, then 2 km west, and then 5 km north. How far is he from the starting point?",
+    "options": [
+     "11 km",
+     "12 km",
+     "13 km",
+     "10 km"
+    ],
+    "key": "D",
+    "answer": "10 km",
+    "solution": "Take each leg as a step on a grid: 5 km south, 8 km west, 2 km west, 5 km north. The north and south legs cancel against each other and so do the east and west legs, leaving 10 km west. The straight distance from the start is the square root of 10² + 0² = 100, that is 10 km, the answer. Check: \"he ends 10 km west from the start\"."
+   },
+   "assamese": {
+    "stem": "এজন মানুহে ক্ৰমে 5 কিমি দক্ষিণলৈ, তাৰ পিছত 8 কিমি পশ্চিমলৈ, তাৰ পিছত 2 কিমি পশ্চিমলৈ, তাৰ পিছত 5 কিমি উত্তৰলৈ খোজ কাঢ়িলে। এতিয়া তেওঁ আৰম্ভণিৰ স্থানৰ পৰা কিমান দূৰত আছে?",
+    "options": [
+     "11 কিমি",
+     "12 কিমি",
+     "13 কিমি",
+     "10 কিমি"
+    ],
+    "key": "D",
+    "answer": "10 কিমি",
+    "solution": "প্ৰতিটো খোজক জালিকাৰে ভাবি লওক: 5 কিমি দক্ষিণ, 8 কিমি পশ্চিম, 2 কিমি পশ্চিম, 5 কিমি উত্তৰ। উত্তৰ-দক্ষিণৰ খোজবোৰে এটাই আনটোক কাটি দিয়ে, পূব-পশ্চিমৰো। বাকী থাকে 10 কিমি পশ্চিম। আৰম্ভণিৰ পৰা পোনপটীয়া দূৰত্ব 10² + 0² = 100 ৰ বৰ্গমূল, অৰ্থাৎ 10 কিমি, সেয়ােই উত্তৰ। পৰীক্ষা: \"তেওঁ আৰম্ভণিৰ পৰা 10 কিমি পশ্চিম আঁতৰত\"।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "Take each leg as a step on a grid: 5 km south, 8 km west, 2 km west, 5 km north. The north and south legs cancel against each other and so do the east and west legs, leaving 10 km west. The straight distance from the start is the square root of 10² + 0² = 100, that is 10 km, the answer. Check: \"he ends 10 km west from the start\"."
+  },
+  {
+   "q": 43,
+   "change": "restore missing or inconsistent numbers in the Assamese stem",
+   "old": {
+    "stem": "A man walks 6 km east, then 9 km south, then 2 km south, and then 6 km west. How far is he from the starting point?",
+    "options": [
+     "12 km",
+     "11 km",
+     "13 km",
+     "14 km"
+    ],
+    "key": "B",
+    "answer": "11 km",
+    "solution": "Take each leg as a step on a grid: 6 km east, 9 km south, 2 km south, 6 km west. The north and south legs cancel against each other and so do the east and west legs, leaving 11 km south. The straight distance from the start is the square root of 0² + 11² = 121, that is 11 km, the answer. Check: \"he ends 11 km south from the start\"."
+   },
+   "new": {
+    "stem": "A man walks 6 km east, then 9 km south, then 2 km south, and then 6 km west. How far is he from the starting point?",
+    "options": [
+     "12 km",
+     "11 km",
+     "13 km",
+     "14 km"
+    ],
+    "key": "B",
+    "answer": "11 km",
+    "solution": "Take each leg as a step on a grid: 6 km east, 9 km south, 2 km south, 6 km west. The north and south legs cancel against each other and so do the east and west legs, leaving 11 km south. The straight distance from the start is the square root of 0² + 11² = 121, that is 11 km, the answer. Check: \"he ends 11 km south from the start\"."
+   },
+   "assamese": {
+    "stem": "এজন মানুহে ক্ৰমে 6 কিমি পূবলৈ, তাৰ পিছত 9 কিমি দক্ষিণলৈ, তাৰ পিছত 2 কিমি দক্ষিণলৈ, তাৰ পিছত 6 কিমি পশ্চিমলৈ খোজ কাঢ়িলে। এতিয়া তেওঁ আৰম্ভণিৰ স্থানৰ পৰা কিমান দূৰত আছে?",
+    "options": [
+     "12 কিমি",
+     "11 কিমি",
+     "13 কিমি",
+     "14 কিমি"
+    ],
+    "key": "B",
+    "answer": "11 কিমি",
+    "solution": "প্ৰতিটো খোজক জালিকাৰে ভাবি লওক: 6 কিমি পূব, 9 কিমি দক্ষিণ, 2 কিমি দক্ষিণ, 6 কিমি পশ্চিম। উত্তৰ-দক্ষিণৰ খোজবোৰে এটাই আনটোক কাটি দিয়ে, পূব-পশ্চিমৰো। বাকী থাকে 11 কিমি দক্ষিণ। আৰম্ভণিৰ পৰা পোনপটীয়া দূৰত্ব 0² + 11² = 121 ৰ বৰ্গমূল, অৰ্থাৎ 11 কিমি, সেয়ােই উত্তৰ। পৰীক্ষা: \"তেওঁ আৰম্ভণিৰ পৰা 11 কিমি দক্ষিণ আঁতৰত\"।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "Take each leg as a step on a grid: 6 km east, 9 km south, 2 km south, 6 km west. The north and south legs cancel against each other and so do the east and west legs, leaving 11 km south. The straight distance from the start is the square root of 0² + 11² = 121, that is 11 km, the answer. Check: \"he ends 11 km south from the start\"."
+  },
+  {
+   "q": 44,
+   "change": "restore missing or inconsistent numbers in the Assamese stem",
+   "old": {
+    "stem": "A man walks 7 km west, then 10 km north, then 2 km north, and then 7 km east. How far is he from the starting point?",
+    "options": [
+     "13 km",
+     "14 km",
+     "15 km",
+     "12 km"
+    ],
+    "key": "D",
+    "answer": "12 km",
+    "solution": "Take each leg as a step on a grid: 7 km west, 10 km north, 2 km north, 7 km east. The north and south legs cancel against each other and so do the east and west legs, leaving 12 km north. The straight distance from the start is the square root of 0² + 12² = 144, that is 12 km, the answer. Check: \"he ends 12 km north from the start\"."
+   },
+   "new": {
+    "stem": "A man walks 7 km west, then 10 km north, then 2 km north, and then 7 km east. How far is he from the starting point?",
+    "options": [
+     "13 km",
+     "14 km",
+     "15 km",
+     "12 km"
+    ],
+    "key": "D",
+    "answer": "12 km",
+    "solution": "Take each leg as a step on a grid: 7 km west, 10 km north, 2 km north, 7 km east. The north and south legs cancel against each other and so do the east and west legs, leaving 12 km north. The straight distance from the start is the square root of 0² + 12² = 144, that is 12 km, the answer. Check: \"he ends 12 km north from the start\"."
+   },
+   "assamese": {
+    "stem": "এজন মানুহে ক্ৰমে 7 কিমি পশ্চিমলৈ, তাৰ পিছত 10 কিমি উত্তৰলৈ, তাৰ পিছত 2 কিমি উত্তৰলৈ, তাৰ পিছত 7 কিমি পূবলৈ খোজ কাঢ়িলে। এতিয়া তেওঁ আৰম্ভণিৰ স্থানৰ পৰা কিমান দূৰত আছে?",
+    "options": [
+     "13 কিমি",
+     "14 কিমি",
+     "15 কিমি",
+     "12 কিমি"
+    ],
+    "key": "D",
+    "answer": "12 কিমি",
+    "solution": "প্ৰতিটো খোজক জালিকাৰে ভাবি লওক: 7 কিমি পশ্চিম, 10 কিমি উত্তৰ, 2 কিমি উত্তৰ, 7 কিমি পূব। উত্তৰ-দক্ষিণৰ খোজবোৰে এটাই আনটোক কাটি দিয়ে, পূব-পশ্চিমৰো। বাকী থাকে 12 কিমি উত্তৰ। আৰম্ভণিৰ পৰা পোনপটীয়া দূৰত্ব 0² + 12² = 144 ৰ বৰ্গমূল, অৰ্থাৎ 12 কিমি, সেয়ােই উত্তৰ। পৰীক্ষা: \"তেওঁ আৰম্ভণিৰ পৰা 12 কিমি উত্তৰ আঁতৰত\"।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "Take each leg as a step on a grid: 7 km west, 10 km north, 2 km north, 7 km east. The north and south legs cancel against each other and so do the east and west legs, leaving 12 km north. The straight distance from the start is the square root of 0² + 12² = 144, that is 12 km, the answer. Check: \"he ends 12 km north from the start\"."
+  },
+  {
+   "q": 45,
+   "change": "restore missing or inconsistent numbers in the Assamese stem",
+   "old": {
+    "stem": "A man walks 4 km north, then 12 km east, then 2 km east, and then 4 km south. How far is he from the starting point?",
+    "options": [
+     "14 km",
+     "15 km",
+     "16 km",
+     "17 km"
+    ],
+    "key": "A",
+    "answer": "14 km",
+    "solution": "Take each leg as a step on a grid: 4 km north, 12 km east, 2 km east, 4 km south. The north and south legs cancel against each other and so do the east and west legs, leaving 14 km east. The straight distance from the start is the square root of 14² + 0² = 196, that is 14 km, the answer. Check: \"he ends 14 km east from the start\"."
+   },
+   "new": {
+    "stem": "A man walks 4 km north, then 12 km east, then 2 km east, and then 4 km south. How far is he from the starting point?",
+    "options": [
+     "14 km",
+     "15 km",
+     "16 km",
+     "17 km"
+    ],
+    "key": "A",
+    "answer": "14 km",
+    "solution": "Take each leg as a step on a grid: 4 km north, 12 km east, 2 km east, 4 km south. The north and south legs cancel against each other and so do the east and west legs, leaving 14 km east. The straight distance from the start is the square root of 14² + 0² = 196, that is 14 km, the answer. Check: \"he ends 14 km east from the start\"."
+   },
+   "assamese": {
+    "stem": "এজন মানুহে ক্ৰমে 4 কিমি উত্তৰলৈ, তাৰ পিছত 12 কিমি পূবলৈ, তাৰ পিছত 2 কিমি পূবলৈ, তাৰ পিছত 4 কিমি দক্ষিণলৈ খোজ কাঢ়িলে। এতিয়া তেওঁ আৰম্ভণিৰ স্থানৰ পৰা কিমান দূৰত আছে?",
+    "options": [
+     "14 কিমি",
+     "15 কিমি",
+     "16 কিমি",
+     "17 কিমি"
+    ],
+    "key": "A",
+    "answer": "14 কিমি",
+    "solution": "প্ৰতিটো খোজক জালিকাৰে ভাবি লওক: 4 কিমি উত্তৰ, 12 কিমি পূব, 2 কিমি পূব, 4 কিমি দক্ষিণ। উত্তৰ-দক্ষিণৰ খোজবোৰে এটাই আনটোক কাটি দিয়ে, পূব-পশ্চিমৰো। বাকী থাকে 14 কিমি পূব। আৰম্ভণিৰ পৰা পোনপটীয়া দূৰত্ব 14² + 0² = 196 ৰ বৰ্গমূল, অৰ্থাৎ 14 কিমি, সেয়ােই উত্তৰ। পৰীক্ষা: \"তেওঁ আৰম্ভণিৰ পৰা 14 কিমি পূব আঁতৰত\"।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "Take each leg as a step on a grid: 4 km north, 12 km east, 2 km east, 4 km south. The north and south legs cancel against each other and so do the east and west legs, leaving 14 km east. The straight distance from the start is the square root of 14² + 0² = 196, that is 14 km, the answer. Check: \"he ends 14 km east from the start\"."
+  },
+  {
+   "q": 46,
+   "change": "restore missing or inconsistent numbers in the Assamese stem",
+   "old": {
+    "stem": "A man walks 8 km south, then 5 km west, then 2 km west, and then 8 km north. How far is he from the starting point?",
+    "options": [
+     "8 km",
+     "7 km",
+     "9 km",
+     "10 km"
+    ],
+    "key": "B",
+    "answer": "7 km",
+    "solution": "Take each leg as a step on a grid: 8 km south, 5 km west, 2 km west, 8 km north. The north and south legs cancel against each other and so do the east and west legs, leaving 7 km west. The straight distance from the start is the square root of 7² + 0² = 49, that is 7 km, the answer. Check: \"he ends 7 km west from the start\"."
+   },
+   "new": {
+    "stem": "A man walks 8 km south, then 5 km west, then 2 km west, and then 8 km north. How far is he from the starting point?",
+    "options": [
+     "8 km",
+     "7 km",
+     "9 km",
+     "10 km"
+    ],
+    "key": "B",
+    "answer": "7 km",
+    "solution": "Take each leg as a step on a grid: 8 km south, 5 km west, 2 km west, 8 km north. The north and south legs cancel against each other and so do the east and west legs, leaving 7 km west. The straight distance from the start is the square root of 7² + 0² = 49, that is 7 km, the answer. Check: \"he ends 7 km west from the start\"."
+   },
+   "assamese": {
+    "stem": "এজন মানুহে ক্ৰমে 8 কিমি দক্ষিণলৈ, তাৰ পিছত 5 কিমি পশ্চিমলৈ, তাৰ পিছত 2 কিমি পশ্চিমলৈ, তাৰ পিছত 8 কিমি উত্তৰলৈ খোজ কাঢ়িলে। এতিয়া তেওঁ আৰম্ভণিৰ স্থানৰ পৰা কিমান দূৰত আছে?",
+    "options": [
+     "8 কিমি",
+     "7 কিমি",
+     "9 কিমি",
+     "10 কিমি"
+    ],
+    "key": "B",
+    "answer": "7 কিমি",
+    "solution": "প্ৰতিটো খোজক জালিকাৰে ভাবি লওক: 8 কিমি দক্ষিণ, 5 কিমি পশ্চিম, 2 কিমি পশ্চিম, 8 কিমি উত্তৰ। উত্তৰ-দক্ষিণৰ খোজবোৰে এটাই আনটোক কাটি দিয়ে, পূব-পশ্চিমৰো। বাকী থাকে 7 কিমি পশ্চিম। আৰম্ভণিৰ পৰা পোনপটীয়া দূৰত্ব 7² + 0² = 49 ৰ বৰ্গমূল, অৰ্থাৎ 7 কিমি, সেয়ােই উত্তৰ। পৰীক্ষা: \"তেওঁ আৰম্ভণিৰ পৰা 7 কিমি পশ্চিম আঁতৰত\"।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "Take each leg as a step on a grid: 8 km south, 5 km west, 2 km west, 8 km north. The north and south legs cancel against each other and so do the east and west legs, leaving 7 km west. The straight distance from the start is the square root of 7² + 0² = 49, that is 7 km, the answer. Check: \"he ends 7 km west from the start\"."
+  },
+  {
+   "q": 47,
+   "change": "restore missing or inconsistent numbers in the Assamese stem",
+   "old": {
+    "stem": "A man walks 9 km east, then 6 km south, then 2 km south, and then 9 km west. How far is he from the starting point?",
+    "options": [
+     "8 km",
+     "9 km",
+     "10 km",
+     "11 km"
+    ],
+    "key": "A",
+    "answer": "8 km",
+    "solution": "Take each leg as a step on a grid: 9 km east, 6 km south, 2 km south, 9 km west. The north and south legs cancel against each other and so do the east and west legs, leaving 8 km south. The straight distance from the start is the square root of 0² + 8² = 64, that is 8 km, the answer. Check: \"he ends 8 km south from the start\"."
+   },
+   "new": {
+    "stem": "A man walks 9 km east, then 6 km south, then 2 km south, and then 9 km west. How far is he from the starting point?",
+    "options": [
+     "8 km",
+     "9 km",
+     "10 km",
+     "11 km"
+    ],
+    "key": "A",
+    "answer": "8 km",
+    "solution": "Take each leg as a step on a grid: 9 km east, 6 km south, 2 km south, 9 km west. The north and south legs cancel against each other and so do the east and west legs, leaving 8 km south. The straight distance from the start is the square root of 0² + 8² = 64, that is 8 km, the answer. Check: \"he ends 8 km south from the start\"."
+   },
+   "assamese": {
+    "stem": "এজন মানুহে ক্ৰমে 9 কিমি পূবলৈ, তাৰ পিছত 6 কিমি দক্ষিণলৈ, তাৰ পিছত 2 কিমি দক্ষিণলৈ, তাৰ পিছত 9 কিমি পশ্চিমলৈ খোজ কাঢ়িলে। এতিয়া তেওঁ আৰম্ভণিৰ স্থানৰ পৰা কিমান দূৰত আছে?",
+    "options": [
+     "8 কিমি",
+     "9 কিমি",
+     "10 কিমি",
+     "11 কিমি"
+    ],
+    "key": "A",
+    "answer": "8 কিমি",
+    "solution": "প্ৰতিটো খোজক জালিকাৰে ভাবি লওক: 9 কিমি পূব, 6 কিমি দক্ষিণ, 2 কিমি দক্ষিণ, 9 কিমি পশ্চিম। উত্তৰ-দক্ষিণৰ খোজবোৰে এটাই আনটোক কাটি দিয়ে, পূব-পশ্চিমৰো। বাকী থাকে 8 কিমি দক্ষিণ। আৰম্ভণিৰ পৰা পোনপটীয়া দূৰত্ব 0² + 8² = 64 ৰ বৰ্গমূল, অৰ্থাৎ 8 কিমি, সেয়ােই উত্তৰ। পৰীক্ষা: \"তেওঁ আৰম্ভণিৰ পৰা 8 কিমি দক্ষিণ আঁতৰত\"।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "Take each leg as a step on a grid: 9 km east, 6 km south, 2 km south, 9 km west. The north and south legs cancel against each other and so do the east and west legs, leaving 8 km south. The straight distance from the start is the square root of 0² + 8² = 64, that is 8 km, the answer. Check: \"he ends 8 km south from the start\"."
+  },
+  {
+   "q": 48,
+   "change": "restore missing or inconsistent numbers in the Assamese stem",
+   "old": {
+    "stem": "A man walks 10 km west, then 7 km north, then 2 km north, and then 10 km east. How far is he from the starting point?",
+    "options": [
+     "9 km",
+     "10 km",
+     "11 km",
+     "12 km"
+    ],
+    "key": "A",
+    "answer": "9 km",
+    "solution": "Take each leg as a step on a grid: 10 km west, 7 km north, 2 km north, 10 km east. The north and south legs cancel against each other and so do the east and west legs, leaving 9 km north. The straight distance from the start is the square root of 0² + 9² = 81, that is 9 km, the answer. Check: \"he ends 9 km north from the start\"."
+   },
+   "new": {
+    "stem": "A man walks 10 km west, then 7 km north, then 2 km north, and then 10 km east. How far is he from the starting point?",
+    "options": [
+     "9 km",
+     "10 km",
+     "11 km",
+     "12 km"
+    ],
+    "key": "A",
+    "answer": "9 km",
+    "solution": "Take each leg as a step on a grid: 10 km west, 7 km north, 2 km north, 10 km east. The north and south legs cancel against each other and so do the east and west legs, leaving 9 km north. The straight distance from the start is the square root of 0² + 9² = 81, that is 9 km, the answer. Check: \"he ends 9 km north from the start\"."
+   },
+   "assamese": {
+    "stem": "এজন মানুহে ক্ৰমে 10 কিমি পশ্চিমলৈ, তাৰ পিছত 7 কিমি উত্তৰলৈ, তাৰ পিছত 2 কিমি উত্তৰলৈ, তাৰ পিছত 10 কিমি পূবলৈ খোজ কাঢ়িলে। এতিয়া তেওঁ আৰম্ভণিৰ স্থানৰ পৰা কিমান দূৰত আছে?",
+    "options": [
+     "9 কিমি",
+     "10 কিমি",
+     "11 কিমি",
+     "12 কিমি"
+    ],
+    "key": "A",
+    "answer": "9 কিমি",
+    "solution": "প্ৰতিটো খোজক জালিকাৰে ভাবি লওক: 10 কিমি পশ্চিম, 7 কিমি উত্তৰ, 2 কিমি উত্তৰ, 10 কিমি পূব। উত্তৰ-দক্ষিণৰ খোজবোৰে এটাই আনটোক কাটি দিয়ে, পূব-পশ্চিমৰো। বাকী থাকে 9 কিমি উত্তৰ। আৰম্ভণিৰ পৰা পোনপটীয়া দূৰত্ব 0² + 9² = 81 ৰ বৰ্গমূল, অৰ্থাৎ 9 কিমি, সেয়ােই উত্তৰ। পৰীক্ষা: \"তেওঁ আৰম্ভণিৰ পৰা 9 কিমি উত্তৰ আঁতৰত\"।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "Take each leg as a step on a grid: 10 km west, 7 km north, 2 km north, 10 km east. The north and south legs cancel against each other and so do the east and west legs, leaving 9 km north. The straight distance from the start is the square root of 0² + 9² = 81, that is 9 km, the answer. Check: \"he ends 9 km north from the start\"."
+  },
+  {
+   "q": 49,
+   "change": "restore missing or inconsistent numbers in the Assamese stem",
+   "old": {
+    "stem": "A man walks 12 km north, then 4 km east, then 2 km east, and then 12 km south. How far is he from the starting point?",
+    "options": [
+     "7 km",
+     "8 km",
+     "9 km",
+     "6 km"
+    ],
+    "key": "D",
+    "answer": "6 km",
+    "solution": "Take each leg as a step on a grid: 12 km north, 4 km east, 2 km east, 12 km south. The north and south legs cancel against each other and so do the east and west legs, leaving 6 km east. The straight distance from the start is the square root of 6² + 0² = 36, that is 6 km, the answer. Check: \"he ends 6 km east from the start\"."
+   },
+   "new": {
+    "stem": "A man walks 12 km north, then 4 km east, then 2 km east, and then 12 km south. How far is he from the starting point?",
+    "options": [
+     "7 km",
+     "8 km",
+     "9 km",
+     "6 km"
+    ],
+    "key": "D",
+    "answer": "6 km",
+    "solution": "Take each leg as a step on a grid: 12 km north, 4 km east, 2 km east, 12 km south. The north and south legs cancel against each other and so do the east and west legs, leaving 6 km east. The straight distance from the start is the square root of 6² + 0² = 36, that is 6 km, the answer. Check: \"he ends 6 km east from the start\"."
+   },
+   "assamese": {
+    "stem": "এজন মানুহে ক্ৰমে 12 কিমি উত্তৰলৈ, তাৰ পিছত 4 কিমি পূবলৈ, তাৰ পিছত 2 কিমি পূবলৈ, তাৰ পিছত 12 কিমি দক্ষিণলৈ খোজ কাঢ়িলে। এতিয়া তেওঁ আৰম্ভণিৰ স্থানৰ পৰা কিমান দূৰত আছে?",
+    "options": [
+     "7 কিমি",
+     "8 কিমি",
+     "9 কিমি",
+     "6 কিমি"
+    ],
+    "key": "D",
+    "answer": "6 কিমি",
+    "solution": "প্ৰতিটো খোজক জালিকাৰে ভাবি লওক: 12 কিমি উত্তৰ, 4 কিমি পূব, 2 কিমি পূব, 12 কিমি দক্ষিণ। উত্তৰ-দক্ষিণৰ খোজবোৰে এটাই আনটোক কাটি দিয়ে, পূব-পশ্চিমৰো। বাকী থাকে 6 কিমি পূব। আৰম্ভণিৰ পৰা পোনপটীয়া দূৰত্ব 6² + 0² = 36 ৰ বৰ্গমূল, অৰ্থাৎ 6 কিমি, সেয়ােই উত্তৰ। পৰীক্ষা: \"তেওঁ আৰম্ভণিৰ পৰা 6 কিমি পূব আঁতৰত\"।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "Take each leg as a step on a grid: 12 km north, 4 km east, 2 km east, 12 km south. The north and south legs cancel against each other and so do the east and west legs, leaving 6 km east. The straight distance from the start is the square root of 6² + 0² = 36, that is 6 km, the answer. Check: \"he ends 6 km east from the start\"."
+  },
+  {
+   "q": 50,
+   "change": "restore missing or inconsistent numbers in the Assamese stem",
+   "old": {
+    "stem": "A man walks 11 km east, then 8 km south, then 2 km south, and then 11 km west. How far is he from the starting point?",
+    "options": [
+     "10 km",
+     "11 km",
+     "12 km",
+     "13 km"
+    ],
+    "key": "A",
+    "answer": "10 km",
+    "solution": "Take each leg as a step on a grid: 11 km east, 8 km south, 2 km south, 11 km west. The north and south legs cancel against each other and so do the east and west legs, leaving 10 km south. The straight distance from the start is the square root of 0² + 10² = 100, that is 10 km, the answer. Check: \"he ends 10 km south from the start\"."
+   },
+   "new": {
+    "stem": "A man walks 11 km east, then 8 km south, then 2 km south, and then 11 km west. How far is he from the starting point?",
+    "options": [
+     "10 km",
+     "11 km",
+     "12 km",
+     "13 km"
+    ],
+    "key": "A",
+    "answer": "10 km",
+    "solution": "Take each leg as a step on a grid: 11 km east, 8 km south, 2 km south, 11 km west. The north and south legs cancel against each other and so do the east and west legs, leaving 10 km south. The straight distance from the start is the square root of 0² + 10² = 100, that is 10 km, the answer. Check: \"he ends 10 km south from the start\"."
+   },
+   "assamese": {
+    "stem": "এজন মানুহে ক্ৰমে 11 কিমি পূবলৈ, তাৰ পিছত 8 কিমি দক্ষিণলৈ, তাৰ পিছত 2 কিমি দক্ষিণলৈ, তাৰ পিছত 11 কিমি পশ্চিমলৈ খোজ কাঢ়িলে। এতিয়া তেওঁ আৰম্ভণিৰ স্থানৰ পৰা কিমান দূৰত আছে?",
+    "options": [
+     "10 কিমি",
+     "11 কিমি",
+     "12 কিমি",
+     "13 কিমি"
+    ],
+    "key": "A",
+    "answer": "10 কিমি",
+    "solution": "প্ৰতিটো খোজক জালিকাৰে ভাবি লওক: 11 কিমি পূব, 8 কিমি দক্ষিণ, 2 কিমি দক্ষিণ, 11 কিমি পশ্চিম। উত্তৰ-দক্ষিণৰ খোজবোৰে এটাই আনটোক কাটি দিয়ে, পূব-পশ্চিমৰো। বাকী থাকে 10 কিমি দক্ষিণ। আৰম্ভণিৰ পৰা পোনপটীয়া দূৰত্ব 0² + 10² = 100 ৰ বৰ্গমূল, অৰ্থাৎ 10 কিমি, সেয়ােই উত্তৰ। পৰীক্ষা: \"তেওঁ আৰম্ভণিৰ পৰা 10 কিমি দক্ষিণ আঁতৰত\"।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "Take each leg as a step on a grid: 11 km east, 8 km south, 2 km south, 11 km west. The north and south legs cancel against each other and so do the east and west legs, leaving 10 km south. The straight distance from the start is the square root of 0² + 10² = 100, that is 10 km, the answer. Check: \"he ends 10 km south from the start\"."
+  },
+  {
+   "q": 73,
+   "change": "replaced repeat with a different exercise",
+   "old": {
+    "stem": "At sunrise, a man stands with the sun in front of him. Which direction is his shadow?",
+    "options": [
+     "east",
+     "west",
+     "north",
+     "south"
+    ],
+    "key": "B",
+    "answer": "west",
+    "solution": "At sunrise the sun is low in the east, and a shadow always falls on the side away from the sun. With the sun in front, the shadow is thrown behind him, towards the west, which is the answer. His facing direction does not change this. Check: \"at sunrise the shadow falls to the west\"."
+   },
+   "new": {
+    "stem": "A vertical post casts a shadow due east on level ground. In which direction is the light source from the post?",
+    "options": [
+     "East",
+     "West",
+     "North",
+     "South"
+    ],
+    "key": "B",
+    "answer": "West",
+    "solution": "A post blocks light and casts a shadow away from the source. An eastward shadow therefore puts the source in the west. Light from the east would reverse the shadow. A source to the north or south would send it south or north. Both points lie on an east–west line."
+   },
+   "assamese": {
+    "stem": "সমতল মাটিত থিয় খুঁটা এটাৰ ছাঁ ঠিক পূবলৈ পৰিছে। খুঁটাটোৰ পৰা পোহৰৰ উৎস কোন দিশত আছে?",
+    "options": [
+     "পূব",
+     "পশ্চিম",
+     "উত্তৰ",
+     "দক্ষিণ"
+    ],
+    "key": "B",
+    "answer": "পশ্চিম",
+    "solution": "খুঁটাটোৱে পোহৰ বাধা দিয়ে আৰু উৎসৰ বিপৰীত ফালে ছাঁ পৰে। ছাঁ পূবলৈ পৰিলে উৎস পশ্চিমত থাকে। পূবৰ পৰা পোহৰ আহিলে ছাঁ পশ্চিমলৈ পৰিলহেঁতেন। উত্তৰ বা দক্ষিণৰ পৰা পোহৰ আহিলে ছাঁ যথাক্ৰমে দক্ষিণ বা উত্তৰলৈ পৰিলহেঁতেন। ইয়াত উৎস আৰু ছাঁ পূব-পশ্চিম ৰেখাত আছে।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "A post blocks light and casts a shadow away from the source. An eastward shadow therefore puts the source in the west. Light from the east would reverse the shadow. A source to the north or south would send it south or north. Both points lie on an east–west line."
+  },
+  {
+   "q": 74,
+   "change": "replaced repeat with a different exercise",
+   "old": {
+    "stem": "At sunset, a man stands with the sun in front of him. Which direction is his shadow?",
+    "options": [
+     "west",
+     "north",
+     "east",
+     "south"
+    ],
+    "key": "C",
+    "answer": "east",
+    "solution": "At sunset the sun is low in the west, and a shadow always falls on the side away from the sun. With the sun in front, the shadow is thrown behind him, towards the east, which is the answer. His facing direction does not change this. Check: \"at sunset the shadow falls to the east\"."
+   },
+   "new": {
+    "stem": "A student faces north. A lamp stands directly to her left. In which compass direction does her shadow extend?",
+    "options": [
+     "West",
+     "North",
+     "East",
+     "South"
+    ],
+    "key": "C",
+    "answer": "East",
+    "solution": "Facing north places the left hand towards the west. The lamp is therefore west of the student and the shadow extends east. West is the lamp’s direction. North and south are in front and behind, perpendicular to the line from the lamp through the student."
+   },
+   "assamese": {
+    "stem": "এগৰাকী ছাত্ৰী উত্তৰমুৱা হৈ আছে। তেওঁৰ ঠিক বাওঁফালে এটা চাকি আছে। তেওঁৰ ছাঁ কোন দিশলৈ পৰিব?",
+    "options": [
+     "পশ্চিম",
+     "উত্তৰ",
+     "পূব",
+     "দক্ষিণ"
+    ],
+    "key": "C",
+    "answer": "পূব",
+    "solution": "উত্তৰমুৱা হৈ থাকিলে বাওঁহাত পশ্চিমৰ ফালে থাকে। সেয়ে চাকিটো ছাত্ৰীগৰাকীৰ পশ্চিমত আছে আৰু ছাঁ পূবলৈ পৰিব। পশ্চিম চাকিৰ দিশ। উত্তৰ সন্মুখত আৰু দক্ষিণ পিছফালে। এই দুয়োটা দিশ চাকি আৰু ছাত্ৰীগৰাকীক সংযোগ কৰা ৰেখাৰ লম্বভাৱে থাকে। সোঁফালে ছাঁ পৰাটো এইদৰে মিলাব পাৰি।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "Facing north places the left hand towards the west. The lamp is therefore west of the student and the shadow extends east. West is the lamp’s direction. North and south are in front and behind, perpendicular to the line from the lamp through the student."
+  },
+  {
+   "q": 75,
+   "change": "replaced repeat with a different exercise",
+   "old": {
+    "stem": "At sunrise, a man stands with the sun in front of him. Which direction is his shadow?",
+    "options": [
+     "west",
+     "east",
+     "north",
+     "south"
+    ],
+    "key": "A",
+    "answer": "west",
+    "solution": "At sunrise the sun is low in the east, and a shadow always falls on the side away from the sun. With the sun in front, the shadow is thrown behind him, towards the west, which is the answer. His facing direction does not change this. Check: \"at sunrise the shadow falls to the west\"."
+   },
+   "new": {
+    "stem": "A tree casts a shadow due north. Rina faces the tip of the shadow from the trunk and then turns left through a right angle. Which way does she face?",
+    "options": [
+     "West",
+     "East",
+     "North",
+     "South"
+    ],
+    "key": "A",
+    "answer": "West",
+    "solution": "Rina first looks north along the shadow. A left turn through 90 degrees takes her to west. A right turn would lead east. North would mean no turn, while south requires a half turn. Drawing an upward arrow and rotating it anticlockwise confirms the westward direction."
+   },
+   "assamese": {
+    "stem": "এজোপা গছৰ ছাঁ ঠিক উত্তৰলৈ পৰিছে। ৰীণাই গছৰ গুৰিৰ পৰা ছাঁৰ আগটোলৈ মুখ কৰি তাৰ পিছত বাওঁফালে সমকোণত ঘূৰিলে। তেওঁ কোন দিশলৈ মুখ কৰিলে?",
+    "options": [
+     "পশ্চিম",
+     "পূব",
+     "উত্তৰ",
+     "দক্ষিণ"
+    ],
+    "key": "A",
+    "answer": "পশ্চিম",
+    "solution": "ৰীণাই প্ৰথমে ছাঁৰ দিশত উত্তৰলৈ মুখ কৰিছিল। বাওঁফালে 90 ডিগ্ৰী ঘূৰিলে তেওঁ পশ্চিমমুৱা হয়। সোঁফালে ঘূৰিলে পূব হ’লহেঁতেন। নুঘূৰিলে উত্তৰ আৰু আধা পাক ঘূৰিলে দক্ষিণ হ’লহেঁতেন। কাগজত ওপৰমুৱা কাঁড় আঁকি ঘড়ীৰ কাঁটাৰ বিপৰীতে ঘূৰাই পশ্চিম দিশটো মিলাব পাৰি।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "Rina first looks north along the shadow. A left turn through 90 degrees takes her to west. A right turn would lead east. North would mean no turn, while south requires a half turn. Drawing an upward arrow and rotating it anticlockwise confirms the westward direction."
+  },
+  {
+   "q": 76,
+   "change": "replaced repeat with a different exercise",
+   "old": {
+    "stem": "At sunset, a man stands with the sun in front of him. Which direction is his shadow?",
+    "options": [
+     "west",
+     "north",
+     "east",
+     "south"
+    ],
+    "key": "C",
+    "answer": "east",
+    "solution": "At sunset the sun is low in the west, and a shadow always falls on the side away from the sun. With the sun in front, the shadow is thrown behind him, towards the east, which is the answer. His facing direction does not change this. Check: \"at sunset the shadow falls to the east\"."
+   },
+   "new": {
+    "stem": "A cyclist faces south as a low sun shines from due west. He turns to face his shadow. Which compass direction does he now face?",
+    "options": [
+     "West",
+     "North",
+     "East",
+     "South"
+    ],
+    "key": "C",
+    "answer": "East",
+    "solution": "Light from the west casts a shadow towards the east. From a southward starting direction the cyclist turns left to face it. West would face the sun, south would leave him unchanged and north would reverse his original heading. A quarter turn to his left gives east."
+   },
+   "assamese": {
+    "stem": "এজন চাইকেল আৰোহী দক্ষিণমুৱা হৈ আছে আৰু সূৰ্য ঠিক পশ্চিমত আছে। তেওঁ নিজৰ ছাঁৰ ফালে ঘূৰিলে। এতিয়া তেওঁ কোন দিশলৈ মুখ কৰিছে?",
+    "options": [
+     "পশ্চিম",
+     "উত্তৰ",
+     "পূব",
+     "দক্ষিণ"
+    ],
+    "key": "C",
+    "answer": "পূব",
+    "solution": "পশ্চিমৰ পৰা পোহৰ আহিলে ছাঁ পূবলৈ পৰে। দক্ষিণমুৱা আৰোহীয়ে ছাঁৰ ফালে চাবলৈ বাওঁফালে ঘূৰিব লাগে। পশ্চিমমুৱা হ’লে সূৰ্যৰ ফালে চাব। দক্ষিণ আগৰ দিশ আৰু উত্তৰ তাৰ বিপৰীত দিশ। নিজৰ বাওঁফালে এপাকৰ চাৰি ভাগৰ এভাগ ঘূৰিলেই তেওঁ পূবমুৱা হয়।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "Light from the west casts a shadow towards the east. From a southward starting direction the cyclist turns left to face it. West would face the sun, south would leave him unchanged and north would reverse his original heading. A quarter turn to his left gives east."
+  },
+  {
+   "q": 77,
+   "change": "replaced repeat with a different exercise",
+   "old": {
+    "stem": "At sunrise, a man stands with the sun in front of him. Which direction is his shadow?",
+    "options": [
+     "north",
+     "east",
+     "west",
+     "south"
+    ],
+    "key": "C",
+    "answer": "west",
+    "solution": "At sunrise the sun is low in the east, and a shadow always falls on the side away from the sun. With the sun in front, the shadow is thrown behind him, towards the west, which is the answer. His facing direction does not change this. Check: \"at sunrise the shadow falls to the west\"."
+   },
+   "new": {
+    "stem": "A walker faces south. The shadow of a flagpole points towards the walker’s right. Which direction does the shadow point?",
+    "options": [
+     "North",
+     "East",
+     "West",
+     "South"
+    ],
+    "key": "C",
+    "answer": "West",
+    "solution": "Facing south reverses the usual left and right of a north-facing map reader. The walker’s right points west and the left points east. South lies straight ahead and north lies behind. Turn the map until south is at the top to check where west appears."
+   },
+   "assamese": {
+    "stem": "এজন পথিক দক্ষিণমুৱা হৈ আছে। পতাকাৰ খুঁটাৰ ছাঁ পথিকৰ সোঁফাললৈ পৰিছে। ছাঁটোৱে কোন দিশ দেখুৱাইছে?",
+    "options": [
+     "উত্তৰ",
+     "পূব",
+     "পশ্চিম",
+     "দক্ষিণ"
+    ],
+    "key": "C",
+    "answer": "পশ্চিম",
+    "solution": "দক্ষিণমুৱা হ’লে উত্তৰমুৱা হৈ মানচিত্ৰ চোৱা ব্যক্তিৰ তুলনাত সোঁ আৰু বাওঁ দিশ সলনি হয়। পথিকৰ সোঁফালে পশ্চিম আৰু বাওঁফালে পূব। সন্মুখত দক্ষিণ আৰু পিছফালে উত্তৰ। মানচিত্ৰত দক্ষিণ দিশটো ওপৰলৈ অহাকৈ ঘূৰালে পশ্চিম সোঁফালে দেখা যাব। এইদৰে দিশটো পৰীক্ষা কৰিব পাৰি।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "Facing south reverses the usual left and right of a north-facing map reader. The walker’s right points west and the left points east. South lies straight ahead and north lies behind. Turn the map until south is at the top to check where west appears."
+  },
+  {
+   "q": 78,
+   "change": "replaced repeat with a different exercise",
+   "old": {
+    "stem": "At sunset, a man stands with the sun in front of him. Which direction is his shadow?",
+    "options": [
+     "east",
+     "west",
+     "north",
+     "south"
+    ],
+    "key": "A",
+    "answer": "east",
+    "solution": "At sunset the sun is low in the west, and a shadow always falls on the side away from the sun. With the sun in front, the shadow is thrown behind him, towards the east, which is the answer. His facing direction does not change this. Check: \"at sunset the shadow falls to the east\"."
+   },
+   "new": {
+    "stem": "A lamp is due north of a pole. Starting at the pole, Mira walks along its shadow and then turns left. Which way is she walking now?",
+    "options": [
+     "East",
+     "West",
+     "North",
+     "South"
+    ],
+    "key": "A",
+    "answer": "East",
+    "solution": "The lamp is north, so the shadow and Mira’s first steps point south. Turning left from south sends her east. Turning right would send her west. Continuing south would ignore the turn, and heading north would take her back towards the lamp. The two legs are perpendicular."
+   },
+   "assamese": {
+    "stem": "এটা খুঁটাৰ ঠিক উত্তৰত এটা চাকি আছে। মীৰাই খুঁটাৰ গুৰিৰ পৰা ছাঁৰ দিশত খোজ কাঢ়ি তাৰ পিছত বাওঁফালে ঘূৰিলে। এতিয়া তেওঁ কোন দিশে গৈছে?",
+    "options": [
+     "পূব",
+     "পশ্চিম",
+     "উত্তৰ",
+     "দক্ষিণ"
+    ],
+    "key": "A",
+    "answer": "পূব",
+    "solution": "চাকিটো উত্তৰত থকা বাবে ছাঁ আৰু মীৰাৰ প্ৰথম খোজ দক্ষিণলৈ যায়। দক্ষিণমুৱা হৈ বাওঁফালে ঘূৰিলে পূব পোৱা যায়। সোঁফালে ঘূৰিলে পশ্চিম হ’লহেঁতেন। পোনে পোনে গ’লে দক্ষিণ আৰু উভতি চাকিৰ ফালে আহিলে উত্তৰ হ’লহেঁতেন। পথৰ দুয়োটা অংশই পৰস্পৰে সমকোণ গঠন কৰে।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "The lamp is north, so the shadow and Mira’s first steps point south. Turning left from south sends her east. Turning right would send her west. Continuing south would ignore the turn, and heading north would take her back towards the lamp. The two legs are perpendicular."
+  },
+  {
+   "q": 79,
+   "change": "replaced repeat with a different exercise",
+   "old": {
+    "stem": "At sunrise, a man stands with the sun in front of him. Which direction is his shadow?",
+    "options": [
+     "east",
+     "west",
+     "north",
+     "south"
+    ],
+    "key": "B",
+    "answer": "west",
+    "solution": "At sunrise the sun is low in the east, and a shadow always falls on the side away from the sun. With the sun in front, the shadow is thrown behind him, towards the west, which is the answer. His facing direction does not change this. Check: \"at sunrise the shadow falls to the west\"."
+   },
+   "new": {
+    "stem": "Two identical poles stand in a straight line from west to east. The western pole’s shadow reaches the base of the eastern pole. Where is the sun relative to the poles?",
+    "options": [
+     "East",
+     "West",
+     "North",
+     "South"
+    ],
+    "key": "B",
+    "answer": "West",
+    "solution": "Trace the shadow from the western pole to the eastern one. It runs east, so the sunlight comes from the west. A sun in the east would cast the shadow away from the second pole. North or south would produce a shadow across the line joining the poles."
+   },
+   "assamese": {
+    "stem": "দুটা একে ধৰণৰ খুঁটা পশ্চিমৰ পৰা পূবলৈ একে সৰলৰেখাত আছে। পশ্চিমৰ খুঁটাটোৰ ছাঁ পূবৰ খুঁটাটোৰ গুৰি পাইছে। খুঁটাকেইটাৰ তুলনাত সূৰ্য কোন দিশত আছে?",
+    "options": [
+     "পূব",
+     "পশ্চিম",
+     "উত্তৰ",
+     "দক্ষিণ"
+    ],
+    "key": "B",
+    "answer": "পশ্চিম",
+    "solution": "পশ্চিমৰ খুঁটাৰ গুৰিৰ পৰা পূবৰ খুঁটালৈ ছাঁটোৰ দিশ অনুসৰণ কৰিলে পূব পাওঁ। সেয়ে সূৰ্যৰ পোহৰ পশ্চিমৰ পৰা আহিছে। সূৰ্য পূবত থাকিলে ছাঁ দ্বিতীয় খুঁটাটোৰ বিপৰীত ফালে পৰিলহেঁতেন। উত্তৰ বা দক্ষিণত থাকিলে ছাঁ দুয়োটা খুঁটা সংযোগ কৰা ৰেখাৰ লম্ব দিশে পৰিলহেঁতেন।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "Trace the shadow from the western pole to the eastern one. It runs east, so the sunlight comes from the west. A sun in the east would cast the shadow away from the second pole. North or south would produce a shadow across the line joining the poles."
+  },
+  {
+   "q": 80,
+   "change": "replaced repeat with a different exercise",
+   "old": {
+    "stem": "At sunset, a man stands with the sun in front of him. Which direction is his shadow?",
+    "options": [
+     "east",
+     "west",
+     "north",
+     "south"
+    ],
+    "key": "A",
+    "answer": "east",
+    "solution": "At sunset the sun is low in the west, and a shadow always falls on the side away from the sun. With the sun in front, the shadow is thrown behind him, towards the east, which is the answer. His facing direction does not change this. Check: \"at sunset the shadow falls to the east\"."
+   },
+   "new": {
+    "stem": "A student faces a lamp due west. She turns clockwise through two right angles. In which direction does she now face?",
+    "options": [
+     "East",
+     "West",
+     "North",
+     "South"
+    ],
+    "key": "A",
+    "answer": "East",
+    "solution": "Each right angle is a quarter turn. Starting from west, the first clockwise turn reaches north and the second reaches east. West is the starting direction, and south would require a third clockwise turn. Two right angles reverse the original direction and place the lamp behind her."
+   },
+   "assamese": {
+    "stem": "এগৰাকী ছাত্ৰীয়ে ঠিক পশ্চিমত থকা চাকি এটালৈ মুখ কৰি আছে। তেওঁ ঘড়ীৰ কাঁটাৰ দিশত দুটা সমকোণ ঘূৰিলে। এতিয়া তেওঁ কোন দিশলৈ মুখ কৰিছে?",
+    "options": [
+     "পূব",
+     "পশ্চিম",
+     "উত্তৰ",
+     "দক্ষিণ"
+    ],
+    "key": "A",
+    "answer": "পূব",
+    "solution": "প্ৰতিটো সমকোণ এপাকৰ চাৰি ভাগৰ এভাগ। পশ্চিমৰ পৰা ঘড়ীৰ কাঁটাৰ দিশত প্ৰথমবাৰ ঘূৰিলে উত্তৰ আৰু দ্বিতীয়বাৰ ঘূৰিলে পূব হয়। পশ্চিম আৰম্ভণিৰ দিশ। দক্ষিণ পাবলৈ আৰু এটা সমকোণ ঘূৰিব লাগিলহেঁতেন। দুটা সমকোণ ঘূৰাৰ পিছত ছাত্ৰীগৰাকীৰ মুখ আগৰ বিপৰীত দিশত আৰু চাকি পিছফালে থাকে।"
+   },
+   "source": {
+    "url": "",
+    "quote": ""
+   },
+   "derivation": "Each right angle is a quarter turn. Starting from west, the first clockwise turn reaches north and the second reaches east. West is the starting direction, and south would require a third clockwise turn. Two right angles reverse the original direction and place the lamp behind her."
+  }
+ ]
+}
