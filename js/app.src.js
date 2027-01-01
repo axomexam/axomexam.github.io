@@ -1351,7 +1351,7 @@
 
   function extraLink(href, label, activePath) {
     const on = activePath.split("/")[0] === href.replace(/^\//, "");
-    return `<li><a class="nav-link ${on ? "active" : ""}" href="${href}">${escapeHtml(label)}</a></li>`;
+    return `<li><a class="nav-link ${on ? "active" : ""}" href="${mockHref(href)}">${escapeHtml(label)}</a></li>`;
   }
 
   function moreDropdownHTML(activePath) {
@@ -1483,7 +1483,7 @@
       { href: "/leaderboard", key: "nav.leaderboard", color: "#f59e0b", svg: `<path d="M8 21h8"/><path d="M12 17v4"/><path d="M17 4h3v3a4 4 0 0 1-4 4"/><path d="M7 4H4v3a4 4 0 0 0 4 4"/><path d="M7 3h10v5a5 5 0 0 1-10 0z"/>` },
     ];
     const tileParts = tiles.map((it) => `
-      <a class="m-tile ${isActive(it.href) ? "active" : ""}" href="${it.href}" style="--mc:${it.color}">
+      <a class="m-tile ${isActive(it.href) ? "active" : ""}" href="${mockHref(it.href)}" style="--mc:${it.color}">
         ${it.isNew ? `<span class="m-new">${state.uiLang === "as" ? "নতুন" : "NEW"}</span>` : ""}
         ${iconTile(it.svg, it.color)}
         <b>${escapeHtml(t(it.key))}</b>
@@ -1544,6 +1544,13 @@
   /* True when the page currently open is the Assamese variant (/as/...). */
   function isAssamesePath() {
     return /^\/as(\/|$)/.test(window.location.pathname);
+  }
+
+  /* Keep mock links in the current content edition, even when the UI or
+     the question language is set separately. Leave switchers and data URLs alone. */
+  function mockHref(path) {
+    return isAssamesePath() && /^\/(?:exam-wise-)?mock-test(?:[/?#]|$)/.test(path)
+      ? "/as" + path : path;
   }
 
   /* The other-language URL for the page currently open. */
@@ -2079,7 +2086,7 @@
           sub: "প্ৰতিখন অসম প্ৰতিযোগিতামূলক পৰীক্ষাৰ বাবে বিনামূলীয়া মক টেষ্ট, পূৰ্ববৰ্ষৰ প্ৰশ্নপত্ৰ আৰু অধ্যয়ন টোকা",
           p1: '<b style="color:var(--ink,#0f172a);">axomexam</b> হৈছে অসম পৰীক্ষাৰ প্ৰাৰ্থীসকলৰ বাবে সজা এটা বিনামূলীয়া দ্বিভাষিক অধ্যয়ন মঞ্চ — আপুনি যিয়েই নামেৰে বিচাৰক, <b>axom exam</b>, <b>assam exam</b> বা <b>assamexam</b>। <b>ADRE</b> (অসম পোনপটীয়া নিযুক্তি পৰীক্ষা), <b>APSC</b>, <b>অসম আৰক্ষী</b> বা SSC আৰু ৰে\'লৱেৰ দৰে কেন্দ্ৰীয় পৰীক্ষাৰ বাবে প্ৰস্তুতি লৈছে নেকি — ইয়াত আপুনি হাজাৰ হাজাৰ অনুশীলন প্ৰশ্ন, মক টেষ্ট আৰু পূৰ্ববৰ্ষৰ প্ৰশ্নপত্ৰ পাব, সকলো ইংৰাজী আৰু অসমীয়া দুয়ো ভাষাতে। বহু শিক্ষাৰ্থীয়ে <b>exam Assam</b> বা <b>exam Axom</b> (অসম পৰীক্ষা) বুলি বিচাৰে, আৰু <b>axomexam</b> য়ে প্ৰতিখন প্ৰধান অসম চৰকাৰী নিযুক্তি পৰীক্ষা ইয়াত সামৰি লোৱাটো নিশ্চিত কৰে।',
           p2: "অসম সাধাৰণ জ্ঞান, অসম ইতিহাস আৰু অসম ভূগোলৰ পৰা ভাৰতীয় ৰাজনীতি, গণিত, যুক্তি, সাধাৰণ ইংৰাজী আৰু বিজ্ঞানলৈকে — প্ৰশ্নভঁৰাল বিষয় অনুসৰি সজোৱা হৈছে যাতে আপুনি বিষয়-বিষয়কৈ অনুশীলন কৰিব পাৰে। প্ৰতিটো প্ৰশ্নৰ সৈতে স্পষ্ট উত্তৰ আৰু ব্যাখ্যা আছে, আৰু প্ৰতিটো মক টেষ্ট প্ৰকৃত পৰীক্ষাৰ দৰেই লাইভ টাইমাৰত চলে — সম্পূৰ্ণ বিনামূলীয়া, কোনো পঞ্জীয়নৰ প্ৰয়োজন নাই।",
-          p3: 'এটা <a href="/mock-test" style="color:var(--primary,#2563eb); font-weight:700; text-decoration:underline;">বিনামূলীয়া মক টেষ্ট</a>ৰ পৰা আৰম্ভ কৰক, <a href="/previous-year" style="color:var(--primary,#2563eb); font-weight:700; text-decoration:underline;">পূৰ্ববৰ্ষৰ সমাধান কৰা প্ৰশ্নপত্ৰ</a> চাওক, বা অফলাইন অনুশীলনৰ বাবে <a href="/downloads" style="color:var(--primary,#2563eb); font-weight:700; text-decoration:underline;">PDF অধ্যয়ন টোকা</a> ডাউনলোড কৰক।',
+          p3: 'এটা <a href="/as/mock-test" style="color:var(--primary,#2563eb); font-weight:700; text-decoration:underline;">বিনামূলীয়া মক টেষ্ট</a>ৰ পৰা আৰম্ভ কৰক, <a href="/previous-year" style="color:var(--primary,#2563eb); font-weight:700; text-decoration:underline;">পূৰ্ববৰ্ষৰ সমাধান কৰা প্ৰশ্নপত্ৰ</a> চাওক, বা অফলাইন অনুশীলনৰ বাবে <a href="/downloads" style="color:var(--primary,#2563eb); font-weight:700; text-decoration:underline;">PDF অধ্যয়ন টোকা</a> ডাউনলোড কৰক।',
           more: "অধিক পঢ়ক",
           less: "কম পঢ়ক",
           faqTitle: "সততে সোধা প্ৰশ্ন",
@@ -2116,7 +2123,7 @@
     main.innerHTML = `
       <section class="hero reveal visible">
         <div class="hero-content">
-          <a class="hero-badge" href="/mock-test">
+          <a class="hero-badge" href="${mockHref("/mock-test")}">
             <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg>
             ${tc("hero.daily")} • ADRE 3.0 / RRB
           </a>
@@ -2144,7 +2151,7 @@
             <span class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span>
             <span class="feat-body"><b>${contentAs ? "বিনামূলীয়া পৰীক্ষা-বহী" : "Free Exam Books"}</b><span>${contentAs ? "পৰীক্ষা-ভিত্তিক প্ৰস্তুতি" : "Exam-wise preparation"}</span></span>
           </a>
-          <a class="feat-card feat-new reveal" href="/exam-wise-mock-test" style="--fc:#6366f1">
+          <a class="feat-card feat-new reveal" href="${mockHref("/exam-wise-mock-test")}" style="--fc:#6366f1">
             <span class="feat-new-badge"><span class="fnb-dot"></span>${contentAs ? "নতুন" : "NEW"}</span>
             <span class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
             <span class="feat-body"><b>${contentAs ? "পৰীক্ষা-ভিত্তিক মক টেষ্ট" : "Exam-wise Mock Test"}</b><span>${contentAs ? "অসম আৰক্ষী, ADRE, APSC আৰু TET" : "Assam Police, ADRE, APSC & TET"}</span></span>
@@ -2158,7 +2165,7 @@
             <span class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span>
             <span class="feat-body"><b>${contentAs ? "বিনামূলীয়াকৈ অনুশীলন আৰম্ভ কৰক" : "Free Practicing"}</b><span>${contentAs ? "বিষয়ভিত্তিক প্ৰশ্ন অনুশীলন" : "Practice Q&A by subject"}</span></span>
           </a>
-          <a class="feat-card reveal" href="/mock-test" style="--fc:#0ea5e9">
+          <a class="feat-card reveal" href="${mockHref("/mock-test")}" style="--fc:#0ea5e9">
             <span class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9 2h6"/></svg></span>
             <span class="feat-body"><b>${contentAs ? "বিনামূলীয়াকৈ মক টেষ্ট দিয়ক" : "Free Mock Test"}</b><span>${contentAs ? "সময়বদ্ধ পৰীক্ষা-ধৰণৰ টেষ্ট" : "Timed exam-pattern tests"}</span></span>
           </a>
@@ -2316,7 +2323,7 @@
               cta: contentAs ? "সকলো বিষয় চাওক &rarr;" : "See all subjects →",
             },
             {
-              href: "/mock-test/",
+              href: mockHref("/mock-test/"),
               t: contentAs ? "সময়বদ্ধ মক টেষ্ট দিয়ক" : "Attempt timed mock tests",
               d: contentAs
                 ? "প্ৰতিটো মক টেষ্ট এটা লাইভ কাউণ্টডাউনত চলে আৰু প্ৰকৃত প্ৰশ্নপত্ৰৰ আৰ্হি অনুসৰণ কৰে, তাৎক্ষণিক ফলাফল আৰু উত্তৰ পৰ্যালোচনাৰ সৈতে। এটা ছেট দিয়ক, হেৰুওৱা প্ৰশ্নৰ ব্যাখ্যা পঢ়ক, তাৰ পিছত কেইদিনমানৰ পিছত পুনৰ চেষ্টা কৰক।"
@@ -7218,7 +7225,7 @@
       navigateTo(mockGuardUrl);
       return;
     }
-    navigateTo("/mock-test");
+    navigateTo(mockHref("/mock-test"));
   }
 
   function handleMockBackGuard() {
@@ -7421,8 +7428,8 @@
     main.innerHTML = `
       <div class="page-head">
         <nav class="breadcrumb">
-          <a href="/">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
-          <a href="/exam-wise-mock-test">${t("mock.examwise.title")}</a><span class="bc-sep">/</span>
+          <a href="${isAssamesePath() ? "/as/" : "/"}">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
+          <a href="${mockHref("/exam-wise-mock-test")}">${t("mock.examwise.title")}</a><span class="bc-sep">/</span>
           <span>${escapeHtml(titleEn)}</span>
         </nav>
       </div>
@@ -7432,7 +7439,7 @@
         ${subEn ? `<p class="exam-soon-sub">${escapeHtml(subEn)}</p>` : ""}
         <span class="exam-soon-chip">${t("exams.comingSoon")}</span>
         <p class="exam-soon-msg">${escapeHtml(t("mock.examwise.comingSoonMsg"))}</p>
-        <a class="btn btn-accent" href="/exam-wise-mock-test">${t("mock.examwise.back")}</a>
+        <a class="btn btn-accent" href="${mockHref("/exam-wise-mock-test")}">${t("mock.examwise.back")}</a>
       </div>`;
   }
 
@@ -7451,7 +7458,7 @@
       const subEn = ebkLang(e.subtitle, "en");
       const subAs = ebkLang(e.subtitle, "as");
       const logo = e.logo ? String(e.logo) : (e.cover ? String(e.cover) : "");
-      const href = `/exam-wise-mock-test/${encodeURIComponent(e.id)}`;
+      const href = mockHref(`/exam-wise-mock-test/${encodeURIComponent(e.id)}`);
       const fallback = `<span class="exw-thumb-fallback" aria-hidden="true">${escapeHtml(e.icon || titleEn.slice(0, 3).toUpperCase())}</span>`;
       const thumb = logo
         ? `${fallback}<img class="exw-thumb-img" src="${escapeHtml(logo)}" alt="${escapeHtml(examLogoAlt(e, state.lang))}" loading="lazy" decoding="async" onerror="this.remove()">`
@@ -7478,7 +7485,7 @@
     main.innerHTML = `
       <div class="page-head">
         <nav class="breadcrumb">
-          <a href="/">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
+          <a href="${isAssamesePath() ? "/as/" : "/"}">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
           <span>${t("mock.examwise.title")}</span>
         </nav>
         <h1>${t("mock.examwise.title")}</h1>
@@ -7551,7 +7558,7 @@
       const n = i + 1;
       if (existing.has(n)) {
         return `
-        <a class="set-card reveal" href="/exam-wise-mock-test/${encodeURIComponent(exam.id)}/set-${n}" style="--cat:${color}" data-delay="${i * 40}">
+        <a class="set-card reveal" href="${mockHref("/exam-wise-mock-test")}/${encodeURIComponent(exam.id)}/set-${n}" style="--cat:${color}" data-delay="${i * 40}">
           <span class="set-card-head">
             <span class="set-num">${String(n).padStart(2, "0")}</span>
             <span class="set-status">${t("mock.examwise.available")}</span>
@@ -7578,8 +7585,8 @@
     main.innerHTML = `
       <div class="page-head">
         <nav class="breadcrumb">
-          <a href="/">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
-          <a href="/exam-wise-mock-test">${t("mock.examwise.title")}</a><span class="bc-sep">/</span>
+          <a href="${isAssamesePath() ? "/as/" : "/"}">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
+          <a href="${mockHref("/exam-wise-mock-test")}">${t("mock.examwise.title")}</a><span class="bc-sep">/</span>
           <span>${escapeHtml(examEn)}</span>
         </nav>
       </div>
@@ -7678,9 +7685,9 @@
     main.innerHTML = `
       <div class="page-head">
         <nav class="breadcrumb">
-          <a href="/">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
-          <a href="/exam-wise-mock-test">${t("mock.examwise.title")}</a><span class="bc-sep">/</span>
-          <a href="/exam-wise-mock-test/${encodeURIComponent(exam.id)}">${escapeHtml(examEn)}</a><span class="bc-sep">/</span>
+          <a href="${isAssamesePath() ? "/as/" : "/"}">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
+          <a href="${mockHref("/exam-wise-mock-test")}">${t("mock.examwise.title")}</a><span class="bc-sep">/</span>
+          <a href="${mockHref("/exam-wise-mock-test")}/${encodeURIComponent(exam.id)}">${escapeHtml(examEn)}</a><span class="bc-sep">/</span>
           <span>${escapeHtml(setTitle)}</span>
         </nav>
         <h1>${escapeHtml(examEn)} — ${escapeHtml(setTitle)}</h1>
@@ -7845,16 +7852,16 @@
       main.innerHTML = `
         <div class="page-head">
           <nav class="breadcrumb">
-            <a href="/">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
-            <a href="/exam-wise-mock-test">${t("mock.examwise.title")}</a><span class="bc-sep">/</span>
-            <a href="/exam-wise-mock-test/${encodeURIComponent(exam.id)}">${escapeHtml(examEn)}</a><span class="bc-sep">/</span>
+            <a href="${isAssamesePath() ? "/as/" : "/"}">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
+            <a href="${mockHref("/exam-wise-mock-test")}">${t("mock.examwise.title")}</a><span class="bc-sep">/</span>
+            <a href="${mockHref("/exam-wise-mock-test")}/${encodeURIComponent(exam.id)}">${escapeHtml(examEn)}</a><span class="bc-sep">/</span>
             <span>${escapeHtml(setTitle)}</span>
           </nav>
         </div>
         <div class="qa-empty" style="padding:60px 20px;">
           <div class="big"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg></div>
           <p>${t("mock.noQuestions")}</p>
-          <div style="margin-top:18px;"><a class="btn btn-outline" href="/exam-wise-mock-test/${encodeURIComponent(exam.id)}">← ${t("mock.examwise.back")}</a></div>
+          <div style="margin-top:18px;"><a class="btn btn-outline" href="${mockHref("/exam-wise-mock-test")}/${encodeURIComponent(exam.id)}">← ${t("mock.examwise.back")}</a></div>
         </div>`;
       return;
     }
@@ -7869,9 +7876,9 @@
       heroTitle: setTitle,
       title: `${examEn} — ${setTitle}`,
       breadcrumb: [
-        { href: "/", label: "Home" },
-        { href: "/exam-wise-mock-test", label: t("mock.examwise.title") },
-        { href: `/exam-wise-mock-test/${encodeURIComponent(exam.id)}`, label: examEn },
+        { href: isAssamesePath() ? "/as/" : "/", label: "Home" },
+        { href: mockHref("/exam-wise-mock-test"), label: t("mock.examwise.title") },
+        { href: mockHref(`/exam-wise-mock-test/${encodeURIComponent(exam.id)}`), label: examEn },
         { label: setTitle }
       ],
       setInfo: { title: setTitle, subject: examEn },
@@ -8033,7 +8040,7 @@
     const meta = MOCK_LANDING_META[c.id];
     const metaText = meta ? `${meta.sets} sets · ${meta.q} questions` : `${countTopics(c)} topics`;
     return `
-      <a class="mv-card reveal" style="--c:${color}" data-delay="${i * 50}" data-mock-cat="${c.id}" href="/mock-test/${c.id}">
+      <a class="mv-card reveal" style="--c:${color}" data-delay="${i * 50}" data-mock-cat="${c.id}" href="${mockHref("/mock-test")}/${c.id}">
         <span class="mv-card-ico">${catIconHTML(c.id)}</span>
         <span class="mv-card-body">
           <span class="mv-card-title">${escapeHtml(en)}</span>
@@ -8050,7 +8057,7 @@
     if (!exams.length) return "";
     const names = exams.map((e) => ebkLang(e.title, "en")).join(" · ");
     return `
-      <a class="mv-promo reveal" href="/exam-wise-mock-test">
+      <a class="mv-promo reveal" href="${mockHref("/exam-wise-mock-test")}">
         <span class="mv-promo-new"><span class="fnb-dot"></span>${state.uiLang === "as" ? "নতুন" : "NEW"}</span>
         <span class="mv-promo-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
         <span class="mv-promo-body">
@@ -8180,8 +8187,8 @@
     main.innerHTML = `
       <div class="page-head">
         <nav class="breadcrumb">
-          <a href="/">Home</a><span class="bc-sep">/</span>
-          <a href="/mock-test">Mock Test</a><span class="bc-sep">/</span>
+          <a href="${isAssamesePath() ? "/as/" : "/"}">Home</a><span class="bc-sep">/</span>
+          <a href="${mockHref("/mock-test")}">Mock Test</a><span class="bc-sep">/</span>
           <span>${escapeHtml(localized(cat.name))}</span>
         </nav>
         <h1>${escapeHtml(localized(cat.name))}</h1>
@@ -8197,7 +8204,7 @@
               ? `${topicN} ${topicN === 1 ? "topic" : "topics"}`
               : "Timed practice sets";
             return mockTileHTML({
-              href: `/mock-test/${cat.id}/${s.id}`,
+              href: mockHref(`/mock-test/${cat.id}/${s.id}`),
               catId: cat.id,
               id: s.id,
               en: nm.en,
@@ -8225,9 +8232,9 @@
     main.innerHTML = `
       <div class="page-head">
         <nav class="breadcrumb">
-          <a href="/">Home</a><span class="bc-sep">/</span>
-          <a href="/mock-test">Mock Test</a><span class="bc-sep">/</span>
-          <a href="/mock-test/${cat.id}">${escapeHtml(localized(cat.name))}</a><span class="bc-sep">/</span>
+          <a href="${isAssamesePath() ? "/as/" : "/"}">Home</a><span class="bc-sep">/</span>
+          <a href="${mockHref("/mock-test")}">Mock Test</a><span class="bc-sep">/</span>
+          <a href="${mockHref("/mock-test")}/${cat.id}">${escapeHtml(localized(cat.name))}</a><span class="bc-sep">/</span>
           <span>${escapeHtml(localized(sub.name))}</span>
         </nav>
         <h1>${escapeHtml(localized(sub.name))}</h1>
@@ -8240,7 +8247,7 @@
             const nm = bilingualName(sec.name);
             const n = (sec.topics || []).length;
             return mockTileHTML({
-              href: `/mock-test/${cat.id}/${sub.id}/${sec.id}`,
+              href: mockHref(`/mock-test/${cat.id}/${sub.id}/${sec.id}`),
               catId: cat.id,
               id: sec.id,
               en: nm.en,
@@ -8266,10 +8273,10 @@
     main.innerHTML = `
       <div class="page-head">
         <nav class="breadcrumb">
-          <a href="/">Home</a><span class="bc-sep">/</span>
-          <a href="/mock-test">Mock Test</a><span class="bc-sep">/</span>
-          <a href="/mock-test/${cat.id}">${escapeHtml(localized(cat.name))}</a><span class="bc-sep">/</span>
-          <a href="/mock-test/${cat.id}/${sub.id}">${escapeHtml(localized(sub.name))}</a><span class="bc-sep">/</span>
+          <a href="${isAssamesePath() ? "/as/" : "/"}">Home</a><span class="bc-sep">/</span>
+          <a href="${mockHref("/mock-test")}">Mock Test</a><span class="bc-sep">/</span>
+          <a href="${mockHref("/mock-test")}/${cat.id}">${escapeHtml(localized(cat.name))}</a><span class="bc-sep">/</span>
+          <a href="${mockHref("/mock-test")}/${cat.id}/${sub.id}">${escapeHtml(localized(sub.name))}</a><span class="bc-sep">/</span>
           <span>${escapeHtml(localized(sec.name))}</span>
         </nav>
         <h1>${escapeHtml(localized(sec.name))}</h1>
@@ -8281,7 +8288,7 @@
           ${topics.map((tp, i) => {
             const nm = bilingualName(tp.name);
             return mockTileHTML({
-              href: `/mock-test/${cat.id}/start`,
+              href: mockHref(`/mock-test/${cat.id}/start`),
               catId: cat.id,
               id: tp.id,
               en: nm.en,
@@ -8436,9 +8443,9 @@
     main.innerHTML = `
       <div class="page-head">
         <nav class="breadcrumb">
-          <a href="/">Home</a><span class="bc-sep">/</span>
-          <a href="/mock-test">Mock Test</a><span class="bc-sep">/</span>
-          <a href="/mock-test/${cat.id}">${escapeHtml(localized(cat.name))}</a><span class="bc-sep">/</span>
+          <a href="${isAssamesePath() ? "/as/" : "/"}">Home</a><span class="bc-sep">/</span>
+          <a href="${mockHref("/mock-test")}">Mock Test</a><span class="bc-sep">/</span>
+          <a href="${mockHref("/mock-test")}/${cat.id}">${escapeHtml(localized(cat.name))}</a><span class="bc-sep">/</span>
           <span>${escapeHtml(localized(sub.name))}</span>
         </nav>
         <h1>${escapeHtml(localized(sub.name))}</h1>
@@ -8450,7 +8457,7 @@
             const n = i + 1;
             if (existing.has(n)) {
               return `
-              <a class="set-card reveal" href="/mock-test/${cat.id}/${sub.id}/set-${n}" style="--cat:${catColor(cat.id)}" data-delay="${i * 40}">
+              <a class="set-card reveal" href="${mockHref("/mock-test")}/${cat.id}/${sub.id}/set-${n}" style="--cat:${catColor(cat.id)}" data-delay="${i * 40}">
                 <span class="set-card-head">
                   <span class="set-num">${String(n).padStart(2, "0")}</span>
                   <span class="set-status">Available</span>
@@ -8491,7 +8498,7 @@
           <div class="big"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg></div>
           <p>Questions for Set ${setNumber} have not been uploaded yet. Please check back soon.</p>
           <div style="margin-top:18px;">
-            <a class="btn btn-outline" href="/mock-test/${cat.id}/${sub.id}">← Back to Sets</a>
+            <a class="btn btn-outline" href="${mockHref("/mock-test")}/${cat.id}/${sub.id}">← Back to Sets</a>
           </div>
         </div>`;
       return;
@@ -8512,10 +8519,10 @@
     main.innerHTML = `
       <div class="page-head">
         <nav class="breadcrumb">
-          <a href="/">Home</a><span class="bc-sep">/</span>
-          <a href="/mock-test">Mock Test</a><span class="bc-sep">/</span>
-          <a href="/mock-test/${cat.id}">${escapeHtml(localized(cat.name))}</a><span class="bc-sep">/</span>
-          <a href="/mock-test/${cat.id}/${sub.id}">${escapeHtml(localized(sub.name))}</a><span class="bc-sep">/</span>
+          <a href="${isAssamesePath() ? "/as/" : "/"}">Home</a><span class="bc-sep">/</span>
+          <a href="${mockHref("/mock-test")}">Mock Test</a><span class="bc-sep">/</span>
+          <a href="${mockHref("/mock-test")}/${cat.id}">${escapeHtml(localized(cat.name))}</a><span class="bc-sep">/</span>
+          <a href="${mockHref("/mock-test")}/${cat.id}/${sub.id}">${escapeHtml(localized(sub.name))}</a><span class="bc-sep">/</span>
           <span>${escapeHtml(loaded.title)}</span>
         </nav>
         <h1>${escapeHtml(loaded.title)} — ${escapeHtml(localized(sub.name))}</h1>
@@ -8792,7 +8799,7 @@
         <div class="qa-empty" style="padding:60px 20px;">
           <div class="big"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg></div>
           <p>${t("mock.noQuestions")}</p>
-          <div style="margin-top:18px;"><a class="btn btn-outline" href="/mock-test">← Choose Another Category</a></div>
+          <div style="margin-top:18px;"><a class="btn btn-outline" href="${mockHref("/mock-test")}">← Choose Another Category</a></div>
         </div>`;
       return;
     }
@@ -8803,7 +8810,7 @@
 
     main.innerHTML = `
       <div class="page-head">
-        <nav class="breadcrumb"><a href="/">Home</a><span class="bc-sep">/</span><a href="/mock-test">Mock Test</a><span class="bc-sep">/</span><span>${escapeHtml(localized(cat.name))}</span></nav>
+        <nav class="breadcrumb"><a href="${isAssamesePath() ? "/as/" : "/"}">Home</a><span class="bc-sep">/</span><a href="${mockHref("/mock-test")}">Mock Test</a><span class="bc-sep">/</span><span>${escapeHtml(localized(cat.name))}</span></nav>
         <h1>${t("mock.setup.title")}</h1>
         <p class="page-desc">${escapeHtml(localized(cat.name))} • ${pool.length} ${t("mock.questions")}</p>
       </div>
@@ -9137,9 +9144,9 @@
             <a class="btn btn-accent" href="${lbHref}">🏆 ${t("mock.result.leaderboard")}</a>
             <button class="btn btn-outline" id="mock-share-btn">${svgShareIcon()} ${t("mock.result.share")}</button>
             <button class="btn btn-outline" id="mock-retry">${t("mock.result.retry")}</button>
-            <a class="btn btn-outline" href="/mock-test">${t("mock.result.changeCat")}</a>
+            <a class="btn btn-outline" href="${mockHref("/mock-test")}">${t("mock.result.changeCat")}</a>
             <button class="btn btn-outline" id="mock-review-toggle">${t("mock.result.review")}</button>
-            <a class="btn btn-outline" href="/mock-test">${t("mock.result.exit")}</a>
+            <a class="btn btn-outline" href="${mockHref("/mock-test")}">${t("mock.result.exit")}</a>
           </div>
         </div>
         <div class="review-list" id="review-list" hidden>
@@ -9252,8 +9259,8 @@
     });
     const pct = m.pool.length ? Math.round((correct / m.pool.length) * 100) : 0;
     const msgKey = pct >= 80 ? "mock.result.msgExcellent" : pct >= 55 ? "mock.result.msgGood" : pct >= 35 ? "mock.result.msgAverage" : "mock.result.msgPoor";
-    let path = "/mock-test";
-    if (location.pathname && location.pathname.indexOf("/mock-test/") === 0) path = location.pathname.replace(/\/index\.html$/, "");
+    const path = /^\/(?:as\/)?(?:exam-wise-)?mock-test(?:\/|$)/.test(location.pathname)
+      ? location.pathname.replace(/\/index\.html$/, "") : mockHref("/mock-test");
     const setTitle = (m.setInfo && m.setInfo.title) ? m.setInfo.title : "";
     const subject = (m.setInfo && m.setInfo.subject) ? m.setInfo.subject : localized(m.cat && m.cat.name);
     const title = setTitle ? (subject ? subject + " • " + setTitle : setTitle) : (localized(m.cat && m.cat.name) + " Mock Test");
@@ -9689,7 +9696,7 @@
       if (a.closest(".desktop-lang-toggle") || a.classList.contains("lang-link") || a.hasAttribute("hreflang")) return;
       const target = a.getAttribute("href");
       if (!target) return;
-      const href = state.lang === "as" && /^\/previous-year(?:\/|$)/.test(target) ? "/as" + target : target;
+      const href = state.lang === "as" && /^\/previous-year(?:\/|$)/.test(target) ? "/as" + target : mockHref(target);
       /* Pre-rendered pages (Short Notes) ask for a real navigation. */
       if (a.hasAttribute("data-axo-full-load")) return;
       if (/^\/as\/short-notes(\/|$)|^\/short-notes(\/|$)/.test(href)) return;
@@ -10188,7 +10195,7 @@
     list.innerHTML = notifItems().map((n, i) => {
       const k = notifKey(n);
       return `
-      <a class="notif-item${notifIsRead(n, read) ? " is-read" : ""}" href="${escapeHtml(n.href)}" data-key="${escapeHtml(k)}">
+      <a class="notif-item${notifIsRead(n, read) ? " is-read" : ""}" href="${escapeHtml(mockHref(n.href))}" data-key="${escapeHtml(k)}">
         <span class="notif-num">${i + 1}</span>
         <span class="notif-body"><b>${escapeHtml(notificationText(n.title))}</b><span>${escapeHtml(notificationText(n.desc))}</span></span>
       </a>`;
