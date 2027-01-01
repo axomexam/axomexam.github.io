@@ -1,0 +1,62 @@
+{
+ "file": "data/content/gk/assamese-literature-buranjis-culture.json",
+ "base": "82a6e54635439e42628aadfe47966d9424c9bf84",
+ "batch": "answer-evidence-39",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 35,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "18": "Correct answer and align both explanations with evidence."
+ },
+ "rows": [
+  {
+   "q": 18,
+   "change": "Correct answer and align both explanations with evidence.",
+   "old": {
+    "stem": "Which is the first Assamese novel?",
+    "options": [
+     "'Buranji Vivek Ratna'",
+     "'Miri Jiyori' by Rajanikanta Bordoloi",
+     "'Kirtan Ghosa'",
+     "'Burhi Aair Xadhu'"
+    ],
+    "key": "B",
+    "answer": "'Miri Jiyori' by Rajanikanta Bordoloi",
+    "solution": "Mirijiyori, published in 1894, is the first Assamese novel, and Bordoloi set its story among the Miri hills of the north bank."
+   },
+   "new": {
+    "stem": "Which of these works is an early Assamese novel by Padmanath Gohain Baruah?",
+    "options": [
+     "'Buranji Vivek Ratna'",
+     "Bhanumati by Padmanath Gohain Baruah",
+     "'Kirtan Ghosa'",
+     "'Burhi Aair Xadhu'"
+    ],
+    "key": "B",
+    "answer": "Bhanumati by Padmanath Gohain Baruah",
+    "solution": "Bhanumati is an early example of the Assamese novel. Its author was Padmanath Gohain Baruah. The other titles represent different literary forms. Kirtan Ghosa is a devotional work, while Burhi Aair Sadhu brings together folk tales collected and retold by Lakshminath Bezbaroa."
+   },
+   "assamese": {
+    "stem": "তলৰ কোনখন গ্ৰন্থ পদ্মনাথ গোহাঞিবৰুৱাই ৰচনা কৰা অসমীয়া উপন্যাসৰ প্ৰাৰম্ভিক নিদৰ্শন?",
+    "options": [
+     "'বুৰঞ্জী বিবেক ৰত্ন'",
+     "পদ্মনাথ গোহাঞিবৰুৱাৰ ভানুমতী",
+     "'কীৰ্তন ঘোষা'",
+     "'বুঢ়ী আইৰ সাধু'"
+    ],
+    "key": "B",
+    "answer": "পদ্মনাথ গোহাঞিবৰুৱাৰ ভানুমতী",
+    "solution": "পদ্মনাথ গোহাঞিবৰুৱাৰ ভানুমতী অসমীয়া উপন্যাসৰ এক প্ৰাৰম্ভিক নিদৰ্শন। আন গ্ৰন্থকেইখনৰ সাহিত্যিক ৰূপ বেলেগ। শংকৰদেৱৰ কীৰ্তন ঘোষা এখন ভক্তিমূলক গ্ৰন্থ। আনহাতে লক্ষ্মীনাথ বেজবৰুৱাৰ বুঢ়ী আইৰ সাধুত লোককথা সংকলিত হৈছে। গ্ৰন্থৰ প্ৰকাৰ আৰু লেখকৰ নাম দুয়োটা মিলাই চালে ভানুমতীয়েই শুদ্ধ উত্তৰ হয়।"
+   },
+   "source": {
+    "url": "https://www.literaryjournal.in/index.php/clri/article/download/995/1044/3319#page=11",
+    "quote": "Padmanath Gohain Baruah’s *Bhanumati* is generally taken to be the first “genuine” novel in Assamese"
+   },
+   "derivation": "Bhanumati is an early example of the Assamese novel. Its author was Padmanath Gohain Baruah. The other titles represent different literary forms. Kirtan Ghosa is a devotional work, while Burhi Aair Sadhu brings together folk tales collected and retold by Lakshminath Bezbaroa."
+  }
+ ]
+}
