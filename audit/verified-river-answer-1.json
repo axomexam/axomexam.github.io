@@ -1,0 +1,62 @@
+{
+ "file": "data/content/gk/tributaries-majuli-wetlands.json",
+ "base": "b0cfdea5c4d13479c5fc44bda01f2e549915f33c",
+ "batch": "river-answer-1",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 26,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "5": "Align the separate Assamese short answer with the correct option. Distinguish Nagaon town from the wider district."
+ },
+ "rows": [
+  {
+   "q": 5,
+   "change": "Align the separate Assamese short answer with the correct option. Distinguish Nagaon town from the wider district.",
+   "old": {
+    "stem": "Which is the famous tributary that flows through Nagaon district?",
+    "options": [
+     "The Kolong river",
+     "The Dhansiri river",
+     "The Bharalu river",
+     "The Kopili river"
+    ],
+    "key": "A",
+    "answer": "The Kolong river",
+    "solution": "The Kolong, also called Kailang, leaves the Brahmaputra at Jakhalabandha in Nagaon district and runs about 250 km through Nagaon, Morigaon and Kamrup."
+   },
+   "new": {
+    "stem": "Which river branches off from the Brahmaputra and flows through the heart of Nagaon town?",
+    "options": [
+     "The Kolong river",
+     "The Dhansiri river",
+     "The Bharalu river",
+     "The Kopili river"
+    ],
+    "key": "A",
+    "answer": "The Kolong river",
+    "solution": "The Kolong, also spelt Kollong, flows through the centre of Nagaon town. It branches from the Brahmaputra. The Kopili also flows through parts of Nagaon district, so the district name alone would leave two plausible choices. The channel through the town identifies the Kolong."
+   },
+   "assamese": {
+    "stem": "ব্ৰহ্মপুত্ৰৰ পৰা ওলাই নগাঁও চহৰৰ মাজেৰে বৈ যোৱা নদীখনৰ নাম কি?",
+    "options": [
+     "কলং নদী",
+     "ধানশিৰি নদী",
+     "ভৰলু নদী",
+     "কপিলী নদী"
+    ],
+    "key": "A",
+    "answer": "কলং নদী",
+    "solution": "ব্ৰহ্মপুত্ৰৰ পৰা ওলাই অহা কলং নদী নগাঁও চহৰৰ মাজেৰে বৈ গৈছে। ইংৰাজীত নদীখনৰ নাম Kolong বা Kollong বুলি লিখা হয়। কপিলী নদীও নগাঁও জিলাৰ কিছুমান অঞ্চলৰ মাজেৰে বৈ যায়। সেয়ে কেৱল জিলাখনৰ নামৰ ওপৰত নিৰ্ভৰ কৰিলে বিভ্ৰান্তি হয়। চহৰখনৰ মাজেৰে যোৱা নদীখনহে কলং।"
+   },
+   "source": {
+    "url": "https://nagaon.assam.gov.in/sites/default/files/public_utility/Flood%20Preparedness%20Plan%202026%20Final%20new_0.pdf#page=37",
+    "quote": "The River Kollong which flows through the heart of Nagaon Town"
+   },
+   "derivation": "The Kolong, also spelt Kollong, flows through the centre of Nagaon town. It branches from the Brahmaputra. The Kopili also flows through parts of Nagaon district, so the district name alone would leave two plausible choices. The channel through the town identifies the Kolong."
+  }
+ ]
+}
