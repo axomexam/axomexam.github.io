@@ -1,0 +1,64 @@
+{
+ "file": "data/exams/adre-grade-3/general-knowledge-assam-gk/assam-history-culture/assam-folk-culture/question-001.json",
+ "base": "82a6e54635439e42628aadfe47966d9424c9bf84",
+ "batch": "answer-evidence-20",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 272,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [
+  177
+ ],
+ "edits": {
+  "177": "Correct answer and align both explanations with evidence."
+ },
+ "rows": [
+  {
+   "q": 177,
+   "change": "Correct answer and align both explanations with evidence.",
+   "old": {
+    "stem": "Which Assamese community's traditional festival is the Kherai dance festival?",
+    "options": [
+     "Karbi",
+     "Rabha",
+     "Mishing",
+     "Bodo"
+    ],
+    "key": "A",
+    "answer": "Karbi",
+    "solution": "Kherai is the Karbi festival of worship, danced by the Karbi priestesses. The other options — Rabha, Mishing and Bodo — do not fit this description, so the answer is Karbi."
+   },
+   "new": {
+    "stem": "Kherai, a ritual festival associated with the worship of Bathou, belongs to which community of Assam?",
+    "options": [
+     "Karbi",
+     "Rabha",
+     "Mishing",
+     "Bodo"
+    ],
+    "key": "D",
+    "answer": "Bodo",
+    "solution": "Kherai brings ritual music and dance together in the Bodo tradition of Bathou worship. The Karbi community celebrates Rongker, the Mishing community celebrates Ali-Ai-Ligang and the Rabha community celebrates Baikho. Linking each festival with its own ritual setting avoids confusing neighbouring communities."
+   },
+   "assamese": {
+    "stem": "বাথৌ উপাসনাৰ লগত জড়িত খেৰাই নামৰ আনুষ্ঠানিক উৎসৱ অসমৰ কোনটো জনগোষ্ঠীৰ?",
+    "options": [
+     "কাৰ্বি",
+     "ৰাভা",
+     "মিচিং",
+     "বড়ো"
+    ],
+    "key": "D",
+    "answer": "বড়ো",
+    "solution": "বড়ো জনগোষ্ঠীৰ বাথৌ উপাসনাৰ পৰম্পৰাত খেৰাই উৎসৱত নৃত্য আৰু বাদ্য একেলগে ব্যৱহাৰ হয়। কাৰ্বিসকলে ৰংকেৰ, মিচিংসকলে আলি-আয়ে-লৃগাং আৰু ৰাভাসকলে বাইখো পালন কৰে। প্ৰতিটো উৎসৱৰ লগত জড়িত উপাসনা আৰু আচাৰ জানিলে ওচৰা-ওচৰিকৈ বাস কৰা জনগোষ্ঠীসমূহৰ উৎসৱৰ পাৰ্থক্য বুজা সহজ হয়।"
+   },
+   "source": {
+    "url": "https://publications.assamtourism.gov.in/publications/files/Anupam_Assam.pdf#page=87",
+    "quote": "Kherai is another community festival of the Bodo people"
+   },
+   "derivation": "Kherai brings ritual music and dance together in the Bodo tradition of Bathou worship. The Karbi community celebrates Rongker, the Mishing community celebrates Ali-Ai-Ligang and the Rabha community celebrates Baikho. Linking each festival with its own ritual setting avoids confusing neighbouring communities."
+  }
+ ]
+}
