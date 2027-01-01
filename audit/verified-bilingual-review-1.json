@@ -1,0 +1,108 @@
+{
+ "file": "data/content/gk/revolt-of-1857.json",
+ "base": "ae750ac83b0abd85b06e031df15434d00747a9e5",
+ "batch": "bilingual-review-1",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 70,
+  "edited": 2,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "58": "replaced repeat with a different exercise",
+  "66": "replaced repeat with a different exercise"
+ },
+ "rows": [
+  {
+   "q": 58,
+   "change": "replaced repeat with a different exercise",
+   "old": {
+    "stem": "Who was the leader of the revolt in Bareilly?",
+    "options": [
+     "Liaqat Ali",
+     "Khan Bahadur Khan",
+     "Maulvi Ahmadullah Shah",
+     "Kunwar Singh"
+    ],
+    "key": "B",
+    "answer": "Khan Bahadur Khan",
+    "solution": "Khan Bahadur Khan raised Bareilly and the Rohilkhand country, and he kept a court that issued proclamations against the Company."
+   },
+   "new": {
+    "stem": "Who organised the initial defence of the British Residency at Lucknow during the uprising of 1857?",
+    "options": [
+     "Henry Havelock",
+     "Henry Lawrence",
+     "Colin Campbell",
+     "Hugh Rose"
+    ],
+    "key": "B",
+    "answer": "Henry Lawrence",
+    "solution": "Henry Lawrence prepared the Residency for a siege and was mortally wounded early in the fighting. Henry Havelock helped a relief force reach the enclosure. Colin Campbell later organised an evacuation, while Hugh Rose campaigned in central India. The initial preparations preceded those relief operations."
+   },
+   "assamese": {
+    "stem": "1857 চনৰ বিদ্ৰোহৰ সময়ত লক্ষ্ণৌৰ ব্ৰিটিছ ৰেছিডেন্সিৰ প্ৰাৰম্ভিক প্ৰতিৰক্ষাৰ ব্যৱস্থা কোনে কৰিছিল?",
+    "options": [
+     "হেনৰী হেভলক",
+     "হেনৰী লৰেন্স",
+     "কলিন কেম্পবেল",
+     "হিউ ৰোজ"
+    ],
+    "key": "B",
+    "answer": "হেনৰী লৰেন্স",
+    "solution": "হেনৰী লৰেন্সে অৱৰোধৰ আশংকাত ৰেছিডেন্সিৰ প্ৰতিৰক্ষাৰ ব্যৱস্থা কৰিছিল আৰু যুঁজৰ আৰম্ভণিতে মাৰাত্মকভাৱে আহত হৈছিল। হেনৰী হেভলক উদ্ধাৰকাৰী বাহিনীৰ সৈতে পিছত তাত উপস্থিত হয়। কলিন কেম্পবেলে লোকসকলক আঁতৰাই নিয়াৰ ব্যৱস্থা কৰিছিল আৰু হিউ ৰোজে মধ্য ভাৰতত অভিযান চলাইছিল। প্ৰতিৰক্ষাৰ প্ৰস্তুতি এই অভিযানবোৰৰ আগতেই হৈছিল।"
+   },
+   "source": {
+    "url": "https://collection.nam.ac.uk/detail.php?acc=2000-04-129-1",
+    "quote": "organising the defence of the Residency at Lucknow"
+   },
+   "derivation": "Henry Lawrence prepared the Residency for a siege and was mortally wounded early in the fighting. Henry Havelock helped a relief force reach the enclosure. Colin Campbell later organised an evacuation, while Hugh Rose campaigned in central India. The initial preparations preceded those relief operations."
+  },
+  {
+   "q": 66,
+   "change": "replaced repeat with a different exercise",
+   "old": {
+    "stem": "What was the result of the Revolt of 1857?",
+    "options": [
+     "India became independent",
+     "The rule of the East India Company ended and India came under the direct rule of the British Crown",
+     "The Mughal empire was restored",
+     "The princely states became independent"
+    ],
+    "key": "B",
+    "answer": "The rule of the East India Company ended and India came under the direct rule of the British Crown",
+    "solution": "The result of the Revolt of 1857 was that the Company's rule ended and India came under the direct rule of the British Crown."
+   },
+   "new": {
+    "stem": "Which British officer commanded the force that relieved the besieged house at Arrah in Bihar in August 1857?",
+    "options": [
+     "Colin Campbell",
+     "Vincent Eyre",
+     "Hugh Rose",
+     "Henry Lawrence"
+    ],
+    "key": "B",
+    "answer": "Vincent Eyre",
+    "solution": "Vincent Eyre led a small column to Arrah and broke the siege. A relief column approaches from outside, while a garrison defends the position inside. Colin Campbell and Henry Lawrence are associated with different stages at Lucknow. Hugh Rose led operations in central India."
+   },
+   "assamese": {
+    "stem": "1857 চনৰ আগষ্টত বিহাৰৰ আৰাত অৱৰুদ্ধ ঘৰটোৰ লোকসকলক উদ্ধাৰ কৰা বাহিনীৰ নেতৃত্ব কোনজন ব্ৰিটিছ বিষয়াই দিছিল?",
+    "options": [
+     "কলিন কেম্পবেল",
+     "ভিনচেণ্ট আয়াৰ",
+     "হিউ ৰোজ",
+     "হেনৰী লৰেন্স"
+    ],
+    "key": "B",
+    "answer": "ভিনচেণ্ট আয়াৰ",
+    "solution": "ভিনচেণ্ট আয়াৰে এটা সৰু সৈন্যদল লৈ আৰালৈ গৈ অৱৰোধ ভাঙিছিল। উদ্ধাৰকাৰী বাহিনী বাহিৰৰ পৰা আগবাঢ়ি আহে আৰু ভিতৰত থকা সৈন্যই স্থানটো ৰক্ষা কৰে। কলিন কেম্পবেল আৰু হেনৰী লৰেন্স লক্ষ্ণৌৰ দুটা পৃথক পৰ্যায়ৰ সৈতে জড়িত আছিল। হিউ ৰোজে মধ্য ভাৰতত অভিযান চলাইছিল।"
+   },
+   "source": {
+    "url": "https://collection.nam.ac.uk/inventory/objects/results.php?associatedName=&campaign=&event=&flag=2&keyword=&page=1&placeNotes=&productionNotes=&shortDescription=&unit=Bengal+Fusiliers",
+    "quote": "under the command of Maj Vincent Eyre"
+   },
+   "derivation": "Vincent Eyre led a small column to Arrah and broke the siege. A relief column approaches from outside, while a garrison defends the position inside. Colin Campbell and Henry Lawrence are associated with different stages at Lucknow. Hugh Rose led operations in central India."
+  }
+ ]
+}
