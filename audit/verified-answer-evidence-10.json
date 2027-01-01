@@ -1,0 +1,62 @@
+{
+ "file": "data/exams/adre-grade-3/logical-reasoning/analytical-critical-reasoning/cause-effect/question-001.json",
+ "base": "82a6e54635439e42628aadfe47966d9424c9bf84",
+ "batch": "answer-evidence-10",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 54,
+  "edited": 1,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "22": "State the criterion explicitly and derive the answer from the premises."
+ },
+ "rows": [
+  {
+   "q": 22,
+   "change": "State the criterion explicitly and derive the answer from the premises.",
+   "old": {
+    "stem": "Statement I: The hospital got new equipment.\nStatement II: More patients were treated successfully.",
+    "options": [
+     "Both statements are independent causes",
+     "Both statements are effects of a common cause",
+     "Statement II is the cause and I is its effect",
+     "Statement I is the cause and II is its effect"
+    ],
+    "key": "B",
+    "answer": "Both statements are effects of a common cause",
+    "solution": "Both the better results and the fall in referrals follow from the same new equipment, so neither statement causes the other. Both statements therefore flow from one common cause, not from each other. The other options claim the opposite order, independence, or a shared cause, which the facts do not support."
+   },
+   "new": {
+    "stem": "A hospital grant separately pays for two improvements. I. The hospital buys a scanner. II. It hires extra nurses. Which relationship follows from the grant terms?",
+    "options": [
+     "Both statements are independent causes",
+     "Both statements are effects of a common cause",
+     "Statement II is the cause and I is its effect",
+     "Statement I is the cause and II is its effect"
+    ],
+    "key": "B",
+    "answer": "Both statements are effects of a common cause",
+    "solution": "The grant finances both purchases and staffing. Draw one arrow from the grant to the scanner and another to recruitment. Buying the scanner does not itself appoint nurses, and recruiting nurses does not purchase equipment. Both statements describe effects of the same funding decision, so independent causes would also be inappropriate."
+   },
+   "assamese": {
+    "stem": "চিকিৎসালয়ৰ এটা অনুদানে দুটা পৃথক কামৰ খৰচ বহন কৰে। I. চিকিৎসালয়ে এটা স্কেনাৰ কিনে। II. ই অতিৰিক্ত নাৰ্ছ নিযুক্ত কৰে। অনুদানৰ চৰ্ত অনুসৰি ঘটনা দুটাৰ সম্পৰ্ক কি?",
+    "options": [
+     "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ",
+     "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল",
+     "II কাৰণ আৰু I ইয়াৰ ফলাফল",
+     "I কাৰণ আৰু II ইয়াৰ ফলাফল"
+    ],
+    "key": "B",
+    "answer": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল",
+    "solution": "অনুদানৰ পৰা সঁজুলি ক্ৰয় আৰু নিযুক্তি দুয়োটা কামৰ খৰচ দিয়া হয়। অনুদানৰ পৰা স্কেনাৰ ক্ৰয়লৈ এটা আৰু নিযুক্তিলৈ আন এটা কাঁড় আঁকিব পাৰি। স্কেনাৰ কিনিলেই নাৰ্ছ নিযুক্ত নহয় আৰু নাৰ্ছ নিযুক্ত কৰিলেই স্কেনাৰ কিনা নহয়। দুয়োটা একে সিদ্ধান্তৰ ফল। সেয়ে ইহঁত পৃথক স্বতন্ত্ৰ কাৰণো নহয়।"
+   },
+   "source": {
+    "url": "",
+    "quote": "Derived directly from the conditions in the question."
+   },
+   "derivation": "The grant finances both purchases and staffing. Draw one arrow from the grant to the scanner and another to recruitment. Buying the scanner does not itself appoint nurses, and recruiting nurses does not purchase equipment. Both statements describe effects of the same funding decision, so independent causes would also be inappropriate."
+  }
+ ]
+}
