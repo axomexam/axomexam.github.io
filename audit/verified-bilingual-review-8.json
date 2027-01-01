@@ -1,0 +1,108 @@
+{
+ "file": "data/exams/assam-police-combo/assam-history-geography-polity-economy/assam-geography/physiography/question-001.json",
+ "base": "ae750ac83b0abd85b06e031df15434d00747a9e5",
+ "batch": "bilingual-review-8",
+ "numbering": "One based within this file",
+ "key_check": {
+  "compared_to_options": 200,
+  "edited": 2,
+  "method": "Both language versions parsed and keyed against their option sets. Evidence and independent working for targeted edits below. No independent factual certification of unchanged rows."
+ },
+ "wrong_keys": [],
+ "edits": {
+  "179": "replaced repeat with a different exercise",
+  "183": "replaced repeat with a different exercise"
+ },
+ "rows": [
+  {
+   "q": 179,
+   "change": "replaced repeat with a different exercise",
+   "old": {
+    "stem": "Under the four-zone seismic map used in the Assam State Disaster Management Plan of 2022, in which seismic zone does Assam lie?",
+    "options": [
+     "Zone I",
+     "Zone V",
+     "Zone II",
+     "Zone III"
+    ],
+    "key": "B",
+    "answer": "Zone V",
+    "solution": "The 2022 state plan places Assam in Zone V, the highest hazard class on its four-zone map. The classification informs earthquake-resistant construction. The Shillong Plateau earthquake of 1897 and the Assam–Tibet earthquake of 1950 were distinct events. A seismic zone describes expected shaking for building design. Magnitude measures the energy released by an individual earthquake."
+   },
+   "new": {
+    "stem": "An earthquake starts beneath the Assam valley. What is the point on the ground vertically above the starting point called?",
+    "options": [
+     "Focus",
+     "Epicentre",
+     "Fault plane",
+     "Seismic zone"
+    ],
+    "key": "B",
+    "answer": "Epicentre",
+    "solution": "The epicentre is located by projecting the underground focus vertically to the surface. The focus is where rupture begins, the fault plane is the surface along which rocks slip and a seismic zone describes a wider region. Only the epicentre is the specified point on a map."
+   },
+   "assamese": {
+    "stem": "অসম উপত্যকাৰ তলত ভূমিকম্পৰ উৎপত্তি হ’লে উৎপত্তিস্থলৰ ঠিক উলম্ব ওপৰত ভূ-পৃষ্ঠত থকা বিন্দুটোক কি বোলা হয়?",
+    "options": [
+     "ভূমিকম্পৰ কেন্দ্ৰ",
+     "উপকেন্দ্ৰ",
+     "চ্যুতি তল",
+     "ভূমিকম্পপ্ৰৱণ অঞ্চল"
+    ],
+    "key": "B",
+    "answer": "উপকেন্দ্ৰ",
+    "solution": "ভূগৰ্ভত ভূমিকম্পৰ কেন্দ্ৰৰ পৰা উলম্বভাৱে ওপৰলৈ ৰেখা টানিলে ভূ-পৃষ্ঠত পোৱা বিন্দুটোৱেই উপকেন্দ্ৰ। কেন্দ্ৰত শিলৰ ভাঙন আৰম্ভ হয়। চ্যুতি তলৰ কাষেৰে শিলৰ খণ্ড সৰে আৰু ভূমিকম্পপ্ৰৱণ অঞ্চল বুলিলে বহল এলেকা বুজায়। মানচিত্ৰত নিৰ্দিষ্ট বিন্দুটো দেখুৱাবলৈ উপকেন্দ্ৰ ব্যৱহাৰ কৰা হয়।"
+   },
+   "source": {
+    "url": "https://www.usgs.gov/media/images/epicenter-hypocentergif",
+    "quote": "on the earth's surface vertically above the hypocenter"
+   },
+   "derivation": "The epicentre is located by projecting the underground focus vertically to the surface. The focus is where rupture begins, the fault plane is the surface along which rocks slip and a seismic zone describes a wider region. Only the epicentre is the specified point on a map."
+  },
+  {
+   "q": 183,
+   "change": "replaced repeat with a different exercise",
+   "old": {
+    "stem": "Under the four-zone seismic map used in the Assam State Disaster Management Plan of 2022, which zone covers Assam?",
+    "options": [
+     "zone II only",
+     "zone III only",
+     "Zone V",
+     "zone I"
+    ],
+    "key": "C",
+    "answer": "Zone V",
+    "solution": "The 2022 state plan places Assam in Zone V, the highest hazard class on its four-zone map. The classification informs earthquake-resistant construction. The Shillong Plateau earthquake of 1897 and the Assam–Tibet earthquake of 1950 were distinct events. A seismic zone describes expected shaking for building design. Magnitude measures the energy released by an individual earthquake."
+   },
+   "new": {
+    "stem": "During strong shaking, loose waterlogged sand on a river plain temporarily loses strength and behaves like a liquid. What is this process?",
+    "options": [
+     "Weathering",
+     "Deposition",
+     "Liquefaction",
+     "Evaporation"
+    ],
+    "key": "C",
+    "answer": "Liquefaction",
+    "solution": "Liquefaction occurs when shaking raises water pressure between loosely packed grains, weakening their contact. The ground may settle under buildings. Weathering breaks down rock, deposition leaves transported sediment in place and evaporation turns water into vapour. Temporary loss of soil strength distinguishes liquefaction."
+   },
+   "assamese": {
+    "stem": "প্ৰবল কম্পনত নদীৰ সমভূমিৰ পানীৰে সংপৃক্ত ঢিলা বালিয়ে সাময়িকভাৱে শক্তি হেৰুৱাই তৰলৰ দৰে আচৰণ কৰে। এই প্ৰক্ৰিয়াক কি বোলে?",
+    "options": [
+     "বতৰৰ প্ৰভাৱত শিলৰ ক্ষয়",
+     "অৱক্ষেপণ",
+     "তৰলীকৰণ",
+     "বাষ্পীভৱন"
+    ],
+    "key": "C",
+    "answer": "তৰলীকৰণ",
+    "solution": "কম্পনৰ ফলত ঢিলা বালিৰ কণাবোৰৰ মাজত পানীৰ চাপ বাঢ়িলে কণাবোৰৰ সংযোগ দুৰ্বল হয় আৰু তৰলীকৰণ ঘটে। ফলত ঘৰৰ তলৰ মাটি বহিব পাৰে। বতৰৰ প্ৰভাৱত শিল ভাঙে, অৱক্ষেপণত পলস জমা হয় আৰু বাষ্পীভৱনত পানী ভাপ হয়। ইয়াত মাটিয়ে সাময়িকভাৱে শক্তি হেৰুৱাইছে।"
+   },
+   "source": {
+    "url": "https://www.usgs.gov/news/science-snippet/earthword-liquefaction",
+    "quote": "loose sand and silt that is saturated with water"
+   },
+   "derivation": "Liquefaction occurs when shaking raises water pressure between loosely packed grains, weakening their contact. The ground may settle under buildings. Weathering breaks down rock, deposition leaves transported sediment in place and evaporation turns water into vapour. Temporary loss of soil strength distinguishes liquefaction."
+  }
+ ]
+}
