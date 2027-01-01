@@ -52,5 +52,30 @@
  "notes": [
   "No key was changed: all 185 answers match their fetched sentence or the stated rule."
  ],
- "final_state": "179 rows, every answer traced, every sentence rebuilt."
+ "final_state": "179 rows, every answer traced, every sentence rebuilt.",
+ "explanation_review": {
+  "base": "87555ca31404c1976bf04ec1d62b8adac974234e",
+  "target_count": 179,
+  "key_check": {
+   "compared_with_options": 179,
+   "position_changes": 1,
+   "method": "Compared keyed choices with the bilingual solution set and earlier material. Targeted source review for corrections. Positions and item numbers below start at one."
+  },
+  "wrong_keys": [
+   32
+  ],
+  "revised_options_or_key": [
+   32
+  ],
+  "revised_stems": [
+   137
+  ],
+  "revised_english_stems": [
+   137
+  ],
+  "references": {
+   "32": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=2",
+   "137": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=2"
+  }
+ }
 }
