@@ -7514,18 +7514,39 @@
     return result;
   }
 
+  // Keep the full book title and department list on the study pages.
+  const comboMockTitle = { en: "Assam Police Combo", as: "অসম আৰক্ষী কম্বো" };
+
   function renderExamWiseComingSoon(main, exam) {
-    const titleEn = ebkLang(exam.title, "en");
-    const titleAs = ebkLang(exam.title, "as");
+    const combo = exam.id === "assam-police-combo";
+    const titleEn = combo ? comboMockTitle.en : ebkLang(exam.title, "en");
+    const titleAs = combo ? comboMockTitle.as : ebkLang(exam.title, "as");
     const subEn = ebkLang(exam.subtitle, "en");
-    main.innerHTML = `
+    const header = `
       <div class="page-head">
         <nav class="breadcrumb">
           <a href="${isAssamesePath() ? "/as/" : "/"}">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
           <a href="${mockHref("/exam-wise-mock-test")}">${t("mock.examwise.title")}</a><span class="bc-sep">/</span>
-          <span>${escapeHtml(titleEn)}</span>
+          <span>${escapeHtml(combo && isAssamesePath() ? titleAs : titleEn)}</span>
         </nav>
-      </div>
+      </div>`;
+    if (combo) {
+      const isAs = isAssamesePath();
+      main.innerHTML = header + `
+        <div class="exw-hero" style="--c:${examColor(exam)}">
+          <span class="exw-hero-thumb"><img src="${escapeHtml(exam.logo || exam.cover)}" alt="" decoding="async"></span>
+          <div class="exw-hero-body">
+            <span class="exw-hero-chip">${escapeHtml(t("exams.comingSoon"))}</span>
+            <h1 class="exw-hero-title">${isAs ? titleAs : titleEn}</h1>
+            <span class="exw-hero-sub">${isAs ? "মক টেষ্টৰ প্ৰশ্নকাকত প্ৰস্তুত কৰি থকা হৈছে।" : "Mock papers are being prepared."}</span>
+            <div class="exw-hero-stats">
+              <a class="exw-stat" href="${mockHref("/exam-wise-mock-test/")}"><span aria-hidden="true">←</span><b>${isAs ? "আন মক টেষ্টসমূহ" : "Other mock tests"}</b></a>
+            </div>
+          </div>
+        </div>`;
+      return;
+    }
+    main.innerHTML = header + `
       <div class="exam-soon-panel" style="--ebk:${examColor(exam)}">
         <span class="exam-soon-ico">${EXAM_SECTION_ICONS.default}</span>
         <h1>${escapeHtml(titleEn)}${titleAs && titleAs !== titleEn ? ` <span class="exam-soon-as">${escapeHtml(titleAs)}</span>` : ""}</h1>
@@ -7546,10 +7567,11 @@
       const nSets = (counts[e.id] && counts[e.id].sets.length) || 0;
       const available = nSets > 0;
       const nQ = (counts[e.id] && counts[e.id].questions) || 100;
-      const titleEn = ebkLang(e.title, "en");
-      const titleAs = ebkLang(e.title, "as");
+      const combo = e.id === "assam-police-combo";
+      const titleEn = combo ? comboMockTitle.en : ebkLang(e.title, "en");
+      const titleAs = combo ? comboMockTitle.as : ebkLang(e.title, "as");
       const subEn = ebkLang(e.subtitle, "en");
-      const subAs = ebkLang(e.subtitle, "as");
+      const subAs = combo ? "" : ebkLang(e.subtitle, "as");
       const logo = e.logo ? String(e.logo) : (e.cover ? String(e.cover) : "");
       const href = mockHref(`/exam-wise-mock-test/${encodeURIComponent(e.id)}/`);
       const fallback = `<span class="exw-thumb-fallback" aria-hidden="true">${escapeHtml(e.icon || titleEn.slice(0, 3).toUpperCase())}</span>`;
@@ -7561,6 +7583,7 @@
         : `<span class="exw-badge exw-badge-soon">${escapeHtml(t("exams.comingSoon"))}</span>`;
       const meta = available
         ? escapeHtml(tf("mock.examwise.fullPaperMetaSets", { n: nQ, s: nSets }))
+        : combo ? (isAssamesePath() ? "সম্পূৰ্ণ প্ৰশ্নকাকতৰ মক টেষ্ট" : "Full paper mock test")
         : escapeHtml(subEn || t("exams.comingSoon"));
       return `
         <a class="exw-card reveal ${available ? "" : "is-soon"}" style="--c:${examColor(e)}" data-delay="${i * 50}" href="${href}">
