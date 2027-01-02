@@ -2030,6 +2030,15 @@
     state.lang = isAssamesePath() ? "as" : "en";
     document.body.setAttribute("data-lang", state.lang);
 
+    // The header persists during in-app navigation. Keep the language switch
+    // on the current GK section and clear its topic when leaving the quiz.
+    const switchLink = document.querySelector(".desktop-lang-toggle a[hreflang]");
+    if (switchLink && (segs[0] === "mock-test" && segs[1] === "gk" ||
+        switchLink.hasAttribute("data-gk-switch"))) {
+      switchLink.href = counterpartUrl() + location.search;
+      switchLink.toggleAttribute("data-gk-switch", segs[0] === "mock-test" && segs[1] === "gk");
+    }
+
     if (segs.length === 0) return renderHome(main);
     if (segs[0] === "category") {
       const cat = state.categories.find((c) => c.id === segs[1]);
@@ -7144,6 +7153,22 @@
     return matched;
   }
 
+  // This study bank contains short answers. Keep those answers authoritative
+  // and load only the extra choices for the quiz, matched by question, not order.
+  async function governorMockOptions(questions) {
+    if (questions.every(q => q.options || q.options_en)) return questions;
+    const res = await fetch("/data/mock-options/gk/assam-governors.json", { cache: "no-store" });
+    if (!res.ok) throw new Error("Governor mock options unavailable");
+    const choices = await res.json();
+    return questions.map(q => {
+      if (q.options || q.options_en) return q;
+      const other = choices[q.q?.en];
+      if (!Array.isArray(other) || other.length !== 3 || !q.a?.en || !q.a?.as) return q;
+      const options = shuffle([...other, q.a]);
+      return { ...q, options, correct: options.indexOf(q.a) };
+    });
+  }
+
   async function collectQuestionsForMock(cat, subId, secId, topicId) {
     const matchedTopics = getTopicsForMockFilter(cat, subId, secId, topicId);
     if (!matchedTopics.length) return [];
@@ -7157,9 +7182,13 @@
     );
 
     const rawList = [];
-    results.forEach((r) => {
-      if (!r || !r.d) return;
-      const list = Array.isArray(r.d) ? r.d : (Array.isArray(r.d.questions) ? r.d.questions : []);
+    for (const r of results) {
+      if (!r || !r.d) continue;
+      let list = Array.isArray(r.d) ? r.d : (Array.isArray(r.d.questions) ? r.d.questions : []);
+      if (cat.id === "gk" && r.rec.topic.id === "assam-governors") {
+        try { list = await governorMockOptions(list); }
+        catch (e) { console.warn("Could not load governor mock options", e); }
+      }
       list.forEach((qItem) => {
         const qTextObj = {
           en: extractField(qItem, "question", "en"),
@@ -7205,6 +7234,11 @@
           correctIdx = qItem.answer;
         }
 
+        if (cat.id === "gk" && topicId) {
+          correctIdx = getCorrectOptionIndex(qItem);
+          if (correctIdx < 0 || correctIdx >= optionsList.length || optionsList.length < 2 ||
+              !qTextObj.en || !qTextObj.as || optionsList.some(o => !o.en || !o.as)) return;
+        }
         rawList.push({
           q: qTextObj,
           a: aTextObj,
@@ -7216,7 +7250,7 @@
           catId: r.rec.cat.id,
         });
       });
-    });
+    }
 
     return rawList;
   }
@@ -7356,6 +7390,15 @@
     const secId = segs[3];
     const topicId = segs[4];
 
+    if (catId === "gk") {
+      // Old shared start links carry no topic. Offer the GK picker instead
+      // of treating "start" as a subcategory with an empty bank.
+      if (subId === "start") {
+        history.replaceState(null, "", mockHref("/mock-test/gk/"));
+        return renderMockSubcategoryPicker(main, cat);
+      }
+    }
+
     if (subId && subId.startsWith("topic-") || segs.includes("start")) {
       return renderMockSetup(main, cat, subId, secId, topicId);
     }
@@ -7384,6 +7427,12 @@
 
       const sec = (sub.sections || []).find((sc) => sc.id === secId);
       if (sec && sec.topics && sec.topics.length) {
+        // The section has a real HTML file in both languages. A query keeps
+        // refresh, shared links and language switches on that same file.
+        const selected = new URLSearchParams(location.search).get("topic");
+        if (catId === "gk" && selected && sec.topics.some(tp => tp.id === selected)) {
+          return renderMockSetup(main, cat, sub.id, sec.id, selected);
+        }
         return renderMockTopicPicker(main, cat, sub, sec);
       }
       return renderMockSetup(main, cat, subId, secId, null);
@@ -8314,6 +8363,7 @@
 
   function renderMockTopicPicker(main, cat, sub, sec) {
     const topics = sec.topics || [];
+    const base = mockHref(`/mock-test/${cat.id}/${sub.id}/${sec.id}/`);
     main.innerHTML = `
       <div class="page-head">
         <nav class="breadcrumb">
@@ -8324,7 +8374,7 @@
           <span>${escapeHtml(localized(sec.name))}</span>
         </nav>
         <h1>${escapeHtml(localized(sec.name))}</h1>
-        <p class="page-desc">Select a topic to start your mock test.</p>
+        <p class="page-desc">${isAssamesePath() ? "মক টেষ্ট আৰম্ভ কৰিবলৈ এটা বিষয় বাছি লওক।" : "Select a topic to start your mock test."}</p>
       </div>
       <section class="section" style="padding-bottom:40px;">
         ${mockTopicsHead(localized(sec.name))}
@@ -8332,12 +8382,12 @@
           ${topics.map((tp, i) => {
             const nm = bilingualName(tp.name);
             return mockTileHTML({
-              href: mockHref(`/mock-test/${cat.id}/start`),
+              href: cat.id === "gk" ? base + "?topic=" + encodeURIComponent(tp.id) : mockHref(`/mock-test/${cat.id}/start`),
               catId: cat.id,
               id: tp.id,
               en: nm.en,
               as: nm.as,
-              meta: "Take Mock Test",
+              meta: isAssamesePath() ? "মক টেষ্ট দিয়ক" : "Take Mock Test",
               delay: i * 40
             });
           }).join("")}
@@ -8529,6 +8579,21 @@
           }).join("")}
         </div>
       </section>`;
+    // Keep the numbered papers and make topic practice reachable from the
+    // same GK menu, including after client-side navigation.
+    if (cat.id === "gk" && sub.sections?.length) {
+      const cards = sub.sections.filter(sec => sec.topics?.length).map(sec => {
+        const nm = bilingualName(sec.name);
+        return mockTileHTML({
+          href: mockHref(`/mock-test/gk/${sub.id}/${sec.id}/`),
+          catId: cat.id, id: sec.id, en: nm.en, as: nm.as,
+          meta: isAssamesePath() ? `${sec.topics.length}টা বিষয়` : `${sec.topics.length} topics`
+        });
+      });
+      main.insertAdjacentHTML("beforeend", `<section class="section">
+        <h2>${isAssamesePath() ? "বিষয় অনুসৰি মক টেষ্ট" : "Mock tests by topic"}</h2>
+        <div class="mt-tile-grid">${cards.join("")}</div></section>`);
+    }
     observeReveals();
   }
 
@@ -8835,9 +8900,13 @@
   }
 
   async function renderMockSetup(main, cat, subId, secId, topicId) {
+    const topicTest = cat.id === "gk" && !!topicId;
+    const as = topicTest && isAssamesePath();
     main.innerHTML = `<div class="loader"><div class="spinner"></div><p>${t("mock.loading")}</p></div>`;
+    const loader = main.firstElementChild;
 
     const pool = await collectQuestionsForMock(cat, subId, secId, topicId);
+    if (loader !== main.firstElementChild) return;
     if (!pool.length) {
       main.innerHTML = `
         <div class="qa-empty" style="padding:60px 20px;">
@@ -8848,15 +8917,19 @@
       return;
     }
 
-    state.mock = { cat, subId: subId || null, pool, configured: false, count: 0, testLang: cat.id === "english" ? "en" : "as" };
+    const title = localized(topicTest ? pool[0].topicTitle : cat.name);
+    const testLang = topicTest ? state.lang : (cat.id === "english" ? "en" : "as");
+    state.mock = { cat, subId: subId || null, pool, configured: false, count: 0, testLang };
+    if (topicTest) state.mock.setInfo = { title, subject: localized(cat.name) };
     const counts = [10, 20, 50, 100].filter((n) => n <= pool.length);
     if (!counts.includes(pool.length)) counts.push(pool.length);
 
     main.innerHTML = `
       <div class="page-head">
         <nav class="breadcrumb"><a href="${isAssamesePath() ? "/as/" : "/"}">Home</a><span class="bc-sep">/</span><a href="${mockHref("/mock-test")}">Mock Test</a><span class="bc-sep">/</span><span>${escapeHtml(localized(cat.name))}</span></nav>
-        <h1>${t("mock.setup.title")}</h1>
-        <p class="page-desc">${escapeHtml(localized(cat.name))} • ${pool.length} ${t("mock.questions")}</p>
+        <h1>${topicTest ? escapeHtml(title) : t("mock.setup.title")}</h1>
+        <p class="page-desc">${escapeHtml(localized(cat.name))} • ${pool.length} ${tc("mock.questions")}</p>
+        ${topicTest ? `<a href="${mockHref(`/mock-test/gk/${subId}/${secId}/`)}">← ${as ? "আন বিষয় বাছক" : "Choose another topic"}</a>` : ""}
       </div>
 
       <div class="setup-panel">
@@ -8864,7 +8937,7 @@
           <span class="mock-ico" style="background:${catColor(cat.id)};width:40px;height:40px;border-radius:11px;">${catIconHTML(cat.id)}</span>
           <b>${escapeHtml(localized(cat.name))} Mock Test</b>
         </div>
-        <p class="sp-sub">Configure your test settings below.</p>
+        <p class="sp-sub">${as ? "প্ৰশ্নৰ ভাষা আৰু সংখ্যা বাছি লওক।" : "Configure your test settings below."}</p>
         <p style="margin-top:18px;font-weight:700;font-size:.9rem;">Select Question Language / প্ৰশ্নৰ ভাষা:</p>
         <div class="lang-switch" style="margin-top:8px; display:inline-flex; width:100%;">
           <button type="button" class="lang-btn ${state.mock.testLang === "as" ? "active" : ""}" data-mocklang="as" style="flex:1; padding:10px; font-weight:700;">অসমীয়া (Assamese)</button>
@@ -8876,10 +8949,10 @@
           ${counts.map((n, i) => `<button type="button" data-count="${n}" class="${i === 0 ? "active" : ""}">${n}</button>`).join("")}
         </div>
 
-        <button class="btn btn-begin" id="mock-begin-btn">${t("mock.begin")}</button>
+        <button class="btn btn-begin" id="mock-begin-btn">${tc("mock.begin")}</button>
         <div class="setup-note">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
-          <span>Stopwatch Timer will track your total time taken. Instant grading on final submission.</span>
+          <span>${as ? "সময় গণনা হ’ব। উত্তৰ জমা দিয়াৰ লগে লগে ফলাফল পাব।" : "The timer tracks your total time. Submit the test to see your score."}</span>
         </div>
       </div>`;
 
@@ -8903,10 +8976,11 @@
 
     $("#mock-begin-btn").addEventListener("click", () => {
       showModalPopup({
-        title: "Start Mock Test?",
-        message: `You are about to start a ${selected} question test in ${state.mock.testLang === "as" ? "অসমীয়া" : "English"}. Do you want to proceed?`,
-        confirmText: "Start Test",
-        cancelText: "Cancel",
+        title: as ? "মক টেষ্ট আৰম্ভ কৰিবনে?" : "Start Mock Test?",
+        message: as ? `${state.mock.testLang === "as" ? "অসমীয়াত" : "ইংৰাজীত"} ${selected}টা প্ৰশ্নৰ পৰীক্ষা আৰম্ভ কৰিবনে?`
+          : `Start a ${selected}-question test in ${state.mock.testLang === "as" ? "অসমীয়া" : "English"}?`,
+        confirmText: as ? "আৰম্ভ কৰক" : "Start Test",
+        cancelText: as ? "বাতিল কৰক" : "Cancel",
         onConfirm: () => startMock(selected)
       });
     });
@@ -9026,7 +9100,9 @@
     if (m.introPending) {
       m.introPending = false;
       armMockBackGuard();
-      showMockIntro(() => startMockTimer());
+      showMockIntro(() => {
+        if (state.mock === m && m.started && !m.timerId) startMockTimer();
+      });
     } else {
       if (!m.timerId) startMockTimer();
       armMockBackGuard();
