@@ -733,6 +733,9 @@ function buildHubPage() {
 
   const cards = hubOrderedExams().map((e) => {
     const available = examIsLive(e);
+    const combo = e.id === "assam-police-combo";
+    const title = combo ? "Assam Police Combo" : loc(e.title);
+    const titleAs = combo ? "অসম আৰক্ষী কম্বো" : locAs(e.title);
     const nSets = available ? examMockSets(e.id).length : 0;
     const color = examColorHex(e);
     const logo = e.logo && fs.existsSync(path.join(ROOT, String(e.logo).replace(/^\//, ""))) ? String(e.logo) : "";
@@ -745,7 +748,7 @@ function buildHubPage() {
     const badge = available
       ? `<span class="exw-badge exw-badge-live">Live</span>`
       : `<span class="exw-badge exw-badge-soon">Coming Soon</span>`;
-    const meta = available ? `${examQuestionCount(e.id)}-question full paper × ${nSets} sets` : escapeHtml(loc(e.subtitle) || "Coming Soon");
+    const meta = available ? `${examQuestionCount(e.id)}-question full paper × ${nSets} sets` : escapeHtml(combo ? "Full paper mock test" : loc(e.subtitle) || "Coming Soon");
     const href = `/exam-wise-mock-test/${encodeURIComponent(e.id)}`;
     /* An exam that is not live renders as a plain tile, not a link. Its
        "Coming Soon" page was removed: an under-construction page is a
@@ -753,8 +756,8 @@ function buildHubPage() {
        would be worse than showing the tile without a destination. */
     const inner = `<span class="exw-thumb">${thumb}${badge}</span>
         <span class="exw-body">
-          <span class="exw-title">${escapeHtml(loc(e.title))}</span>
-          ${locAs(e.title) && locAs(e.title) !== loc(e.title) ? `<span class="exw-as">${escapeHtml(locAs(e.title))}</span>` : ""}
+          <span class="exw-title">${escapeHtml(title)}</span>
+          ${titleAs && titleAs !== title ? `<span class="exw-as">${escapeHtml(titleAs)}</span>` : ""}
           <span class="exw-meta">${meta}</span>
         </span>${available ? `
         <span class="exw-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>` : ""}`;
