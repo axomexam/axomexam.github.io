@@ -262,7 +262,8 @@ const EXAM_HUB_ORDER = [
   "dhs-dme-grade-4",
   "guwahati-hc",
 ];
-const examIsLive = (e) => e.status === "available" && (e.sections || []).length;
+// A published book can still be waiting for its first mock paper.
+const examIsLive = (e) => e.status === "available" && (e.sections || []).length && examMockSets(e.id).length > 0;
 const examHubRank = (e) => {
   if (!examIsLive(e)) return 1000;
   const i = EXAM_HUB_ORDER.indexOf(e.id);
@@ -731,7 +732,7 @@ function buildHubPage() {
   const head = setHead(shell.preLD, { title, desc, url, ogDesc: desc });
 
   const cards = hubOrderedExams().map((e) => {
-    const available = e.status === "available" && (e.sections || []).length;
+    const available = examIsLive(e);
     const nSets = available ? examMockSets(e.id).length : 0;
     const color = examColorHex(e);
     const logo = e.logo && fs.existsSync(path.join(ROOT, String(e.logo).replace(/^\//, ""))) ? String(e.logo) : "";

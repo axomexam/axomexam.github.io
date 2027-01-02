@@ -46,14 +46,12 @@
   const MAX_MOCK_SETS = 20;
   /* Minimum number of set cards to show once at least one set exists */
   const DEFAULT_VISIBLE_SETS = 5;
-  /* Exam-wise mock tests go live one exam at a time: an exam is playable once
-     its section-wise paper blueprint (data/exam-mock-sets/blueprints/<id>.json)
-     is published. Exams not listed here keep the bilingual "we'll be back in
-     1-2 hours" notice. Set EXAM_WISE_FORCE_UPGRADE to true to take the whole
-     portal down again without touching the list. */
+  /* Only list mocks with published papers. A book can be available before
+     its mock tests. Keep unpublished mocks separate from temporary outages. */
   const EXAM_WISE_FORCE_UPGRADE = false;
   const EXAM_WISE_LIVE = ["assam-police-si", "assam-police", "adre-grade-3", "adre-grade-4", "dhs-dme", "dhs-dme-technical", "dhs-dme-grade-4", "rrb-ntpc"];
-  const examWiseIsLive = (id) => !EXAM_WISE_FORCE_UPGRADE && EXAM_WISE_LIVE.indexOf(id) !== -1;
+  const examWisePublished = (exam) => examIsAvailable(exam) && EXAM_WISE_LIVE.includes(exam.id);
+  const examWiseIsLive = (id) => !EXAM_WISE_FORCE_UPGRADE && EXAM_WISE_LIVE.includes(id);
   /* Curated hub order. Live exams follow this priority (any live exam not
      listed ranks after those that are); every Coming Soon exam is pushed to
      the end, so it can never sit above a live paper. An exam takes its slot
@@ -63,7 +61,7 @@
     .map((e, i) => ({ e, i }))
     .sort((a, b) => {
       const rank = (x) => {
-        if (!examIsAvailable(x.e)) return 1000;
+        if (!examWisePublished(x.e)) return 1000;
         const j = EXAM_HUB_ORDER.indexOf(x.e.id);
         return j === -1 ? 500 : j;
       };
@@ -1606,8 +1604,8 @@
       return;
     }
     // A client-side route change keeps the previous page's ad loader alive.
-    // Load a fresh document when entering or leaving an unfinished study book.
-    if (isHeldBookPath(location.pathname) !== isHeldBookPath(new URL(url, location.href).pathname)) {
+    // Load a fresh document at the boundary of ad-free books and mock pages.
+    if (isHeldContentPath(location.pathname) !== isHeldContentPath(new URL(url, location.href).pathname)) {
       window.location.assign(url);
       return;
     }
@@ -5170,7 +5168,9 @@
     return !!(exam && EXAM_BOOKS_READY.indexOf(exam.id) !== -1 && (exam.sections || []).length);
   }
 
-  function isHeldBookPath(pathname) {
+  function isHeldContentPath(pathname) {
+    const mock = /^\/(?:as\/)?exam-wise-mock-test\/([^/]+)/.exec(pathname);
+    if (mock) return !EXAM_WISE_LIVE.includes(mock[1]) && examIsAvailable(findExam(mock[1]));
     const match = /^\/(?:as\/)?exams\/([^/]+)/.exec(pathname);
     if (!match || EXAM_BOOKS_READY.includes(match[1])) return false;
     // Keep the virtual Coming Soon cards without published books in the SPA.
@@ -7456,7 +7456,7 @@
        /exam-wise-mock-test/<exam>/set-N/             setup + start        */
 
   function examWiseAvailableExams() {
-    return (state.exams || []).filter((e) => examIsAvailable(e));
+    return (state.exams || []).filter(examWisePublished);
   }
 
   async function handleExamWiseMockRouting(main, segs) {
@@ -7470,7 +7470,7 @@
 
     const exam = findExam(examId);
     if (!exam) return render404(main);
-    if (!examIsAvailable(exam)) return renderExamWiseComingSoon(main, exam);
+    if (!examWisePublished(exam)) return renderExamWiseComingSoon(main, exam);
 
     const setMatch = setSeg && /^set-(\d+)$/.exec(setSeg);
     if (setMatch) {
@@ -7539,19 +7539,19 @@
   async function renderExamWisePicker(main) {
     const exams = orderExamWiseHub(state.exams || []);
     const counts = {};
-    await Promise.all(exams.filter((e) => examIsAvailable(e)).map(async (e) => {
+    await Promise.all(exams.filter(examWisePublished).map(async (e) => {
       counts[e.id] = await detectExamMockSets(e.id);
     }));
     const cards = exams.map((e, i) => {
-      const available = examIsAvailable(e);
       const nSets = (counts[e.id] && counts[e.id].sets.length) || 0;
+      const available = nSets > 0;
       const nQ = (counts[e.id] && counts[e.id].questions) || 100;
       const titleEn = ebkLang(e.title, "en");
       const titleAs = ebkLang(e.title, "as");
       const subEn = ebkLang(e.subtitle, "en");
       const subAs = ebkLang(e.subtitle, "as");
       const logo = e.logo ? String(e.logo) : (e.cover ? String(e.cover) : "");
-      const href = mockHref(`/exam-wise-mock-test/${encodeURIComponent(e.id)}`);
+      const href = mockHref(`/exam-wise-mock-test/${encodeURIComponent(e.id)}/`);
       const fallback = `<span class="exw-thumb-fallback" aria-hidden="true">${escapeHtml(e.icon || titleEn.slice(0, 3).toUpperCase())}</span>`;
       const thumb = logo
         ? `${fallback}<img class="exw-thumb-img" src="${escapeHtml(logo)}" alt="${escapeHtml(examLogoAlt(e, state.lang))}" loading="lazy" decoding="async" onerror="this.remove()">`
@@ -7633,6 +7633,7 @@
     const subAs = ebkLang(exam.subtitle, "as");
     const detected = await detectExamMockSets(exam.id);
     const sets = detected.sets;
+    if (!sets.length) return renderExamWiseComingSoon(main, exam);
     const nQuestions = detected.questions || 100;
     const visible = Math.max(DEFAULT_VISIBLE_SETS, ...(sets.length ? sets : [0]));
     const existing = new Set(sets);
