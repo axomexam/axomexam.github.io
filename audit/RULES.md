@@ -572,6 +572,7 @@ Ledger entry shape:
 | 44 | `gk/bhakti-sufi-movements.json` | 50 | 3 | 0 | 0 | 14 | PASS | OK 50/50 | `report-batch-44.md` |
 | 45 | `gk/bhauma-asura-dynasty.json` | 20 | 4 | 3 | 0 | 20 | PASS | OK 20/20 | `report-batch-45.md` |
 | 46 | `gk/bihu-festival.json` | 4 | 1 | 3 | 0 | 1 | PASS | OK 4/4 | `report-batch-46.md` |
+| 46 revisit | `gk/bihu-festival.json` | 25 | 0 | 0 | 4 | 0 | PASS | OK 25/25 | [Expansion](report-bihu-festival-expansion.md) |
 | 47 | `gk/danava-dynasty.json` | 18 | 0 | 8 | 0 | 18 | PASS | OK 18/18 | `report-batch-47.md` |
 | 48 | `gk/chutiya-kingdom.json` | 40 | 9 | 40 | 0 | 40 | PASS | OK 38/40 | `report-batch-48.md` |
 | 49 | `gk/kachari-kingdom.json` | 40 | 8 | 40 | 0 | 40 | PASS | OK 39/40 | `report-batch-49.md` |

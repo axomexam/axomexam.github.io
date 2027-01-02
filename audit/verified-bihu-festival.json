@@ -1,66 +1,707 @@
 {
   "batch": 46,
   "file": "data/content/gk/bihu-festival.json",
-  "questions": 4,
-  "verified_on": "2026-12-15",
-  "shape": "small multiple-choice bank in the question_en/answer_en shape: 4 questions on the Bihu festival",
-  "method": "All 4 questions were read with their answer and checked against the Bihu, Bohag Bihu and Magh Bihu articles.",
+  "questions": 25,
+  "verified_on": "2027-01-02",
+  "shape": "Four paired options and a zero-based answer index",
+  "method": "Each row uses a subject reference as the primary source. Background reading is listed separately. Row indices start at zero.",
+  "key_check": "All 25 keys and 100 paired choices reviewed. Retained the 4 existing keys and their options, added 21 new keys. No incorrect existing key.",
+  "wrong_keys": 0,
   "counts": {
-    "high_risk_claims": 4,
-    "confirmed_by_source": 4,
+    "high_risk_claims": 25,
+    "confirmed_by_source": 25,
     "definitional_or_general": 0,
-    "corrected": 1,
-    "note": "Only one factual defect, in the Kati Bihu question, plus three answer fields that carried an alias the options do not have."
+    "corrected": 0,
+    "added": 21
   },
-  "corrected": [
-    {
-      "q": 3,
-      "claim": "the stem said Kati Bihu is observed at the time of transplantation of paddy",
-      "now": "the stem says it is observed when the paddy is growing and the granaries are almost empty",
-      "why": "The Bihu article describes Kati Bihu as falling when 'the paddy in the fields are in the growing stage and the granaries of the farmers are almost empty'. Transplanting is over by mid-October.",
-      "source": "https://en.wikipedia.org/wiki/Bihu"
-    }
-  ],
-  "defects_found": [
-    {
-      "kind": "FACT",
-      "questions": 1,
-      "detail": "Kati Bihu was tied to transplantation instead of the growing stage.",
-      "fix": "Stem and both explanations corrected."
-    },
-    {
-      "kind": "STRUCT",
-      "questions": 3,
-      "detail": "answer_en and answer_as carried an alias the option does not have, for example 'Bohag Bihu (Rongali Bihu)' against the option 'Bohag Bihu (Rongali)'.",
-      "fix": "Answer fields now repeat the keyed option exactly."
-    }
-  ],
-  "integrity": "4 questions, 4 options each, no question removed, format byte-identical to HEAD.",
+  "integrity": "4 to 25 questions and 16 to 100 options. No removal. Two prompts clarified and four explanations expanded.",
   "confirmed": [
     {
       "q": 0,
-      "claim": "Assam has three Bihus, Rongali in April, Kongali in October or November and Bhogali in January",
-      "source": "https://en.wikipedia.org/wiki/Bihu"
+      "answer": "B",
+      "claim": "Three",
+      "answer_as": "তিনিটা",
+      "source": "https://assamtourism.gov.in/bihu-festival.php",
+      "references": [
+        "https://assam.gov.in/about-us/399"
+      ],
+      "background": "https://en.wikipedia.org/wiki/Bihu",
+      "words": {
+        "en": 57,
+        "as": 55
+      },
+      "evidence": "The annual observances align with Bohag, Kati and Magh. The seasonal names count the same festivals.",
+      "question": "How many Bihus are celebrated in Assam?",
+      "verdict": "confirmed"
     },
     {
       "q": 1,
-      "claim": "Rongali or Bohag Bihu celebrates the onset of the Assamese New Year around 14 to 15 April",
-      "source": "https://en.wikipedia.org/wiki/Bihu"
+      "answer": "C",
+      "claim": "Bohag Bihu (Rongali)",
+      "answer_as": "বহাগ বিহু (ৰঙালী)",
+      "source": "https://assamtourism.gov.in/bihu-festival.php",
+      "references": [
+        "https://assam.gov.in/about-us/399"
+      ],
+      "background": "https://en.wikipedia.org/wiki/Bohag_Bihu",
+      "words": {
+        "en": 53,
+        "as": 43
+      },
+      "evidence": "Bohag opens the Assamese year as well as the agricultural season. The Mising sowing festival is distinct.",
+      "question": "Which Bihu marks the Assamese New Year and the beginning of the farming season?",
+      "verdict": "confirmed"
     },
     {
       "q": 2,
-      "claim": "Uruka is the night before Magh Bihu, with Meji and community feasts",
-      "source": "https://en.wikipedia.org/wiki/Magh_Bihu"
+      "answer": "C",
+      "claim": "Magh Bihu (Bhogali)",
+      "answer_as": "মাঘ বিহু (ভোগালী)",
+      "source": "https://newsonair.gov.in/assam-celebrates-magh-bihu/",
+      "references": [
+        "https://assamtourism.gov.in/november.php",
+        "https://assamtourism.gov.in/bihu-festival.php"
+      ],
+      "background": "https://en.wikipedia.org/wiki/Magh_Bihu",
+      "words": {
+        "en": 56,
+        "as": 48
+      },
+      "evidence": "The communal meal at the Bhelaghar narrows the meaning of Uruka to the eve of Magh Bihu.",
+      "question": "Which festival features a community feast in a Bhelaghar on Uruka night?",
+      "verdict": "confirmed"
     },
     {
       "q": 3,
-      "claim": "Kati Bihu is the sombre Kongali Bihu of short supplies",
-      "source": "https://en.wikipedia.org/wiki/Bihu"
+      "answer": "B",
+      "claim": "Kati Bihu (Kongali)",
+      "answer_as": "কাতি বিহু (কঙালী)",
+      "source": "https://www.utsav.gov.in/view-event/kati-bihu-or-kangali-bihu",
+      "references": [
+        "https://assamtourism.gov.in/bihu-festival.php",
+        "https://assam.gov.in/about-us/399"
+      ],
+      "background": "https://en.wikipedia.org/wiki/Bihu",
+      "words": {
+        "en": 55,
+        "as": 46
+      },
+      "evidence": "Old stocks have dwindled while paddy is still growing at Kati. The stem no longer supplies the nickname.",
+      "question": "Which Bihu is observed when paddy is still growing in the fields and the previous harvest is nearly exhausted?",
+      "verdict": "confirmed"
+    },
+    {
+      "q": 4,
+      "answer": "D",
+      "claim": "Chot",
+      "answer_as": "চ’ত",
+      "source": "https://gyan.iitg.ac.in/server/api/core/bitstreams/bf6bb824-4675-4c4e-bdc2-d6c5187e5265/content#page=26",
+      "references": [
+        "https://www.utsav.gov.in/view-event/bohag-bihu-or-rangali-bihu",
+        "https://assam.gov.in/about-us/399"
+      ],
+      "background": "https://en.wikipedia.org/wiki/Bihu",
+      "words": {
+        "en": 52,
+        "as": 49
+      },
+      "evidence": "IIT Guwahati places the bathing of cattle on the final day of Chaut, also transliterated Chot.",
+      "question": "Goru Bihu falls on the last day of which Assamese month?",
+      "verdict": "confirmed"
+    },
+    {
+      "q": 5,
+      "answer": "A",
+      "claim": "Black gram and turmeric",
+      "answer_as": "মাটিমাহ আৰু হালধি",
+      "source": "https://assamtourism.gov.in/bihu-festival.php",
+      "references": [
+        "https://assam.gov.in/about-us/399",
+        "https://assamtourism.gov.in/cuisine.php"
+      ],
+      "background": "https://en.wikipedia.org/wiki/Bohag_Bihu",
+      "words": {
+        "en": 59,
+        "as": 50
+      },
+      "evidence": "Assam Tourism specifies raw turmeric and black gram for the bath, separate from the foods offered to cattle.",
+      "question": "Which pair is traditionally ground into a paste for bathing cattle on Goru Bihu?",
+      "verdict": "confirmed"
+    },
+    {
+      "q": 6,
+      "answer": "D",
+      "claim": "Manuh Bihu",
+      "answer_as": "মানুহ বিহু",
+      "source": "https://assam.gov.in/about-us/399",
+      "references": [
+        "https://assamtourism.gov.in/bihu-festival.php"
+      ],
+      "background": "https://en.wikipedia.org/wiki/Bohag_Bihu",
+      "words": {
+        "en": 53,
+        "as": 50
+      },
+      "evidence": "Manuh Bihu follows the day for cattle. The new year begins and younger people approach their elders.",
+      "question": "What is the day immediately after Goru Bihu called, when people wear new clothes and seek blessings from elders?",
+      "verdict": "confirmed"
+    },
+    {
+      "q": 7,
+      "answer": "C",
+      "claim": "Phulam gamosa",
+      "answer_as": "ফুলাম গামোচা",
+      "source": "https://museums.assam.gov.in/sites/default/files/swf_utility_folder/departments/museum_medhassu_in_oid_5/portlet/level_2/costumes_of_the_ahom_royalty.pdf#page=17",
+      "references": [
+        "https://assamtourism.gov.in/bihu-festival.php",
+        "https://asrlms.assam.gov.in/frontimpotentdata/asomi-product-japi",
+        "https://assam.gov.in/home.php/about-us/391",
+        "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/guwahati/bihu-dance.html"
+      ],
+      "background": "https://en.wikipedia.org/wiki/Gamosa",
+      "words": {
+        "en": 61,
+        "as": 46
+      },
+      "evidence": "The Directorate of Museums identifies the decorative gamosa presented at the spring festival as a Bihuwan.",
+      "question": "Which handwoven gift is traditionally called a Bihuwan when presented to an elder at Rongali Bihu?",
+      "verdict": "confirmed"
+    },
+    {
+      "q": 8,
+      "answer": "A",
+      "claim": "Courtyard",
+      "answer_as": "চোতাল",
+      "source": "https://repository.tribal.gov.in/bitstream/123456789/73787/1/AIRT_1988_0001_book.pdf#page=66",
+      "references": [
+        "https://assamtourism.gov.in/bihu-festival.php"
+      ],
+      "background": "https://en.wikipedia.org/wiki/Bihu",
+      "words": {
+        "en": 56,
+        "as": 47
+      },
+      "evidence": "The account of Husori in Tribes of Assam describes the visiting performers in household courtyards.",
+      "question": "In a traditional house-to-house Husori visit, where does the group usually perform for the family?",
+      "verdict": "confirmed"
+    },
+    {
+      "q": 9,
+      "answer": "B",
+      "claim": "Foxtail orchid",
+      "answer_as": "কপৌফুল",
+      "source": "https://lokbhavan.assam.gov.in/about-us/symbols-assam",
+      "references": [
+        "https://dpbck.ac.in/wp-content/uploads/2023/06/Celebration-of-International-Flower-Day.pdf#page=11"
+      ],
+      "background": "https://en.wikipedia.org/wiki/Rhynchostylis_retusa",
+      "words": {
+        "en": 54,
+        "as": 55
+      },
+      "evidence": "Lok Bhavan lists the foxtail orchid as the state flower. The botany reference documents its use in the hair.",
+      "question": "Which flower worn in the hair during Rongali Bihu is also the state flower of Assam?",
+      "verdict": "confirmed"
+    },
+    {
+      "q": 10,
+      "answer": "D",
+      "claim": "Mekhela",
+      "answer_as": "মেখেলা",
+      "source": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/guwahati/bihu-dance.html",
+      "references": [
+        "https://asrlms.assam.gov.in/frontimpotentdata/asomi-product-japi",
+        "https://museums.assam.gov.in/sites/default/files/swf_utility_folder/departments/museum_medhassu_in_oid_5/portlet/level_2/costumes_of_the_ahom_royalty.pdf#page=17"
+      ],
+      "background": "https://en.wikipedia.org/wiki/Mekhela_sador",
+      "words": {
+        "en": 55,
+        "as": 46
+      },
+      "evidence": "The lower garment is the mekhela. The accompanying chador covers the upper body.",
+      "question": "In a Bihu dancer’s traditional two-piece dress, which garment is wrapped around the waist and falls to the ankles?",
+      "verdict": "confirmed"
+    },
+    {
+      "q": 11,
+      "answer": "A",
+      "claim": "Buffalo horn",
+      "answer_as": "ম’হৰ শিং",
+      "source": "https://ndl.iitkgp.ac.in/ch_document/dsource/dsource/IN__D__1_D_R__3_P_F_M_I__622_623",
+      "references": [
+        "https://assam.gov.in/home.php/about-us/391",
+        "https://www.cbse.gov.in/cbsenew/ebooks/Dance-Folk_old.pdf#page=2"
+      ],
+      "background": "https://en.wikipedia.org/wiki/Pepa_(instrument)",
+      "words": {
+        "en": 57,
+        "as": 46
+      },
+      "evidence": "The horn section of the pepa comes from a buffalo. The pipe and bell are different parts.",
+      "question": "What is traditionally used to make the flared end of a pepa played at Bihu?",
+      "verdict": "confirmed"
+    },
+    {
+      "q": 12,
+      "answer": "C",
+      "claim": "Toka",
+      "answer_as": "টকা",
+      "source": "https://assam.gov.in/home.php/about-us/391",
+      "references": [
+        "https://www.cbse.gov.in/cbsenew/ebooks/Dance-Folk_old.pdf#page=2",
+        "https://ndl.iitkgp.ac.in/ch_document/dsource/dsource/IN__D__1_D_R__3_P_F_M_I__622_623"
+      ],
+      "background": "https://en.wikipedia.org/wiki/Toka_(instrument)",
+      "words": {
+        "en": 52,
+        "as": 47
+      },
+      "evidence": "The Assam State Portal identifies the split bamboo of the toka. The dance survey classifies it as a clapper.",
+      "question": "Which Bihu instrument keeps time by striking the two sides of a split bamboo stem together?",
+      "verdict": "confirmed"
+    },
+    {
+      "q": 13,
+      "answer": "B",
+      "claim": "Gogona",
+      "answer_as": "গগনা",
+      "source": "https://ndl.iitkgp.ac.in/ch_document/sahapedia/sahapedia/15277",
+      "references": [
+        "https://ndl.iitkgp.ac.in/ch_document/dsource/dsource/IN__D__1_D_R__3_P_F_M_I__622_623",
+        "https://www.cbse.gov.in/cbsenew/ebooks/Dance-Folk_old.pdf#page=2"
+      ],
+      "background": "https://en.wikipedia.org/wiki/Gogona",
+      "words": {
+        "en": 57,
+        "as": 44
+      },
+      "evidence": "The Sibsagar field photograph documents both playing the gogona at the lips and wearing it in the hair.",
+      "question": "Which small Bihu instrument can a dancer tuck into her hair and then hold to her lips to play by flicking its free end?",
+      "verdict": "confirmed"
+    },
+    {
+      "q": 14,
+      "answer": "D",
+      "claim": "Guwahati",
+      "answer_as": "গুৱাহাটী",
+      "source": "https://www.guinnessworldrecords.com/world-records/99323-largest-bihu-dance",
+      "references": [
+        "https://assamtourism.gov.in/bihu-festival.php"
+      ],
+      "background": "https://en.wikipedia.org/wiki/Bihu_dance",
+      "words": {
+        "en": 49,
+        "as": 46
+      },
+      "evidence": "The record authority names Guwahati. Assam Tourism gives the venue as Sarusajai. Accounts differ on the day and headcount, so only the city and month are used.",
+      "question": "Which city hosted the mass Bihu dance recognised by Guinness World Records in April 2023?",
+      "verdict": "confirmed"
+    },
+    {
+      "q": 15,
+      "answer": "B",
+      "claim": "A healthy crop",
+      "answer_as": "শস্যৰ মংগল",
+      "source": "https://assamtourism.gov.in/bihu-festival.php",
+      "references": [
+        "https://newsonair.gov.in/bulletins-detail/midday-news-213/",
+        "https://www.utsav.gov.in/view-event/kati-bihu-or-kangali-bihu"
+      ],
+      "background": "https://en.wikipedia.org/wiki/Bihu",
+      "words": {
+        "en": 60,
+        "as": 51
+      },
+      "evidence": "Kati field lamps accompany a prayer for the health and yield of the crop. No pest control effect is asserted.",
+      "question": "What do farmers traditionally pray for when lighting lamps in paddy fields during Kati Bihu?",
+      "verdict": "confirmed"
+    },
+    {
+      "q": 16,
+      "answer": "A",
+      "claim": "Tulsi",
+      "answer_as": "তুলসী",
+      "source": "https://assamtourism.gov.in/bihu-festival.php",
+      "references": [
+        "https://www.utsav.gov.in/view-event/kati-bihu-or-kangali-bihu"
+      ],
+      "background": "https://en.wikipedia.org/wiki/Bihu",
+      "words": {
+        "en": 57,
+        "as": 47
+      },
+      "evidence": "The courtyard practice places an earthen lamp at the base of a tulsi plant.",
+      "question": "At the foot of which plant do families traditionally light a lamp in the courtyard on Kati Bihu?",
+      "verdict": "confirmed"
+    },
+    {
+      "q": 17,
+      "answer": "C",
+      "claim": "Atop a tall bamboo pole",
+      "answer_as": "ওখ বাঁহৰ আগত",
+      "source": "https://newsonair.gov.in/bulletins-detail/midday-news-213/",
+      "references": [
+        "https://assamtourism.gov.in/bihu-festival.php"
+      ],
+      "background": "https://en.wikipedia.org/wiki/Bihu",
+      "words": {
+        "en": 52,
+        "as": 47
+      },
+      "evidence": "The akash banti is raised above the rice plants on a tall bamboo pole.",
+      "question": "Where is the lamp known as akash banti traditionally placed in a paddy field during Kati Bihu?",
+      "verdict": "confirmed"
+    },
+    {
+      "q": 18,
+      "answer": "D",
+      "claim": "Maghor Domahi",
+      "answer_as": "মাঘৰ দোমাহী",
+      "source": "https://newsonair.gov.in/assam-celebrates-magh-bihu/",
+      "references": [
+        "https://assamtourism.gov.in/bihu-festival.php",
+        "https://assam.gov.in/about-us/399"
+      ],
+      "background": "https://en.wikipedia.org/wiki/Magh_Bihu",
+      "words": {
+        "en": 53,
+        "as": 47
+      },
+      "evidence": "Akashvani lists Maghor Domahi as a name for Assam’s winter harvest celebration.",
+      "question": "Which of these is another traditional name for Assam’s winter harvest festival, Bhogali Bihu?",
+      "verdict": "confirmed"
+    },
+    {
+      "q": 19,
+      "answer": "A",
+      "claim": "Paddy straw",
+      "answer_as": "ধানখেৰ",
+      "source": "https://newsonair.gov.in/assam-celebrates-magh-bihu/",
+      "references": [],
+      "background": "https://en.wikipedia.org/wiki/Magh_Bihu",
+      "words": {
+        "en": 57,
+        "as": 47
+      },
+      "evidence": "Akashvani describes temporary shelters made with material from the harvested fields. The long stalks supply thatch.",
+      "question": "Which material left in the fields after the rice harvest is traditionally used to cover a Bhelaghar for Uruka?",
+      "verdict": "confirmed"
+    },
+    {
+      "q": 20,
+      "answer": "B",
+      "claim": "Early the next morning",
+      "answer_as": "পিছদিনা পুৱাই",
+      "source": "https://newsonair.gov.in/assam-celebrates-magh-bihu/",
+      "references": [
+        "https://assamtourism.gov.in/bihu-festival.php"
+      ],
+      "background": "https://en.wikipedia.org/wiki/Magh_Bihu",
+      "words": {
+        "en": 59,
+        "as": 47
+      },
+      "evidence": "The ritual fire is lit in the early morning after Uruka. Preparation of the structure occurs earlier.",
+      "question": "When is the Meji traditionally lit in relation to the Uruka feast?",
+      "verdict": "confirmed"
+    },
+    {
+      "q": 21,
+      "answer": "D",
+      "claim": "Ashes",
+      "answer_as": "ছাই",
+      "source": "https://newsonair.gov.in/assam-celebrates-magh-bihu/",
+      "references": [
+        "https://assamtourism.gov.in/bihu-festival.php",
+        "https://assamtourism.gov.in/cuisine.php"
+      ],
+      "background": "https://en.wikipedia.org/wiki/Magh_Bihu",
+      "words": {
+        "en": 53,
+        "as": 51
+      },
+      "evidence": "Some households spread the ashes on farmland. The explanation describes a traditional intention without guaranteeing an agronomic result.",
+      "question": "In a farming custom associated with Magh Bihu, what is scattered on the fields after the Meji has burnt down?",
+      "verdict": "confirmed"
+    },
+    {
+      "q": 22,
+      "answer": "C",
+      "claim": "Til pitha",
+      "answer_as": "তিলপিঠা",
+      "source": "https://assamtourism.gov.in/cuisine.php",
+      "references": [
+        "https://assam.gov.in/about-us/399",
+        "https://assam.gov.in/home.php/about-us/391"
+      ],
+      "background": "https://en.wikipedia.org/wiki/Pitha",
+      "words": {
+        "en": 55,
+        "as": 48
+      },
+      "evidence": "Assam Tourism distinguishes a sesame and jaggery roll with a rice wrapper from a round sesame sweet.",
+      "question": "Which Bihu sweet has a thin rice flour layer rolled around roasted sesame and jaggery?",
+      "verdict": "confirmed"
+    },
+    {
+      "q": 23,
+      "answer": "A",
+      "claim": "Chira",
+      "answer_as": "চিৰা",
+      "source": "https://assam.gov.in/about-us/399",
+      "references": [
+        "https://assamtourism.gov.in/cuisine.php"
+      ],
+      "background": "https://en.wikipedia.org/wiki/Jolpan",
+      "words": {
+        "en": 54,
+        "as": 45
+      },
+      "evidence": "The state festival guide and cuisine reference identify chira as flattened rice in the breakfast assortment.",
+      "question": "In the traditional Magh Bihu breakfast of jolpan, which item is made by flattening rice?",
+      "verdict": "confirmed"
+    },
+    {
+      "q": 24,
+      "answer": "D",
+      "claim": "Dheki",
+      "answer_as": "ঢেঁকী",
+      "source": "https://ciet.ncert.gov.in/storage/app/public/files/13/AICEAVF/festival%20directory/26thAICEAVF_Directory_Video_2022.pdf#page=85",
+      "references": [
+        "https://assamtourism.gov.in/cuisine.php"
+      ],
+      "background": "https://en.wikipedia.org/wiki/Dhenki",
+      "words": {
+        "en": 63,
+        "as": 49
+      },
+      "evidence": "The NCERT account connects the dheki to rice preparation for the festival. The cuisine guide describes how it is operated.",
+      "question": "Which traditional foot-operated implement pounds rice into flour for Bihu pithas?",
+      "verdict": "confirmed"
+    }
+  ],
+  "corrections": [
+    {
+      "q": 2,
+      "was": {
+        "en": "With which festival is the Uruka night associated?",
+        "as": "উৰুকা নিশা কোনটো উৎসৱৰ লগত জড়িত?"
+      },
+      "now": {
+        "en": "Which festival features a community feast in a Bhelaghar on Uruka night?",
+        "as": "কোনটো উৎসৱৰ উৰুকাৰ নিশা ভেলাঘৰত সমূহীয়া ভোজ খোৱাৰ পৰম্পৰা আছে?"
+      },
+      "reason": "The communal meal at the Bhelaghar narrows the meaning of Uruka to the eve of Magh Bihu.",
+      "source": "https://newsonair.gov.in/assam-celebrates-magh-bihu/"
+    },
+    {
+      "q": 3,
+      "was": {
+        "en": "Which Bihu is called 'Kongali' and is observed when the paddy is in the growing stage and the granaries are almost empty?",
+        "as": "কোনটো বিহুক 'কঙালী' বোলা হয় আৰু যি সময়ত ধান বাঢ়ি থকা অৱস্থাত থাকে আৰু ভঁৰাল প্ৰায় খালী থাকে?"
+      },
+      "now": {
+        "en": "Which Bihu is observed when paddy is still growing in the fields and the previous harvest is nearly exhausted?",
+        "as": "পথাৰত ধান বাঢ়ি থকা আৰু ভঁৰালত আগৰ বছৰৰ ধান প্ৰায় শেষ হোৱা সময়ত কোনটো বিহু পালন কৰা হয়?"
+      },
+      "reason": "Old stocks have dwindled while paddy is still growing at Kati. The stem no longer supplies the nickname.",
+      "source": "https://www.utsav.gov.in/view-event/kati-bihu-or-kangali-bihu"
     }
   ],
   "sources_used": [
+    "https://assamtourism.gov.in/bihu-festival.php",
+    "https://assam.gov.in/about-us/399",
     "https://en.wikipedia.org/wiki/Bihu",
     "https://en.wikipedia.org/wiki/Bohag_Bihu",
-    "https://en.wikipedia.org/wiki/Magh_Bihu"
-  ]
+    "https://newsonair.gov.in/assam-celebrates-magh-bihu/",
+    "https://assamtourism.gov.in/november.php",
+    "https://en.wikipedia.org/wiki/Magh_Bihu",
+    "https://www.utsav.gov.in/view-event/kati-bihu-or-kangali-bihu",
+    "https://gyan.iitg.ac.in/server/api/core/bitstreams/bf6bb824-4675-4c4e-bdc2-d6c5187e5265/content#page=26",
+    "https://www.utsav.gov.in/view-event/bohag-bihu-or-rangali-bihu",
+    "https://assamtourism.gov.in/cuisine.php",
+    "https://museums.assam.gov.in/sites/default/files/swf_utility_folder/departments/museum_medhassu_in_oid_5/portlet/level_2/costumes_of_the_ahom_royalty.pdf#page=17",
+    "https://asrlms.assam.gov.in/frontimpotentdata/asomi-product-japi",
+    "https://assam.gov.in/home.php/about-us/391",
+    "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/guwahati/bihu-dance.html",
+    "https://en.wikipedia.org/wiki/Gamosa",
+    "https://repository.tribal.gov.in/bitstream/123456789/73787/1/AIRT_1988_0001_book.pdf#page=66",
+    "https://lokbhavan.assam.gov.in/about-us/symbols-assam",
+    "https://dpbck.ac.in/wp-content/uploads/2023/06/Celebration-of-International-Flower-Day.pdf#page=11",
+    "https://en.wikipedia.org/wiki/Rhynchostylis_retusa",
+    "https://en.wikipedia.org/wiki/Mekhela_sador",
+    "https://ndl.iitkgp.ac.in/ch_document/dsource/dsource/IN__D__1_D_R__3_P_F_M_I__622_623",
+    "https://www.cbse.gov.in/cbsenew/ebooks/Dance-Folk_old.pdf#page=2",
+    "https://en.wikipedia.org/wiki/Pepa_(instrument)",
+    "https://en.wikipedia.org/wiki/Toka_(instrument)",
+    "https://ndl.iitkgp.ac.in/ch_document/sahapedia/sahapedia/15277",
+    "https://en.wikipedia.org/wiki/Gogona",
+    "https://www.guinnessworldrecords.com/world-records/99323-largest-bihu-dance",
+    "https://en.wikipedia.org/wiki/Bihu_dance",
+    "https://newsonair.gov.in/bulletins-detail/midday-news-213/",
+    "https://en.wikipedia.org/wiki/Pitha",
+    "https://en.wikipedia.org/wiki/Jolpan",
+    "https://ciet.ncert.gov.in/storage/app/public/files/13/AICEAVF/festival%20directory/26thAICEAVF_Directory_Video_2022.pdf#page=85",
+    "https://en.wikipedia.org/wiki/Dhenki"
+  ],
+  "claims": [
+    {
+      "q": 0,
+      "source": "https://en.wikipedia.org/wiki/Bihu",
+      "role": "Supplementary topic context. See confirmed for direct evidence."
+    },
+    {
+      "q": 1,
+      "source": "https://en.wikipedia.org/wiki/Bohag_Bihu",
+      "role": "Supplementary topic context. See confirmed for direct evidence."
+    },
+    {
+      "q": 2,
+      "source": "https://en.wikipedia.org/wiki/Magh_Bihu",
+      "role": "Supplementary topic context. See confirmed for direct evidence."
+    },
+    {
+      "q": 3,
+      "source": "https://en.wikipedia.org/wiki/Bihu",
+      "role": "Supplementary topic context. See confirmed for direct evidence."
+    },
+    {
+      "q": 4,
+      "source": "https://en.wikipedia.org/wiki/Bihu",
+      "role": "Supplementary topic context. See confirmed for direct evidence."
+    },
+    {
+      "q": 5,
+      "source": "https://en.wikipedia.org/wiki/Bohag_Bihu",
+      "role": "Supplementary topic context. See confirmed for direct evidence."
+    },
+    {
+      "q": 6,
+      "source": "https://en.wikipedia.org/wiki/Bohag_Bihu",
+      "role": "Supplementary topic context. See confirmed for direct evidence."
+    },
+    {
+      "q": 7,
+      "source": "https://en.wikipedia.org/wiki/Gamosa",
+      "role": "Supplementary topic context. See confirmed for direct evidence."
+    },
+    {
+      "q": 8,
+      "source": "https://en.wikipedia.org/wiki/Bihu",
+      "role": "Supplementary topic context. See confirmed for direct evidence."
+    },
+    {
+      "q": 9,
+      "source": "https://en.wikipedia.org/wiki/Rhynchostylis_retusa",
+      "role": "Supplementary topic context. See confirmed for direct evidence."
+    },
+    {
+      "q": 10,
+      "source": "https://en.wikipedia.org/wiki/Mekhela_sador",
+      "role": "Supplementary topic context. See confirmed for direct evidence."
+    },
+    {
+      "q": 11,
+      "source": "https://en.wikipedia.org/wiki/Pepa_(instrument)",
+      "role": "Supplementary topic context. See confirmed for direct evidence."
+    },
+    {
+      "q": 12,
+      "source": "https://en.wikipedia.org/wiki/Toka_(instrument)",
+      "role": "Supplementary topic context. See confirmed for direct evidence."
+    },
+    {
+      "q": 13,
+      "source": "https://en.wikipedia.org/wiki/Gogona",
+      "role": "Supplementary topic context. See confirmed for direct evidence."
+    },
+    {
+      "q": 14,
+      "source": "https://en.wikipedia.org/wiki/Bihu_dance",
+      "role": "Supplementary topic context. See confirmed for direct evidence."
+    },
+    {
+      "q": 15,
+      "source": "https://en.wikipedia.org/wiki/Bihu",
+      "role": "Supplementary topic context. See confirmed for direct evidence."
+    },
+    {
+      "q": 16,
+      "source": "https://en.wikipedia.org/wiki/Bihu",
+      "role": "Supplementary topic context. See confirmed for direct evidence."
+    },
+    {
+      "q": 17,
+      "source": "https://en.wikipedia.org/wiki/Bihu",
+      "role": "Supplementary topic context. See confirmed for direct evidence."
+    },
+    {
+      "q": 18,
+      "source": "https://en.wikipedia.org/wiki/Magh_Bihu",
+      "role": "Supplementary topic context. See confirmed for direct evidence."
+    },
+    {
+      "q": 19,
+      "source": "https://en.wikipedia.org/wiki/Magh_Bihu",
+      "role": "Supplementary topic context. See confirmed for direct evidence."
+    },
+    {
+      "q": 20,
+      "source": "https://en.wikipedia.org/wiki/Magh_Bihu",
+      "role": "Supplementary topic context. See confirmed for direct evidence."
+    },
+    {
+      "q": 21,
+      "source": "https://en.wikipedia.org/wiki/Magh_Bihu",
+      "role": "Supplementary topic context. See confirmed for direct evidence."
+    },
+    {
+      "q": 22,
+      "source": "https://en.wikipedia.org/wiki/Pitha",
+      "role": "Supplementary topic context. See confirmed for direct evidence."
+    },
+    {
+      "q": 23,
+      "source": "https://en.wikipedia.org/wiki/Jolpan",
+      "role": "Supplementary topic context. See confirmed for direct evidence."
+    },
+    {
+      "q": 24,
+      "source": "https://en.wikipedia.org/wiki/Dhenki",
+      "role": "Supplementary topic context. See confirmed for direct evidence."
+    }
+  ],
+  "prior_audit": {
+    "revision": "02b062190e84beda84da42a729b44798a04bc0f4",
+    "path": "audit/verified-bihu-festival.json",
+    "summary": {
+      "high_risk_claims": 4,
+      "confirmed_by_source": 4,
+      "definitional_or_general": 0,
+      "corrected": 1,
+      "note": "Only one factual defect, in the Kati Bihu question, plus three answer fields that carried an alias the options do not have."
+    }
+  },
+  "supplementary_text_check": {
+    "literal_matches": 21,
+    "manually_checked": 4,
+    "notes": [
+      {
+        "q": 7,
+        "reason": "The museum description uses phulam for a decorative gamusa. The supplementary article uses the generic name."
+      },
+      {
+        "q": 17,
+        "reason": "Akashvani places the lamp at the top of tall bamboo. Atop expresses the same position."
+      },
+      {
+        "q": 18,
+        "reason": "Akashvani uses Maghor Domahi. The background article transliterates it as Maghar Domahi."
+      },
+      {
+        "q": 19,
+        "reason": "The report uses hay for the dry stalks. The Assamese term is ধানখেৰ. Straw is the dried stalk of harvested rice. Only this option provides thatch."
+      }
+    ]
+  }
 }
