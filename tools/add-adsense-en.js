@@ -21,6 +21,7 @@
 
 const fs = require("fs");
 const path = require("path");
+const { isHeldBook } = require("./lib/held-exam-books");
 
 const ROOT = path.resolve(__dirname, "..");
 const CLIENT = "ca-pub-4574824794620382";
@@ -138,7 +139,7 @@ function main() {
   for (const file of files) {
     const rel = path.relative(ROOT, file).split(path.sep).join("/");
     const before = fs.readFileSync(file, "utf8");
-    if (SKIP.has(rel) || isStubOrNoindex(before)) {
+    if (SKIP.has(rel) || isHeldBook(rel) || isStubOrNoindex(before)) {
       skipped += 1;
       continue;
     }

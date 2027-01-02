@@ -22,6 +22,7 @@ for attempt in 1 2 3; do
   python3 -B tools/backfill-question-pages.py
   python3 -B tools/sync-question-pages.py --pending
   python3 -B tools/refresh-student-site.py "$base"
+  node tools/lib/held-exam-books.js
   if "$assets"; then
     node scripts/stamp-assets.js
     node scripts/stamp-assets.js --check

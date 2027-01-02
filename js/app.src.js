@@ -1595,6 +1595,12 @@
 
   function navigateTo(url) {
     url = stripTracking(url);
+    // A client-side route change keeps the previous page's ad loader alive.
+    // Load a fresh document when entering or leaving an unfinished study book.
+    if (isHeldBookPath(location.pathname) !== isHeldBookPath(new URL(url, location.href).pathname)) {
+      window.location.assign(url);
+      return;
+    }
     window.history.pushState(null, null, url);
     buildDesktopNav();
     buildMobileNav();
@@ -5141,6 +5147,14 @@
   const EXAM_BOOKS_READY = ["assam-police", "assam-police-combo", "rrb-ntpc", "adre-grade-3", "adre-grade-4", "dhs-dme-technical"];
   function examBookIsReady(exam) {
     return !!(exam && EXAM_BOOKS_READY.indexOf(exam.id) !== -1 && (exam.sections || []).length);
+  }
+
+  function isHeldBookPath(pathname) {
+    const match = /^\/(?:as\/)?exams\/([^/]+)/.exec(pathname);
+    if (!match || EXAM_BOOKS_READY.includes(match[1])) return false;
+    // Keep the virtual Coming Soon cards without published books in the SPA.
+    const exam = findExam(match[1]);
+    return !exam || examIsAvailable(exam);
   }
 
   /* Display order of the ready books on /exams/. Title sort cannot express

@@ -17,6 +17,7 @@
 
 const fs = require("fs");
 const path = require("path");
+const { isHeldBook } = require("../tools/lib/held-exam-books");
 
 const PUB_ID = "ca-pub-4574824794620382";
 const MARKER = 'name="google-adsense-account"';
@@ -40,7 +41,9 @@ function walk(dir, files) {
 function inject(file) {
   /* Assamese pages never carry AdSense (unsupported language; see
      tools/lib/strip-adsense.js), so the injector must not stamp them. */
-  if (path.relative(process.cwd(), file).split(path.sep)[0] === "as") return "skip-as";
+  const rel = path.relative(path.resolve(__dirname, ".."), file).split(path.sep).join("/");
+  if (rel.startsWith("as/")) return "skip-as";
+  if (isHeldBook(rel)) return "skip-book";
 
   const html = fs.readFileSync(file, "utf8");
   if (html.includes(MARKER)) return "already";
@@ -59,7 +62,7 @@ const root = process.argv[2] && !process.argv[2].startsWith("--")
   : process.cwd();
 const files = walk(root, []);
 
-const counts = { injected: 0, already: 0, "would-inject": 0, nohead: 0, "skip-as": 0 };
+const counts = { injected: 0, already: 0, "would-inject": 0, nohead: 0, "skip-as": 0, "skip-book": 0 };
 const nohead = [];
 for (const file of files) {
   const r = inject(file);
