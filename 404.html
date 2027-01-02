@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-  <meta name="google-adsense-account" content="ca-pub-4574824794620382" />
 
   <!-- Cookie consent (DPDP Act 2023 / GDPR): GA4 and AdSense stay cookieless
        until the visitor chooses. Logic lives in js/consent.src.js. -->
@@ -38,7 +37,10 @@
       // GitHub Pages SPA Path Redirection
       var pathSegmentsToKeep = 0;
       var l = window.location;
-      l.replace(
+      // Removed landing pages must keep their real HTTP 404 status and
+      // never bootstrap the homepage's SPA or advertising scripts.
+      var retired = /^\/(as\/)?(exams\/(?:assam-police-havildar|slprb-excise-constable)|(?:category|mock-test)\/english\/grammar-vocab)(?:\/index\.html|\/)?$/.exec(l.pathname);
+      if (!retired) l.replace(
         l.protocol + '//' + l.hostname + (l.port ? ':' + l.port : '') +
         l.pathname.split('/').slice(0, 1 + pathSegmentsToKeep).join('/') + '/?/' +
         l.pathname.slice(1).split('/').slice(pathSegmentsToKeep).join('/').replace(/&/g, '~and~') +
@@ -60,6 +62,31 @@
 
 </head>
   <body>
+  <main id="retired" hidden style="max-width:36rem;margin:12vh auto;padding:24px;font:1rem/1.65 system-ui,sans-serif">
+    <h1></h1>
+    <p></p>
+    <a style="color:#075a93"></a>
+  </main>
+  <script>
+    if (retired) {
+      var as = Boolean(retired[1]);
+      var exam = retired[2].startsWith("exams/");
+      var mock = retired[2].startsWith("mock-test/");
+      var box = document.getElementById("retired");
+      document.documentElement.lang = as ? "as" : "en";
+      document.title = as ? "পৃষ্ঠা পোৱা নগ’ল | axomexam" : "Page not found | axomexam";
+      box.querySelector("h1").textContent = as ? "এই পৃষ্ঠাটো আঁতৰোৱা হৈছে" : "This page has been removed";
+      box.querySelector("p").textContent = exam
+        ? (as ? "উপলব্ধ পৰীক্ষাৰ কিতাপৰ তালিকাৰ পৰা বাছনি কৰক।" : "Choose an available book from the exam list.")
+        : (as ? "Grammar আৰু Vocabulary এতিয়া পৃথক শিতানত আছে।" : "Grammar and Vocabulary are available as separate subjects.");
+      var link = box.querySelector("a");
+      link.href = (as ? "/as" : "") + (exam ? "/exams/" : mock ? "/mock-test/english/" : "/category/english/");
+      link.textContent = exam ? (as ? "পৰীক্ষাৰ কিতাপ চাওক" : "Browse exam books")
+        : mock ? (as ? "ইংৰাজীৰ মক টেষ্ট চাওক" : "Browse English mock tests")
+        : (as ? "ইংৰাজীৰ বিষয়সমূহ চাওক" : "Browse English topics");
+      box.hidden = false;
+    }
+  </script>
   
 <script data-axo-guard="1">(function(){var s=document.querySelector('section[data-axo-extra="1"]');if(!s)return;var want=s.getAttribute('data-axo-path')||"/";function n(p){if(!p)return "/";if(p.length>1&&p.charAt(p.length-1)!=="/")p+="/";return p;}function u(){s.style.display=(n(location.pathname)===n(want))?"":"none";}window.addEventListener("popstate",u);var a=document.getElementById("app");if(a&&window.MutationObserver){new MutationObserver(u).observe(a,{childList:true});}u();})();</script>
   <script src="/js/push-config.js?v=a87da244" defer></script>
