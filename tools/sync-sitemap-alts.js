@@ -28,7 +28,6 @@ const ROOT = path.resolve(__dirname, "..");
 const BASE = "https://axomexam.in";
 const CHECK = process.argv.includes("--check");
 const SITEMAP = path.join(ROOT, "sitemap.xml");
-const { isHeldBook } = require("./lib/held-exam-books");
 
 const NOINDEX_RE = /<meta\s+name="robots"\s+content="[^"]*noindex/i;
 
@@ -40,7 +39,6 @@ const toUrl = (relDir) => {
 const fileFor = (url) => path.join(ROOT, url.slice(BASE.length), "index.html");
 
 function isIndexable(url) {
-  if (isHeldBook(new URL(url).pathname)) return false;
   const file = fileFor(url);
   if (!fs.existsSync(file)) return false;
   const html = fs.readFileSync(file, "utf8");

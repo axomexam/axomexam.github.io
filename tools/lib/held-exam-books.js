@@ -1,8 +1,8 @@
 "use strict";
 
-// Only the study books are on hold. Their independent exam-wise mocks stay live.
+// Unfinished study books stay in the sitemap without ads. Their mocks stay live.
 // On release remove the approved ID here, add it to EXAM_BOOKS_READY, then
-// restore its sitemap pairs and run tools/add-adsense-en.js for English pages.
+// run tools/add-adsense-en.js for English pages.
 const fs = require("fs");
 const path = require("path");
 const { stripAdsense } = require("./strip-adsense");
@@ -13,23 +13,8 @@ function isHeldBook(route) {
   return !!match && HELD.has(match[1]);
 }
 
-function filterSitemap(xml) {
-  return xml.replace(/^[ \t]*<url>[\s\S]*?<\/url>[ \t]*\r?\n?/gm, block => {
-    const loc = /<loc>\s*([^<]+?)\s*<\/loc>/.exec(block);
-    if (!loc) throw new Error("Sitemap entry without loc");
-    return isHeldBook(new URL(loc[1]).pathname) ? "" : block;
-  });
-}
-
 function enforce(root, check) {
   const changes = new Map();
-  const sitemap = path.join(root, "sitemap.xml");
-  const before = fs.readFileSync(sitemap, "utf8");
-  const after = filterSitemap(before);
-  for (const [, route] of after.matchAll(/https:\/\/axomexam\.in(\/[^"<\s]+)/g)) {
-    if (isHeldBook(route)) throw new Error("Held URL left in sitemap: " + route);
-  }
-  if (after !== before) changes.set(sitemap, after);
 
   function clean(folder) {
     for (const entry of fs.readdirSync(folder, { withFileTypes: true })) {
@@ -57,4 +42,4 @@ if (require.main === module) {
   enforce(path.resolve(__dirname, "../.."), process.argv.includes("--check"));
 }
 
-module.exports = { isHeldBook, filterSitemap };
+module.exports = { isHeldBook };
