@@ -1593,8 +1593,18 @@
     }
   }
 
+  // The bilingual 2023 practice paper lives directly under Railway, outside
+  // the later sub-exam/year hierarchy. Serve its authored page as a document.
+  function isRailwayPractice(pathname) {
+    return /^\/(?:as\/)?previous-year\/railway\/2023(?:\/index\.html|\/)?$/.test(pathname);
+  }
+
   function navigateTo(url) {
     url = stripTracking(url);
+    if (isRailwayPractice(location.pathname) || isRailwayPractice(new URL(url, location.href).pathname)) {
+      window.location.assign(url);
+      return;
+    }
     // A client-side route change keeps the previous page's ad loader alive.
     // Load a fresh document when entering or leaving an unfinished study book.
     if (isHeldBookPath(location.pathname) !== isHeldBookPath(new URL(url, location.href).pathname)) {
@@ -1673,6 +1683,7 @@
          untouched. */
       if (segs[0] === "short-notes") return;
       if (segs[0] === "download-app") return;
+      if (isRailwayPractice(location.pathname)) return;
       // On a direct visit keep the paper page's specific title and description.
       if (segs[0] === "previous-year" && canonicalPath(document) === normalizeExtraPath(location.pathname)) return;
       let title = "axomexam | Assam Exam Preparation – Mock Tests, Previous Papers & PDF Notes";
@@ -2040,6 +2051,7 @@
     
     if (segs[0] === "contact") return renderContactPage(main);
     if (segs[0] === "trending") return renderTrendingPage(main);
+    if (isRailwayPractice(location.pathname) && main.hasAttribute("data-railway-practice")) return;
     if (segs[0] === "previous-year") return renderPreviousYear(main, segs);
     if (segs[0] === "categories") return renderCategoriesPage(main);
     if (segs[0] === "search") return renderSearchPage(main);
@@ -6685,6 +6697,15 @@
   }
 
   function renderPreviousYearSubExams(main, exam, children) {
+    const as = isAssamesePath();
+    const practice = exam.id === "railway" ? `
+      <a class="sub-card reveal" data-axo-full-load href="${paperBase()}/railway/2023/" style="--cat:#0ea5e9">
+        ${subIcoHTML("PDF")}
+        <span style="display:flex;flex-direction:column;gap:2px;text-align:left">
+          <strong>${as ? "ৰে’লৱে ২০২৩ৰ আৰ্হিত অনুশীলনী প্ৰশ্নকাকত" : "Railway 2023 Pattern Practice Paper"}</strong>
+          <span>${as ? "১০০টা প্ৰশ্ন · ৯০ মিনিট · উত্তৰসহ PDF" : "100 questions · 90 minutes · PDF with answers"}</span>
+        </span>
+      </a>` : "";
     main.innerHTML = `
       <div class="page-head">
         <nav class="breadcrumb">
@@ -6706,6 +6727,7 @@
                 <span style="font-size:0.75rem; color:var(--ink-soft,#64748b);">${c.sets ? escapeHtml(Object.keys(c.sets).join(" · ")) : tc("pyear.years")}</span>
               </span>
             </a>`).join("")}
+          ${practice}
         </div>
       </section>`;
     observeReveals();
