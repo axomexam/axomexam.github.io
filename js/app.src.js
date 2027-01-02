@@ -1349,9 +1349,17 @@
     }
   }
 
+  function examBooksPath() {
+    return isAssamesePath() ? "/as/exams" : "/exams";
+  }
+
+  function navHref(path) {
+    return path === "/exams" ? examBooksPath() : mockHref(path);
+  }
+
   function extraLink(href, label, activePath) {
     const on = activePath.split("/")[0] === href.replace(/^\//, "");
-    return `<li><a class="nav-link ${on ? "active" : ""}" href="${mockHref(href)}">${escapeHtml(label)}</a></li>`;
+    return `<li><a class="nav-link ${on ? "active" : ""}" href="${navHref(href)}">${escapeHtml(label)}</a></li>`;
   }
 
   function moreDropdownHTML(activePath) {
@@ -1483,7 +1491,7 @@
       { href: "/leaderboard", key: "nav.leaderboard", color: "#f59e0b", svg: `<path d="M8 21h8"/><path d="M12 17v4"/><path d="M17 4h3v3a4 4 0 0 1-4 4"/><path d="M7 4H4v3a4 4 0 0 0 4 4"/><path d="M7 3h10v5a5 5 0 0 1-10 0z"/>` },
     ];
     const tileParts = tiles.map((it) => `
-      <a class="m-tile ${isActive(it.href) ? "active" : ""}" href="${mockHref(it.href)}" style="--mc:${it.color}">
+      <a class="m-tile ${isActive(it.href) ? "active" : ""}" href="${navHref(it.href)}" style="--mc:${it.color}">
         ${it.isNew ? `<span class="m-new">${state.uiLang === "as" ? "নতুন" : "NEW"}</span>` : ""}
         ${iconTile(it.svg, it.color)}
         <b>${escapeHtml(t(it.key))}</b>
@@ -2146,7 +2154,7 @@
           </div>
         </div>
         <div class="feat-grid">
-          <a class="feat-card feat-new reveal" href="/exams" style="--fc:#8b5cf6">
+          <a class="feat-card feat-new reveal" href="${examBooksPath()}" style="--fc:#8b5cf6">
             <span class="feat-new-badge"><span class="fnb-dot"></span>${contentAs ? "নতুন" : "NEW"}</span>
             <span class="feat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span>
             <span class="feat-body"><b>${contentAs ? "বিনামূলীয়া পৰীক্ষা-বহী" : "Free Exam Books"}</b><span>${contentAs ? "পৰীক্ষা-ভিত্তিক প্ৰস্তুতি" : "Exam-wise preparation"}</span></span>
@@ -2307,7 +2315,7 @@
         <div class="start-grid">
           ${[
             {
-              href: "/exams/",
+              href: examBooksPath() + "/",
               t: contentAs ? "আপোনাৰ পৰীক্ষা বাছনি কৰক" : "Pick your exam",
               d: contentAs
                 ? "আপুনি যি নিযুক্তিৰ বাবে প্ৰস্তুতি লৈছে সেইটো বাছনি কৰক — ADRE 3.0 গ্ৰেড III বা IV, APSC CCE, অসম আৰক্ষী AB আৰু UB বা SI, DHS আৰু DME, গুৱাহাটী উচ্চ ন্যায়ালয়, SSC বা ৰে'লৱে — আৰু সেই পত্ৰখনৰ পাঠ্যক্ৰম অনুসৰি বিষয়ৰ তালিকা অনুসৰণ কৰক।"
@@ -5130,7 +5138,10 @@
      total, so flipping it would take those down too. Only these books are
      shown as ready in the /exams/ listing; every other book shows
      "Coming Soon" while its content stays unpublished. */
-  const EXAM_BOOKS_READY = ["assam-police", "assam-police-combo", "rrb-ntpc", "adre-grade-3", "adre-grade-4", "dhs-dme-technical"];
+  const EXAM_BOOKS_READY = [
+    "assam-police", "assam-police-combo", "assam-police-si", "rrb-ntpc",
+    "adre-grade-3", "adre-grade-4", "dhs-dme-technical", "dhs-dme", "dhs-dme-grade-4"
+  ];
   function examBookIsReady(exam) {
     return !!(exam && EXAM_BOOKS_READY.indexOf(exam.id) !== -1 && (exam.sections || []).length);
   }
@@ -5222,8 +5233,8 @@
     return `
       <div class="page-head">
         <nav class="breadcrumb">
-          <a href="/">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
-          <a href="/exams">${t("nav.exams")}</a><span class="bc-sep">/</span>
+          <a href="${isAssamesePath() ? "/as/" : "/"}">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
+          <a href="${examBooksPath()}">${t("nav.exams")}</a><span class="bc-sep">/</span>
           <span>${escapeHtml(titleEn)}</span>
         </nav>
       </div>
@@ -5233,7 +5244,7 @@
         ${subEn ? `<p class="exam-soon-sub">${escapeHtml(subEn)}</p>` : ""}
         <span class="exam-soon-chip">${t("exams.comingSoon")}</span>
         <p class="exam-soon-msg">${escapeHtml(t("exams.comingSoonMsg"))}</p>
-        <a class="btn btn-accent" href="/exams">${t("exams.backToExams")}</a>
+        <a class="btn btn-accent" href="${examBooksPath()}">${t("exams.backToExams")}</a>
       </div>`;
   }
 
@@ -5274,7 +5285,7 @@
           <span class="ebook-cover-subject">${escapeHtml(subEn)}</span>
           ${soonBadge}`;
     return `
-      <a class="ebook-card reveal exam-card ${available ? "" : "is-soon"}" href="/exams/${encodeURIComponent(exam.id)}" style="--ebk:${color}" data-name="${escapeHtml(name)}" data-delay="${(i % 8) * 50}">
+      <a class="ebook-card reveal exam-card ${available ? "" : "is-soon"}" href="${examBooksPath()}/${encodeURIComponent(exam.id)}" style="--ebk:${color}" data-name="${escapeHtml(name)}" data-delay="${(i % 8) * 50}">
         <span class="ebook-cover${cover ? " has-photo" : ""}">${coverInner}</span>
         <span class="ebook-meta">
           <b>${escapeHtml(titleEn)}</b>
@@ -5504,7 +5515,7 @@
     main.innerHTML = `
       <div class="page-head">
         <nav class="breadcrumb">
-          <a href="/">${t("breadcrumb.home")}</a><span class="bc-sep">/</span><span>${t("nav.exams")}</span>
+          <a href="${isAssamesePath() ? "/as/" : "/"}">${t("breadcrumb.home")}</a><span class="bc-sep">/</span><span>${t("nav.exams")}</span>
         </nav>
         <h1>${t("exams.title")}</h1>
         <p class="page-desc">${t("exams.sub")}</p>
@@ -5543,7 +5554,7 @@
     const nameAs = ebkLang(sec.title, "as");
     const isSyllabus = (sec.type === "syllabus");
     return `
-      <a class="sub-card reveal exam-sec-card" href="/exams/${encodeURIComponent(exam.id)}/${encodeURIComponent(sec.id)}" style="--cat:${color}" data-delay="${(i % 8) * 40}">
+      <a class="sub-card reveal exam-sec-card" href="${examBooksPath()}/${encodeURIComponent(exam.id)}/${encodeURIComponent(sec.id)}" style="--cat:${color}" data-delay="${(i % 8) * 40}">
         <span class="sub-ico">${examSectionIcon(sec)}</span>
         <span class="exam-sec-txt">
           <b>${escapeHtml(nameEn)}</b>
@@ -5572,7 +5583,7 @@
     const color = examColor(exam, sec);
     const nameEn = ebkLang(sub.title, "en");
     const nameAs = ebkLang(sub.title, "as");
-    const href = `/exams/${encodeURIComponent(exam.id)}/${encodeURIComponent(sec.id)}/${parentSubId ? encodeURIComponent(parentSubId) + "/" : ""}${encodeURIComponent(sub.id)}`;
+    const href = `${examBooksPath()}/${encodeURIComponent(exam.id)}/${encodeURIComponent(sec.id)}/${parentSubId ? encodeURIComponent(parentSubId) + "/" : ""}${encodeURIComponent(sub.id)}`;
     const countPath = parentSubId ? `${parentSubId}/${sub.id}` : sub.id;
     return `
       <a class="sub-card reveal exam-sec-card" href="${href}" style="--cat:${color}" data-delay="${(i % 8) * 40}">
@@ -5998,7 +6009,7 @@
         <div class="page-head" style="text-align:center; max-width:720px; margin:0 auto; padding:40px 16px; box-sizing:border-box;">
           <h1>${t("exams.title")}</h1>
           <p class="page-desc" style="margin:12px auto 0 auto; text-align:center;">${escapeHtml(t("exams.noExam"))}</p>
-          <div style="margin-top:20px;"><a class="btn btn-accent" href="/exams">${t("exams.backToExams")}</a></div>
+          <div style="margin-top:20px;"><a class="btn btn-accent" href="${examBooksPath()}">${t("exams.backToExams")}</a></div>
         </div>`;
       return;
     }
@@ -6020,8 +6031,8 @@
     const titleHTML = `${escapeHtml(titleEn)}${titleAs && titleAs !== titleEn ? ` <span class="exam-head-as">${escapeHtml(titleAs)}</span>` : ""}`;
     const descHTML = `${escapeHtml(subEn)}${subAs && subAs !== subEn ? ` &bull; ${escapeHtml(subAs)}` : ""}`;
     const crumbHTML = `
-          <a href="/">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
-          <a href="/exams">${t("nav.exams")}</a><span class="bc-sep">/</span>
+          <a href="${isAssamesePath() ? "/as/" : "/"}">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
+          <a href="${examBooksPath()}">${t("nav.exams")}</a><span class="bc-sep">/</span>
           <span>${escapeHtml(titleEn)}</span>`;
     const headHTML = cover
       ? `<div class="page-head">
@@ -6260,7 +6271,7 @@
         <div class="page-head" style="text-align:center; max-width:720px; margin:0 auto; padding:40px 16px; box-sizing:border-box;">
           <h1>${t("exams.title")}</h1>
           <p class="page-desc" style="margin:12px auto 0 auto; text-align:center;">${escapeHtml(t("exams.noExam"))}</p>
-          <div style="margin-top:20px;"><a class="btn btn-accent" href="/exams">${t("exams.backToExams")}</a></div>
+          <div style="margin-top:20px;"><a class="btn btn-accent" href="${examBooksPath()}">${t("exams.backToExams")}</a></div>
         </div>`;
       return;
     }
@@ -6274,9 +6285,9 @@
       main.innerHTML = `
         <div class="page-head">
           <nav class="breadcrumb">
-            <a href="/">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
-            <a href="/exams">${t("nav.exams")}</a><span class="bc-sep">/</span>
-            <a href="/exams/${encodeURIComponent(examId)}">${escapeHtml(examEn)}</a><span class="bc-sep">/</span>
+            <a href="${isAssamesePath() ? "/as/" : "/"}">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
+            <a href="${examBooksPath()}">${t("nav.exams")}</a><span class="bc-sep">/</span>
+            <a href="${examBooksPath()}/${encodeURIComponent(examId)}">${escapeHtml(examEn)}</a><span class="bc-sep">/</span>
             <span>${escapeHtml(secEn)}</span>
           </nav>
           <h1>${escapeHtml(secEn)}${secAs && secAs !== secEn ? ` <span class="exam-head-as">${escapeHtml(secAs)}</span>` : ""}</h1>
@@ -6303,9 +6314,9 @@
       main.innerHTML = `
         <div class="page-head">
           <nav class="breadcrumb">
-            <a href="/">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
-            <a href="/exams">${t("nav.exams")}</a><span class="bc-sep">/</span>
-            <a href="/exams/${encodeURIComponent(examId)}">${escapeHtml(examEn)}</a><span class="bc-sep">/</span>
+            <a href="${isAssamesePath() ? "/as/" : "/"}">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
+            <a href="${examBooksPath()}">${t("nav.exams")}</a><span class="bc-sep">/</span>
+            <a href="${examBooksPath()}/${encodeURIComponent(examId)}">${escapeHtml(examEn)}</a><span class="bc-sep">/</span>
             <span>${escapeHtml(secEn)}</span>
           </nav>
           <h1>${escapeHtml(secEn)}</h1>
@@ -6313,7 +6324,7 @@
         <div class="qa-empty"><div class="big">
           <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></svg>
         </div><p>${escapeHtml(t("exams.noContent"))}</p>
-        <div style="margin-top:16px;"><a class="btn btn-outline btn-sm" href="/exams/${encodeURIComponent(examId)}">${t("exams.backToExams")}</a></div></div>`;
+        <div style="margin-top:16px;"><a class="btn btn-outline btn-sm" href="${examBooksPath()}/${encodeURIComponent(examId)}">${t("exams.backToExams")}</a></div></div>`;
       return;
     }
 
@@ -6326,9 +6337,9 @@
     main.innerHTML = `
       <div class="page-head ebk-page-head">
         <nav class="breadcrumb">
-          <a href="/">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
-          <a href="/exams">${t("nav.exams")}</a><span class="bc-sep">/</span>
-          <a href="/exams/${encodeURIComponent(examId)}">${escapeHtml(examEn)}</a><span class="bc-sep">/</span>
+          <a href="${isAssamesePath() ? "/as/" : "/"}">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
+          <a href="${examBooksPath()}">${t("nav.exams")}</a><span class="bc-sep">/</span>
+          <a href="${examBooksPath()}/${encodeURIComponent(examId)}">${escapeHtml(examEn)}</a><span class="bc-sep">/</span>
           <span>${escapeHtml(titleD)}</span>
         </nav>
       </div>
@@ -6354,7 +6365,7 @@
         <div id="exam-body"></div>
 
         <div class="ebk-reader-foot">
-          <a class="btn btn-outline btn-sm" href="/exams/${encodeURIComponent(examId)}">
+          <a class="btn btn-outline btn-sm" href="${examBooksPath()}/${encodeURIComponent(examId)}">
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
             ${t("exams.backToExams")}
           </a>
@@ -6400,7 +6411,7 @@
         <div class="page-head" style="text-align:center; max-width:720px; margin:0 auto; padding:40px 16px; box-sizing:border-box;">
           <h1>${t("exams.title")}</h1>
           <p class="page-desc" style="margin:12px auto 0 auto; text-align:center;">${escapeHtml(t("exams.noExam"))}</p>
-          <div style="margin-top:20px;"><a class="btn btn-accent" href="/exams">${t("exams.backToExams")}</a></div>
+          <div style="margin-top:20px;"><a class="btn btn-accent" href="${examBooksPath()}">${t("exams.backToExams")}</a></div>
         </div>`;
       return;
     }
@@ -6412,13 +6423,13 @@
       const secEn = ebkLang(sec.title, "en");
       const subEn = ebkLang(sub.title, "en");
       const subAs = ebkLang(sub.title, "as");
-      const secHref = `/exams/${encodeURIComponent(examId)}/${encodeURIComponent(sectionId)}`;
+      const secHref = `${examBooksPath()}/${encodeURIComponent(examId)}/${encodeURIComponent(sectionId)}`;
       main.innerHTML = `
         <div class="page-head">
           <nav class="breadcrumb">
-            <a href="/">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
-            <a href="/exams">${t("nav.exams")}</a><span class="bc-sep">/</span>
-            <a href="/exams/${encodeURIComponent(examId)}">${escapeHtml(examEn)}</a><span class="bc-sep">/</span>
+            <a href="${isAssamesePath() ? "/as/" : "/"}">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
+            <a href="${examBooksPath()}">${t("nav.exams")}</a><span class="bc-sep">/</span>
+            <a href="${examBooksPath()}/${encodeURIComponent(examId)}">${escapeHtml(examEn)}</a><span class="bc-sep">/</span>
             <a href="${secHref}">${escapeHtml(secEn)}</a><span class="bc-sep">/</span>
             <span>${escapeHtml(subEn)}</span>
           </nav>
@@ -6440,7 +6451,7 @@
     const secEn = ebkLang(sec.title, "en");
     const subEn = ebkLang(sub.title, "en");
     const subAs = ebkLang(sub.title, "as");
-    const secHref = `/exams/${encodeURIComponent(examId)}/${encodeURIComponent(sectionId)}`;
+    const secHref = `${examBooksPath()}/${encodeURIComponent(examId)}/${encodeURIComponent(sectionId)}`;
 
     let questions = [];
     try { questions = await API.listExamQuestions(examId, sectionId, subId); } catch (e) { return showQuestionLoadError(main); }
@@ -6453,9 +6464,9 @@
     main.innerHTML = `
       <div class="page-head ebk-page-head">
         <nav class="breadcrumb">
-          <a href="/">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
-          <a href="/exams">${t("nav.exams")}</a><span class="bc-sep">/</span>
-          <a href="/exams/${encodeURIComponent(examId)}">${escapeHtml(examEn)}</a><span class="bc-sep">/</span>
+          <a href="${isAssamesePath() ? "/as/" : "/"}">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
+          <a href="${examBooksPath()}">${t("nav.exams")}</a><span class="bc-sep">/</span>
+          <a href="${examBooksPath()}/${encodeURIComponent(examId)}">${escapeHtml(examEn)}</a><span class="bc-sep">/</span>
           <a href="${secHref}">${escapeHtml(secEn)}</a><span class="bc-sep">/</span>
           <span>${escapeHtml(subEn)}</span>
         </nav>
@@ -6527,7 +6538,7 @@
         <div class="page-head" style="text-align:center; max-width:720px; margin:0 auto; padding:40px 16px; box-sizing:border-box;">
           <h1>${t("exams.title")}</h1>
           <p class="page-desc" style="margin:12px auto 0 auto; text-align:center;">${escapeHtml(t("exams.noExam"))}</p>
-          <div style="margin-top:20px;"><a class="btn btn-accent" href="/exams">${t("exams.backToExams")}</a></div>
+          <div style="margin-top:20px;"><a class="btn btn-accent" href="${examBooksPath()}">${t("exams.backToExams")}</a></div>
         </div>`;
       return;
     }
@@ -6538,7 +6549,7 @@
     const subEn = ebkLang(sub.title, "en");
     const childEn = ebkLang(child.title, "en");
     const childAs = ebkLang(child.title, "as");
-    const secHref = `/exams/${encodeURIComponent(examId)}/${encodeURIComponent(sectionId)}`;
+    const secHref = `${examBooksPath()}/${encodeURIComponent(examId)}/${encodeURIComponent(sectionId)}`;
     const subHref = `${secHref}/${encodeURIComponent(subId)}`;
 
     let questions = [];
@@ -6552,9 +6563,9 @@
     main.innerHTML = `
       <div class="page-head ebk-page-head">
         <nav class="breadcrumb">
-          <a href="/">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
-          <a href="/exams">${t("nav.exams")}</a><span class="bc-sep">/</span>
-          <a href="/exams/${encodeURIComponent(examId)}">${escapeHtml(examEn)}</a><span class="bc-sep">/</span>
+          <a href="${isAssamesePath() ? "/as/" : "/"}">${t("breadcrumb.home")}</a><span class="bc-sep">/</span>
+          <a href="${examBooksPath()}">${t("nav.exams")}</a><span class="bc-sep">/</span>
+          <a href="${examBooksPath()}/${encodeURIComponent(examId)}">${escapeHtml(examEn)}</a><span class="bc-sep">/</span>
           <a href="${secHref}">${escapeHtml(secEn)}</a><span class="bc-sep">/</span>
           <a href="${subHref}">${escapeHtml(subEn)}</a><span class="bc-sep">/</span>
           <span>${escapeHtml(childEn)}</span>
