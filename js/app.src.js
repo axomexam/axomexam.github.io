@@ -5138,10 +5138,7 @@
      total, so flipping it would take those down too. Only these books are
      shown as ready in the /exams/ listing; every other book shows
      "Coming Soon" while its content stays unpublished. */
-  const EXAM_BOOKS_READY = [
-    "assam-police", "assam-police-combo", "assam-police-si", "rrb-ntpc",
-    "adre-grade-3", "adre-grade-4", "dhs-dme-technical", "dhs-dme", "dhs-dme-grade-4"
-  ];
+  const EXAM_BOOKS_READY = ["assam-police", "assam-police-combo", "rrb-ntpc", "adre-grade-3", "adre-grade-4", "dhs-dme-technical"];
   function examBookIsReady(exam) {
     return !!(exam && EXAM_BOOKS_READY.indexOf(exam.id) !== -1 && (exam.sections || []).length);
   }
